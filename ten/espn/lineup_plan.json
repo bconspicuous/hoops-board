@@ -2,7 +2,7 @@
  "date": "2026-11-28",
  "scoringPeriodId": 40,
  "hash": "7e5355fb9d",
- "createdKST": "2026-11-28T19:48+09:00",
+ "createdKST": "2026-11-29T06:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -54,7 +54,7 @@
   {
    "slot": "G",
    "cur": "G",
-   "name": "Ajay Mitchell",
+   "name": "Alex Caruso",
    "pro": "OKC",
    "game": true,
    "inj": "ACTIVE",
@@ -81,9 +81,9 @@
   {
    "slot": "UTIL",
    "cur": "UTIL",
-   "name": "Klay Thompson",
-   "pro": "MIA",
-   "game": false,
+   "name": "Ajay Mitchell",
+   "pro": "OKC",
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
@@ -95,6 +95,15 @@
    "game": true,
    "inj": "OUT",
    "out": true
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
+   "name": "Klay Thompson",
+   "pro": "MIA",
+   "game": false,
+   "inj": "ACTIVE",
+   "out": false
   },
   {
    "slot": "BE",
@@ -113,21 +122,12 @@
    "game": false,
    "inj": "ACTIVE",
    "out": false
-  },
-  {
-   "slot": "BE",
-   "cur": "BE",
-   "name": "Quentin Grimes",
-   "pro": "LAL",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
   }
  ],
  "ir": [
   "Kawhi Leonard"
  ],
  "irReturn": [],
- "playing": 5,
+ "playing": 6,
  "status": "planned"
 }
