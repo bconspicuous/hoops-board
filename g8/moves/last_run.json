@@ -1,7 +1,7 @@
 {
- "planId": "20261128T1046",
+ "planId": "20261128T2146",
  "mode": "dry",
- "at": "2026-11-28T05:46-05:00",
+ "at": "2026-11-28T16:47-05:00",
  "items": [
   {
    "n": 1,
@@ -11,10 +11,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Nikola Vucevic",
+    "name": "Robert Williams III",
     "status": "FREEAGENT"
    },
-   "drop": "Jeremiah Fears",
+   "drop": "Brandon Miller",
    "ir": null
   },
   {
@@ -25,10 +25,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Collin Gillespie",
+    "name": "Nikola Vucevic",
     "status": "FREEAGENT"
    },
-   "drop": "Brandon Miller",
+   "drop": "Kyshawn George",
    "ir": null
   }
  ],
