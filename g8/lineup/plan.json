@@ -2,55 +2,64 @@
  "date": "2026-11-28",
  "week": 6,
  "opp": "ChaRDaddy",
- "status": "nochange",
- "playing": 8,
+ "status": "nochange-starters",
+ "playing": 6,
  "starters": [
   "Shai Gilgeous-Alexander",
-  "Anthony Davis",
   "Michael Porter Jr.",
   "Brandon Miller",
   "AJ Dybantsa",
-  "Tyler Herro",
   "Kyshawn George",
   "Fred VanVleet"
  ],
  "bench": [],
  "dtd": [],
  "expected": {
-  "best": 5.211,
-  "current": 5.211,
+  "best": 4.906,
+  "current": 4.906,
   "gain": 0,
   "pcBest": {
    "FG": 0.017,
-   "FT": 0.962,
-   "TPM": 0.461,
-   "REB": 0.722,
-   "AST": 0.02,
-   "STL": 0.411,
-   "BLK": 0.889,
-   "TO": 0.21,
-   "DD": 0.98,
-   "PTS": 0.023,
-   "PF": 0.516
+   "FT": 0.956,
+   "TPM": 0.242,
+   "REB": 0.63,
+   "AST": 0.008,
+   "STL": 0.301,
+   "BLK": 0.941,
+   "TO": 0.3,
+   "DD": 0.981,
+   "PTS": 0.004,
+   "PF": 0.525
   },
   "pcCurrent": {
    "FG": 0.017,
-   "FT": 0.962,
-   "TPM": 0.461,
-   "REB": 0.722,
-   "AST": 0.02,
-   "STL": 0.411,
-   "BLK": 0.889,
-   "TO": 0.21,
-   "DD": 0.98,
-   "PTS": 0.023,
-   "PF": 0.516
+   "FT": 0.956,
+   "TPM": 0.242,
+   "REB": 0.63,
+   "AST": 0.008,
+   "STL": 0.301,
+   "BLK": 0.941,
+   "TO": 0.3,
+   "DD": 0.981,
+   "PTS": 0.004,
+   "PF": 0.525
   }
  },
  "alternatives": [],
  "currentBench": [],
  "sameStarters": true,
- "moves": [],
+ "moves": [
+  {
+   "name": "Karl-Anthony Towns",
+   "from": "UTIL",
+   "to": "C"
+  },
+  {
+   "name": "Anthony Davis",
+   "from": "C",
+   "to": "UTIL"
+  }
+ ],
  "slots": [
   {
    "name": "Shai Gilgeous-Alexander",
@@ -69,7 +78,7 @@
    "slot": "PF"
   },
   {
-   "name": "Anthony Davis",
+   "name": "Karl-Anthony Towns",
    "slot": "C"
   },
   {
@@ -81,7 +90,7 @@
    "slot": "F"
   },
   {
-   "name": "Karl-Anthony Towns",
+   "name": "Anthony Davis",
    "slot": "UTIL"
   },
   {
@@ -105,6 +114,6 @@
    "slot": "BE"
   }
  ],
- "id": "2026-11-28T1046Z",
- "createdAt": "2026-11-28T10:46:25.685Z"
+ "id": "2026-11-28T2146Z",
+ "createdAt": "2026-11-28T21:46:47.624Z"
 }
