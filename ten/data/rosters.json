@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28T19:45+09:00",
+ "asOf": "2026-11-29T05:38+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -360,7 +360,7 @@
     "Matas Buzelis",
     "Jonathan Kuminga",
     "Josh Hart",
-    "Quentin Grimes"
+    "Alex Caruso"
    ],
    "ir": [
     "Kawhi Leonard"
@@ -373,18 +373,18 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 24,
-    "drops": 23,
+    "acquisitions": 25,
+    "drops": 24,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 6,
      "3": 2,
      "4": 5,
      "5": 4,
-     "6": 3
+     "6": 4
     },
     "misc": 0,
-    "moveToActive": 136,
+    "moveToActive": 137,
     "moveToIR": 10,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -498,17 +498,17 @@
    "Tyrese Haliburton",
    "Jalen Duren",
    "Norman Powell",
-   "Cade Cunningham",
+   "Anthony Black",
+   "Kyle Kuzma",
    "Anthony Edwards",
    "Jaylen Brown",
    "Kawhi Leonard",
    "Grayson Allen",
    "Joel Embiid",
-   "LaMelo Ball",
    "Stephen Curry",
    "LeBron James",
-   "Damian Lillard",
    "OG Anunoby",
+   "Tyler Herro",
    "Cameron Boozer",
    "Ja Morant",
    "Caleb Wilson",
@@ -518,6 +518,7 @@
    "Lauri Markkanen",
    "Dejounte Murray",
    "CJ McCollum",
+   "Jaime Jaquez Jr.",
    "Jaren Jackson Jr.",
    "Tobias Harris",
    "Kevin Porter Jr.",
@@ -525,8 +526,6 @@
    "Duncan Robinson",
    "Kristaps Porzingis",
    "Jimmy Butler III",
-   "Ja'Kobe Walter",
-   "Mo Bamba",
    "Mitchell Robinson",
    "Scotty Pippen Jr.",
    "T.J. McConnell",
@@ -536,9 +535,10 @@
    "Shaedon Sharpe",
    "Bennedict Mathurin",
    "Mark Williams",
+   "Dominick Barlow",
    "Dereck Lively II",
+   "Quenton Jackson",
    "Nolan Traore",
-   "Isaiah Stewart",
    "Dennis Schroder",
    "Donte DiVincenzo",
    "Kasparas Jakucionis",
@@ -546,24 +546,31 @@
    "Bradley Beal",
    "Jaylin Williams",
    "Dean Wade",
-   "Moritz Wagner",
    "GG Jackson",
+   "Moritz Wagner",
    "Miles McBride",
-   "Gui Santos",
    "Justin Champagnie",
    "Ben Simmons",
-   "Yanic Konan Niederhauser",
    "Jordan Clarkson",
-   "Sergio de Larrea",
    "Vit Krejci",
+   "Sergio de Larrea",
    "Moses Moody"
   ],
   "DTD": [
+   "Anthony Davis",
    "Jalen Smith",
-   "Anthony Black",
+   "Josh Giddey",
+   "Cade Cunningham",
+   "LaMelo Ball",
+   "Damian Lillard",
    "Zach LaVine",
+   "Ja'Kobe Walter",
+   "Mo Bamba",
    "Caleb Martin",
-   "Ryan Kalkbrenner"
+   "Isaiah Stewart",
+   "Kentavious Caldwell-Pope",
+   "Gui Santos",
+   "Yanic Konan Niederhauser"
   ]
  }
 }

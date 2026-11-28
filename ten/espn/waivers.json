@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28T19:45+09:00",
+ "asOf": "2026-11-29T05:38+09:00",
  "scoringPeriodId": 40,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -70,7 +70,7 @@
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 9,
-   "acq": 24
+   "acq": 25
   },
   {
    "team": "SONG",
@@ -226,6 +226,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "9168e604-a023-44e1-9a2a-a873753d6fdb",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-11-28 19:56 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Alex Caruso",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Quentin Grimes",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "e7069045-a977-49be-a63a-3ed8bcadbdf7",
    "team": "GGAM",
@@ -1389,6 +1413,17 @@
    "droppedBy": {
     "by": "GGAM",
     "at": "2026-11-28 08:49 KST"
+   }
+  },
+  {
+   "id": 4397014,
+   "name": "Quentin Grimes",
+   "pro": "LAL",
+   "waiverClears": "2026-11-30 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-11-28 19:56 KST"
    }
   },
   {
