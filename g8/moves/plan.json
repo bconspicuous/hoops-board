@@ -10,10 +10,10 @@
   "Isaiah Joe"
  ],
  "base": {
-  "wk": 4.45,
-  "champ": 0.2902,
-  "p1": 0.2605,
-  "epct": 0.5407
+  "wk": 4.427,
+  "champ": 0.2875,
+  "p1": 0.1968,
+  "epct": 0.5402
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -32,7 +32,14 @@
   "Kyshawn George",
   "Isaiah Joe"
  ],
- "flags": [],
+ "flags": [
+  {
+   "kind": "ir-ineligible",
+   "player": "Kyrie Irving",
+   "status": "DTD",
+   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
+  }
+ ],
  "items": [
   {
    "n": 1,
@@ -42,24 +49,47 @@
    "addOwner": "FA",
    "drop": "Jeremiah Fears",
    "ir": null,
-   "weekGain": 0.151,
-   "titleGain": 0.1005,
-   "p1Gain": 0.152,
-   "epctGain": 0.0169,
+   "weekGain": 0.178,
+   "titleGain": 0.0995,
+   "p1Gain": 0.1432,
+   "epctGain": 0.0171,
    "addTeam": "POR",
    "addPos": "C",
-   "dropValue": -4.7,
+   "dropValue": -4.72,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
+    "status": "DTD",
+    "injury": "Illness",
+    "returnDate": "2026-11-29",
+    "report": "Williams (illness) is questionable for Sunday's game against the Pelicans.",
     "g": 16,
     "min": 16.6
    },
    "firstProposedAt": "2026-11-29T10:46:40.916Z"
+  },
+  {
+   "n": 2,
+   "kind": "activate",
+   "ir": "Kyrie Irving",
+   "drop": "Jeremiah Fears",
+   "weekGain": 0.078,
+   "titleGain": 0.0307,
+   "p1Gain": 0.0597,
+   "epctGain": 0.0088,
+   "dropValue": -4.72,
+   "status": "proposed",
+   "note": "IR 복귀(상태 DTD)",
+   "addHealth": null,
+   "irHealth": {
+    "status": "DTD",
+    "injury": "Knee",
+    "returnDate": "2026-11-30",
+    "report": "Head coach Dusty May said he expects Irving (knee) to play in Monday's game against the Celtics, Brad Townsend of The Dallas Morning News reports.",
+    "g": 15,
+    "min": 30.9
+   },
+   "firstProposedAt": "2026-11-29T21:46:39.390Z"
   }
  ],
  "screened": [
@@ -67,42 +97,42 @@
    "add": "Robert Williams III",
    "drop": "Jeremiah Fears",
    "ir": null,
-   "wk": 0.151,
-   "title": 0.1005
+   "wk": 0.178,
+   "title": 0.0995
   },
   {
-   "add": "OG Anunoby",
+   "add": "Al Horford",
+   "drop": "Isaiah Joe",
+   "ir": null,
+   "wk": 0.058,
+   "title": 0.0717
+  },
+  {
+   "add": "Keegan Murray",
    "drop": "Kyshawn George",
    "ir": null,
-   "wk": 0.154,
-   "title": 0.043
+   "wk": 0.11,
+   "title": 0.0403
+  },
+  {
+   "add": "Bobby Portis",
+   "drop": "Brandon Miller",
+   "ir": null,
+   "wk": 0.122,
+   "title": 0.0318
   },
   {
    "add": "Devin Vassell",
-   "drop": "Brandon Miller",
-   "ir": null,
-   "wk": 0.165,
-   "title": 0.0377
-  },
-  {
-   "add": "Christian Braun",
-   "drop": "Isaiah Joe",
-   "ir": null,
-   "wk": 0.055,
-   "title": 0.0458
-  },
-  {
-   "add": "Mitchell Robinson",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.162,
-   "title": 0.0127
+   "wk": 0.119,
+   "title": 0.0003
   }
  ],
- "createdAt": "2026-11-29T10:46:40.916Z",
- "id": "20261129T1046",
+ "createdAt": "2026-11-29T21:46:39.390Z",
+ "id": "20261129T2146",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|Isaiah Joe|James Harden|Jeremiah Fears|Karl-Anthony Towns|Kyshawn George|Michael Porter Jr.|Miles Bridges|Shai Gilgeous-Alexander|Tyler Herro#Kyrie Irving|Norman Powell",
  "newItems": [
-  1
+  2
  ]
 }
