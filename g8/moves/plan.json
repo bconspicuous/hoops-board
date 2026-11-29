@@ -1,7 +1,7 @@
 {
  "week": 6,
  "opp": "ChaRDaddy",
- "acqLeft": 2,
+ "acqLeft": 1,
  "dropCandidates": [
   "Brandon Miller",
   "Jeremiah Fears",
@@ -10,10 +10,10 @@
   "Fred VanVleet"
  ],
  "base": {
-  "wk": 4.908,
-  "champ": 0.3318,
-  "p1": 0.2983,
-  "epct": 0.5474
+  "wk": 5.027,
+  "champ": 0.3556,
+  "p1": 0.3398,
+  "epct": 0.5502
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -37,18 +37,18 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Robert Williams III",
-   "addEspnId": 4066211,
+   "add": "Collin Gillespie",
+   "addEspnId": 4278585,
    "addOwner": "FA",
    "drop": "Brandon Miller",
    "ir": null,
-   "weekGain": 0.089,
-   "titleGain": 0.1042,
-   "p1Gain": 0.1643,
-   "epctGain": 0.0159,
-   "addTeam": "POR",
-   "addPos": "C",
-   "dropValue": -4.16,
+   "weekGain": 0.083,
+   "titleGain": 0.0415,
+   "p1Gain": 0.0578,
+   "epctGain": 0.0054,
+   "addTeam": "PHO",
+   "addPos": "PG",
+   "dropValue": -4.73,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -56,81 +56,53 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 16,
-    "min": 16.6
+    "g": 18,
+    "min": 24.9
    },
-   "firstProposedAt": "2026-11-28T21:46:42.305Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
-   "add": "Nikola Vucevic",
-   "addEspnId": 6478,
-   "addOwner": "FA",
-   "drop": "Kyshawn George",
-   "ir": null,
-   "weekGain": 0.16,
-   "titleGain": 0.0471,
-   "p1Gain": 0.0747,
-   "epctGain": 0.0078,
-   "addTeam": "ORL",
-   "addPos": "C",
-   "dropValue": -5.2,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 14,
-    "min": 11.4
-   },
-   "firstProposedAt": "2026-11-28T21:46:42.305Z"
+   "firstProposedAt": "2026-11-29T04:46:24.110Z"
   }
  ],
  "screened": [
   {
-   "add": "Robert Williams III",
+   "add": "Collin Gillespie",
    "drop": "Brandon Miller",
    "ir": null,
-   "wk": 0.089,
-   "title": 0.1042
+   "wk": 0.083,
+   "title": 0.0415
   },
   {
    "add": "Nikola Vucevic",
-   "drop": "Kyshawn George",
-   "ir": null,
-   "wk": 0.16,
-   "title": 0.0471
-  },
-  {
-   "add": "Devin Vassell",
    "drop": "Jeremiah Fears",
    "ir": null,
    "wk": 0.131,
-   "title": 0.0126
+   "title": 0.0333
   },
   {
    "add": "Jalen Suggs",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.091,
-   "title": 0.0055
+   "wk": 0.087,
+   "title": 0.0176
   },
   {
-   "add": "Collin Gillespie",
+   "add": "Devin Vassell",
+   "drop": "Kyshawn George",
+   "ir": null,
+   "wk": 0.131,
+   "title": 0.0088
+  },
+  {
+   "add": "Reed Sheppard",
    "drop": "Fred VanVleet",
    "ir": null,
-   "wk": 0.039,
-   "title": 0.0023
+   "wk": 0.025,
+   "title": -0.0156
   }
  ],
- "createdAt": "2026-11-28T21:46:42.305Z",
- "id": "20261128T2146",
+ "createdAt": "2026-11-29T04:46:24.110Z",
+ "id": "20261129T0446",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|Fred VanVleet|James Harden|Jeremiah Fears|Karl-Anthony Towns|Kyshawn George|Michael Porter Jr.|Miles Bridges|Shai Gilgeous-Alexander|Tyler Herro#Kyrie Irving|Norman Powell",
  "newItems": [
-  1,
-  2
+  1
  ]
 }
