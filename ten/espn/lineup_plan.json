@@ -1,25 +1,25 @@
 {
- "date": "2026-11-28",
- "scoringPeriodId": 40,
- "hash": "7e5355fb9d",
- "createdKST": "2026-11-29T13:50+09:00",
+ "date": "2026-11-29",
+ "scoringPeriodId": 41,
+ "hash": "33815342b5",
+ "createdKST": "2026-11-29T13:52+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
   {
    "slot": "PG",
    "cur": "PG",
-   "name": "Grayson Allen",
-   "pro": "CHA",
-   "game": true,
+   "name": "Ajay Mitchell",
+   "pro": "OKC",
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "SG",
    "cur": "SG",
-   "name": "Andrew Nembhard",
-   "pro": "IND",
+   "name": "Klay Thompson",
+   "pro": "MIA",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -27,8 +27,8 @@
   {
    "slot": "SF",
    "cur": "SF",
-   "name": "Matas Buzelis",
-   "pro": "CHI",
+   "name": "Paul George",
+   "pro": "BOS",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -36,80 +36,62 @@
   {
    "slot": "PF",
    "cur": "PF",
-   "name": "Paul George",
-   "pro": "BOS",
-   "game": false,
+   "name": "Julian Champagnie",
+   "pro": "SAS",
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "C",
    "cur": "C",
-   "name": "Isaiah Hartenstein",
-   "pro": "OKC",
-   "game": true,
-   "inj": "ACTIVE",
+   "name": "Joel Embiid",
+   "pro": "PHI",
+   "game": false,
+   "inj": "DAY_TO_DAY",
    "out": false
   },
   {
    "slot": "G",
    "cur": "G",
-   "name": "Alex Caruso",
-   "pro": "OKC",
+   "name": "Josh Hart",
+   "pro": "NYK",
    "game": true,
-   "inj": "ACTIVE",
+   "inj": "DAY_TO_DAY",
    "out": false
   },
   {
    "slot": "F",
    "cur": "F",
-   "name": "Julian Champagnie",
-   "pro": "SAS",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "UTIL",
-   "cur": "UTIL",
-   "name": "Ivica Zubac",
-   "pro": "IND",
-   "game": true,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "UTIL",
-   "cur": "UTIL",
-   "name": "Ajay Mitchell",
-   "pro": "OKC",
-   "game": true,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "UTIL",
-   "cur": "UTIL",
-   "name": "Joel Embiid",
-   "pro": "PHI",
-   "game": true,
-   "inj": "DAY_TO_DAY",
-   "out": false
-  },
-  {
-   "slot": "BE",
-   "cur": "BE",
-   "name": "Klay Thompson",
-   "pro": "MIA",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "BE",
-   "cur": "BE",
    "name": "Jonathan Kuminga",
    "pro": "MIN",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "UTIL",
+   "cur": "UTIL",
+   "name": "Andrew Nembhard",
+   "pro": "IND",
+   "game": false,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "UTIL",
+   "cur": "UTIL",
+   "name": "Isaiah Hartenstein",
+   "pro": "OKC",
+   "game": false,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "UTIL",
+   "cur": "UTIL",
+   "name": "Matas Buzelis",
+   "pro": "CHI",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -117,10 +99,28 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Josh Hart",
-   "pro": "NYK",
+   "name": "Ivica Zubac",
+   "pro": "IND",
    "game": false,
-   "inj": "DAY_TO_DAY",
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
+   "name": "Grayson Allen",
+   "pro": "CHA",
+   "game": false,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
+   "name": "Alex Caruso",
+   "pro": "OKC",
+   "game": false,
+   "inj": "ACTIVE",
    "out": false
   }
  ],
@@ -128,6 +128,6 @@
   "Kawhi Leonard"
  ],
  "irReturn": [],
- "playing": 8,
+ "playing": 5,
  "status": "planned"
 }
