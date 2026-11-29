@@ -1,80 +1,69 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "week": 6,
  "opp": "ChaRDaddy",
- "status": "nochange-starters",
+ "status": "nochange",
  "playing": 6,
  "starters": [
-  "Shai Gilgeous-Alexander",
-  "Michael Porter Jr.",
-  "Brandon Miller",
-  "AJ Dybantsa",
-  "Kyshawn George",
-  "Fred VanVleet"
+  "Karl-Anthony Towns",
+  "James Harden",
+  "Austin Reaves",
+  "Jeremiah Fears",
+  "Miles Bridges",
+  "Isaiah Joe"
  ],
  "bench": [],
  "dtd": [],
  "expected": {
-  "best": 4.906,
-  "current": 4.906,
+  "best": 4.449,
+  "current": 4.449,
   "gain": 0,
   "pcBest": {
-   "FG": 0.017,
-   "FT": 0.956,
-   "TPM": 0.242,
-   "REB": 0.63,
-   "AST": 0.008,
-   "STL": 0.301,
-   "BLK": 0.941,
-   "TO": 0.3,
-   "DD": 0.981,
-   "PTS": 0.004,
-   "PF": 0.525
+   "FG": 0,
+   "FT": 0.999,
+   "TPM": 0.048,
+   "REB": 0.682,
+   "AST": 0,
+   "STL": 0.189,
+   "BLK": 1,
+   "TO": 0.459,
+   "DD": 0.999,
+   "PTS": 0,
+   "PF": 0.073
   },
   "pcCurrent": {
-   "FG": 0.017,
-   "FT": 0.956,
-   "TPM": 0.242,
-   "REB": 0.63,
-   "AST": 0.008,
-   "STL": 0.301,
-   "BLK": 0.941,
-   "TO": 0.3,
-   "DD": 0.981,
-   "PTS": 0.004,
-   "PF": 0.525
+   "FG": 0,
+   "FT": 0.999,
+   "TPM": 0.048,
+   "REB": 0.682,
+   "AST": 0,
+   "STL": 0.189,
+   "BLK": 1,
+   "TO": 0.459,
+   "DD": 0.999,
+   "PTS": 0,
+   "PF": 0.073
   }
  },
  "alternatives": [],
  "currentBench": [],
  "sameStarters": true,
- "moves": [
-  {
-   "name": "Karl-Anthony Towns",
-   "from": "UTIL",
-   "to": "C"
-  },
-  {
-   "name": "Anthony Davis",
-   "from": "C",
-   "to": "UTIL"
-  }
- ],
+ "moves": [],
  "slots": [
   {
-   "name": "Shai Gilgeous-Alexander",
+   "name": "James Harden",
    "slot": "PG"
   },
   {
-   "name": "Brandon Miller",
+   "name": "Austin Reaves",
    "slot": "SG"
   },
   {
-   "name": "Kyshawn George",
+   "name": "Miles Bridges",
    "slot": "SF"
   },
   {
-   "name": "Michael Porter Jr.",
+   "name": "Anthony Davis",
    "slot": "PF"
   },
   {
@@ -82,38 +71,38 @@
    "slot": "C"
   },
   {
-   "name": "Tyler Herro",
+   "name": "Jeremiah Fears",
    "slot": "G"
   },
   {
-   "name": "AJ Dybantsa",
+   "name": "Kyshawn George",
    "slot": "F"
   },
   {
-   "name": "Anthony Davis",
+   "name": "Shai Gilgeous-Alexander",
    "slot": "UTIL"
   },
   {
-   "name": "Miles Bridges",
+   "name": "Tyler Herro",
    "slot": "UTIL"
   },
   {
-   "name": "Fred VanVleet",
+   "name": "Isaiah Joe",
    "slot": "UTIL"
   },
   {
-   "name": "James Harden",
+   "name": "Michael Porter Jr.",
    "slot": "BE"
   },
   {
-   "name": "Austin Reaves",
+   "name": "Brandon Miller",
    "slot": "BE"
   },
   {
-   "name": "Jeremiah Fears",
+   "name": "AJ Dybantsa",
    "slot": "BE"
   }
  ],
- "id": "2026-11-28T2146Z",
- "createdAt": "2026-11-28T21:46:47.624Z"
+ "id": "2026-11-29T1046Z",
+ "createdAt": "2026-11-29T10:46:47.727Z"
 }
