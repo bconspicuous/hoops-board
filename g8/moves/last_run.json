@@ -1,7 +1,7 @@
 {
- "planId": "20261128T2146",
+ "planId": "20261129T0446",
  "mode": "dry",
- "at": "2026-11-28T16:47-05:00",
+ "at": "2026-11-28T23:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,30 +11,16 @@
    ],
    "ok": true,
    "add": {
-    "name": "Robert Williams III",
+    "name": "Collin Gillespie",
     "status": "FREEAGENT"
    },
    "drop": "Brandon Miller",
-   "ir": null
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
-   "checks": [
-    "✓ checks passed"
-   ],
-   "ok": true,
-   "add": {
-    "name": "Nikola Vucevic",
-    "status": "FREEAGENT"
-   },
-   "drop": "Kyshawn George",
    "ir": null
   }
  ],
  "ok": true,
  "scoringPeriodId": 40,
  "matchupPeriod": 6,
- "addsUsed": 5,
+ "addsUsed": 6,
  "rosterMatchesPlan": true
 }
