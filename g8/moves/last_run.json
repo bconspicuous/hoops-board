@@ -1,7 +1,7 @@
 {
- "planId": "20261129T2146",
+ "planId": "20261130T0446",
  "mode": "dry",
- "at": "2026-11-29T16:47-05:00",
+ "at": "2026-11-29T23:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,10 +11,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Robert Williams III",
+    "name": "Collin Gillespie",
     "status": "FREEAGENT"
    },
-   "drop": "Jeremiah Fears",
+   "drop": "Kyshawn George",
    "ir": null
   },
   {
@@ -25,7 +25,7 @@
    ],
    "ok": true,
    "add": null,
-   "drop": "Jeremiah Fears",
+   "drop": "Brandon Miller",
    "ir": "Kyrie Irving"
   }
  ],
@@ -35,6 +35,6 @@
  "addsUsed": 6,
  "rosterMatchesPlan": true,
  "irNotOut": [
-  "Kyrie Irving (DAY_TO_DAY)"
+  "Kyrie Irving (ACTIVE)"
  ]
 }
