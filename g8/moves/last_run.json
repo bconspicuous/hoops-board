@@ -1,7 +1,7 @@
 {
- "planId": "20261130T1046",
+ "planId": "20261130T2146",
  "mode": "dry",
- "at": "2026-11-30T16:47-05:00",
+ "at": "2026-11-30T16:48-05:00",
  "items": [
   {
    "n": 1,
@@ -12,7 +12,7 @@
    ],
    "ok": false,
    "add": {
-    "name": "Robert Williams III",
+    "name": "Alex Sarr",
     "status": "FREEAGENT"
    },
    "drop": null,
@@ -41,8 +41,8 @@
    ],
    "ok": false,
    "add": {
-    "name": "Josh Hart",
-    "status": "WAIVERS"
+    "name": "Jalen Smith",
+    "status": "FREEAGENT"
    },
    "drop": null,
    "ir": "Jusuf Nurkic"
