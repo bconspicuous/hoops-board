@@ -1,28 +1,28 @@
 {
- "week": 6,
- "opp": "ChaRDaddy",
- "acqLeft": 1,
+ "week": 7,
+ "opp": "Brand_New_Neo_HJ",
+ "acqLeft": 6,
  "dropCandidates": [
   "Brandon Miller",
   "Jeremiah Fears",
   "AJ Dybantsa",
   "Kyshawn George",
-  "Isaiah Joe"
+  "Jusuf Nurkic"
  ],
  "base": {
-  "wk": 4.554,
-  "champ": 0.2944,
-  "p1": 0.2183,
-  "epct": 0.5442
+  "wk": 5.226,
+  "champ": 0.3302,
+  "p1": 0.2369,
+  "epct": 0.5438
  },
  "protect": [
   "Shai Gilgeous-Alexander",
   "Anthony Davis",
   "Karl-Anthony Towns",
+  "Kyrie Irving",
   "James Harden",
   "Tyler Herro",
   "Austin Reaves",
-  "Miles Bridges",
   "Michael Porter Jr."
  ],
  "droppable": [
@@ -30,32 +30,60 @@
   "Jeremiah Fears",
   "AJ Dybantsa",
   "Kyshawn George",
-  "Isaiah Joe"
+  "Jusuf Nurkic"
  ],
- "flags": [
-  {
-   "kind": "ir-ineligible",
-   "player": "Kyrie Irving",
-   "status": "정상",
-   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
-  }
- ],
+ "flags": [],
  "items": [
   {
    "n": 1,
-   "kind": "add/drop",
-   "add": "Collin Gillespie",
-   "addEspnId": 4278585,
+   "kind": "ir+add",
+   "add": "Robert Williams III",
+   "addEspnId": 4066211,
    "addOwner": "FA",
-   "drop": "Kyshawn George",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "weekGain": 0.379,
+   "titleGain": 0.0616,
+   "p1Gain": 0.0976,
+   "epctGain": 0.0122,
+   "addTeam": "POR",
+   "addPos": "C",
+   "dropValue": null,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "O",
+    "injury": "Illness",
+    "returnDate": "2026-12-01",
+    "report": "Williams (illness) is out for Sunday's game against the Pelicans.",
+    "g": 16,
+    "min": 16.6
+   },
+   "irHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 2,
+    "min": 19.5
+   },
+   "firstProposedAt": "2026-11-30T10:46:36.525Z"
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "add": "Miles Bridges",
+   "addEspnId": 4066383,
+   "addOwner": "FA",
+   "drop": "Jusuf Nurkic",
    "ir": null,
-   "weekGain": 0.157,
-   "titleGain": 0.0236,
-   "p1Gain": 0.0438,
-   "epctGain": 0.0022,
+   "weekGain": 0.408,
+   "titleGain": 0.0558,
+   "p1Gain": 0.0857,
+   "epctGain": 0.0113,
    "addTeam": "PHO",
-   "addPos": "PG",
-   "dropValue": -5.16,
+   "addPos": "SF,PF",
+   "dropValue": -4.42,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -64,76 +92,96 @@
     "returnDate": null,
     "report": null,
     "g": 19,
-    "min": 25.1
+    "min": 29.3
    },
-   "firstProposedAt": "2026-11-30T04:46:08.392Z"
+   "firstProposedAt": "2026-11-30T10:46:36.525Z"
   },
   {
-   "n": 2,
-   "kind": "activate",
-   "ir": "Kyrie Irving",
-   "drop": "Brandon Miller",
-   "weekGain": 0,
-   "titleGain": 0.0502,
-   "p1Gain": 0.0819,
-   "epctGain": 0.0087,
-   "dropValue": -4.73,
+   "n": 3,
+   "kind": "ir+add",
+   "add": "Josh Hart",
+   "addEspnId": 3062679,
+   "addOwner": "FA",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "weekGain": 0.366,
+   "titleGain": 0.0466,
+   "p1Gain": 0.0535,
+   "epctGain": 0.0083,
+   "addTeam": "NYK",
+   "addPos": "SG,SF",
+   "dropValue": null,
    "status": "proposed",
-   "note": "IR 복귀(상태 정상)",
-   "addHealth": null,
+   "conflicts": [],
+   "addHealth": {
+    "status": "O",
+    "injury": "Calf",
+    "returnDate": "2026-12-01",
+    "report": "Hart (calf) won't play in Sunday's game against the Hawks.",
+    "g": 16,
+    "min": 31.1
+   },
    "irHealth": {
     "status": "정상",
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 15,
-    "min": 30.9
+    "g": 2,
+    "min": 19.5
    },
-   "firstProposedAt": "2026-11-30T04:46:08.392Z"
+   "firstProposedAt": "2026-11-30T10:46:36.525Z"
   }
  ],
  "screened": [
   {
-   "add": "Collin Gillespie",
-   "drop": "Kyshawn George",
-   "ir": null,
-   "wk": 0.157,
-   "title": 0.0236
+   "add": "Robert Williams III",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "wk": 0.379,
+   "title": 0.0616
   },
   {
-   "add": "OG Anunoby",
-   "drop": "AJ Dybantsa",
+   "add": "Miles Bridges",
+   "drop": "Jusuf Nurkic",
    "ir": null,
-   "wk": 0.158,
-   "title": 0.0142
+   "wk": 0.408,
+   "title": 0.0558
   },
   {
-   "add": "Devin Vassell",
-   "drop": "Brandon Miller",
-   "ir": null,
-   "wk": 0.161,
-   "title": 0.0111
+   "add": "Josh Hart",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "wk": 0.366,
+   "title": 0.0466
   },
   {
-   "add": "Bobby Portis",
-   "drop": "Jeremiah Fears",
-   "ir": null,
-   "wk": 0.109,
-   "title": 0.0097
+   "add": "Jalen Smith",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "wk": 0.329,
+   "title": 0.0353
   },
   {
-   "add": "Kris Dunn",
-   "drop": "Isaiah Joe",
-   "ir": null,
-   "wk": 0.042,
-   "title": 0.0016
+   "add": "Cam Spencer",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "wk": 0.385,
+   "title": 0.0131
+  },
+  {
+   "add": "Tre Jones",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "wk": 0.36,
+   "title": 0.0117
   }
  ],
- "createdAt": "2026-11-30T04:46:08.392Z",
- "id": "20261130T0446",
- "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|Isaiah Joe|James Harden|Jeremiah Fears|Karl-Anthony Towns|Kyshawn George|Michael Porter Jr.|Miles Bridges|Shai Gilgeous-Alexander|Tyler Herro#Kyrie Irving|Norman Powell",
+ "createdAt": "2026-11-30T10:46:36.525Z",
+ "id": "20261130T1046",
+ "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Jusuf Nurkic|Karl-Anthony Towns|Kyrie Irving|Kyshawn George|Michael Porter Jr.|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell",
  "newItems": [
   1,
-  2
+  2,
+  3
  ]
 }
