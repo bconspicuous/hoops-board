@@ -10,10 +10,10 @@
   "Jusuf Nurkic"
  ],
  "base": {
-  "wk": 5.226,
-  "champ": 0.3302,
-  "p1": 0.2369,
-  "epct": 0.5438
+  "wk": 5.175,
+  "champ": 0.3679,
+  "p1": 0.2792,
+  "epct": 0.5456
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -37,27 +37,27 @@
   {
    "n": 1,
    "kind": "ir+add",
-   "add": "Robert Williams III",
-   "addEspnId": 4066211,
+   "add": "Alex Sarr",
+   "addEspnId": 5160992,
    "addOwner": "FA",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "weekGain": 0.379,
-   "titleGain": 0.0616,
-   "p1Gain": 0.0976,
-   "epctGain": 0.0122,
-   "addTeam": "POR",
-   "addPos": "C",
+   "weekGain": 0.412,
+   "titleGain": 0.0838,
+   "p1Gain": 0.1139,
+   "epctGain": 0.0104,
+   "addTeam": "WAS",
+   "addPos": "PF,C",
    "dropValue": null,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
-    "status": "O",
-    "injury": "Illness",
-    "returnDate": "2026-12-01",
-    "report": "Williams (illness) is out for Sunday's game against the Pelicans.",
-    "g": 16,
-    "min": 16.6
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 19,
+    "min": 26.7
    },
    "irHealth": {
     "status": "정상",
@@ -67,7 +67,7 @@
     "g": 2,
     "min": 19.5
    },
-   "firstProposedAt": "2026-11-30T10:46:36.525Z"
+   "firstProposedAt": "2026-11-30T21:46:26.062Z"
   },
   {
    "n": 2,
@@ -77,13 +77,13 @@
    "addOwner": "FA",
    "drop": "Jusuf Nurkic",
    "ir": null,
-   "weekGain": 0.408,
-   "titleGain": 0.0558,
-   "p1Gain": 0.0857,
-   "epctGain": 0.0113,
+   "weekGain": 0.456,
+   "titleGain": 0.0703,
+   "p1Gain": 0.1122,
+   "epctGain": 0.0103,
    "addTeam": "PHO",
    "addPos": "SF,PF",
-   "dropValue": -4.42,
+   "dropValue": -4.41,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -99,27 +99,27 @@
   {
    "n": 3,
    "kind": "ir+add",
-   "add": "Josh Hart",
-   "addEspnId": 3062679,
+   "add": "Jalen Smith",
+   "addEspnId": 4397189,
    "addOwner": "FA",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "weekGain": 0.366,
-   "titleGain": 0.0466,
-   "p1Gain": 0.0535,
-   "epctGain": 0.0083,
-   "addTeam": "NYK",
-   "addPos": "SG,SF",
+   "weekGain": 0.379,
+   "titleGain": 0.0489,
+   "p1Gain": 0.0872,
+   "epctGain": 0.0091,
+   "addTeam": "CHI",
+   "addPos": "PF,C",
    "dropValue": null,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
-    "status": "O",
-    "injury": "Calf",
-    "returnDate": "2026-12-01",
-    "report": "Hart (calf) won't play in Sunday's game against the Hawks.",
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
     "g": 16,
-    "min": 31.1
+    "min": 25.6
    },
    "irHealth": {
     "status": "정상",
@@ -129,59 +129,58 @@
     "g": 2,
     "min": 19.5
    },
-   "firstProposedAt": "2026-11-30T10:46:36.525Z"
+   "firstProposedAt": "2026-11-30T21:46:26.062Z"
   }
  ],
  "screened": [
   {
-   "add": "Robert Williams III",
+   "add": "Alex Sarr",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.379,
-   "title": 0.0616
+   "wk": 0.412,
+   "title": 0.0838
   },
   {
    "add": "Miles Bridges",
    "drop": "Jusuf Nurkic",
    "ir": null,
-   "wk": 0.408,
-   "title": 0.0558
-  },
-  {
-   "add": "Josh Hart",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
-   "wk": 0.366,
-   "title": 0.0466
+   "wk": 0.456,
+   "title": 0.0703
   },
   {
    "add": "Jalen Smith",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.329,
-   "title": 0.0353
+   "wk": 0.379,
+   "title": 0.0489
+  },
+  {
+   "add": "Jabari Smith Jr.",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "wk": 0.38,
+   "title": 0.0428
   },
   {
    "add": "Cam Spencer",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.385,
-   "title": 0.0131
+   "wk": 0.433,
+   "title": 0.0179
   },
   {
    "add": "Tre Jones",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.36,
-   "title": 0.0117
+   "wk": 0.393,
+   "title": 0.0157
   }
  ],
- "createdAt": "2026-11-30T10:46:36.525Z",
- "id": "20261130T1046",
+ "createdAt": "2026-11-30T21:46:26.062Z",
+ "id": "20261130T2146",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Jusuf Nurkic|Karl-Anthony Towns|Kyrie Irving|Kyshawn George|Michael Porter Jr.|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell",
  "newItems": [
   1,
-  2,
   3
  ]
 }
