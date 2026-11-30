@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-30T19:45+09:00",
+ "asOf": "2026-12-01T06:45+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -249,6 +249,7 @@
    "me": false,
    "players": [
     "Jalen Johnson",
+    "Tyrese Haliburton",
     "Bam Adebayo",
     "Josh Giddey",
     "Jamal Murray",
@@ -258,13 +259,12 @@
     "Joel Embiid",
     "Payton Pritchard",
     "Paul George",
-    "CJ McCollum",
     "Jalen Green",
-    "Rudy Gobert"
+    "De'Andre Hunter"
    ],
    "ir": [
-    "Tyrese Haliburton",
-    "Caleb Wilson"
+    "Caleb Wilson",
+    "CJ McCollum"
    ],
    "record": {
     "wins": 25,
@@ -277,9 +277,10 @@
     "3": 1,
     "4": 5,
     "5": 2,
-    "6": 3
+    "6": 3,
+    "7": 1
    },
-   "acqTotal": 13
+   "acqTotal": 14
   },
   {
    "name": "Brand_New_Neo_HJ",
@@ -299,7 +300,7 @@
     "Davion Mitchell",
     "Keyonte George",
     "Moussa Diabate",
-    "Matisse Thybulle"
+    "Coby White"
    ],
    "ir": [
     "LaMelo Ball"
@@ -316,22 +317,24 @@
     "3": 3,
     "4": 3,
     "5": 2,
-    "6": 1
+    "6": 1,
+    "7": 1
    },
-   "acqTotal": 22
+   "acqTotal": 23
   }
  ],
  "status": {
   "O": [
    "Dejounte Murray",
    "Paolo Banchero",
-   "Damian Lillard",
-   "Zion Williamson",
+   "Yves Missi",
    "Stephen Curry",
    "Evan Mobley",
    "Lauri Markkanen",
+   "Trey Murphy III",
    "Myles Turner",
    "Norman Powell",
+   "Victor Wembanyama",
    "Chet Holmgren",
    "Duncan Robinson",
    "Zach LaVine",
@@ -340,54 +343,67 @@
    "Jalen Duren",
    "Kawhi Leonard",
    "Cameron Boozer",
+   "Dylan Harper",
    "Aday Mara",
-   "Tyrese Haliburton",
    "Caleb Wilson",
+   "Paul George",
    "CJ McCollum",
-   "LaMelo Ball",
    "Kon Knueppel",
    "RJ Barrett",
-   "Josh Hart",
    "Jaren Jackson Jr.",
    "Tobias Harris",
-   "Zach Edey",
-   "Kevin Porter Jr.",
    "Jalen Williams",
    "Kristaps Porzingis",
    "Jimmy Butler III",
    "Mitchell Robinson",
    "Scotty Pippen Jr.",
    "Jerami Grant",
-   "Andre Drummond",
    "Cason Wallace",
    "Shaedon Sharpe",
    "Bennedict Mathurin",
    "Mark Williams",
    "Dereck Lively II",
-   "Robert Williams III",
    "Nolan Traore",
    "Dennis Schroder",
    "Donte DiVincenzo",
    "Maxime Raynaud",
+   "Kasparas Jakucionis",
+   "Herbert Jones",
    "Bradley Beal",
    "Jaylin Williams",
    "GG Jackson",
    "Moritz Wagner",
-   "Svi Mykhailiuk",
    "Ben Simmons",
    "Justin Champagnie"
   ],
   "DTD": [
+   "Damian Lillard",
+   "Paul Reed",
+   "Kevin Huerter",
    "Deni Avdija",
    "Jaylen Brown",
    "Josh Giddey",
+   "Jamal Murray",
    "LeBron James",
    "Joel Embiid",
+   "LaMelo Ball",
+   "Josh Hart",
+   "Christian Braun",
+   "Jaime Jaquez Jr.",
+   "DeMar DeRozan",
+   "Aaron Gordon",
+   "Zach Edey",
+   "Kevin Porter Jr.",
    "Daniel Gafford",
+   "Keldon Johnson",
+   "Andre Drummond",
+   "Robert Williams III",
    "Caleb Martin",
    "Quenton Jackson",
    "Dominick Barlow",
-   "Dean Wade"
+   "Allen Graves",
+   "Dean Wade",
+   "Svi Mykhailiuk"
   ]
  }
 }
