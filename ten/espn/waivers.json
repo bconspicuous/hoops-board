@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-30T06:46+09:00",
+ "asOf": "2026-11-30T13:45+09:00",
  "scoringPeriodId": 41,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -52,7 +52,7 @@
    "team": "GGAM",
    "name": "Garibong CHaRdaddy",
    "rank": 6,
-   "acq": 26
+   "acq": 27
   },
   {
    "team": "SMS",
@@ -70,13 +70,13 @@
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 9,
-   "acq": 25
+   "acq": 26
   },
   {
    "team": "SONG",
    "name": "Kfinco_ThePianist",
    "rank": 10,
-   "acq": 29
+   "acq": 30
   }
  ],
  "myPending": [
@@ -226,6 +226,90 @@
   }
  ],
  "transactions": [
+  {
+   "id": "64863055-2188-4f10-b5c4-aaa42d68d0f7",
+   "team": "SONG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-11-30 09:03 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "5082206",
+     "from": "FA",
+     "to": "SONG"
+    },
+    {
+     "type": "DROP",
+     "player": "Daniss Jenkins",
+     "from": "SONG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "26d5260d-fc9e-4a74-9362-f48b9abbf3e3",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-11-30 07:17 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4395625",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Klay Thompson",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "9d1f2b81-ac8a-4879-b26f-a40ad9a57b26",
+   "team": "GGAM",
+   "mine": false,
+   "type": "ROSTER",
+   "status": "EXECUTED",
+   "proposed": "2026-11-30 07:08 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "DROP",
+     "player": "Collin Gillespie",
+     "from": "GGAM",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "77afe091-70b9-4645-9368-6191c847256e",
+   "team": "GGAM",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-11-30 07:08 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4279888",
+     "from": "FA",
+     "to": "GGAM"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "5e296269-ea02-45a1-9e7e-934dd4a1f88e",
    "team": "KWNG",
@@ -537,7 +621,7 @@
     },
     {
      "type": "DROP",
-     "player": "Brayden Burries",
+     "player": "5082206",
      "from": "SONG",
      "to": "FA"
     }
@@ -891,7 +975,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "Brayden Burries",
+     "player": "5082206",
      "from": "FA",
      "to": "SONG"
     },
@@ -1456,6 +1540,17 @@
    }
   },
   {
+   "id": 5107199,
+   "name": "Daniss Jenkins",
+   "pro": "DET",
+   "waiverClears": "2026-12-01 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2026-11-30 09:03 KST"
+   }
+  },
+  {
    "id": 4278067,
    "name": "Nic Claxton",
    "pro": "CHI",
@@ -1464,6 +1559,17 @@
    "droppedBy": {
     "by": "GGAM",
     "at": "2026-11-29 12:29 KST"
+   }
+  },
+  {
+   "id": 6475,
+   "name": "Klay Thompson",
+   "pro": "MIA",
+   "waiverClears": "2026-12-01 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-11-30 07:17 KST"
    }
   },
   {
@@ -1482,7 +1588,7 @@
    "name": "Kyle Kuzma",
    "pro": "MIL",
    "waiverClears": "2026-11-30 17:00 KST",
-   "inj": "DAY_TO_DAY",
+   "inj": "ACTIVE",
    "droppedBy": {
     "by": "Doo",
     "at": "2026-11-29 09:31 KST"
@@ -1505,6 +1611,7 @@
   "gameId",
   "id",
   "members",
+  "pendingTransactions",
   "scoringPeriodId",
   "seasonId",
   "segmentId",
