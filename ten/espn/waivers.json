@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-30T19:46+09:00",
+ "asOf": "2026-12-01T06:45+09:00",
  "scoringPeriodId": 42,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -76,7 +76,7 @@
    "team": "SONG",
    "name": "Kfinco_ThePianist",
    "rank": 10,
-   "acq": 30
+   "acq": 31
   }
  ],
  "myPending": [
@@ -202,6 +202,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "eafec3b7-a710-4375-9bb7-a7f6b616e844",
+   "team": "SONG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-01 04:52 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Isaiah Joe",
+     "from": "FA",
+     "to": "SONG"
+    },
+    {
+     "type": "DROP",
+     "player": "Terrence Shannon Jr.",
+     "from": "SONG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "182e2f4b-8f10-4234-8734-55bb99d2a774",
    "team": "GGAM",
@@ -1339,6 +1363,17 @@
    "droppedBy": {
     "by": "GTD",
     "at": "2026-11-30 07:17 KST"
+   }
+  },
+  {
+   "id": 4432847,
+   "name": "Terrence Shannon Jr.",
+   "pro": "MIN",
+   "waiverClears": "2026-12-02 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2026-12-01 04:52 KST"
    }
   }
  ],
