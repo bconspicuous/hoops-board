@@ -2,7 +2,7 @@
  "date": "2026-11-30",
  "scoringPeriodId": 42,
  "hash": "69250254f7",
- "createdKST": "2026-11-30T19:49+09:00",
+ "createdKST": "2026-12-01T06:47+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -30,8 +30,8 @@
    "name": "Paul George",
    "pro": "BOS",
    "game": true,
-   "inj": "ACTIVE",
-   "out": false
+   "inj": "OUT",
+   "out": true
   },
   {
    "slot": "PF",
@@ -57,8 +57,8 @@
    "name": "Josh Hart",
    "pro": "NYK",
    "game": false,
-   "inj": "OUT",
-   "out": true
+   "inj": "DAY_TO_DAY",
+   "out": false
   },
   {
    "slot": "F",
@@ -128,6 +128,6 @@
   "RJ Barrett"
  ],
  "irReturn": [],
- "playing": 6,
+ "playing": 5,
  "status": "planned"
 }
