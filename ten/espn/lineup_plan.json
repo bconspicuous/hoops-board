@@ -1,8 +1,8 @@
 {
- "date": "2026-11-29",
- "scoringPeriodId": 41,
- "hash": "33815342b5",
- "createdKST": "2026-11-30T13:48+09:00",
+ "date": "2026-11-30",
+ "scoringPeriodId": 42,
+ "hash": "69250254f7",
+ "createdKST": "2026-11-30T19:49+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -11,15 +11,15 @@
    "cur": "PG",
    "name": "Ajay Mitchell",
    "pro": "OKC",
-   "game": false,
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "SG",
    "cur": "SG",
-   "name": "Klay Thompson",
-   "pro": "MIA",
+   "name": "Alex Caruso",
+   "pro": "OKC",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -45,10 +45,10 @@
   {
    "slot": "C",
    "cur": "C",
-   "name": "Joel Embiid",
-   "pro": "PHI",
-   "game": false,
-   "inj": "DAY_TO_DAY",
+   "name": "Isaiah Hartenstein",
+   "pro": "OKC",
+   "game": true,
+   "inj": "ACTIVE",
    "out": false
   },
   {
@@ -56,49 +56,22 @@
    "cur": "G",
    "name": "Josh Hart",
    "pro": "NYK",
-   "game": true,
+   "game": false,
    "inj": "OUT",
    "out": true
   },
   {
    "slot": "F",
    "cur": "F",
-   "name": "Matas Buzelis",
-   "pro": "CHI",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "UTIL",
-   "cur": "UTIL",
-   "name": "Ivica Zubac",
-   "pro": "IND",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "UTIL",
-   "cur": "UTIL",
-   "name": "Isaiah Hartenstein",
-   "pro": "OKC",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "UTIL",
-   "cur": "UTIL",
    "name": "Jonathan Kuminga",
    "pro": "MIN",
-   "game": true,
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
-   "slot": "BE",
-   "cur": "BE",
+   "slot": "UTIL",
+   "cur": "UTIL",
    "name": "Andrew Nembhard",
    "pro": "IND",
    "game": false,
@@ -106,10 +79,19 @@
    "out": false
   },
   {
-   "slot": "BE",
-   "cur": "BE",
+   "slot": "UTIL",
+   "cur": "UTIL",
    "name": "Grayson Allen",
    "pro": "CHA",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "UTIL",
+   "cur": "UTIL",
+   "name": "Matas Buzelis",
+   "pro": "CHI",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -117,17 +99,35 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Alex Caruso",
-   "pro": "OKC",
+   "name": "Kawhi Leonard",
+   "pro": "TOR",
+   "game": false,
+   "inj": "OUT",
+   "out": true
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
+   "name": "Ivica Zubac",
+   "pro": "IND",
    "game": false,
    "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
+   "name": "Joel Embiid",
+   "pro": "PHI",
+   "game": false,
+   "inj": "DAY_TO_DAY",
    "out": false
   }
  ],
  "ir": [
-  "Kawhi Leonard"
+  "RJ Barrett"
  ],
  "irReturn": [],
- "playing": 4,
+ "playing": 6,
  "status": "planned"
 }
