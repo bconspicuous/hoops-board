@@ -2,7 +2,7 @@
  "date": "2026-11-29",
  "scoringPeriodId": 41,
  "hash": "33815342b5",
- "createdKST": "2026-11-30T06:48+09:00",
+ "createdKST": "2026-11-30T13:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -63,16 +63,16 @@
   {
    "slot": "F",
    "cur": "F",
-   "name": "Jonathan Kuminga",
-   "pro": "MIN",
-   "game": true,
+   "name": "Matas Buzelis",
+   "pro": "CHI",
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "UTIL",
    "cur": "UTIL",
-   "name": "Andrew Nembhard",
+   "name": "Ivica Zubac",
    "pro": "IND",
    "game": false,
    "inj": "ACTIVE",
@@ -90,16 +90,16 @@
   {
    "slot": "UTIL",
    "cur": "UTIL",
-   "name": "Matas Buzelis",
-   "pro": "CHI",
-   "game": false,
+   "name": "Jonathan Kuminga",
+   "pro": "MIN",
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Ivica Zubac",
+   "name": "Andrew Nembhard",
    "pro": "IND",
    "game": false,
    "inj": "ACTIVE",
