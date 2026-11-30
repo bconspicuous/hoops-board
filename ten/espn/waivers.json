@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-30T13:45+09:00",
- "scoringPeriodId": 41,
+ "asOf": "2026-11-30T18:08+09:00",
+ "scoringPeriodId": 42,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -52,7 +52,7 @@
    "team": "GGAM",
    "name": "Garibong CHaRdaddy",
    "rank": 6,
-   "acq": 27
+   "acq": 28
   },
   {
    "team": "SMS",
@@ -199,33 +199,27 @@
     }
    ],
    "bid": 0
-  },
+  }
+ ],
+ "transactions": [
   {
-   "id": "77bc6bdd-304b-49ac-b907-b05d1657dbe8",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "PENDING",
-   "proposed": "2026-11-23 12:31 KST",
+   "id": "182e2f4b-8f10-4234-8734-55bb99d2a774",
+   "team": "GGAM",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-11-30 17:26 KST",
    "processed": null,
    "items": [
     {
      "type": "ADD",
-     "player": "Josh Hart",
+     "player": "Tari Eason",
      "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Julian Champagnie",
-     "from": "GTD",
-     "to": "FA"
+     "to": "GGAM"
     }
    ],
    "bid": 0
-  }
- ],
- "transactions": [
+  },
   {
    "id": "64863055-2188-4f10-b5c4-aaa42d68d0f7",
    "team": "SONG",
@@ -237,7 +231,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "5082206",
+     "player": "Brayden Burries",
      "from": "FA",
      "to": "SONG"
     },
@@ -261,7 +255,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4395625",
+     "player": "RJ Barrett",
      "from": "FA",
      "to": "GTD"
     },
@@ -303,7 +297,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4279888",
+     "player": "Ja Morant",
      "from": "FA",
      "to": "GGAM"
     }
@@ -621,7 +615,7 @@
     },
     {
      "type": "DROP",
-     "player": "5082206",
+     "player": "Brayden Burries",
      "from": "SONG",
      "to": "FA"
     }
@@ -975,7 +969,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "5082206",
+     "player": "Brayden Burries",
      "from": "FA",
      "to": "SONG"
     },
@@ -1311,198 +1305,6 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "56c43b16-d69d-446a-aab8-cdbab4bd7680",
-   "team": "KWNG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-23 13:21 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Reed Sheppard",
-     "from": "FA",
-     "to": "KWNG"
-    },
-    {
-     "type": "DROP",
-     "player": "Aaron Gordon",
-     "from": "KWNG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "77bc6bdd-304b-49ac-b907-b05d1657dbe8",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "PENDING",
-   "proposed": "2026-11-23 12:31 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Josh Hart",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Julian Champagnie",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "8cf9b82e-4fd6-4f19-a31f-db93fc6f9bf0",
-   "team": "GTD",
-   "mine": true,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-23 11:51 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Collin Gillespie",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Keldon Johnson",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "ed79c4aa-8232-4f1b-97aa-6976f5bd709b",
-   "team": "SONG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-23 11:48 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Terrence Shannon Jr.",
-     "from": "FA",
-     "to": "SONG"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "428c3bba-d52a-4232-bd69-924b7804492f",
-   "team": "SONG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-23 11:45 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Peyton Watson",
-     "from": "FA",
-     "to": "SONG"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "20858854-9d7f-4366-94c1-bfcae62ba931",
-   "team": "SONG",
-   "mine": false,
-   "type": "ROSTER",
-   "status": "EXECUTED",
-   "proposed": "2026-11-23 11:45 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "DROP",
-     "player": "Jaxson Hayes",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "b7e133c3-e2f2-460c-a6ed-2235e62f4f28",
-   "team": "SONG",
-   "mine": false,
-   "type": "ROSTER",
-   "status": "EXECUTED",
-   "proposed": "2026-11-23 06:20 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "DROP",
-     "player": "Kevin Huerter",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "4a2f2aa0-ac38-4163-889a-2370f6b4e54e",
-   "team": "IYH",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-23 06:10 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Day'Ron Sharpe",
-     "from": "FA",
-     "to": "IYH"
-    },
-    {
-     "type": "DROP",
-     "player": "Josh Hart",
-     "from": "IYH",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "df780cb6-2cd4-4520-b1f7-409aa5c09466",
-   "team": "SMS",
-   "mine": false,
-   "type": "WAIVER",
-   "status": "EXECUTED",
-   "proposed": "2026-11-22 18:07 KST",
-   "processed": "2026-11-22 18:07 KST",
-   "items": [
-    {
-     "type": "ADD",
-     "player": "John Collins",
-     "from": "FA",
-     "to": "SMS"
-    },
-    {
-     "type": "DROP",
-     "player": "Sidy Cissoko",
-     "from": "SMS",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
@@ -1518,28 +1320,6 @@
    }
   },
   {
-   "id": 4591725,
-   "name": "Ryan Rollins",
-   "pro": "MIL",
-   "waiverClears": "2026-11-30 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "SMS",
-    "at": "2026-11-29 07:35 KST"
-   }
-  },
-  {
-   "id": 4397014,
-   "name": "Quentin Grimes",
-   "pro": "LAL",
-   "waiverClears": "2026-11-30 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "GTD",
-    "at": "2026-11-28 19:56 KST"
-   }
-  },
-  {
    "id": 5107199,
    "name": "Daniss Jenkins",
    "pro": "DET",
@@ -1551,17 +1331,6 @@
    }
   },
   {
-   "id": 4278067,
-   "name": "Nic Claxton",
-   "pro": "CHI",
-   "waiverClears": "2026-11-30 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "GGAM",
-    "at": "2026-11-29 12:29 KST"
-   }
-  },
-  {
    "id": 6475,
    "name": "Klay Thompson",
    "pro": "MIA",
@@ -1570,39 +1339,6 @@
    "droppedBy": {
     "by": "GTD",
     "at": "2026-11-30 07:17 KST"
-   }
-  },
-  {
-   "id": 3133603,
-   "name": "Kelly Oubre Jr.",
-   "pro": "IND",
-   "waiverClears": "2026-11-30 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "GGAM",
-    "at": "2026-11-29 12:01 KST"
-   }
-  },
-  {
-   "id": 3134907,
-   "name": "Kyle Kuzma",
-   "pro": "MIL",
-   "waiverClears": "2026-11-30 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "Doo",
-    "at": "2026-11-29 09:31 KST"
-   }
-  },
-  {
-   "id": 4397886,
-   "name": "Charles Bassey",
-   "pro": "GSW",
-   "waiverClears": "2026-11-30 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "Doo",
-    "at": "2026-11-29 09:30 KST"
    }
   }
  ],

@@ -1,31 +1,31 @@
-# 10팀 리그 시뮬레이션 · 2026-11-30 13:45 KST
+# 10팀 리그 시뮬레이션 · 2026-11-30 18:07 KST
 - 프로젝션: 2026-27 최근 15일 · 팀 뎁스 보정(분당 생산성 × 현재 로테이션 기준 예상 출전시간)
 
-## 우리 팀 예상 순위: 권장 교체안 실행 시 5위 · 일반 교체 가정 시 9위 (현재 10위, 18-37-0)
-- 4강 0%(v2 0%) · 우승 0.1% · 권장 교체안 실행 시 4강 40%, 우승 2.1%
+## 우리 팀 예상 순위: 권장 교체안 실행 시 7위 · 일반 교체 가정 시 9위 (현재 9위, 26-40-0)
+- 4강 0%(v2 0%) · 우승 0.0% · 권장 교체안 실행 시 4강 18%, 우승 1.0%
 
-## 이번 주(6주차) vs Helio honeymoons (Doo)
-- 현재 8-3-0 · 승리 확률 98%(v2 98%) · 남은 1일
-- 카테고리 승률: FG% 76%, FT% 34%, 3PM 99%, REB 100%, AST 39%, STL 100%, BLK 0%, TO 67%, DD 68%, PTS 100%, TW 99%
+## 이번 주(7주차) vs Jongno Karina (IYH)
+- 현재 0-0-11 · 승리 확률 13%(v2 13%) · 남은 7일
+- 카테고리 승률: FG% 30%, FT% 68%, 3PM 50%, REB 24%, AST 9%, STL 39%, BLK 11%, TO 83%, DD 41%, PTS 4%, TW 49%
 
 ## 이번 주 교체 플랜
-- 이번 주 남은 일정 1일 · 교체는 다음 주 플랜으로 이월
-- 7주차(11/30~) vs IYH: Jonathan Kuminga → Ja Morant, Grayson Allen → Isaiah Joe · 승리 22% → 40%
-- 8주차(12/07~) vs SONG: Joel Embiid → Caleb Wilson, Andrew Nembhard → Tobias Harris · 승리 39% → 39% · IR 복귀로 Andrew Nembhard 방출
+- 권장(남은 경기 기준): Joel Embiid → Isaiah Joe(DET, 2경기), Andrew Nembhard → Daniel Gafford(DAL, 2경기) · 승리 13% → 23%
+- 8주차(12/07~) vs SONG: Jonathan Kuminga → Isaiah Joe, Andrew Nembhard → Tobias Harris · 승리 24% → 33%
+- 9주차(12/14~) vs GGAM: RJ Barrett → CJ McCollum, Joel Embiid → Daniel Gafford, Grayson Allen → Luguentz Dort · 승리 30% → 43% · IR 복귀로 RJ Barrett 방출
 
-## 추천 라인업 (7주차 vs IYH, 권장 교체 반영)
+## 추천 라인업 (7주차 vs IYH, 현재 로스터)
 - 10명 초과일 없음 · 출전 가능 전원 선발
 
 ## 예상 순위 · 팀별 현황
 | 예상 | 팀 | 현재 성적(순위) | 예상 카테고리 성적 | 4강 | 우승 |
 |---|---|---|---|---|---|
-| 1 | Seoul Dreamers (KOO) | 37-18-0 (2위) | 150-88-4 | 99% | 40.3% |
-| 2 | Samseong Homeless (SMS) | 38-17-0 (1위) | 140-98-4 | 96% | 28.5% |
-| 3 | Kfinco_ThePianist (SONG) | 31-21-3 (3위) | 126-108-7 | 73% | 12.7% |
-| 4 | Garibong CHaRdaddy (GGAM) | 31-22-2 (4위) | 120-116-7 | 45% | 4.3% |
-| 5 | Jongno Karina (IYH) | 20-35-0 (9위) | 116-122-4 | 25% | 2.4% |
-| 6 | Saving PakPaks (KWNG) | 23-29-3 (6위) | 114-120-8 | 26% | 5.5% |
-| 7 | Team Bbang Guns (TBG) | 22-30-3 (7위) | 113-122-7 | 22% | 5.0% |
-| 8 | PaloAlto Wenoja (JYP) | 27-26-2 (5위) | 110-125-7 | 14% | 1.3% |
-| 9 | **Garak Twindragons (GTD)** | 18-37-0 (10위) | 98-139-5 | 0% | 0.1% |
-| 10 | Helio honeymoons (Doo) | 21-33-1 (8위) | 94-143-6 | 0% | 0.0% |
+| 1 | Seoul Dreamers (KOO) | 44-22-0 (1위) | 152-87-4 | 99% | 42.8% |
+| 2 | Samseong Homeless (SMS) | 43-22-1 (2위) | 139-98-5 | 95% | 28.4% |
+| 3 | Kfinco_ThePianist (SONG) | 36-27-3 (4위) | 123-112-7 | 62% | 8.7% |
+| 4 | Jongno Karina (IYH) | 29-37-0 (7위) | 119-119-4 | 38% | 3.8% |
+| 5 | Saving PakPaks (KWNG) | 28-34-4 (6위) | 118-116-8 | 42% | 9.5% |
+| 6 | Garibong CHaRdaddy (GGAM) | 37-27-2 (3위) | 117-119-6 | 33% | 2.2% |
+| 7 | Team Bbang Guns (TBG) | 26-37-3 (8위) | 112-122-7 | 19% | 3.4% |
+| 8 | PaloAlto Wenoja (JYP) | 29-35-2 (5위) | 110-126-6 | 12% | 1.2% |
+| 9 | **Garak Twindragons (GTD)** | 26-40-0 (9위) | 97-141-4 | 0% | 0.0% |
+| 10 | Helio honeymoons (Doo) | 24-41-1 (10위) | 94-142-5 | 0% | 0.0% |
