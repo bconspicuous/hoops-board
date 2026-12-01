@@ -1,7 +1,7 @@
 {
  "week": 7,
  "opp": "Brand_New_Neo_HJ",
- "acqLeft": 6,
+ "acqLeft": 5,
  "dropCandidates": [
   "Brandon Miller",
   "Jeremiah Fears",
@@ -10,17 +10,17 @@
   "Jusuf Nurkic"
  ],
  "base": {
-  "wk": 5.175,
-  "champ": 0.3679,
-  "p1": 0.2792,
-  "epct": 0.5456
+  "wk": 5.21,
+  "champ": 0.3508,
+  "p1": 0.2596,
+  "epct": 0.5402
  },
  "protect": [
   "Shai Gilgeous-Alexander",
   "Anthony Davis",
   "Karl-Anthony Towns",
-  "Kyrie Irving",
   "James Harden",
+  "Kyrie Irving",
   "Tyler Herro",
   "Austin Reaves",
   "Michael Porter Jr."
@@ -42,10 +42,10 @@
    "addOwner": "FA",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "weekGain": 0.412,
-   "titleGain": 0.0838,
-   "p1Gain": 0.1139,
-   "epctGain": 0.0104,
+   "weekGain": 0.394,
+   "titleGain": 0.0821,
+   "p1Gain": 0.1018,
+   "epctGain": 0.0126,
    "addTeam": "WAS",
    "addPos": "PF,C",
    "dropValue": null,
@@ -56,8 +56,8 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 19,
-    "min": 26.7
+    "g": 20,
+    "min": 26.4
    },
    "irHealth": {
     "status": "정상",
@@ -77,13 +77,13 @@
    "addOwner": "FA",
    "drop": "Jusuf Nurkic",
    "ir": null,
-   "weekGain": 0.456,
-   "titleGain": 0.0703,
-   "p1Gain": 0.1122,
+   "weekGain": 0.441,
+   "titleGain": 0.067,
+   "p1Gain": 0.1033,
    "epctGain": 0.0103,
    "addTeam": "PHO",
    "addPos": "SF,PF",
-   "dropValue": -4.41,
+   "dropValue": -4.39,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -99,16 +99,16 @@
   {
    "n": 3,
    "kind": "ir+add",
-   "add": "Jalen Smith",
-   "addEspnId": 4397189,
+   "add": "Jabari Smith Jr.",
+   "addEspnId": 4432639,
    "addOwner": "FA",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "weekGain": 0.379,
-   "titleGain": 0.0489,
-   "p1Gain": 0.0872,
-   "epctGain": 0.0091,
-   "addTeam": "CHI",
+   "weekGain": 0.378,
+   "titleGain": 0.0505,
+   "p1Gain": 0.066,
+   "epctGain": 0.0089,
+   "addTeam": "HOU",
    "addPos": "PF,C",
    "dropValue": null,
    "status": "proposed",
@@ -118,8 +118,8 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 16,
-    "min": 25.6
+    "g": 21,
+    "min": 32.8
    },
    "irHealth": {
     "status": "정상",
@@ -129,7 +129,7 @@
     "g": 2,
     "min": 19.5
    },
-   "firstProposedAt": "2026-11-30T21:46:26.062Z"
+   "firstProposedAt": "2026-12-01T04:46:19.248Z"
   }
  ],
  "screened": [
@@ -137,50 +137,49 @@
    "add": "Alex Sarr",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.412,
-   "title": 0.0838
+   "wk": 0.394,
+   "title": 0.0821
   },
   {
    "add": "Miles Bridges",
    "drop": "Jusuf Nurkic",
    "ir": null,
-   "wk": 0.456,
-   "title": 0.0703
-  },
-  {
-   "add": "Jalen Smith",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
-   "wk": 0.379,
-   "title": 0.0489
+   "wk": 0.441,
+   "title": 0.067
   },
   {
    "add": "Jabari Smith Jr.",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.38,
-   "title": 0.0428
+   "wk": 0.378,
+   "title": 0.0505
   },
   {
-   "add": "Cam Spencer",
+   "add": "Jalen Smith",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.433,
-   "title": 0.0179
+   "wk": 0.362,
+   "title": 0.0491
+  },
+  {
+   "add": "OG Anunoby",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "wk": 0.362,
+   "title": 0.0403
   },
   {
    "add": "Tre Jones",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.393,
-   "title": 0.0157
+   "wk": 0.379,
+   "title": 0.0161
   }
  ],
- "createdAt": "2026-11-30T21:46:26.062Z",
- "id": "20261130T2146",
+ "createdAt": "2026-12-01T04:46:19.248Z",
+ "id": "20261201T0446",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Jusuf Nurkic|Karl-Anthony Towns|Kyrie Irving|Kyshawn George|Michael Porter Jr.|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell",
  "newItems": [
-  1,
   3
  ]
 }
