@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01T06:45+09:00",
+ "asOf": "2026-12-01T12:17+09:00",
  "scoringPeriodId": 42,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -22,7 +22,7 @@
    "team": "KWNG",
    "name": "Saving PakPaks",
    "rank": 1,
-   "acq": 9
+   "acq": 10
   },
   {
    "team": "TBG",
@@ -40,13 +40,13 @@
    "team": "JYP",
    "name": "PaloAlto Wenoja",
    "rank": 4,
-   "acq": 14
+   "acq": 15
   },
   {
    "team": "IYH",
    "name": "Jongno Karina",
    "rank": 5,
-   "acq": 24
+   "acq": 25
   },
   {
    "team": "GGAM",
@@ -70,7 +70,7 @@
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 9,
-   "acq": 26
+   "acq": 27
   },
   {
    "team": "SONG",
@@ -80,6 +80,30 @@
   }
  ],
  "myPending": [
+  {
+   "id": "135913ed-6757-4d63-a6f4-51e7125bdc0f",
+   "team": "GTD",
+   "mine": true,
+   "type": "WAIVER",
+   "status": "PENDING",
+   "proposed": "2026-12-01 07:10 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Saddiq Bey",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Julian Champagnie",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "81315183-dc79-4fe2-b3dd-bb09b8229588",
    "team": "GTD",
@@ -145,7 +169,7 @@
     },
     {
      "type": "DROP",
-     "player": "Collin Gillespie",
+     "player": "4278585",
      "from": "GTD",
      "to": "FA"
     }
@@ -202,6 +226,144 @@
   }
  ],
  "transactions": [
+  {
+   "id": "93a70b0c-3ed8-426d-ac73-07d5bc16e42f",
+   "team": "JYP",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-01 12:03 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4278585",
+     "from": "FA",
+     "to": "JYP"
+    },
+    {
+     "type": "DROP",
+     "player": "Alex Sarr",
+     "from": "JYP",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "471f107a-b32e-4443-9658-3644b145b70a",
+   "team": "GTD",
+   "mine": true,
+   "type": "WAIVER",
+   "status": "CANCELED",
+   "proposed": "2026-12-01 10:24 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Saddiq Bey",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Julian Champagnie",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "1fcd46c5-32fb-46f8-b150-d1a5b3052e44",
+   "team": "IYH",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-01 08:59 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "De'Aaron Fox",
+     "from": "FA",
+     "to": "IYH"
+    },
+    {
+     "type": "DROP",
+     "player": "Wendell Carter Jr.",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "9e70c1a0-42fa-4539-9570-86099e76ffe1",
+   "team": "KWNG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-01 07:16 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "P.J. Washington",
+     "from": "FA",
+     "to": "KWNG"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "f54851c0-dc1f-46cc-8fc7-5c9c409d472f",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-01 07:12 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Jordan Poole",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Alex Caruso",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "135913ed-6757-4d63-a6f4-51e7125bdc0f",
+   "team": "GTD",
+   "mine": true,
+   "type": "WAIVER",
+   "status": "PENDING",
+   "proposed": "2026-12-01 07:10 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Saddiq Bey",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Julian Champagnie",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "eafec3b7-a710-4375-9bb7-a7f6b616e844",
    "team": "SONG",
@@ -303,7 +465,7 @@
    "items": [
     {
      "type": "DROP",
-     "player": "Collin Gillespie",
+     "player": "4278585",
      "from": "GGAM",
      "to": "FA"
     }
@@ -381,7 +543,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "Collin Gillespie",
+     "player": "4278585",
      "from": "FA",
      "to": "GGAM"
     },
@@ -597,7 +759,7 @@
     },
     {
      "type": "DROP",
-     "player": "Collin Gillespie",
+     "player": "4278585",
      "from": "GTD",
      "to": "FA"
     }
@@ -879,7 +1041,7 @@
     },
     {
      "type": "DROP",
-     "player": "Collin Gillespie",
+     "player": "4278585",
      "from": "GTD",
      "to": "FA"
     }
@@ -903,7 +1065,7 @@
     },
     {
      "type": "DROP",
-     "player": "Collin Gillespie",
+     "player": "4278585",
      "from": "GTD",
      "to": "FA"
     }
@@ -1333,6 +1495,28 @@
  ],
  "onWaivers": [
   {
+   "id": 5160992,
+   "name": "Alex Sarr",
+   "pro": "WAS",
+   "waiverClears": "2026-12-02 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "JYP",
+    "at": "2026-12-01 12:03 KST"
+   }
+  },
+  {
+   "id": 4277847,
+   "name": "Wendell Carter Jr.",
+   "pro": "ORL",
+   "waiverClears": "2026-12-02 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "IYH",
+    "at": "2026-12-01 08:59 KST"
+   }
+  },
+  {
    "id": 4397136,
    "name": "Saddiq Bey",
    "pro": "NOP",
@@ -1366,6 +1550,17 @@
    }
   },
   {
+   "id": 2991350,
+   "name": "Alex Caruso",
+   "pro": "OKC",
+   "waiverClears": "2026-12-02 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-12-01 07:12 KST"
+   }
+  },
+  {
    "id": 4432847,
    "name": "Terrence Shannon Jr.",
    "pro": "MIN",
@@ -1382,7 +1577,6 @@
   "gameId",
   "id",
   "members",
-  "pendingTransactions",
   "scoringPeriodId",
   "seasonId",
   "segmentId",
