@@ -1,30 +1,30 @@
 {
- "createdKST": "2026-12-01T06:48+09:00",
+ "createdKST": "2026-12-01T13:49+09:00",
  "mode": "plan",
  "spid": 42,
  "matchupPeriod": 7,
  "add": {
-  "id": 3157465,
-  "name": "Duncan Robinson",
-  "status": "FREEAGENT",
-  "pro": "DET",
-  "inj": "OUT"
+  "id": 2991350,
+  "name": "Alex Caruso",
+  "status": "WAIVERS",
+  "pro": "OKC",
+  "inj": "ACTIVE"
  },
- "type": "FREEAGENT",
+ "type": "WAIVER",
  "limits": {
-  "season": "26/70",
-  "matchup": "1/7"
+  "season": "27/70",
+  "matchup": "2/7"
  },
  "drop": {
   "id": 4395712,
   "name": "Andrew Nembhard",
-  "slot": 11,
+  "slot": 12,
   "inj": "ACTIVE"
  },
- "hash": "db8b60b546",
+ "hash": "2b49771939",
  "errors": [],
  "warnings": [
-  "Duncan Robinson 현재 OUT",
+  "Alex Caruso은(는) 웨이버 상태 — 즉시 영입이 아니라 웨이버 신청(ESPN 처리 시각 8시, 순번 우선)",
   "방출 선수는 24시간 웨이버 — 그 사이 다른 팀이 데려갈 수 있어 되돌릴 수 없음"
  ],
  "status": "planned"
