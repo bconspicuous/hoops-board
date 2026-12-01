@@ -1,25 +1,10 @@
 {
- "planId": "20261201T0446",
+ "planId": "20261201T1046",
  "mode": "dry",
- "at": "2026-11-30T23:47-05:00",
+ "at": "2026-12-01T05:46-05:00",
  "items": [
   {
    "n": 1,
-   "kind": "ir+add",
-   "checks": [
-    "✗ Jusuf Nurkic is ACTIVE — not IR-eligible",
-    "✗ not executable"
-   ],
-   "ok": false,
-   "add": {
-    "name": "Alex Sarr",
-    "status": "FREEAGENT"
-   },
-   "drop": null,
-   "ir": "Jusuf Nurkic"
-  },
-  {
-   "n": 2,
    "kind": "add/drop",
    "checks": [
     "✓ checks passed"
@@ -27,10 +12,25 @@
    "ok": true,
    "add": {
     "name": "Miles Bridges",
-    "status": "WAIVERS"
+    "status": "FREEAGENT"
    },
    "drop": "Jusuf Nurkic",
    "ir": null
+  },
+  {
+   "n": 2,
+   "kind": "ir+add",
+   "checks": [
+    "✗ Jusuf Nurkic is ACTIVE — not IR-eligible",
+    "✗ not executable"
+   ],
+   "ok": false,
+   "add": {
+    "name": "Robert Williams III",
+    "status": "FREEAGENT"
+   },
+   "drop": null,
+   "ir": "Jusuf Nurkic"
   },
   {
    "n": 3,
@@ -41,15 +41,15 @@
    ],
    "ok": false,
    "add": {
-    "name": "Jabari Smith Jr.",
-    "status": "WAIVERS"
+    "name": "Jalen Smith",
+    "status": "FREEAGENT"
    },
    "drop": null,
    "ir": "Jusuf Nurkic"
   }
  ],
  "ok": false,
- "scoringPeriodId": 42,
+ "scoringPeriodId": 43,
  "matchupPeriod": 7,
  "addsUsed": 2,
  "rosterMatchesPlan": true
