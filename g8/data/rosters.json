@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01T19:45+09:00",
+ "asOf": "2026-12-02T06:45+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -178,9 +178,9 @@
     "Ja Morant",
     "Ajay Mitchell",
     "Darryn Peterson",
-    "Daniss Jenkins",
     "Ace Bailey",
-    "Fred VanVleet"
+    "Fred VanVleet",
+    "Jakob Poeltl"
    ],
    "ir": [
     "Jaylen Brown",
@@ -199,9 +199,9 @@
     "4": 7,
     "5": 7,
     "6": 6,
-    "7": 1
+    "7": 2
    },
-   "acqTotal": 40
+   "acqTotal": 41
   },
   {
    "name": "Kunhyo's Chokeslam",
@@ -337,6 +337,7 @@
    "Chet Holmgren",
    "Jaylen Brown",
    "Zach LaVine",
+   "Fred VanVleet",
    "Anthony Edwards",
    "Cade Cunningham",
    "Jalen Duren",
@@ -350,6 +351,7 @@
    "Kon Knueppel",
    "RJ Barrett",
    "Dejounte Murray",
+   "Josh Hart",
    "Jaren Jackson Jr.",
    "Tobias Harris",
    "Zach Edey",
@@ -358,11 +360,12 @@
    "Jimmy Butler III",
    "Scotty Pippen Jr.",
    "Jerami Grant",
-   "Cason Wallace",
    "Shaedon Sharpe",
+   "Cason Wallace",
    "Andre Drummond",
    "Mark Williams",
    "Dereck Lively II",
+   "Robert Williams III",
    "Nolan Traore",
    "Dennis Schroder",
    "Donte DiVincenzo",
@@ -371,11 +374,12 @@
    "Bradley Beal",
    "Jaylin Williams",
    "GG Jackson",
-   "Dean Wade",
    "Moritz Wagner",
+   "Dean Wade",
    "Ben Simmons",
+   "Justin Champagnie",
    "Svi Mykhailiuk",
-   "Justin Champagnie"
+   "Jordan Clarkson"
   ],
   "DTD": [
    "Giannis Antetokounmpo",
@@ -386,10 +390,9 @@
    "Kevin Huerter",
    "Deni Avdija",
    "Dylan Harper",
-   "Josh Giddey",
    "Jamal Murray",
+   "Nickeil Alexander-Walker",
    "Paul George",
-   "Josh Hart",
    "Christian Braun",
    "Jaime Jaquez Jr.",
    "DeMar DeRozan",
@@ -399,7 +402,6 @@
    "De'Anthony Melton",
    "Pelle Larsson",
    "T.J. McConnell",
-   "Robert Williams III",
    "Isaiah Stewart",
    "Caleb Martin",
    "Dominick Barlow",

@@ -1,8 +1,22 @@
 {
- "asOf": "2026-12-01T19:45+09:00",
+ "asOf": "2026-12-02T06:45+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
+  {
+   "player": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "status": "Day-To-Day",
+   "date": "2026-12-01T18:09Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-01",
+   "detail": null,
+   "side": "Not Specified",
+   "injury": "Illness",
+   "fantasyStatus": "GTD",
+   "short": "Alexander-Walker is questionable for Tuesday's game against Miami due to an illness.",
+   "long": "Alexander-Walker is a late addition to the injury report, and his potential absence could lead to expanded opportunities for Aaron Wiggins and Kingston Flemings. Alexander-Walker has averaged 20.4 points, 3.2 rebounds and 3.2 assists over his last five appearances."
+  },
   {
    "player": "Jock Landale",
    "team": "ATL",
@@ -172,20 +186,6 @@
    "long": "Powell will miss a fifth consecutive contest due to a mild right hamstring strain, and his next chance to suit up will come Thursday against Cleveland. Buddy Hield and Jordan Hawkins are candidates for increased playing time for as long as Powell remains on the inactive list."
   },
   {
-   "player": "Josh Giddey",
-   "team": "CHI",
-   "status": "Day-To-Day",
-   "date": "2026-11-30T20:36Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-01",
-   "detail": "Soreness",
-   "side": "Right",
-   "injury": "Ankle",
-   "fantasyStatus": "GTD",
-   "short": "Giddey (ankle) is listed as probable for Tuesday's game against New York.",
-   "long": "Giddey is trending toward returning from a one-game absence due to right ankle soreness after participating in Monday's practice. If the 24-year-old point guard returns to action, Tre Jones would likely shift back to the second unit."
-  },
-  {
    "player": "Caleb Wilson",
    "team": "CHI",
    "status": "Out",
@@ -198,6 +198,20 @@
    "fantasyStatus": "OUT",
    "short": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
    "long": "The rookie forward went down during Wednesday's loss to the Spurs, and he now needs surgery to repair a fractured right hand. More pressure will likely fall on Josh Giddey going forward, while the likes of Tre Jones and Isaac Okoro will have a chance for added streaming value."
+  },
+  {
+   "player": "Norchad Omier",
+   "team": "CLE",
+   "status": "Out",
+   "date": "2026-12-01T19:07Z",
+   "type": "out",
+   "returnDate": "2027-01-13",
+   "detail": "Surgery",
+   "side": null,
+   "injury": "Foot",
+   "fantasyStatus": "OUT",
+   "short": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
+   "long": "Omier averaged 18.3 points on 59.2 percent shooting, 11.4 rebounds and 2.5 assists per game in the G League last season. The 25-year-old forward brings an impressive rebounding profile to Minnesota, though he'll likely spend much of his time developing in the G League. Omier is unlikely to have a significant fantasy impact unless injuries open up opportunities in the Timberwolves' frontcourt."
   },
   {
    "player": "Nae'Qwan Tomlin",
@@ -298,6 +312,20 @@
    "long": "Biberovic has yet to debut for the Mavs this season due to a right heel bursitis issue, and he doesn't have a clear return date. He should be considered week-to-week until the Mavs offer an update about his recovery."
   },
   {
+   "player": "Spencer Jones",
+   "team": "DEN",
+   "status": "Day-To-Day",
+   "date": "2026-12-01T14:46Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-02",
+   "detail": "Sprain",
+   "side": "Left",
+   "injury": "Thumb",
+   "fantasyStatus": "GTD",
+   "short": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
+   "long": "Jones suffered a sprained left thumb in Sunday's loss to Toronto and will be held out of the second leg of this back-to-back set. The Nuggets could be shorthanded Monday, as Jamal Murray (knee), Aaron Gordon (knee), Christian Braun (illness) and DeMar DeRozan (back) are all in danger of joining Jones on the inactive list. Julian Strawther and Alpha Diallo are candidates for increased minutes in Jones' stead."
+  },
+  {
    "player": "Jamal Murray",
    "team": "DEN",
    "status": "Day-To-Day",
@@ -354,20 +382,6 @@
    "long": "Braun will miss his first game of the season due to an illness. He joins four other Nuggets on the inactive list versus Detroit, which leaves three gaps in Denver's starting unit. Julian Strawther, Trevon Brazile, Ryan Nembhard and Tyus Jones should all see a considerable boost in playing time. Braun's next opportunity to suit up will come against the 76ers on Wednesday."
   },
   {
-   "player": "Spencer Jones",
-   "team": "DEN",
-   "status": "Out",
-   "date": "2026-11-30T18:32Z",
-   "type": "out",
-   "returnDate": "2026-12-02",
-   "detail": "Sprain",
-   "side": "Left",
-   "injury": "Thumb",
-   "fantasyStatus": "OUT",
-   "short": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
-   "long": "Jones suffered a sprained left thumb in Sunday's loss to Toronto and will be held out of the second leg of this back-to-back set. The Nuggets could be shorthanded Monday, as Jamal Murray (knee), Aaron Gordon (knee), Christian Braun (illness) and DeMar DeRozan (back) are all in danger of joining Jones on the inactive list. Julian Strawther and Alpha Diallo are candidates for increased minutes in Jones' stead."
-  },
-  {
    "player": "Paul Reed",
    "team": "DET",
    "status": "Day-To-Day",
@@ -405,7 +419,7 @@
    "detail": "Strain",
    "side": "Right",
    "injury": "Hamstring",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
    "long": "Duren remains sidelined after suffering a right hamstring strain in October, though he recently resumed practicing with the Motor City Cruise. Paul Reed (wrist) is questionable Monday, potentially leaving Detroit thin in the frontcourt against Denver."
   },
@@ -552,16 +566,30 @@
   {
    "player": "Isaiah Crawford",
    "team": "HOU",
-   "status": "Day-To-Day",
-   "date": "2026-12-01T06:07Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-01",
+   "status": "Out",
+   "date": "2026-12-01T19:05Z",
+   "type": "out",
+   "returnDate": "2026-12-06",
    "detail": "Not Specified",
    "side": "Left",
    "injury": "Knee",
-   "fantasyStatus": "GTD",
-   "short": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
-   "long": "Crawford's absence leaves Houston without a depth option on the wing, though his limited playing time makes the fantasy impact negligible. The forward has averaged just 5.4 minutes across 13 appearances this season."
+   "fantasyStatus": "OUT",
+   "short": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
+   "long": "Crawford will miss his second consecutive contest due to a left knee hyperextension. The forward is averaging just 5.4 minutes across 13 appearances this season, so his absence shouldn't significantly impact Houston's rotation."
+  },
+  {
+   "player": "Fred VanVleet",
+   "team": "HOU",
+   "status": "Out",
+   "date": "2026-12-01T19:02Z",
+   "type": "out",
+   "returnDate": "2026-12-06",
+   "detail": null,
+   "side": null,
+   "injury": "Rest",
+   "fantasyStatus": "OUT",
+   "short": "VanVleet (rest) is out for Tuesday's game against Toronto.",
+   "long": "The veteran point guard is sitting out the back end of this back-to-back set. Reed Sheppard should play a larger role in the backcourt for the Rockets on Tuesday and is worth streaming in most fantasy leagues."
   },
   {
    "player": "T.J. McConnell",
@@ -622,16 +650,16 @@
   {
    "player": "Yanic Konan Niederhauser",
    "team": "LAC",
-   "status": "Day-To-Day",
-   "date": "2026-12-01T00:03Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-01",
+   "status": "Out",
+   "date": "2026-12-01T19:05Z",
+   "type": "out",
+   "returnDate": "2026-12-02",
    "detail": "Soreness",
    "side": "Right",
    "injury": "Toe",
-   "fantasyStatus": "GTD",
-   "short": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",
-   "long": "Niederhauser missed Sunday's 105-103 loss to Golden State due to right toe soreness. He appears to be in danger of missing consecutive games with the issue, but we'll have to wait for the Clippers to provide an update prior to tipoff. Isaiah Jackson should see a boost in opportunities off the bench."
+   "fantasyStatus": "OUT",
+   "short": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
+   "long": "With Niederhauser now unavailable after initially carrying a questionable tag, the Clippers will be without a reserve center for a second straight game due to right toe soreness. His absence should leave more frontcourt playing time off the bench for Isaiah Jackson behind Brook Lopez."
   },
   {
    "player": "Bradley Beal",
@@ -760,6 +788,20 @@
    "long": "Saunders is still on the mend from a torn right ACL that he suffered during his final year at BYU. However, he has been cleared for on-court activities and will be allowed to practice with the Grizzlies now that he's officially signed with the team."
   },
   {
+   "player": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "status": "Day-To-Day",
+   "date": "2026-12-01T18:10Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-01",
+   "detail": "Not Specified",
+   "side": "Left",
+   "injury": "Lower Leg",
+   "fantasyStatus": "GTD",
+   "short": "Antetokounmpo (leg) is listed as probable for Tuesday's game against the Hawks.",
+   "long": "After initially being listed as questionable, Antetokounmpo appears to be trending toward playing Tuesday. His status still bears monitoring until a final pregame decision is made."
+  },
+  {
    "player": "Pelle Larsson",
    "team": "MIA",
    "status": "Day-To-Day",
@@ -772,20 +814,6 @@
    "fantasyStatus": "GTD",
    "short": "Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.",
    "long": "Larsson is dealing with inflammation in his left hip and could miss his first game since Nov. 16. He's played in each of Miami's last five outings, averaging 11.2 points, 3.2 assists, 2.8 rebounds and 1.0 steals across 26.6 minutes per game during that span. His absence would open up minutes for the likes of Andrew Wiggins, Myron Gardner and Ryan Conwell."
-  },
-  {
-   "player": "Giannis Antetokounmpo",
-   "team": "MIA",
-   "status": "Day-To-Day",
-   "date": "2026-11-30T22:21Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-01",
-   "detail": "Not Specified",
-   "side": "Left",
-   "injury": "Lower Leg",
-   "fantasyStatus": "GTD",
-   "short": "Antetokounmpo (lower leg) is listed as questionable for Tuesday's game against Atlanta.",
-   "long": "Antetokounmpo was deemed questionable to play shortly before Sunday's win over Cleveland and missed tipoff due to left Achilles discomfort, though he eventually entered the game off the bench. He's now on the injury report with lower-leg tightness, and if he's forced to miss Tuesday's contest, Bobby Portis would likely draw another start."
   },
   {
    "player": "Jaime Jaquez Jr.",
@@ -956,18 +984,32 @@
    "long": "This was the expectation after the star guard requested a trade from the Pelicans earlier Friday. Given his standing with the club, Murray can be tentatively considered doubtful for future contests while New Orleans tries to find him another home."
   },
   {
+   "player": "Josh Hart",
+   "team": "NY",
+   "status": "Out",
+   "date": "2026-12-01T18:42Z",
+   "type": "out",
+   "returnDate": "2026-12-02",
+   "detail": null,
+   "side": "Left",
+   "injury": "Calf",
+   "fantasyStatus": "OUT",
+   "short": "Hart (calf) is out for Tuesday's game against the Bulls.",
+   "long": "Hart is sitting out the front end of this back-to-back set. Landry Shamet should draw the start for the Knicks on Tuesday and see a boost in streaming value."
+  },
+  {
    "player": "Jordan Clarkson",
    "team": "NY",
-   "status": "Day-To-Day",
-   "date": "2026-12-01T01:40Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-01",
+   "status": "Out",
+   "date": "2026-12-01T18:24Z",
+   "type": "out",
+   "returnDate": "2026-12-02",
    "detail": null,
    "side": "Right",
    "injury": "Foot",
-   "fantasyStatus": "GTD",
-   "short": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
-   "long": "Tuesday's game will be the first of a back-to-back set, so there's a chance Clarkson will get hit with a maintenance day. If Clarkson gets ruled out, Tyler Kolek might see a marginal uptick in minutes."
+   "fantasyStatus": "OUT",
+   "short": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
+   "long": "Clarkson will miss Tuesday's contest due to right plantar fasciitis after returning from a five-game absence Sunday against Atlanta. Miles McBride and Jose Alvarado could see additional minutes. Clarkson's next opportunity to play comes Wednesday against Milwaukee."
   },
   {
    "player": "Andre Drummond",
@@ -982,20 +1024,6 @@
    "fantasyStatus": "OUT",
    "short": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
    "long": "Drummond will miss a third consecutive contest due to a concussion, and his next chance to play will come Wednesday against Milwaukee. James Wiseman could continue seeing increased burn in Drummond's stead."
-  },
-  {
-   "player": "Josh Hart",
-   "team": "NY",
-   "status": "Day-To-Day",
-   "date": "2026-11-30T21:49Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-01",
-   "detail": null,
-   "side": "Left",
-   "injury": "Calf",
-   "fantasyStatus": "GTD",
-   "short": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
-   "long": "Hart was also questionable ahead of Sunday's loss to Atlanta and ultimately didn't play, marking his fourth absence of the campaign. If the veteran wing is sidelined again, Landry Shamet should continue to get looks with the first unit."
   },
   {
    "player": "Jaylin Williams",
@@ -1236,6 +1264,20 @@
    "long": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks."
   },
   {
+   "player": "Robert Williams III",
+   "team": "POR",
+   "status": "Out",
+   "date": "2026-12-01T21:03Z",
+   "type": "out",
+   "returnDate": "2026-12-03",
+   "detail": null,
+   "side": null,
+   "injury": "Illness",
+   "fantasyStatus": "OUT",
+   "short": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
+   "long": "Williams can be deemed day-to-day going forward. His absence forces Portland to lean more heavily on Donovan Clingan and opens up more playing time at center for Micah Potter off the bench."
+  },
+  {
    "player": "Chris Youngblood",
    "team": "POR",
    "status": "Out",
@@ -1248,20 +1290,6 @@
    "fantasyStatus": "GTD",
    "short": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
    "long": "Portland upgraded Youngblood to questionable following a 10-game absence due to a right heel contusion. Tuesday's injury report will provide more clarity on a potential return, but there's been no clear indication of his status yet."
-  },
-  {
-   "player": "Robert Williams III",
-   "team": "POR",
-   "status": "Day-To-Day",
-   "date": "2026-12-01T00:24Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-01",
-   "detail": null,
-   "side": null,
-   "injury": "Illness",
-   "fantasyStatus": "GTD",
-   "short": "Williams (illness) is questionable for Tuesday's game against the Timberwolves.",
-   "long": "Williams missed Sunday's 112-109 win over New Orleans due to a gastrointestinal illness. If he's forced to sit out a second straight contest with the ailment, Micah Potter and Branden Carlson will earn additional minutes off the bench."
   },
   {
    "player": "Yang Hansen",
@@ -1539,7 +1567,7 @@
    "detail": "Pinched Nerve",
    "side": "Left",
    "injury": "Hip",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Vukcevic (hip) has been ruled out for Tuesday's game against Boston.",
    "long": "Vukcevic has yet to suit up this season due to a left hip injury. He can be considered week-to-week until the Wizards provide an update on his progress."
   },
