@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01T13:45+09:00",
+ "asOf": "2026-12-01T19:45+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -552,14 +552,14 @@
   {
    "player": "Isaiah Crawford",
    "team": "HOU",
-   "status": "Out",
-   "date": "2026-11-30T19:10Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-01T06:07Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-01",
    "detail": "Not Specified",
    "side": "Left",
    "injury": "Knee",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
    "long": "Crawford's absence leaves Houston without a depth option on the wing, though his limited playing time makes the fantasy impact negligible. The forward has averaged just 5.4 minutes across 13 appearances this season."
   },
@@ -1343,7 +1343,7 @@
    "detail": "Dislocated",
    "side": "Right",
    "injury": "Knee",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Raynaud (knee) was recalled from the G League's Stockton Kings on Monday, James Ham of ESPN 1320 Sacramento reports.",
    "long": "Raynaud got another practice in with the G League Kings on Monday, suggesting he's progressing toward a return to action after suffering a right patellar subluxation in the preseason. His next opportunity to make his season debut will come Wednesday at Phoenix."
   },
@@ -1357,7 +1357,7 @@
    "detail": "Soreness",
    "side": "Right",
    "injury": "Knee",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "LaVine (knee) has been ruled out for Monday's game against the Pelicans.",
    "long": "LaVine will miss a third consecutive contest due to right patellofemoral pain, and his next chance to suit up will come Wednesday at Phoenix. Emanuel Sharp and Malik Monk will likely see increased playing time for as long as LaVine is sidelined."
   },
