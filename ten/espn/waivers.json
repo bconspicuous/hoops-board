@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01T12:17+09:00",
+ "asOf": "2026-12-01T13:46+09:00",
  "scoringPeriodId": 42,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -46,7 +46,7 @@
    "team": "IYH",
    "name": "Jongno Karina",
    "rank": 5,
-   "acq": 25
+   "acq": 26
   },
   {
    "team": "GGAM",
@@ -226,6 +226,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "0d89cd43-ea0f-4f5b-a292-6bfdc6dbd243",
+   "team": "IYH",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-01 12:29 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4601023",
+     "from": "FA",
+     "to": "IYH"
+    },
+    {
+     "type": "DROP",
+     "player": "De'Aaron Fox",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "93a70b0c-3ed8-426d-ac73-07d5bc16e42f",
    "team": "JYP",
@@ -1528,17 +1552,6 @@
    }
   },
   {
-   "id": 5107199,
-   "name": "Daniss Jenkins",
-   "pro": "DET",
-   "waiverClears": "2026-12-01 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "SONG",
-    "at": "2026-11-30 09:03 KST"
-   }
-  },
-  {
    "id": 6475,
    "name": "Klay Thompson",
    "pro": "MIA",
@@ -1547,6 +1560,17 @@
    "droppedBy": {
     "by": "GTD",
     "at": "2026-11-30 07:17 KST"
+   }
+  },
+  {
+   "id": 5107199,
+   "name": "Daniss Jenkins",
+   "pro": "DET",
+   "waiverClears": "2026-12-01 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2026-11-30 09:03 KST"
    }
   },
   {
