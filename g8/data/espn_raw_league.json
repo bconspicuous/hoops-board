@@ -30,7 +30,7 @@
   "previousSeasons": [],
   "standingsUpdateDate": 1796026002880,
   "teamsJoined": 8,
-  "transactionScoringPeriod": 42,
+  "transactionScoringPeriod": 43,
   "waiverLastExecutionDate": 1796026002851,
   "waiverProcessStatus": {
    "2026-10-18T07:35:08.893+00:00": 2,
@@ -46,7 +46,7 @@
  },
  "samplePlayer": {
   "fullName": "Giannis Antetokounmpo",
-  "injuryStatus": "ACTIVE",
+  "injuryStatus": "DAY_TO_DAY",
   "stats": [
    {
     "averageStats": {
