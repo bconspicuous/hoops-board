@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01T19:45+09:00",
+ "asOf": "2026-12-02T06:45+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -309,7 +309,6 @@
     "Jaylen Brown",
     "Dyson Daniels",
     "Immanuel Quickley",
-    "Jared McCain",
     "Payton Pritchard",
     "Onyeka Okongwu",
     "Kevin Durant",
@@ -317,7 +316,8 @@
     "VJ Edgecombe",
     "Christian Braun",
     "Rui Hachimura",
-    "Buddy Hield"
+    "Buddy Hield",
+    "Collin Murray-Boyles"
    ],
    "ir": [
     "Anthony Edwards"
@@ -330,18 +330,19 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 20,
-    "drops": 19,
+    "acquisitions": 21,
+    "drops": 20,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 5,
      "3": 2,
      "4": 5,
      "5": 3,
-     "6": 2
+     "6": 2,
+     "7": 1
     },
     "misc": 0,
-    "moveToActive": 136,
+    "moveToActive": 137,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -441,7 +442,7 @@
      "7": 1
     },
     "misc": 0,
-    "moveToActive": 119,
+    "moveToActive": 120,
     "moveToIR": 4,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -502,6 +503,7 @@
   "O": [
    "Evan Mobley",
    "Paolo Banchero",
+   "Fred VanVleet",
    "Aday Mara",
    "Myles Turner",
    "Tyrese Haliburton",
@@ -511,6 +513,7 @@
    "Anthony Edwards",
    "Jaylen Brown",
    "Kawhi Leonard",
+   "Josh Hart",
    "RJ Barrett",
    "LaMelo Ball",
    "Stephen Curry",
@@ -531,11 +534,12 @@
    "Jimmy Butler III",
    "Scotty Pippen Jr.",
    "Jerami Grant",
-   "Cason Wallace",
    "Shaedon Sharpe",
+   "Cason Wallace",
    "Andre Drummond",
    "Mark Williams",
    "Dereck Lively II",
+   "Robert Williams III",
    "Nolan Traore",
    "Dennis Schroder",
    "Donte DiVincenzo",
@@ -544,25 +548,26 @@
    "Bradley Beal",
    "Jaylin Williams",
    "GG Jackson",
-   "Dean Wade",
    "Moritz Wagner",
+   "Dean Wade",
    "Ben Simmons",
-   "Svi Mykhailiuk",
    "Justin Champagnie",
+   "Svi Mykhailiuk",
+   "Jordan Clarkson",
    "Vit Krejci",
    "Sergio de Larrea",
+   "Yanic Konan Niederhauser",
    "Moses Moody",
    "Yang Hansen"
   ],
   "DTD": [
    "Brandin Podziemski",
    "Victor Wembanyama",
+   "Nickeil Alexander-Walker",
    "Giannis Antetokounmpo",
-   "Josh Giddey",
    "Jamal Murray",
    "Christian Braun",
    "Paul George",
-   "Josh Hart",
    "Deni Avdija",
    "Trey Murphy III",
    "Dylan Harper",
@@ -576,15 +581,12 @@
    "Pelle Larsson",
    "T.J. McConnell",
    "Kevin Huerter",
-   "Robert Williams III",
    "Isaiah Stewart",
    "Caleb Martin",
    "Dominick Barlow",
    "Herbert Jones",
    "Allen Graves",
-   "Gui Santos",
-   "Jordan Clarkson",
-   "Yanic Konan Niederhauser"
+   "Gui Santos"
   ]
  }
 }
