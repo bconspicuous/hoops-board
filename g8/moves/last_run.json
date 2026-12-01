@@ -1,7 +1,7 @@
 {
- "planId": "20261130T2146",
+ "planId": "20261201T0446",
  "mode": "dry",
- "at": "2026-11-30T16:48-05:00",
+ "at": "2026-11-30T23:47-05:00",
  "items": [
   {
    "n": 1,
@@ -41,8 +41,8 @@
    ],
    "ok": false,
    "add": {
-    "name": "Jalen Smith",
-    "status": "FREEAGENT"
+    "name": "Jabari Smith Jr.",
+    "status": "WAIVERS"
    },
    "drop": null,
    "ir": "Jusuf Nurkic"
@@ -51,6 +51,6 @@
  "ok": false,
  "scoringPeriodId": 42,
  "matchupPeriod": 7,
- "addsUsed": 1,
+ "addsUsed": 2,
  "rosterMatchesPlan": true
 }
