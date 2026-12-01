@@ -10,10 +10,10 @@
   "OG Anunoby"
  ],
  "base": {
-  "wk": 4.962,
-  "champ": 0.3465,
-  "p1": 0.2178,
-  "epct": 0.5388
+  "wk": 5.02,
+  "champ": 0.3668,
+  "p1": 0.252,
+  "epct": 0.5429
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -36,19 +36,19 @@
  "items": [
   {
    "n": 1,
-   "kind": "add/drop",
+   "kind": "ir+add",
    "add": "Miles Bridges",
    "addEspnId": 4066383,
    "addOwner": "FA",
-   "drop": "Jusuf Nurkic",
-   "ir": null,
-   "weekGain": 0.441,
-   "titleGain": 0.0649,
-   "p1Gain": 0.0861,
-   "epctGain": 0.0116,
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "weekGain": 0.483,
+   "titleGain": 0.0633,
+   "p1Gain": 0.0892,
+   "epctGain": 0.0118,
    "addTeam": "PHO",
    "addPos": "SF,PF",
-   "dropValue": -4.4,
+   "dropValue": null,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -59,33 +59,6 @@
     "g": 19,
     "min": 29.3
    },
-   "firstProposedAt": "2026-12-01T10:46:20.803Z"
-  },
-  {
-   "n": 2,
-   "kind": "ir+add",
-   "add": "Robert Williams III",
-   "addEspnId": 4066211,
-   "addOwner": "FA",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
-   "weekGain": 0.346,
-   "titleGain": 0.0709,
-   "p1Gain": 0.0879,
-   "epctGain": 0.0116,
-   "addTeam": "POR",
-   "addPos": "C",
-   "dropValue": null,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "DTD",
-    "injury": "Illness",
-    "returnDate": "2026-12-01",
-    "report": "Williams (illness) is questionable for Tuesday's game against the Timberwolves.",
-    "g": 16,
-    "min": 16.6
-   },
    "irHealth": {
     "status": "정상",
     "injury": null,
@@ -94,7 +67,34 @@
     "g": 2,
     "min": 19.5
    },
-   "firstProposedAt": "2026-12-01T10:46:20.803Z"
+   "firstProposedAt": "2026-12-01T21:46:29.143Z"
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "add": "Rudy Gobert",
+   "addEspnId": 3032976,
+   "addOwner": "FA",
+   "drop": "Jusuf Nurkic",
+   "ir": null,
+   "weekGain": 0.495,
+   "titleGain": 0.0484,
+   "p1Gain": 0.0802,
+   "epctGain": 0.0072,
+   "addTeam": "MIN",
+   "addPos": "C",
+   "dropValue": -4.39,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 20,
+    "min": 29.6
+   },
+   "firstProposedAt": "2026-12-01T21:46:29.143Z"
   },
   {
    "n": 3,
@@ -104,10 +104,10 @@
    "addOwner": "FA",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "weekGain": 0.419,
-   "titleGain": 0.0474,
-   "p1Gain": 0.0729,
-   "epctGain": 0.0098,
+   "weekGain": 0.478,
+   "titleGain": 0.0486,
+   "p1Gain": 0.0741,
+   "epctGain": 0.0097,
    "addTeam": "CHI",
    "addPos": "PF,C",
    "dropValue": null,
@@ -135,53 +135,52 @@
  "screened": [
   {
    "add": "Miles Bridges",
-   "drop": "Jusuf Nurkic",
-   "ir": null,
-   "wk": 0.441,
-   "title": 0.0649
-  },
-  {
-   "add": "Robert Williams III",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.346,
-   "title": 0.0709
+   "wk": 0.483,
+   "title": 0.0633
+  },
+  {
+   "add": "Rudy Gobert",
+   "drop": "Jusuf Nurkic",
+   "ir": null,
+   "wk": 0.495,
+   "title": 0.0484
   },
   {
    "add": "Jalen Smith",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.419,
-   "title": 0.0474
+   "wk": 0.478,
+   "title": 0.0486
   },
   {
-   "add": "Josh Hart",
+   "add": "Alex Sarr",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.305,
-   "title": 0.042
+   "wk": 0.259,
+   "title": 0.0625
   },
   {
    "add": "Collin Gillespie",
    "drop": "Jeremiah Fears",
    "ir": null,
-   "wk": 0.229,
-   "title": 0.0402
+   "wk": 0.232,
+   "title": 0.0388
   },
   {
    "add": "Tre Jones",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.264,
-   "title": 0.0139
+   "wk": 0.273,
+   "title": 0.0103
   }
  ],
- "createdAt": "2026-12-01T10:46:20.803Z",
- "id": "20261201T1046",
+ "createdAt": "2026-12-01T21:46:29.143Z",
+ "id": "20261201T2146",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Jusuf Nurkic|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell",
  "newItems": [
   1,
-  2,
-  3
+  2
  ]
 }
