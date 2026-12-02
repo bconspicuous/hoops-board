@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02T06:45+09:00",
+ "asOf": "2026-12-02T12:43+09:00",
  "scoringPeriodId": 43,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -202,6 +202,42 @@
   }
  ],
  "transactions": [
+  {
+   "id": "0c3abbaa-cf97-4ca2-abaf-0804bbff8a28",
+   "team": "SONG",
+   "mine": false,
+   "type": "ROSTER",
+   "status": "EXECUTED",
+   "proposed": "2026-12-02 08:57 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "DROP",
+     "player": "Brayden Burries",
+     "from": "SONG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "53548fdd-20b6-452d-8439-cca67ca95f45",
+   "team": "KOO",
+   "mine": false,
+   "type": "ROSTER",
+   "status": "EXECUTED",
+   "proposed": "2026-12-02 08:43 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "DROP",
+     "player": "Matisse Thybulle",
+     "from": "KOO",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "1770fb9d-76d8-4534-87aa-64d3d49efd52",
    "team": "TBG",
@@ -1395,6 +1431,17 @@
    }
   },
   {
+   "id": 5082206,
+   "name": "Brayden Burries",
+   "pro": "MIL",
+   "waiverClears": "2026-12-03 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2026-12-02 08:57 KST"
+   }
+  },
+  {
    "id": 2991350,
    "name": "Alex Caruso",
    "pro": "OKC",
@@ -1414,6 +1461,17 @@
    "droppedBy": {
     "by": "SONG",
     "at": "2026-12-01 04:52 KST"
+   }
+  },
+  {
+   "id": 3907498,
+   "name": "Matisse Thybulle",
+   "pro": "LAL",
+   "waiverClears": "2026-12-03 17:00 KST",
+   "inj": "DAY_TO_DAY",
+   "droppedBy": {
+    "by": "KOO",
+    "at": "2026-12-02 08:43 KST"
    }
   }
  ],

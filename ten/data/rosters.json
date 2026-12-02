@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02T06:45+09:00",
+ "asOf": "2026-12-02T12:41+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -120,12 +120,10 @@
     "Davion Mitchell",
     "Kyshawn George",
     "Cedric Coward",
-    "Brayden Burries",
+    "Aday Mara",
     "Isaiah Joe"
    ],
-   "ir": [
-    "Aday Mara"
-   ],
+   "ir": [],
    "record": {
     "wins": 36,
     "losses": 27,
@@ -135,7 +133,7 @@
    "transactions": {
     "acquisitionBudgetSpent": 0,
     "acquisitions": 31,
-    "drops": 30,
+    "drops": 31,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 5,
@@ -146,7 +144,7 @@
      "7": 2
     },
     "misc": 0,
-    "moveToActive": 188,
+    "moveToActive": 189,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -210,22 +208,20 @@
    "me": false,
    "players": [
     "Luka Doncic",
+    "Tyrese Haliburton",
     "Derrick White",
     "Walker Kessler",
     "Donovan Clingan",
     "Nickeil Alexander-Walker",
     "Jaden McDaniels",
     "Jabari Smith Jr.",
-    "Matisse Thybulle",
     "Jrue Holiday",
     "Giannis Antetokounmpo",
     "Julius Randle",
     "Donovan Mitchell",
     "Jalen Suggs"
    ],
-   "ir": [
-    "Tyrese Haliburton"
-   ],
+   "ir": [],
    "record": {
     "wins": 44,
     "losses": 22,
@@ -235,7 +231,7 @@
    "transactions": {
     "acquisitionBudgetSpent": 0,
     "acquisitions": 8,
-    "drops": 7,
+    "drops": 8,
     "matchupAcquisitionTotals": {
      "1": 1,
      "2": 4,
@@ -243,7 +239,7 @@
      "4": 1
     },
     "misc": 0,
-    "moveToActive": 116,
+    "moveToActive": 117,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -502,9 +498,9 @@
  "status": {
   "O": [
    "Evan Mobley",
+   "Stephon Castle",
    "Paolo Banchero",
    "Fred VanVleet",
-   "Aday Mara",
    "Myles Turner",
    "Tyrese Haliburton",
    "Jalen Duren",
@@ -512,6 +508,7 @@
    "Cade Cunningham",
    "Anthony Edwards",
    "Jaylen Brown",
+   "James Harden",
    "Kawhi Leonard",
    "Josh Hart",
    "RJ Barrett",
@@ -543,9 +540,8 @@
    "Nolan Traore",
    "Dennis Schroder",
    "Donte DiVincenzo",
-   "Maxime Raynaud",
-   "Kasparas Jakucionis",
    "Bradley Beal",
+   "Kasparas Jakucionis",
    "Jaylin Williams",
    "GG Jackson",
    "Moritz Wagner",
@@ -557,36 +553,21 @@
    "Vit Krejci",
    "Sergio de Larrea",
    "Yanic Konan Niederhauser",
-   "Moses Moody",
-   "Yang Hansen"
+   "Moses Moody"
   ],
   "DTD": [
-   "Brandin Podziemski",
-   "Victor Wembanyama",
-   "Nickeil Alexander-Walker",
-   "Giannis Antetokounmpo",
-   "Jamal Murray",
+   "Scottie Barnes",
    "Christian Braun",
-   "Paul George",
-   "Deni Avdija",
+   "Julian Champagnie",
    "Trey Murphy III",
-   "Dylan Harper",
    "Paul Reed",
    "Jaime Jaquez Jr.",
-   "DeMar DeRozan",
-   "Aaron Gordon",
-   "Kevin Porter Jr.",
    "Yves Missi",
-   "De'Anthony Melton",
-   "Pelle Larsson",
-   "T.J. McConnell",
+   "Matisse Thybulle",
+   "Bennedict Mathurin",
    "Kevin Huerter",
-   "Isaiah Stewart",
    "Caleb Martin",
-   "Dominick Barlow",
-   "Herbert Jones",
-   "Allen Graves",
-   "Gui Santos"
+   "Herbert Jones"
   ]
  }
 }
