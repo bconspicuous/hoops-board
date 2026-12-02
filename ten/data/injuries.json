@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02T12:41+09:00",
+ "asOf": "2026-12-02T13:45+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -506,6 +506,20 @@
    "fantasyStatus": "OUT",
    "short": "VanVleet (rest) is out for Tuesday's game against Toronto.",
    "long": "The veteran point guard is sitting out the back end of this back-to-back set. Reed Sheppard should play a larger role in the backcourt for the Rockets on Tuesday and is worth streaming in most fantasy leagues."
+  },
+  {
+   "player": "Tyrese Haliburton",
+   "team": "IND",
+   "status": "Out",
+   "date": "2026-12-02T03:33Z",
+   "type": "out",
+   "returnDate": "2026-12-02",
+   "detail": null,
+   "side": null,
+   "injury": "Rest",
+   "fantasyStatus": "GTD",
+   "short": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
+   "long": "Wednesday's game will be the second of a back-to-back set, so despite Haliburton logging just 16 minutes and sitting out the second half of Tuesday's win, it sounds like the Pacers will err on the side of caution and hold him out against the Hawks. If Haliburton can't play, Kelly Oubre will likely return to the starting lineup."
   },
   {
    "player": "Johnny Furphy",
@@ -1290,6 +1304,20 @@
    "fantasyStatus": "OUT",
    "short": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
    "long": "Barrett has been out since Nov. 18 with a hamstring injury, but getting cleared for practice would be a major step in his recovery. Once he's able to get through full-contact, 5-on-5 work, we'll know he's on the cusp of a return."
+  },
+  {
+   "player": "Josh Green",
+   "team": "UTAH",
+   "status": "Out",
+   "date": "2026-12-02T03:43Z",
+   "type": "out",
+   "returnDate": "2026-12-03",
+   "detail": "Sprain",
+   "side": "Right",
+   "injury": "Ankle",
+   "fantasyStatus": "OUT",
+   "short": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
+   "long": "Green didn't last long before suffering a sprained right ankle. For now, he should be considered questionable for Thursday's meeting with the Warriors. In the meantime, Josh Okogie is in line to absorb most of Green's minutes."
   },
   {
    "player": "Svi Mykhailiuk",

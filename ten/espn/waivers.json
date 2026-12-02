@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02T12:43+09:00",
+ "asOf": "2026-12-02T13:46+09:00",
  "scoringPeriodId": 43,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -28,7 +28,7 @@
    "team": "TBG",
    "name": "Team Bbang Guns",
    "rank": 2,
-   "acq": 21
+   "acq": 22
   },
   {
    "team": "KOO",
@@ -202,6 +202,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "b84861fb-4f00-4e7b-9ced-bd64bcc9c752",
+   "team": "TBG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-02 13:05 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4591725",
+     "from": "FA",
+     "to": "TBG"
+    },
+    {
+     "type": "DROP",
+     "player": "Buddy Hield",
+     "from": "TBG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "0c3abbaa-cf97-4ca2-abaf-0804bbff8a28",
    "team": "SONG",
@@ -729,7 +753,7 @@
     },
     {
      "type": "DROP",
-     "player": "Ryan Rollins",
+     "player": "4591725",
      "from": "SMS",
      "to": "FA"
     }
@@ -1450,6 +1474,17 @@
    "droppedBy": {
     "by": "GTD",
     "at": "2026-12-01 07:12 KST"
+   }
+  },
+  {
+   "id": 2990984,
+   "name": "Buddy Hield",
+   "pro": "CHI",
+   "waiverClears": "2026-12-03 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "TBG",
+    "at": "2026-12-02 13:05 KST"
    }
   },
   {
