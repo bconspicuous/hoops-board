@@ -10,10 +10,10 @@
   "Isaiah Joe"
  ],
  "base": {
-  "wk": 4.04,
-  "champ": 0.2009,
-  "p1": 0.1135,
-  "epct": 0.5257
+  "wk": 4.373,
+  "champ": 0.2095,
+  "p1": 0.1328,
+  "epct": 0.5284
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -32,20 +32,81 @@
   "Jusuf Nurkic",
   "Isaiah Joe"
  ],
- "flags": [],
+ "flags": [
+  {
+   "kind": "ir-ineligible",
+   "player": "James Harden",
+   "status": "DTD",
+   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
+  }
+ ],
  "items": [
   {
    "n": 1,
+   "kind": "add/drop",
+   "add": "Alex Sarr",
+   "addEspnId": 5160992,
+   "addOwner": "FA",
+   "drop": "Isaiah Joe",
+   "ir": null,
+   "weekGain": 0.095,
+   "titleGain": 0.0609,
+   "p1Gain": 0.0613,
+   "epctGain": 0.0124,
+   "addTeam": "WAS",
+   "addPos": "PF,C",
+   "dropValue": -2.63,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 20,
+    "min": 26.4
+   },
+   "firstProposedAt": "2026-12-02T21:46:01.934Z"
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "add": "Jalen Smith",
+   "addEspnId": 4397189,
+   "addOwner": "FA",
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "weekGain": 0.076,
+   "titleGain": 0.0333,
+   "p1Gain": 0.042,
+   "epctGain": 0.008,
+   "addTeam": "CHI",
+   "addPos": "PF,C",
+   "dropValue": -3.53,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 17,
+    "min": 25.9
+   },
+   "firstProposedAt": "2026-12-02T10:46:40.331Z"
+  },
+  {
+   "n": 3,
    "kind": "add/drop",
    "add": "Kyshawn George",
    "addEspnId": 5174563,
    "addOwner": "FA",
    "drop": "Jusuf Nurkic",
    "ir": null,
-   "weekGain": 0.345,
-   "titleGain": 0.0054,
-   "p1Gain": 0.0069,
-   "epctGain": 0.0021,
+   "weekGain": 0.358,
+   "titleGain": 0.0037,
+   "p1Gain": 0.0086,
+   "epctGain": 0.0024,
    "addTeam": "WAS",
    "addPos": "SG,SF",
    "dropValue": -4.56,
@@ -62,103 +123,71 @@
    "firstProposedAt": "2026-12-02T10:46:40.331Z"
   },
   {
-   "n": 2,
-   "kind": "add/drop",
-   "add": "Jalen Smith",
-   "addEspnId": 4397189,
-   "addOwner": "FA",
-   "drop": "AJ Dybantsa",
-   "ir": null,
-   "weekGain": 0.05,
-   "titleGain": 0.0347,
-   "p1Gain": 0.0373,
-   "epctGain": 0.0079,
-   "addTeam": "CHI",
-   "addPos": "PF,C",
-   "dropValue": -3.52,
+   "n": 4,
+   "kind": "activate",
+   "ir": "James Harden",
+   "drop": "Jusuf Nurkic",
+   "weekGain": 0.344,
+   "titleGain": 0.0421,
+   "p1Gain": 0.0524,
+   "epctGain": 0.0115,
+   "dropValue": -4.56,
    "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 17,
-    "min": 25.9
+   "note": "IR 복귀(상태 DTD)",
+   "addHealth": null,
+   "irHealth": {
+    "status": "DTD",
+    "injury": "Illness",
+    "returnDate": "2026-12-03",
+    "report": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
+    "g": 19,
+    "min": 33.8
    },
-   "firstProposedAt": "2026-12-02T10:46:40.331Z"
-  },
-  {
-   "n": 3,
-   "kind": "add/drop",
-   "add": "Kevin Porter Jr.",
-   "addEspnId": 4397140,
-   "addOwner": "FA",
-   "drop": "Jeremiah Fears",
-   "ir": null,
-   "weekGain": 0.015,
-   "titleGain": 0.0346,
-   "p1Gain": 0.0289,
-   "epctGain": 0.0052,
-   "addTeam": "MIL",
-   "addPos": "PG,SG",
-   "dropValue": -4.86,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": null,
-    "min": null
-   },
-   "firstProposedAt": "2026-12-02T10:46:40.331Z"
+   "firstProposedAt": "2026-12-02T21:46:01.934Z"
   }
  ],
  "screened": [
   {
-   "add": "Kyshawn George",
-   "drop": "Jusuf Nurkic",
+   "add": "Alex Sarr",
+   "drop": "Isaiah Joe",
    "ir": null,
-   "wk": 0.345,
-   "title": 0.0054
+   "wk": 0.095,
+   "title": 0.0609
   },
   {
    "add": "Jalen Smith",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.05,
-   "title": 0.0347
+   "wk": 0.076,
+   "title": 0.0333
   },
   {
-   "add": "Kevin Porter Jr.",
-   "drop": "Jeremiah Fears",
+   "add": "Kyshawn George",
+   "drop": "Jusuf Nurkic",
    "ir": null,
-   "wk": 0.015,
-   "title": 0.0346
+   "wk": 0.358,
+   "title": 0.0037
   },
   {
-   "add": "Josh Hart",
+   "add": "Devin Vassell",
    "drop": "Brandon Miller",
    "ir": null,
-   "wk": -0.006,
-   "title": 0.036
+   "wk": -0.017,
+   "title": 0.0279
   },
   {
-   "add": "Jalen Suggs",
-   "drop": "Isaiah Joe",
+   "add": "Ryan Rollins",
+   "drop": "Jeremiah Fears",
    "ir": null,
-   "wk": 0.056,
-   "title": 0.0088
+   "wk": 0.038,
+   "title": 0
   }
  ],
- "createdAt": "2026-12-02T10:46:40.331Z",
- "id": "20261202T1046",
+ "createdAt": "2026-12-02T21:46:01.934Z",
+ "id": "20261202T2146",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|Isaiah Joe|Jeremiah Fears|Jusuf Nurkic|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#James Harden|Norman Powell",
  "newItems": [
   1,
-  2,
-  3
+  4
  ]
 }
