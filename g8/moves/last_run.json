@@ -1,26 +1,10 @@
 {
- "planId": "20261201T2146",
+ "planId": "20261202T0446",
  "mode": "dry",
- "at": "2026-12-01T23:47-05:00",
+ "at": "2026-12-01T23:48-05:00",
  "items": [
   {
    "n": 1,
-   "kind": "ir+add",
-   "checks": [
-    "✗ Jusuf Nurkic is ACTIVE — not IR-eligible",
-    "✗ Miles Bridges is no longer available (ONTEAM, team 5)",
-    "✗ not executable"
-   ],
-   "ok": false,
-   "add": {
-    "name": "Miles Bridges",
-    "status": "ONTEAM"
-   },
-   "drop": null,
-   "ir": "Jusuf Nurkic"
-  },
-  {
-   "n": 2,
    "kind": "add/drop",
    "checks": [
     "✓ checks passed"
@@ -34,7 +18,7 @@
    "ir": null
   },
   {
-   "n": 3,
+   "n": 2,
    "kind": "ir+add",
    "checks": [
     "✗ Jusuf Nurkic is ACTIVE — not IR-eligible",
@@ -47,6 +31,32 @@
    },
    "drop": null,
    "ir": "Jusuf Nurkic"
+  },
+  {
+   "n": 3,
+   "kind": "ir+add",
+   "checks": [
+    "✗ Jusuf Nurkic is ACTIVE — not IR-eligible",
+    "✗ not executable"
+   ],
+   "ok": false,
+   "add": {
+    "name": "Alex Sarr",
+    "status": "FREEAGENT"
+   },
+   "drop": null,
+   "ir": "Jusuf Nurkic"
+  },
+  {
+   "n": 4,
+   "kind": "ir",
+   "checks": [
+    "✓ checks passed"
+   ],
+   "ok": true,
+   "add": null,
+   "drop": null,
+   "ir": "James Harden"
   }
  ],
  "ok": false,
