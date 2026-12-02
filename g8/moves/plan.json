@@ -1,7 +1,7 @@
 {
  "week": 7,
  "opp": "Brand_New_Neo_HJ",
- "acqLeft": 5,
+ "acqLeft": 4,
  "dropCandidates": [
   "Brandon Miller",
   "Jeremiah Fears",
@@ -10,10 +10,10 @@
   "OG Anunoby"
  ],
  "base": {
-  "wk": 5.02,
-  "champ": 0.3668,
-  "p1": 0.252,
-  "epct": 0.5429
+  "wk": 5.083,
+  "champ": 0.3251,
+  "p1": 0.2747,
+  "epct": 0.5417
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -36,54 +36,19 @@
  "items": [
   {
    "n": 1,
-   "kind": "ir+add",
-   "add": "Miles Bridges",
-   "addEspnId": 4066383,
-   "addOwner": "FA",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
-   "weekGain": 0.483,
-   "titleGain": 0.0633,
-   "p1Gain": 0.0892,
-   "epctGain": 0.0118,
-   "addTeam": "PHO",
-   "addPos": "SF,PF",
-   "dropValue": null,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 19,
-    "min": 29.3
-   },
-   "irHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 2,
-    "min": 19.5
-   },
-   "firstProposedAt": "2026-12-01T21:46:29.143Z"
-  },
-  {
-   "n": 2,
    "kind": "add/drop",
    "add": "Rudy Gobert",
    "addEspnId": 3032976,
    "addOwner": "FA",
    "drop": "Jusuf Nurkic",
    "ir": null,
-   "weekGain": 0.495,
-   "titleGain": 0.0484,
-   "p1Gain": 0.0802,
-   "epctGain": 0.0072,
+   "weekGain": 0.513,
+   "titleGain": 0.0787,
+   "p1Gain": 0.0988,
+   "epctGain": 0.0102,
    "addTeam": "MIN",
    "addPos": "C",
-   "dropValue": -4.39,
+   "dropValue": -4.75,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -91,23 +56,23 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 20,
-    "min": 29.6
+    "g": 21,
+    "min": 28.7
    },
    "firstProposedAt": "2026-12-01T21:46:29.143Z"
   },
   {
-   "n": 3,
+   "n": 2,
    "kind": "ir+add",
    "add": "Jalen Smith",
    "addEspnId": 4397189,
    "addOwner": "FA",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "weekGain": 0.478,
-   "titleGain": 0.0486,
-   "p1Gain": 0.0741,
-   "epctGain": 0.0097,
+   "weekGain": 0.502,
+   "titleGain": 0.0636,
+   "p1Gain": 0.0914,
+   "epctGain": 0.0111,
    "addTeam": "CHI",
    "addPos": "PF,C",
    "dropValue": null,
@@ -118,69 +83,121 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 16,
-    "min": 25.6
+    "g": 17,
+    "min": 25.9
    },
    "irHealth": {
     "status": "정상",
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 2,
-    "min": 19.5
+    "g": 3,
+    "min": 17
    },
    "firstProposedAt": "2026-12-01T10:46:20.803Z"
+  },
+  {
+   "n": 3,
+   "kind": "ir+add",
+   "add": "Alex Sarr",
+   "addEspnId": 5160992,
+   "addOwner": "FA",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "weekGain": 0.276,
+   "titleGain": 0.0811,
+   "p1Gain": 0.096,
+   "epctGain": 0.0124,
+   "addTeam": "WAS",
+   "addPos": "PF,C",
+   "dropValue": null,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 20,
+    "min": 26.4
+   },
+   "irHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 3,
+    "min": 17
+   },
+   "firstProposedAt": "2026-12-02T04:46:47.627Z"
+  },
+  {
+   "n": 4,
+   "kind": "ir",
+   "ir": "James Harden",
+   "status": "proposed",
+   "note": "O 상태 — IR로 이동하면 로스터 1자리가 빔(영입 없이)",
+   "addHealth": null,
+   "irHealth": {
+    "status": "O",
+    "injury": "Illness",
+    "returnDate": "2026-12-03",
+    "report": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
+    "g": 19,
+    "min": 33.8
+   },
+   "firstProposedAt": "2026-12-02T04:46:47.627Z"
   }
  ],
  "screened": [
   {
-   "add": "Miles Bridges",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
-   "wk": 0.483,
-   "title": 0.0633
-  },
-  {
    "add": "Rudy Gobert",
    "drop": "Jusuf Nurkic",
    "ir": null,
-   "wk": 0.495,
-   "title": 0.0484
+   "wk": 0.513,
+   "title": 0.0787
   },
   {
    "add": "Jalen Smith",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.478,
-   "title": 0.0486
+   "wk": 0.502,
+   "title": 0.0636
   },
   {
    "add": "Alex Sarr",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.259,
-   "title": 0.0625
+   "wk": 0.276,
+   "title": 0.0811
+  },
+  {
+   "add": "Josh Hart",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "wk": 0.234,
+   "title": 0.0508
   },
   {
    "add": "Collin Gillespie",
    "drop": "Jeremiah Fears",
    "ir": null,
-   "wk": 0.232,
-   "title": 0.0388
+   "wk": 0.238,
+   "title": 0.033
   },
   {
    "add": "Tre Jones",
    "drop": null,
    "ir": "Jusuf Nurkic",
-   "wk": 0.273,
-   "title": 0.0103
+   "wk": 0.303,
+   "title": 0.0253
   }
  ],
- "createdAt": "2026-12-01T21:46:29.143Z",
- "id": "20261201T2146",
+ "createdAt": "2026-12-02T04:46:47.627Z",
+ "id": "20261202T0446",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Jusuf Nurkic|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell",
  "newItems": [
-  1,
-  2
+  3,
+  4
  ]
 }
