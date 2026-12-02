@@ -7,48 +7,48 @@
   "Jeremiah Fears",
   "AJ Dybantsa",
   "Jusuf Nurkic",
-  "OG Anunoby"
+  "Isaiah Joe"
  ],
  "base": {
-  "wk": 5.083,
-  "champ": 0.3251,
-  "p1": 0.2747,
-  "epct": 0.5417
+  "wk": 4.04,
+  "champ": 0.2009,
+  "p1": 0.1135,
+  "epct": 0.5257
  },
  "protect": [
   "Shai Gilgeous-Alexander",
   "Anthony Davis",
   "Karl-Anthony Towns",
-  "James Harden",
   "Kyrie Irving",
   "Tyler Herro",
   "Austin Reaves",
-  "Michael Porter Jr."
+  "Michael Porter Jr.",
+  "OG Anunoby"
  ],
  "droppable": [
   "Brandon Miller",
   "Jeremiah Fears",
   "AJ Dybantsa",
   "Jusuf Nurkic",
-  "OG Anunoby"
+  "Isaiah Joe"
  ],
  "flags": [],
  "items": [
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Rudy Gobert",
-   "addEspnId": 3032976,
+   "add": "Kyshawn George",
+   "addEspnId": 5174563,
    "addOwner": "FA",
    "drop": "Jusuf Nurkic",
    "ir": null,
-   "weekGain": 0.513,
-   "titleGain": 0.0787,
-   "p1Gain": 0.0988,
-   "epctGain": 0.0102,
-   "addTeam": "MIN",
-   "addPos": "C",
-   "dropValue": -4.75,
+   "weekGain": 0.345,
+   "titleGain": 0.0054,
+   "p1Gain": 0.0069,
+   "epctGain": 0.0021,
+   "addTeam": "WAS",
+   "addPos": "SG,SF",
+   "dropValue": -4.56,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -57,25 +57,25 @@
     "returnDate": null,
     "report": null,
     "g": 21,
-    "min": 28.7
+    "min": 33.9
    },
-   "firstProposedAt": "2026-12-01T21:46:29.143Z"
+   "firstProposedAt": "2026-12-02T10:46:40.331Z"
   },
   {
    "n": 2,
-   "kind": "ir+add",
+   "kind": "add/drop",
    "add": "Jalen Smith",
    "addEspnId": 4397189,
    "addOwner": "FA",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
-   "weekGain": 0.502,
-   "titleGain": 0.0636,
-   "p1Gain": 0.0914,
-   "epctGain": 0.0111,
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "weekGain": 0.05,
+   "titleGain": 0.0347,
+   "p1Gain": 0.0373,
+   "epctGain": 0.0079,
    "addTeam": "CHI",
    "addPos": "PF,C",
-   "dropValue": null,
+   "dropValue": -3.52,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -86,31 +86,23 @@
     "g": 17,
     "min": 25.9
    },
-   "irHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 3,
-    "min": 17
-   },
-   "firstProposedAt": "2026-12-01T10:46:20.803Z"
+   "firstProposedAt": "2026-12-02T10:46:40.331Z"
   },
   {
    "n": 3,
-   "kind": "ir+add",
-   "add": "Alex Sarr",
-   "addEspnId": 5160992,
+   "kind": "add/drop",
+   "add": "Kevin Porter Jr.",
+   "addEspnId": 4397140,
    "addOwner": "FA",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
-   "weekGain": 0.276,
-   "titleGain": 0.0811,
-   "p1Gain": 0.096,
-   "epctGain": 0.0124,
-   "addTeam": "WAS",
-   "addPos": "PF,C",
-   "dropValue": null,
+   "drop": "Jeremiah Fears",
+   "ir": null,
+   "weekGain": 0.015,
+   "titleGain": 0.0346,
+   "p1Gain": 0.0289,
+   "epctGain": 0.0052,
+   "addTeam": "MIL",
+   "addPos": "PG,SG",
+   "dropValue": -4.86,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -118,86 +110,55 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 20,
-    "min": 26.4
+    "g": null,
+    "min": null
    },
-   "irHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 3,
-    "min": 17
-   },
-   "firstProposedAt": "2026-12-02T04:46:47.627Z"
-  },
-  {
-   "n": 4,
-   "kind": "ir",
-   "ir": "James Harden",
-   "status": "proposed",
-   "note": "O 상태 — IR로 이동하면 로스터 1자리가 빔(영입 없이)",
-   "addHealth": null,
-   "irHealth": {
-    "status": "O",
-    "injury": "Illness",
-    "returnDate": "2026-12-03",
-    "report": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
-    "g": 19,
-    "min": 33.8
-   },
-   "firstProposedAt": "2026-12-02T04:46:47.627Z"
+   "firstProposedAt": "2026-12-02T10:46:40.331Z"
   }
  ],
  "screened": [
   {
-   "add": "Rudy Gobert",
+   "add": "Kyshawn George",
    "drop": "Jusuf Nurkic",
    "ir": null,
-   "wk": 0.513,
-   "title": 0.0787
+   "wk": 0.345,
+   "title": 0.0054
   },
   {
    "add": "Jalen Smith",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
-   "wk": 0.502,
-   "title": 0.0636
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "wk": 0.05,
+   "title": 0.0347
   },
   {
-   "add": "Alex Sarr",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
-   "wk": 0.276,
-   "title": 0.0811
+   "add": "Kevin Porter Jr.",
+   "drop": "Jeremiah Fears",
+   "ir": null,
+   "wk": 0.015,
+   "title": 0.0346
   },
   {
    "add": "Josh Hart",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
-   "wk": 0.234,
-   "title": 0.0508
-  },
-  {
-   "add": "Collin Gillespie",
-   "drop": "Jeremiah Fears",
+   "drop": "Brandon Miller",
    "ir": null,
-   "wk": 0.238,
-   "title": 0.033
+   "wk": -0.006,
+   "title": 0.036
   },
   {
-   "add": "Tre Jones",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
-   "wk": 0.303,
-   "title": 0.0253
+   "add": "Jalen Suggs",
+   "drop": "Isaiah Joe",
+   "ir": null,
+   "wk": 0.056,
+   "title": 0.0088
   }
  ],
- "createdAt": "2026-12-02T04:46:47.627Z",
- "id": "20261202T0446",
- "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Jusuf Nurkic|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell",
+ "createdAt": "2026-12-02T10:46:40.331Z",
+ "id": "20261202T1046",
+ "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|Isaiah Joe|Jeremiah Fears|Jusuf Nurkic|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#James Harden|Norman Powell",
  "newItems": [
-  3,
-  4
+  1,
+  2,
+  3
  ]
 }

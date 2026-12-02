@@ -1,45 +1,52 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "week": 7,
  "opp": "Brand_New_Neo_HJ",
  "status": "nochange-starters",
- "playing": 3,
+ "playing": 10,
  "starters": [
+  "Shai Gilgeous-Alexander",
   "Karl-Anthony Towns",
-  "James Harden",
-  "OG Anunoby"
+  "Austin Reaves",
+  "Kyrie Irving",
+  "Michael Porter Jr.",
+  "Brandon Miller",
+  "Jeremiah Fears",
+  "Tyler Herro",
+  "OG Anunoby",
+  "Isaiah Joe"
  ],
  "bench": [],
  "dtd": [],
  "expected": {
-  "best": 5.015,
-  "current": 5.015,
+  "best": 4.029,
+  "current": 4.029,
   "gain": 0,
   "pcBest": {
-   "FG": 0.048,
-   "FT": 0.815,
-   "TPM": 0.763,
-   "REB": 0.218,
-   "AST": 0.799,
-   "STL": 0.17,
-   "BLK": 0.262,
-   "TO": 0.493,
-   "DD": 0.353,
-   "PTS": 0.921,
-   "PF": 0.173
+   "FG": 0.076,
+   "FT": 0.999,
+   "TPM": 0.347,
+   "REB": 0.017,
+   "AST": 0.365,
+   "STL": 0,
+   "BLK": 0.039,
+   "TO": 0.985,
+   "DD": 0.38,
+   "PTS": 0.784,
+   "PF": 0.037
   },
   "pcCurrent": {
-   "FG": 0.048,
-   "FT": 0.815,
-   "TPM": 0.763,
-   "REB": 0.218,
-   "AST": 0.799,
-   "STL": 0.17,
-   "BLK": 0.262,
-   "TO": 0.493,
-   "DD": 0.353,
-   "PTS": 0.921,
-   "PF": 0.173
+   "FG": 0.076,
+   "FT": 0.999,
+   "TPM": 0.347,
+   "REB": 0.017,
+   "AST": 0.365,
+   "STL": 0,
+   "BLK": 0.039,
+   "TO": 0.985,
+   "DD": 0.38,
+   "PTS": 0.784,
+   "PF": 0.037
   }
  },
  "alternatives": [],
@@ -47,31 +54,41 @@
  "sameStarters": true,
  "moves": [
   {
-   "name": "Austin Reaves",
+   "name": "Shai Gilgeous-Alexander",
+   "from": "PG",
+   "to": "UTIL"
+  },
+  {
+   "name": "Kyrie Irving",
+   "from": "G",
+   "to": "UTIL"
+  },
+  {
+   "name": "Jeremiah Fears",
    "from": "UTIL",
-   "to": "SG"
+   "to": "G"
   },
   {
    "name": "Tyler Herro",
-   "from": "SG",
-   "to": "UTIL"
+   "from": "UTIL",
+   "to": "PG"
   }
  ],
  "slots": [
   {
-   "name": "James Harden",
+   "name": "Tyler Herro",
    "slot": "PG"
   },
   {
-   "name": "Austin Reaves",
+   "name": "Isaiah Joe",
    "slot": "SG"
   },
   {
-   "name": "OG Anunoby",
+   "name": "Brandon Miller",
    "slot": "SF"
   },
   {
-   "name": "Anthony Davis",
+   "name": "OG Anunoby",
    "slot": "PF"
   },
   {
@@ -79,7 +96,7 @@
    "slot": "C"
   },
   {
-   "name": "Shai Gilgeous-Alexander",
+   "name": "Jeremiah Fears",
    "slot": "G"
   },
   {
@@ -87,30 +104,30 @@
    "slot": "F"
   },
   {
+   "name": "Shai Gilgeous-Alexander",
+   "slot": "UTIL"
+  },
+  {
+   "name": "Austin Reaves",
+   "slot": "UTIL"
+  },
+  {
    "name": "Kyrie Irving",
    "slot": "UTIL"
   },
   {
-   "name": "Tyler Herro",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Jusuf Nurkic",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Brandon Miller",
-   "slot": "BE"
-  },
-  {
-   "name": "Jeremiah Fears",
+   "name": "Anthony Davis",
    "slot": "BE"
   },
   {
    "name": "AJ Dybantsa",
    "slot": "BE"
+  },
+  {
+   "name": "Jusuf Nurkic",
+   "slot": "BE"
   }
  ],
- "id": "2026-12-01T2146Z",
- "createdAt": "2026-12-01T21:46:34.770Z"
+ "id": "2026-12-02T1046Z",
+ "createdAt": "2026-12-02T10:46:45.405Z"
 }
