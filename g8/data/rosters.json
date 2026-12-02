@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02T06:45+09:00",
+ "asOf": "2026-12-02T12:37+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -119,9 +119,9 @@
     "4": 7,
     "5": 7,
     "6": 6,
-    "7": 2
+    "7": 3
    },
-   "acqTotal": 41
+   "acqTotal": 42
   },
   {
    "name": "Zero Sugar",
@@ -179,8 +179,8 @@
     "Ajay Mitchell",
     "Darryn Peterson",
     "Ace Bailey",
-    "Fred VanVleet",
-    "Jakob Poeltl"
+    "Jakob Poeltl",
+    "Miles Bridges"
    ],
    "ir": [
     "Jaylen Brown",
@@ -199,9 +199,9 @@
     "4": 7,
     "5": 7,
     "6": 6,
-    "7": 2
+    "7": 3
    },
-   "acqTotal": 41
+   "acqTotal": 42
   },
   {
    "name": "Kunhyo's Chokeslam",
@@ -333,22 +333,23 @@
    "Evan Mobley",
    "Lauri Markkanen",
    "Myles Turner",
+   "James Harden",
    "Norman Powell",
    "Chet Holmgren",
    "Jaylen Brown",
    "Zach LaVine",
-   "Fred VanVleet",
    "Anthony Edwards",
    "Cade Cunningham",
    "Jalen Duren",
    "Kawhi Leonard",
    "Cameron Boozer",
-   "Aday Mara",
+   "Stephon Castle",
    "Tyrese Haliburton",
    "Caleb Wilson",
    "CJ McCollum",
    "LaMelo Ball",
    "Kon Knueppel",
+   "Fred VanVleet",
    "RJ Barrett",
    "Dejounte Murray",
    "Josh Hart",
@@ -369,9 +370,8 @@
    "Nolan Traore",
    "Dennis Schroder",
    "Donte DiVincenzo",
-   "Maxime Raynaud",
-   "Kasparas Jakucionis",
    "Bradley Beal",
+   "Kasparas Jakucionis",
    "Jaylin Williams",
    "GG Jackson",
    "Moritz Wagner",
@@ -382,32 +382,18 @@
    "Jordan Clarkson"
   ],
   "DTD": [
-   "Giannis Antetokounmpo",
    "Trey Murphy III",
-   "Brandin Podziemski",
    "Paul Reed",
-   "Victor Wembanyama",
+   "Scottie Barnes",
    "Kevin Huerter",
-   "Deni Avdija",
-   "Dylan Harper",
-   "Jamal Murray",
-   "Nickeil Alexander-Walker",
-   "Paul George",
+   "Julian Champagnie",
    "Christian Braun",
    "Jaime Jaquez Jr.",
-   "DeMar DeRozan",
-   "Aaron Gordon",
-   "Kevin Porter Jr.",
    "Yves Missi",
-   "De'Anthony Melton",
-   "Pelle Larsson",
-   "T.J. McConnell",
-   "Isaiah Stewart",
+   "Matisse Thybulle",
+   "Bennedict Mathurin",
    "Caleb Martin",
-   "Dominick Barlow",
-   "Herbert Jones",
-   "Allen Graves",
-   "Gui Santos"
+   "Herbert Jones"
   ]
  }
 }
