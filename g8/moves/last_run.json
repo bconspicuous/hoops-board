@@ -1,19 +1,20 @@
 {
  "planId": "20261201T2146",
  "mode": "dry",
- "at": "2026-12-01T16:47-05:00",
+ "at": "2026-12-01T23:47-05:00",
  "items": [
   {
    "n": 1,
    "kind": "ir+add",
    "checks": [
     "✗ Jusuf Nurkic is ACTIVE — not IR-eligible",
+    "✗ Miles Bridges is no longer available (ONTEAM, team 5)",
     "✗ not executable"
    ],
    "ok": false,
    "add": {
     "name": "Miles Bridges",
-    "status": "FREEAGENT"
+    "status": "ONTEAM"
    },
    "drop": null,
    "ir": "Jusuf Nurkic"
@@ -51,6 +52,6 @@
  "ok": false,
  "scoringPeriodId": 43,
  "matchupPeriod": 7,
- "addsUsed": 2,
+ "addsUsed": 3,
  "rosterMatchesPlan": true
 }
