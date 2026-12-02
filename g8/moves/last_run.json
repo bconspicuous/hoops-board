@@ -1,7 +1,7 @@
 {
- "planId": "20261202T1046",
+ "planId": "20261202T2146",
  "mode": "dry",
- "at": "2026-12-02T05:47-05:00",
+ "at": "2026-12-02T16:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,10 +11,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Kyshawn George",
+    "name": "Alex Sarr",
     "status": "FREEAGENT"
    },
-   "drop": "Jusuf Nurkic",
+   "drop": "Isaiah Joe",
    "ir": null
   },
   {
@@ -39,16 +39,30 @@
    ],
    "ok": true,
    "add": {
-    "name": "Kevin Porter Jr.",
+    "name": "Kyshawn George",
     "status": "FREEAGENT"
    },
-   "drop": "Jeremiah Fears",
+   "drop": "Jusuf Nurkic",
    "ir": null
+  },
+  {
+   "n": 4,
+   "kind": "activate",
+   "checks": [
+    "✓ checks passed"
+   ],
+   "ok": true,
+   "add": null,
+   "drop": "Jusuf Nurkic",
+   "ir": "James Harden"
   }
  ],
  "ok": true,
  "scoringPeriodId": 44,
  "matchupPeriod": 7,
  "addsUsed": 3,
- "rosterMatchesPlan": true
+ "rosterMatchesPlan": true,
+ "irNotOut": [
+  "James Harden (DAY_TO_DAY)"
+ ]
 }
