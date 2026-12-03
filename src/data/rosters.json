@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03T19:45+09:00",
+ "asOf": "2026-12-04T06:45+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -74,16 +74,15 @@
     "Desmond Bane",
     "Franz Wagner",
     "Dyson Daniels",
-    "Isaiah Hartenstein",
     "Grayson Allen",
     "Duncan Robinson",
     "Saddiq Bey",
     "Jonathan Kuminga",
-    "Matas Buzelis"
+    "Matas Buzelis",
+    "Kyshawn George"
    ],
    "ir": [
-    "Chet Holmgren",
-    "Kevin Huerter"
+    "Chet Holmgren"
    ]
   },
   "ChaRDaddy": {
@@ -205,6 +204,7 @@
   "Andre Drummond": "O",
   "Mark Williams": "O",
   "Dereck Lively II": "O",
+  "Robert Williams III": "O",
   "Nolan Traore": "O",
   "Dennis Schroder": "O",
   "Donte DiVincenzo": "O",
@@ -236,10 +236,10 @@
   "T.J. McConnell": "DTD",
   "Bennedict Mathurin": "DTD",
   "Dominick Barlow": "DTD",
-  "Robert Williams III": "DTD",
   "Quenton Jackson": "DTD",
   "Caleb Martin": "DTD",
-  "Herbert Jones": "DTD"
+  "Herbert Jones": "DTD",
+  "Jordan Clarkson": "DTD"
  },
  "unsigned": [
   "Chris Paul",
@@ -273,7 +273,7 @@
   "Donte DiVincenzo": "2027-01-03",
   "Anthony Edwards": "2026-12-21",
   "Andre Drummond": "2026-12-06",
-  "Jaylin Williams": "2026-12-09",
+  "Jaylin Williams": "2026-12-10",
   "Cason Wallace": "2027-03-02",
   "Chet Holmgren": "2027-01-02",
   "Paolo Banchero": "2026-12-06",
@@ -281,6 +281,7 @@
   "Jaylen Brown": "2026-12-04",
   "Dejounte Murray": "2026-12-06",
   "Mark Williams": "2027-02-03",
+  "Robert Williams III": "2026-12-05",
   "Damian Lillard": "2026-12-05",
   "Shaedon Sharpe": "2027-03-02",
   "Zach LaVine": "2026-12-16",
