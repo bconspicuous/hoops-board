@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03T06:46+09:00",
+ "asOf": "2026-12-03T13:45+09:00",
  "scoringPeriodId": 44,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -22,7 +22,7 @@
    "team": "KWNG",
    "name": "Saving PakPaks",
    "rank": 1,
-   "acq": 10
+   "acq": 11
   },
   {
    "team": "TBG",
@@ -46,7 +46,7 @@
    "team": "IYH",
    "name": "Jongno Karina",
    "rank": 5,
-   "acq": 26
+   "acq": 28
   },
   {
    "team": "GGAM",
@@ -64,19 +64,19 @@
    "team": "Doo",
    "name": "Helio honeymoons",
    "rank": 8,
-   "acq": 23
+   "acq": 24
   },
   {
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 9,
-   "acq": 27
+   "acq": 28
   },
   {
    "team": "SONG",
    "name": "Kfinco_ThePianist",
    "rank": 10,
-   "acq": 31
+   "acq": 32
   }
  ],
  "myPending": [
@@ -121,7 +121,7 @@
     },
     {
      "type": "DROP",
-     "player": "Klay Thompson",
+     "player": "6475",
      "from": "GTD",
      "to": "FA"
     }
@@ -178,6 +178,144 @@
   }
  ],
  "transactions": [
+  {
+   "id": "45fb7583-56da-4c62-8ea9-d05a17528e86",
+   "team": "KWNG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-03 12:43 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4395626",
+     "from": "FA",
+     "to": "KWNG"
+    },
+    {
+     "type": "DROP",
+     "player": "Paul Reed",
+     "from": "KWNG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "b7e793a7-90b7-41eb-a917-f55cfc60719c",
+   "team": "IYH",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-03 12:42 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "5160992",
+     "from": "FA",
+     "to": "IYH"
+    },
+    {
+     "type": "DROP",
+     "player": "Neemias Queta",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "dcad71c2-0f8d-430b-880a-3765c44d638e",
+   "team": "Doo",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-03 12:42 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4066757",
+     "from": "FA",
+     "to": "Doo"
+    },
+    {
+     "type": "DROP",
+     "player": "De'Andre Hunter",
+     "from": "Doo",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "b62e302b-2ec4-469a-8f7f-bd32f1793551",
+   "team": "SONG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-03 12:36 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4431736",
+     "from": "FA",
+     "to": "SONG"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "1c4ba4d6-b2d9-4cf9-bc66-d98bdf35742b",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-03 11:27 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "6475",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Jordan Poole",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "4cde493b-851b-4b9a-bbcf-27acc6031101",
+   "team": "IYH",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-03 09:00 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "5105839",
+     "from": "FA",
+     "to": "IYH"
+    },
+    {
+     "type": "DROP",
+     "player": "Oso Ighodaro",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "e53c82b5-f682-436b-a10e-9451761fdc99",
    "team": "GGAM",
@@ -381,7 +519,7 @@
     },
     {
      "type": "DROP",
-     "player": "Alex Sarr",
+     "player": "5160992",
      "from": "JYP",
      "to": "FA"
     }
@@ -585,7 +723,7 @@
     },
     {
      "type": "DROP",
-     "player": "Klay Thompson",
+     "player": "6475",
      "from": "GTD",
      "to": "FA"
     }
@@ -759,7 +897,7 @@
     },
     {
      "type": "DROP",
-     "player": "Toumani Camara",
+     "player": "4431736",
      "from": "SMS",
      "to": "FA"
     }
@@ -777,7 +915,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "Toumani Camara",
+     "player": "4431736",
      "from": "FA",
      "to": "SMS"
     },
@@ -963,7 +1101,7 @@
     },
     {
      "type": "DROP",
-     "player": "Klay Thompson",
+     "player": "6475",
      "from": "GTD",
      "to": "FA"
     }
@@ -987,7 +1125,7 @@
     },
     {
      "type": "DROP",
-     "player": "Klay Thompson",
+     "player": "6475",
      "from": "GTD",
      "to": "FA"
     }
@@ -1227,7 +1365,7 @@
     },
     {
      "type": "DROP",
-     "player": "Brice Sensabaugh",
+     "player": "5105839",
      "from": "TBG",
      "to": "FA"
     }
@@ -1236,6 +1374,17 @@
   }
  ],
  "onWaivers": [
+  {
+   "id": 4278562,
+   "name": "Paul Reed",
+   "pro": "DET",
+   "waiverClears": "2026-12-04 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "KWNG",
+    "at": "2026-12-03 12:43 KST"
+   }
+  },
   {
    "id": 4594327,
    "name": "Keegan Murray",
@@ -1256,6 +1405,28 @@
    "droppedBy": {
     "by": "TBG",
     "at": "2026-12-01 21:14 KST"
+   }
+  },
+  {
+   "id": 4397424,
+   "name": "Neemias Queta",
+   "pro": "BOS",
+   "waiverClears": "2026-12-04 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "IYH",
+    "at": "2026-12-03 12:42 KST"
+   }
+  },
+  {
+   "id": 4277956,
+   "name": "Jordan Poole",
+   "pro": "NOP",
+   "waiverClears": "2026-12-04 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-12-03 11:27 KST"
    }
   },
   {
@@ -1281,6 +1452,28 @@
    }
   },
   {
+   "id": 4065732,
+   "name": "De'Andre Hunter",
+   "pro": "SAC",
+   "waiverClears": "2026-12-04 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "Doo",
+    "at": "2026-12-03 12:42 KST"
+   }
+  },
+  {
+   "id": 4601023,
+   "name": "Oso Ighodaro",
+   "pro": "PHX",
+   "waiverClears": "2026-12-04 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "IYH",
+    "at": "2026-12-03 09:00 KST"
+   }
+  },
+  {
    "id": 2990984,
    "name": "Buddy Hield",
    "pro": "CHI",
@@ -1296,7 +1489,7 @@
    "name": "Matisse Thybulle",
    "pro": "LAL",
    "waiverClears": "2026-12-03 17:00 KST",
-   "inj": "ACTIVE",
+   "inj": "OUT",
    "droppedBy": {
     "by": "KOO",
     "at": "2026-12-02 08:43 KST"
