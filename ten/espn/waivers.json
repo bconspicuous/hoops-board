@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03T17:22+09:00",
+ "asOf": "2026-12-03T19:46+09:00",
  "scoringPeriodId": 45,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -1120,28 +1120,6 @@
    }
   },
   {
-   "id": 4594327,
-   "name": "Keegan Murray",
-   "pro": "SAC",
-   "waiverClears": "2026-12-03 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "SMS",
-    "at": "2026-12-01 17:25 KST"
-   }
-  },
-  {
-   "id": 4683778,
-   "name": "Jared McCain",
-   "pro": "OKC",
-   "waiverClears": "2026-12-03 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "TBG",
-    "at": "2026-12-01 21:14 KST"
-   }
-  },
-  {
    "id": 4397424,
    "name": "Neemias Queta",
    "pro": "BOS",
@@ -1150,17 +1128,6 @@
    "droppedBy": {
     "by": "IYH",
     "at": "2026-12-03 12:42 KST"
-   }
-  },
-  {
-   "id": 5082206,
-   "name": "Brayden Burries",
-   "pro": "MIL",
-   "waiverClears": "2026-12-03 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "SONG",
-    "at": "2026-12-02 08:57 KST"
    }
   },
   {
@@ -1205,28 +1172,6 @@
    "droppedBy": {
     "by": "IYH",
     "at": "2026-12-03 09:00 KST"
-   }
-  },
-  {
-   "id": 2990984,
-   "name": "Buddy Hield",
-   "pro": "CHI",
-   "waiverClears": "2026-12-03 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "TBG",
-    "at": "2026-12-02 13:05 KST"
-   }
-  },
-  {
-   "id": 3907498,
-   "name": "Matisse Thybulle",
-   "pro": "LAL",
-   "waiverClears": "2026-12-03 17:00 KST",
-   "inj": "DAY_TO_DAY",
-   "droppedBy": {
-    "by": "KOO",
-    "at": "2026-12-02 08:43 KST"
    }
   }
  ],
