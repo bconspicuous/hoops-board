@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-03T13:45+09:00",
- "scoringPeriodId": 44,
+ "asOf": "2026-12-03T17:22+09:00",
+ "scoringPeriodId": 45,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -40,7 +40,7 @@
    "team": "JYP",
    "name": "PaloAlto Wenoja",
    "rank": 4,
-   "acq": 15
+   "acq": 17
   },
   {
    "team": "IYH",
@@ -103,81 +103,57 @@
     }
    ],
    "bid": 0
-  },
+  }
+ ],
+ "transactions": [
   {
-   "id": "81315183-dc79-4fe2-b3dd-bb09b8229588",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "PENDING",
-   "proposed": "2026-11-26 13:16 KST",
+   "id": "2a07cf63-1421-4f7d-86cc-3c01b1061d99",
+   "team": "JYP",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-03 16:39 KST",
    "processed": null,
    "items": [
     {
      "type": "ADD",
-     "player": "Daniss Jenkins",
+     "player": "Bobby Portis",
      "from": "FA",
-     "to": "GTD"
+     "to": "JYP"
     },
     {
      "type": "DROP",
-     "player": "6475",
-     "from": "GTD",
+     "player": "Jalen Green",
+     "from": "JYP",
      "to": "FA"
     }
    ],
    "bid": 0
   },
   {
-   "id": "16973e98-9e45-4c89-9900-3db08e6ef71b",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "PENDING",
-   "proposed": "2026-11-25 22:57 KST",
+   "id": "708f39c8-5d8d-49f4-a903-4884c30dce46",
+   "team": "JYP",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-03 16:39 KST",
    "processed": null,
    "items": [
     {
      "type": "ADD",
-     "player": "Daniss Jenkins",
+     "player": "Pelle Larsson",
      "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Ajay Mitchell",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "046ce135-0297-4e94-8e3f-385ec4961230",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "PENDING",
-   "proposed": "2026-11-25 22:54 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Daniss Jenkins",
-     "from": "FA",
-     "to": "GTD"
+     "to": "JYP"
     },
     {
      "type": "DROP",
      "player": "Collin Gillespie",
-     "from": "GTD",
+     "from": "JYP",
      "to": "FA"
     }
    ],
    "bid": 0
-  }
- ],
- "transactions": [
+  },
   {
    "id": "45fb7583-56da-4c62-8ea9-d05a17528e86",
    "team": "KWNG",
@@ -189,7 +165,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4395626",
+     "player": "Tre Jones",
      "from": "FA",
      "to": "KWNG"
     },
@@ -213,7 +189,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "5160992",
+     "player": "Alex Sarr",
      "from": "FA",
      "to": "IYH"
     },
@@ -237,7 +213,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4066757",
+     "player": "Sam Merrill",
      "from": "FA",
      "to": "Doo"
     },
@@ -261,7 +237,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4431736",
+     "player": "Toumani Camara",
      "from": "FA",
      "to": "SONG"
     }
@@ -279,7 +255,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "6475",
+     "player": "Klay Thompson",
      "from": "FA",
      "to": "GTD"
     },
@@ -303,7 +279,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "5105839",
+     "player": "Brice Sensabaugh",
      "from": "FA",
      "to": "IYH"
     },
@@ -519,7 +495,7 @@
     },
     {
      "type": "DROP",
-     "player": "5160992",
+     "player": "Alex Sarr",
      "from": "JYP",
      "to": "FA"
     }
@@ -723,7 +699,7 @@
     },
     {
      "type": "DROP",
-     "player": "6475",
+     "player": "Klay Thompson",
      "from": "GTD",
      "to": "FA"
     }
@@ -897,7 +873,7 @@
     },
     {
      "type": "DROP",
-     "player": "4431736",
+     "player": "Toumani Camara",
      "from": "SMS",
      "to": "FA"
     }
@@ -915,7 +891,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4431736",
+     "player": "Toumani Camara",
      "from": "FA",
      "to": "SMS"
     },
@@ -1101,272 +1077,8 @@
     },
     {
      "type": "DROP",
-     "player": "6475",
+     "player": "Klay Thompson",
      "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "81315183-dc79-4fe2-b3dd-bb09b8229588",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "PENDING",
-   "proposed": "2026-11-26 13:16 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Daniss Jenkins",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "6475",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "1ad9c12c-2679-4811-ab93-0485fd6627b0",
-   "team": "GGAM",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-26 12:25 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Kelly Oubre Jr.",
-     "from": "FA",
-     "to": "GGAM"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "d208dbab-cca5-4e1c-b35c-847a4ea44777",
-   "team": "SONG",
-   "mine": false,
-   "type": "WAIVER",
-   "status": "CANCELED",
-   "proposed": "2026-11-26 12:16 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Aday Mara",
-     "from": "FA",
-     "to": "SONG"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "e719eaaa-85fa-47a4-8422-ab363ea4421e",
-   "team": "JYP",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-26 12:14 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Kel'el Ware",
-     "from": "FA",
-     "to": "JYP"
-    },
-    {
-     "type": "DROP",
-     "player": "Meleek Thomas",
-     "from": "JYP",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "1ca75f54-9be6-4be1-8164-916175a4afa3",
-   "team": "KWNG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-26 11:06 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Paul Reed",
-     "from": "FA",
-     "to": "KWNG"
-    },
-    {
-     "type": "DROP",
-     "player": "Zaccharie Risacher",
-     "from": "KWNG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "52c8064d-e137-4bf3-833d-f23deab7784f",
-   "team": "SONG",
-   "mine": false,
-   "type": "ROSTER",
-   "status": "EXECUTED",
-   "proposed": "2026-11-26 09:01 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "DROP",
-     "player": "Peyton Watson",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "acaddfbd-8c61-47c1-8dda-7187085885f3",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "CANCELED",
-   "proposed": "2026-11-26 07:14 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Daniss Jenkins",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Ajay Mitchell",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "20c98547-6e9d-410e-891b-47a6fadaebd5",
-   "team": "GGAM",
-   "mine": false,
-   "type": "ROSTER",
-   "status": "EXECUTED",
-   "proposed": "2026-11-25 23:02 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "DROP",
-     "player": "Aaron Gordon",
-     "from": "GGAM",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "16973e98-9e45-4c89-9900-3db08e6ef71b",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "PENDING",
-   "proposed": "2026-11-25 22:57 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Daniss Jenkins",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Ajay Mitchell",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "e09b5dd8-1634-4a80-a0ec-41719d2f364c",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "CANCELED",
-   "proposed": "2026-11-25 22:57 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Daniss Jenkins",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Collin Gillespie",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "046ce135-0297-4e94-8e3f-385ec4961230",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "PENDING",
-   "proposed": "2026-11-25 22:54 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Daniss Jenkins",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Collin Gillespie",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "14941360-3574-49aa-b68d-8dc28804aa78",
-   "team": "TBG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-25 22:47 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Buddy Hield",
-     "from": "FA",
-     "to": "TBG"
-    },
-    {
-     "type": "DROP",
-     "player": "5105839",
-     "from": "TBG",
      "to": "FA"
     }
    ],
@@ -1374,6 +1086,17 @@
   }
  ],
  "onWaivers": [
+  {
+   "id": 4437244,
+   "name": "Jalen Green",
+   "pro": "NOP",
+   "waiverClears": "2026-12-04 17:00 KST",
+   "inj": "DAY_TO_DAY",
+   "droppedBy": {
+    "by": "JYP",
+    "at": "2026-12-03 16:39 KST"
+   }
+  },
   {
    "id": 4278562,
    "name": "Paul Reed",
@@ -1383,6 +1106,17 @@
    "droppedBy": {
     "by": "KWNG",
     "at": "2026-12-03 12:43 KST"
+   }
+  },
+  {
+   "id": 4278585,
+   "name": "Collin Gillespie",
+   "pro": "PHX",
+   "waiverClears": "2026-12-04 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "JYP",
+    "at": "2026-12-03 16:39 KST"
    }
   },
   {
@@ -1419,17 +1153,6 @@
    }
   },
   {
-   "id": 4277956,
-   "name": "Jordan Poole",
-   "pro": "NOP",
-   "waiverClears": "2026-12-04 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "GTD",
-    "at": "2026-12-03 11:27 KST"
-   }
-  },
-  {
    "id": 5082206,
    "name": "Brayden Burries",
    "pro": "MIL",
@@ -1438,6 +1161,17 @@
    "droppedBy": {
     "by": "SONG",
     "at": "2026-12-02 08:57 KST"
+   }
+  },
+  {
+   "id": 4277956,
+   "name": "Jordan Poole",
+   "pro": "NOP",
+   "waiverClears": "2026-12-04 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-12-03 11:27 KST"
    }
   },
   {
@@ -1489,7 +1223,7 @@
    "name": "Matisse Thybulle",
    "pro": "LAL",
    "waiverClears": "2026-12-03 17:00 KST",
-   "inj": "OUT",
+   "inj": "DAY_TO_DAY",
    "droppedBy": {
     "by": "KOO",
     "at": "2026-12-02 08:43 KST"

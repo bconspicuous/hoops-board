@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03T13:45+09:00",
+ "asOf": "2026-12-03T17:21+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -19,9 +19,9 @@
     "Rudy Gobert",
     "Jeremiah Fears",
     "Coby White",
-    "Neemias Queta",
     "Day'Ron Sharpe",
-    "Oso Ighodaro"
+    "Brice Sensabaugh",
+    "Alex Sarr"
    ],
    "ir": [
     "Evan Mobley"
@@ -46,7 +46,7 @@
      "7": 4
     },
     "misc": 0,
-    "moveToActive": 242,
+    "moveToActive": 245,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -96,7 +96,7 @@
      "7": 1
     },
     "misc": 0,
-    "moveToActive": 141,
+    "moveToActive": 144,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -116,14 +116,16 @@
     "Kyrie Irving",
     "Desmond Bane",
     "Ty Jerome",
-    "Brandon Ingram",
     "Davion Mitchell",
     "Kyshawn George",
     "Cedric Coward",
     "Aday Mara",
-    "Isaiah Joe"
+    "Isaiah Joe",
+    "Toumani Camara"
    ],
-   "ir": [],
+   "ir": [
+    "Brandon Ingram"
+   ],
    "record": {
     "wins": 36,
     "losses": 27,
@@ -144,7 +146,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 196,
+    "moveToActive": 200,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -194,7 +196,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 149,
+    "moveToActive": 152,
     "moveToIR": 18,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -242,7 +244,7 @@
      "7": 1
     },
     "misc": 0,
-    "moveToActive": 121,
+    "moveToActive": 124,
     "moveToIR": 4,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -265,9 +267,9 @@
     "Dillon Brooks",
     "Brook Lopez",
     "Anthony Black",
-    "De'Andre Hunter",
     "Jusuf Nurkic",
-    "Mikal Bridges"
+    "Mikal Bridges",
+    "Sam Merrill"
    ],
    "ir": [
     "Jalen Duren"
@@ -292,7 +294,7 @@
      "7": 1
     },
     "misc": 0,
-    "moveToActive": 140,
+    "moveToActive": 144,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -342,7 +344,7 @@
      "7": 2
     },
     "misc": 0,
-    "moveToActive": 141,
+    "moveToActive": 144,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -367,7 +369,7 @@
     "Matas Buzelis",
     "Jonathan Kuminga",
     "Josh Hart",
-    "Jordan Poole"
+    "Klay Thompson"
    ],
    "ir": [
     "RJ Barrett"
@@ -392,7 +394,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 155,
+    "moveToActive": 158,
     "moveToIR": 11,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -415,9 +417,9 @@
     "Cam Spencer",
     "OG Anunoby",
     "Naji Marshall",
-    "Jalen Green",
     "Kel'el Ware",
-    "Collin Gillespie"
+    "Bobby Portis",
+    "Pelle Larsson"
    ],
    "ir": [
     "Stephen Curry"
@@ -430,8 +432,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 15,
-    "drops": 14,
+    "acquisitions": 17,
+    "drops": 16,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 2,
@@ -439,10 +441,10 @@
      "4": 4,
      "5": 1,
      "6": 1,
-     "7": 1
+     "7": 3
     },
     "misc": 0,
-    "moveToActive": 122,
+    "moveToActive": 127,
     "moveToIR": 4,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -466,8 +468,8 @@
     "Tyler Herro",
     "Dylan Harper",
     "Cameron Johnson",
-    "Paul Reed",
-    "P.J. Washington"
+    "P.J. Washington",
+    "Tre Jones"
    ],
    "ir": [
     "Zach LaVine"
@@ -491,7 +493,7 @@
      "7": 2
     },
     "misc": 0,
-    "moveToActive": 117,
+    "moveToActive": 120,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -501,13 +503,8 @@
  ],
  "status": {
   "O": [
-   "Scottie Barnes",
    "Evan Mobley",
-   "Stephon Castle",
-   "Rudy Gobert",
    "Paolo Banchero",
-   "Karl-Anthony Towns",
-   "Brandon Ingram",
    "Myles Turner",
    "Tyrese Haliburton",
    "Jalen Duren",
@@ -515,17 +512,11 @@
    "Cade Cunningham",
    "Anthony Edwards",
    "Jaylen Brown",
-   "Immanuel Quickley",
-   "Rui Hachimura",
-   "Collin Murray-Boyles",
    "Kawhi Leonard",
-   "Joel Embiid",
    "RJ Barrett",
    "LaMelo Ball",
    "Stephen Curry",
-   "LeBron James",
    "Damian Lillard",
-   "Jalen Green",
    "Zach LaVine",
    "Cameron Boozer",
    "Caleb Wilson",
@@ -539,24 +530,18 @@
    "Jalen Williams",
    "Kristaps Porzingis",
    "Jimmy Butler III",
-   "Matisse Thybulle",
    "Scotty Pippen Jr.",
-   "T.J. McConnell",
    "Jerami Grant",
    "Shaedon Sharpe",
    "Cason Wallace",
-   "Bennedict Mathurin",
    "Andre Drummond",
    "Mark Williams",
-   "Dominick Barlow",
    "Dereck Lively II",
    "Nolan Traore",
    "Dennis Schroder",
    "Donte DiVincenzo",
-   "Caleb Martin",
    "Bradley Beal",
    "Kasparas Jakucionis",
-   "Herbert Jones",
    "Jaylin Williams",
    "GG Jackson",
    "Dean Wade",
@@ -564,7 +549,6 @@
    "Ben Simmons",
    "Justin Champagnie",
    "Svi Mykhailiuk",
-   "Jordan Clarkson",
    "Vit Krejci",
    "Sergio de Larrea",
    "Moses Moody",
@@ -573,12 +557,30 @@
    "Jayden Quaintance"
   ],
   "DTD": [
+   "Scottie Barnes",
+   "Stephon Castle",
+   "Darius Garland",
+   "Rudy Gobert",
    "Fred VanVleet",
+   "Karl-Anthony Towns",
+   "Brandon Ingram",
+   "Immanuel Quickley",
    "James Harden",
+   "Rui Hachimura",
+   "Collin Murray-Boyles",
    "Ajay Mitchell",
-   "Derrick Jones Jr.",
+   "Joel Embiid",
+   "LeBron James",
+   "Jalen Green",
+   "Matisse Thybulle",
+   "T.J. McConnell",
+   "Bennedict Mathurin",
+   "Dominick Barlow",
    "Robert Williams III",
-   "Quenton Jackson"
+   "Quenton Jackson",
+   "Caleb Martin",
+   "Herbert Jones",
+   "Jordan Clarkson"
   ]
  }
 }
