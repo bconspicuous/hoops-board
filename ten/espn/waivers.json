@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03T19:46+09:00",
+ "asOf": "2026-12-04T06:46+09:00",
  "scoringPeriodId": 45,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -34,7 +34,7 @@
    "team": "KOO",
    "name": "Seoul Dreamers",
    "rank": 3,
-   "acq": 9
+   "acq": 10
   },
   {
    "team": "JYP",
@@ -106,6 +106,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "4a5dad9a-b72e-4152-8fba-d257bdb12cfa",
+   "team": "KOO",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-03 21:48 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Dejounte Murray",
+     "from": "FA",
+     "to": "KOO"
+    },
+    {
+     "type": "DROP",
+     "player": "Ousmane Dieng",
+     "from": "KOO",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "2a07cf63-1421-4f7d-86cc-3c01b1061d99",
    "team": "JYP",
@@ -1153,6 +1177,17 @@
    }
   },
   {
+   "id": 4601023,
+   "name": "Oso Ighodaro",
+   "pro": "PHX",
+   "waiverClears": "2026-12-04 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "IYH",
+    "at": "2026-12-03 09:00 KST"
+   }
+  },
+  {
    "id": 4065732,
    "name": "De'Andre Hunter",
    "pro": "SAC",
@@ -1164,14 +1199,14 @@
    }
   },
   {
-   "id": 4601023,
-   "name": "Oso Ighodaro",
-   "pro": "PHX",
-   "waiverClears": "2026-12-04 17:00 KST",
+   "id": 4997526,
+   "name": "Ousmane Dieng",
+   "pro": "MIL",
+   "waiverClears": "2026-12-05 17:00 KST",
    "inj": "ACTIVE",
    "droppedBy": {
-    "by": "IYH",
-    "at": "2026-12-03 09:00 KST"
+    "by": "KOO",
+    "at": "2026-12-03 21:48 KST"
    }
   }
  ],
