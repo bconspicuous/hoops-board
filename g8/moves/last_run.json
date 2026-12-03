@@ -1,7 +1,7 @@
 {
- "planId": "20261203T1046",
+ "planId": "20261203T2146",
  "mode": "dry",
- "at": "2026-12-03T05:47-05:00",
+ "at": "2026-12-03T16:46-05:00",
  "items": [
   {
    "n": 1,
@@ -28,7 +28,7 @@
     "name": "Jalen Smith",
     "status": "FREEAGENT"
    },
-   "drop": "Jusuf Nurkic",
+   "drop": "Jeremiah Fears",
    "ir": null
   },
   {
@@ -39,10 +39,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Kyshawn George",
+    "name": "Devin Vassell",
     "status": "FREEAGENT"
    },
-   "drop": "Jeremiah Fears",
+   "drop": "Brice Sensabaugh",
    "ir": null
   },
   {
