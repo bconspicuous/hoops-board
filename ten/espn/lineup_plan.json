@@ -2,7 +2,7 @@
  "date": "2026-12-03",
  "scoringPeriodId": 45,
  "hash": "5c0e7acd10",
- "createdKST": "2026-12-03T13:49+09:00",
+ "createdKST": "2026-12-03T19:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -48,8 +48,8 @@
    "name": "Joel Embiid",
    "pro": "PHI",
    "game": false,
-   "inj": "OUT",
-   "out": true
+   "inj": "DAY_TO_DAY",
+   "out": false
   },
   {
    "slot": "G",
