@@ -10,10 +10,10 @@
   "Brice Sensabaugh"
  ],
  "base": {
-  "wk": 4.888,
-  "champ": 0.0774,
-  "p1": 0.0318,
-  "epct": 0.5091
+  "wk": 5.059,
+  "champ": 0.0731,
+  "p1": 0.0398,
+  "epct": 0.5094
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -49,13 +49,13 @@
    "addOwner": "FA",
    "drop": "Brandon Miller",
    "ir": null,
-   "weekGain": 0.304,
-   "titleGain": 0.0357,
-   "p1Gain": 0.0368,
-   "epctGain": 0.0155,
+   "weekGain": 0.346,
+   "titleGain": 0.0388,
+   "p1Gain": 0.0454,
+   "epctGain": 0.0158,
    "addTeam": "WAS",
    "addPos": "PF,C",
-   "dropValue": -5,
+   "dropValue": -4.99,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -74,15 +74,15 @@
    "add": "Jalen Smith",
    "addEspnId": 4397189,
    "addOwner": "FA",
-   "drop": "Jusuf Nurkic",
+   "drop": "Jeremiah Fears",
    "ir": null,
-   "weekGain": 0.234,
-   "titleGain": 0.016,
-   "p1Gain": 0.0168,
-   "epctGain": 0.0091,
+   "weekGain": 0.243,
+   "titleGain": 0.0249,
+   "p1Gain": 0.0325,
+   "epctGain": 0.012,
    "addTeam": "CHI",
    "addPos": "PF,C",
-   "dropValue": -4.53,
+   "dropValue": -4.55,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -93,23 +93,23 @@
     "g": 17,
     "min": 25.9
    },
-   "firstProposedAt": "2026-12-03T10:46:40.711Z"
+   "firstProposedAt": "2026-12-03T21:46:03.364Z"
   },
   {
    "n": 3,
    "kind": "add/drop",
-   "add": "Kyshawn George",
-   "addEspnId": 5174563,
+   "add": "Devin Vassell",
+   "addEspnId": 4395630,
    "addOwner": "FA",
-   "drop": "Jeremiah Fears",
+   "drop": "Brice Sensabaugh",
    "ir": null,
-   "weekGain": 0.279,
-   "titleGain": 0.0079,
-   "p1Gain": 0.0084,
-   "epctGain": 0.0034,
-   "addTeam": "WAS",
+   "weekGain": 0.079,
+   "titleGain": 0.0277,
+   "p1Gain": 0.0226,
+   "epctGain": 0.0101,
+   "addTeam": "SAS",
    "addPos": "SG,SF",
-   "dropValue": -4.56,
+   "dropValue": -4.9,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -118,9 +118,9 @@
     "returnDate": null,
     "report": null,
     "g": 21,
-    "min": 33.9
+    "min": 30.9
    },
-   "firstProposedAt": "2026-12-03T10:46:40.711Z"
+   "firstProposedAt": "2026-12-03T21:46:03.364Z"
   },
   {
    "n": 4,
@@ -128,10 +128,10 @@
    "ir": "Karl-Anthony Towns",
    "drop": "Brandon Miller",
    "weekGain": 0,
-   "titleGain": 0.0935,
-   "p1Gain": 0.1328,
-   "epctGain": 0.0292,
-   "dropValue": -5,
+   "titleGain": 0.0996,
+   "p1Gain": 0.152,
+   "epctGain": 0.032,
+   "dropValue": -4.99,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
    "addHealth": null,
@@ -151,45 +151,43 @@
    "add": "Alex Sarr",
    "drop": "Brandon Miller",
    "ir": null,
-   "wk": 0.304,
-   "title": 0.0357
+   "wk": 0.346,
+   "title": 0.0388
   },
   {
    "add": "Jalen Smith",
-   "drop": "Jusuf Nurkic",
-   "ir": null,
-   "wk": 0.234,
-   "title": 0.016
-  },
-  {
-   "add": "Kyshawn George",
    "drop": "Jeremiah Fears",
    "ir": null,
-   "wk": 0.279,
-   "title": 0.0079
+   "wk": 0.243,
+   "title": 0.0249
   },
   {
    "add": "Devin Vassell",
    "drop": "Brice Sensabaugh",
    "ir": null,
-   "wk": 0.078,
-   "title": 0.0257
+   "wk": 0.079,
+   "title": 0.0277
   },
   {
    "add": "Andrew Wiggins",
+   "drop": "Jusuf Nurkic",
+   "ir": null,
+   "wk": 0.206,
+   "title": 0.0025
+  },
+  {
+   "add": "Nic Claxton",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.017,
-   "title": 0.0006
+   "wk": 0.006,
+   "title": 0.0032
   }
  ],
- "createdAt": "2026-12-03T10:46:40.711Z",
- "id": "20261203T1046",
+ "createdAt": "2026-12-03T21:46:03.364Z",
+ "id": "20261203T2146",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|Brice Sensabaugh|James Harden|Jeremiah Fears|Jusuf Nurkic|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Karl-Anthony Towns|Norman Powell",
  "newItems": [
-  1,
   2,
-  3,
-  4
+  3
  ]
 }
