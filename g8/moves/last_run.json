@@ -1,7 +1,7 @@
 {
- "planId": "20261202T2146",
+ "planId": "20261203T0445",
  "mode": "dry",
- "at": "2026-12-02T16:46-05:00",
+ "at": "2026-12-02T23:46-05:00",
  "items": [
   {
    "n": 1,
@@ -14,7 +14,7 @@
     "name": "Alex Sarr",
     "status": "FREEAGENT"
    },
-   "drop": "Isaiah Joe",
+   "drop": "Brandon Miller",
    "ir": null
   },
   {
@@ -25,10 +25,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Jalen Smith",
+    "name": "Josh Hart",
     "status": "FREEAGENT"
    },
-   "drop": "AJ Dybantsa",
+   "drop": "Isaiah Joe",
    "ir": null
   },
   {
@@ -39,10 +39,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Kyshawn George",
+    "name": "Jalen Smith",
     "status": "FREEAGENT"
    },
-   "drop": "Jusuf Nurkic",
+   "drop": "AJ Dybantsa",
    "ir": null
   },
   {
