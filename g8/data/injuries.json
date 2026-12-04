@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T13:44+09:00",
+ "asOf": "2026-12-04T17:10+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -1105,7 +1105,7 @@
    "detail": null,
    "side": null,
    "injury": "Illness",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
    "long": "Williams will miss a third consecutive contest due to an illness, and his next opportunity to play will come Saturday against Memphis. Branden Carlson and Micah Potter are candidates for increased playing time behind Donovan Clingan in Williams' stead."
   },
@@ -1119,7 +1119,7 @@
    "detail": "Sprain",
    "side": "Left",
    "injury": "Ankle",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Hansen (ankle) is listed as out for Thursday's game versus Utah.",
    "long": "Hansen will miss his fourth consecutive game. Robert Williams (illness), who is questionable, would presumably reclaim his spot on the depth chart behind Donovan Clingan. However, if Williams remains on the shelf, Branden Carlson and Micah Potter should continue to see more minutes than usual."
   },
@@ -1133,7 +1133,7 @@
    "detail": "Soreness",
    "side": "Right",
    "injury": "Calf",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Lillard (calf) is listed as out for Thursday's game against Utah.",
    "long": "Lillard will now miss his fourth consecutive game. Without him, Ja Morant, who has started the last two contests for Portland, is expected to remain with the first five."
   },
@@ -1308,14 +1308,14 @@
   {
    "player": "Josh Green",
    "team": "UTAH",
-   "status": "Out",
-   "date": "2026-12-03T01:12Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-04T05:50Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-06",
    "detail": "Sprain",
    "side": "Right",
    "injury": "Ankle",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
    "long": "Green sprained his right ankle during Tuesday's 114-110 win over Golden State. Brice Sensabaugh played 34 minutes off the bench with Green ruled out, and the former is likely to see a similar boost in opportunities versus Portland, while Josh Okogie and Cam Thomas could see their playing time increase as well."
   },
@@ -1329,7 +1329,7 @@
    "detail": "Strain",
    "side": "Left",
    "injury": "Calf",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
    "long": "Mykhailiuk will miss a third consecutive game due to a left calf strain. His next chance to suit up will come Sunday against the Bucks."
   },

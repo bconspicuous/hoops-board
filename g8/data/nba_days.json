@@ -1,74 +1,6 @@
 {
- "asOfET": "2026-12-03T23:44-05:00",
+ "asOfET": "2026-12-04T03:10-05:00",
  "days": {
-  "2026-12-02": [
-   {
-    "id": "401910076",
-    "start": "2026-12-03T00:00Z",
-    "name": "MEM @ DET",
-    "state": "post"
-   },
-   {
-    "id": "401910077",
-    "start": "2026-12-03T00:00Z",
-    "name": "DEN @ PHI",
-    "state": "post"
-   },
-   {
-    "id": "401910078",
-    "start": "2026-12-03T00:30Z",
-    "name": "CHA @ BOS",
-    "state": "post"
-   },
-   {
-    "id": "401910079",
-    "start": "2026-12-03T01:00Z",
-    "name": "ORL @ DAL",
-    "state": "post"
-   },
-   {
-    "id": "401910080",
-    "start": "2026-12-03T01:00Z",
-    "name": "NY @ MIL",
-    "state": "post"
-   },
-   {
-    "id": "401910081",
-    "start": "2026-12-03T01:00Z",
-    "name": "LAL @ NO",
-    "state": "post"
-   },
-   {
-    "id": "401910082",
-    "start": "2026-12-03T01:00Z",
-    "name": "BKN @ OKC",
-    "state": "post"
-   },
-   {
-    "id": "401910085",
-    "start": "2026-12-03T01:00Z",
-    "name": "IND @ ATL",
-    "state": "post"
-   },
-   {
-    "id": "401910088",
-    "start": "2026-12-03T01:00Z",
-    "name": "TOR @ SA",
-    "state": "post"
-   },
-   {
-    "id": "401910083",
-    "start": "2026-12-03T02:00Z",
-    "name": "SAC @ PHX",
-    "state": "post"
-   },
-   {
-    "id": "401910084",
-    "start": "2026-12-03T03:30Z",
-    "name": "MIN @ LAC",
-    "state": "post"
-   }
-  ],
   "2026-12-03": [
    {
     "id": "401910086",
@@ -86,7 +18,21 @@
     "id": "401910089",
     "start": "2026-12-04T03:00Z",
     "name": "UTAH @ POR",
-    "state": "in"
+    "state": "post"
+   }
+  ],
+  "2026-12-04": [
+   {
+    "id": "401909450",
+    "start": "2026-12-05T00:00Z",
+    "name": "PHI @ ATL",
+    "state": "pre"
+   },
+   {
+    "id": "401909451",
+    "start": "2026-12-05T02:30Z",
+    "name": "SA @ DAL",
+    "state": "pre"
    }
   ]
  },
