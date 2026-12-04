@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T06:46+09:00",
+ "asOf": "2026-12-04T13:46+09:00",
  "scoringPeriodId": 45,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -40,7 +40,7 @@
    "team": "JYP",
    "name": "PaloAlto Wenoja",
    "rank": 4,
-   "acq": 17
+   "acq": 18
   },
   {
    "team": "IYH",
@@ -64,7 +64,7 @@
    "team": "Doo",
    "name": "Helio honeymoons",
    "rank": 8,
-   "acq": 24
+   "acq": 25
   },
   {
    "team": "GTD",
@@ -106,6 +106,54 @@
   }
  ],
  "transactions": [
+  {
+   "id": "124faa47-5fd9-495a-9267-af4f9978dad8",
+   "team": "Doo",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-04 10:46 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "5107199",
+     "from": "FA",
+     "to": "Doo"
+    },
+    {
+     "type": "DROP",
+     "player": "Sam Merrill",
+     "from": "Doo",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "a5d507eb-be94-4c72-b392-2730db64a83e",
+   "team": "JYP",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-04 09:43 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4870562",
+     "from": "FA",
+     "to": "JYP"
+    },
+    {
+     "type": "DROP",
+     "player": "Bobby Portis",
+     "from": "JYP",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "4a5dad9a-b72e-4152-8fba-d257bdb12cfa",
    "team": "KOO",
@@ -699,7 +747,7 @@
     },
     {
      "type": "DROP",
-     "player": "Daniss Jenkins",
+     "player": "5107199",
      "from": "SONG",
      "to": "FA"
     }
@@ -1071,7 +1119,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "Daniss Jenkins",
+     "player": "5107199",
      "from": "FA",
      "to": "SONG"
     },
@@ -1095,7 +1143,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "Daniss Jenkins",
+     "player": "5107199",
      "from": "FA",
      "to": "GTD"
     },
