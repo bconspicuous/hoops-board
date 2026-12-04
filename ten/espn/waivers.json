@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T19:45+09:00",
+ "asOf": "2026-12-05T06:16+09:00",
  "scoringPeriodId": 46,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -40,7 +40,7 @@
    "team": "JYP",
    "name": "PaloAlto Wenoja",
    "rank": 4,
-   "acq": 18
+   "acq": 19
   },
   {
    "team": "IYH",
@@ -106,6 +106,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "388036a3-e624-4c55-af45-5ae903ff5b83",
+   "team": "JYP",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-05 01:57 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Daniel Gafford",
+     "from": "FA",
+     "to": "JYP"
+    },
+    {
+     "type": "DROP",
+     "player": "Pelle Larsson",
+     "from": "JYP",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "124faa47-5fd9-495a-9267-af4f9978dad8",
    "team": "Doo",
@@ -1068,6 +1092,17 @@
   }
  ],
  "onWaivers": [
+  {
+   "id": 4601025,
+   "name": "Pelle Larsson",
+   "pro": "MIA",
+   "waiverClears": "2026-12-06 17:00 KST",
+   "inj": "DAY_TO_DAY",
+   "droppedBy": {
+    "by": "JYP",
+    "at": "2026-12-05 01:57 KST"
+   }
+  },
   {
    "id": 4997526,
    "name": "Ousmane Dieng",
