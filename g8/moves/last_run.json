@@ -1,7 +1,7 @@
 {
- "planId": "20261204T1046",
+ "planId": "20261204T2145",
  "mode": "dry",
- "at": "2026-12-04T05:46-05:00",
+ "at": "2026-12-04T16:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,7 +11,7 @@
    ],
    "ok": true,
    "add": {
-    "name": "Robert Williams III",
+    "name": "Jalen Smith",
     "status": "FREEAGENT"
    },
    "drop": "Jeremiah Fears",
@@ -25,28 +25,14 @@
    ],
    "ok": true,
    "add": {
-    "name": "Jabari Smith Jr.",
-    "status": "WAIVERS"
+    "name": "Robert Williams III",
+    "status": "FREEAGENT"
    },
    "drop": "Jusuf Nurkic",
    "ir": null
   },
   {
    "n": 3,
-   "kind": "add/drop",
-   "checks": [
-    "✓ checks passed"
-   ],
-   "ok": true,
-   "add": {
-    "name": "John Collins",
-    "status": "FREEAGENT"
-   },
-   "drop": "Brice Sensabaugh",
-   "ir": null
-  },
-  {
-   "n": 4,
    "kind": "activate",
    "checks": [
     "✓ checks passed"
@@ -60,7 +46,7 @@
  "ok": true,
  "scoringPeriodId": 46,
  "matchupPeriod": 7,
- "addsUsed": 4,
+ "addsUsed": 5,
  "rosterMatchesPlan": true,
  "irNotOut": [
   "Karl-Anthony Towns (DAY_TO_DAY)"
