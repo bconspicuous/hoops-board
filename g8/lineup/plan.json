@@ -1,98 +1,31 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "week": 7,
- "opp": "Brand_New_Neo_HJ",
- "status": "nochange",
- "playing": 4,
- "starters": [
-  "Anthony Davis",
-  "James Harden",
-  "AJ Dybantsa",
-  "Brice Sensabaugh"
- ],
- "bench": [],
- "dtd": [
-  "James Harden"
- ],
- "expected": {
-  "best": 5.06,
-  "current": 5.06,
-  "gain": 0,
-  "pcBest": {
-   "FG": 0,
-   "FT": 1,
-   "TPM": 0.925,
-   "REB": 0.002,
-   "AST": 0.841,
-   "STL": 0,
-   "BLK": 0.159,
-   "TO": 0.999,
-   "DD": 0.135,
-   "PTS": 0.998,
-   "PF": 0
-  },
-  "pcCurrent": {
-   "FG": 0,
-   "FT": 1,
-   "TPM": 0.925,
-   "REB": 0.002,
-   "AST": 0.841,
-   "STL": 0,
-   "BLK": 0.159,
-   "TO": 0.999,
-   "DD": 0.135,
-   "PTS": 0.998,
-   "PF": 0
-  }
- },
- "alternatives": [],
- "currentBench": [],
- "sameStarters": true,
- "moves": [],
- "slots": [
+ "status": "no-games",
+ "roster": [
   {
-   "name": "James Harden",
-   "slot": "PG"
-  },
-  {
-   "name": "Brice Sensabaugh",
-   "slot": "SG"
-  },
-  {
-   "name": "AJ Dybantsa",
-   "slot": "SF"
+   "name": "Shai Gilgeous-Alexander",
+   "slot": "G"
   },
   {
    "name": "Anthony Davis",
    "slot": "PF"
   },
   {
-   "name": "Jusuf Nurkic",
-   "slot": "C"
-  },
-  {
-   "name": "Shai Gilgeous-Alexander",
-   "slot": "G"
-  },
-  {
-   "name": "Michael Porter Jr.",
-   "slot": "F"
-  },
-  {
-   "name": "Kyrie Irving",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Tyler Herro",
-   "slot": "UTIL"
-  },
-  {
-   "name": "OG Anunoby",
+   "name": "James Harden",
    "slot": "UTIL"
   },
   {
    "name": "Austin Reaves",
-   "slot": "BE"
+   "slot": "UTIL"
+  },
+  {
+   "name": "Kyrie Irving",
+   "slot": "PG"
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "slot": "SF"
   },
   {
    "name": "Brandon Miller",
@@ -100,9 +33,29 @@
   },
   {
    "name": "Jeremiah Fears",
+   "slot": "UTIL"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "slot": "BE"
+  },
+  {
+   "name": "Tyler Herro",
+   "slot": "SG"
+  },
+  {
+   "name": "Jusuf Nurkic",
+   "slot": "C"
+  },
+  {
+   "name": "OG Anunoby",
+   "slot": "F"
+  },
+  {
+   "name": "Brice Sensabaugh",
    "slot": "BE"
   }
  ],
- "id": "2026-12-03T2146Z",
- "createdAt": "2026-12-03T21:46:09.455Z"
+ "id": "2026-12-04T1046Z",
+ "createdAt": "2026-12-04T10:46:19.722Z"
 }
