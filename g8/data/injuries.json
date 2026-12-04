@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T19:45+09:00",
+ "asOf": "2026-12-05T06:13+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -373,7 +373,7 @@
    "status": "Out",
    "date": "2026-10-16T16:14Z",
    "type": "out",
-   "returnDate": "2026-12-07",
+   "returnDate": "2026-12-30",
    "detail": "Surgery",
    "side": "Left",
    "injury": "Knee",
@@ -396,46 +396,18 @@
    "long": "Butler, who underwent surgery after suffering the injury Jan. 19, has progressed to individual court work but still has several rehabilitation milestones to clear. His next step involves landing comfortably after a game-speed jump. Coach Steve Kerr is hopeful Butler can rejoin Golden State for the latter portion of the season, though no official return date has been announced. The 37-year-old forward remains a significant part of the Warriors' plans and could provide a substantial boost during the second half of the campaign."
   },
   {
-   "player": "Fred VanVleet",
-   "team": "HOU",
-   "status": "Day-To-Day",
-   "date": "2026-12-02T14:57Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-06",
-   "detail": null,
-   "side": null,
-   "injury": "Rest",
-   "fantasyStatus": "GTD",
-   "short": "VanVleet (rest) is out for Tuesday's game against Toronto.",
-   "long": "The veteran point guard is sitting out the back end of this back-to-back set. Reed Sheppard should play a larger role in the backcourt for the Rockets on Tuesday and is worth streaming in most fantasy leagues."
-  },
-  {
-   "player": "Isaiah Crawford",
-   "team": "HOU",
-   "status": "Day-To-Day",
-   "date": "2026-12-02T14:57Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-06",
-   "detail": "Not Specified",
-   "side": "Left",
-   "injury": "Knee",
-   "fantasyStatus": "GTD",
-   "short": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-   "long": "Crawford will miss his second consecutive contest due to a left knee hyperextension. The forward is averaging just 5.4 minutes across 13 appearances this season, so his absence shouldn't significantly impact Houston's rotation."
-  },
-  {
    "player": "Quenton Jackson",
    "team": "IND",
-   "status": "Day-To-Day",
-   "date": "2026-12-03T15:09Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-07",
-   "detail": "Soreness",
+   "status": "Out",
+   "date": "2026-12-04T18:42Z",
+   "type": "out",
+   "returnDate": "2027-02-26",
+   "detail": "Fracture",
    "side": null,
    "injury": "Foot",
-   "fantasyStatus": "GTD",
-   "short": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
-   "long": "Jackson will have four days to recover before Monday's matchup against Miami. Kelly Oubre and Braden Smith could see increased playing time if Jackson is unavailable, though Tyrese Haliburton's potential return could also impact the rotation."
+   "fantasyStatus": "OUT",
+   "short": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+   "long": "After going down in Wednesday's win over the Hawks, Jackson has since been diagnosed with a Jones fracture in his left foot and will miss multiple months. The timeline for a return likely keeps Jackson out until sometime after the All-Star break in February. Until Johnny Furphy (knee) and Ben Sheppard (knee) are cleared to play, T.J. McConnell (hamstring) and Jalen Slawson should help pick up the slack for the Pacers."
   },
   {
    "player": "T.J. McConnell",
@@ -494,6 +466,20 @@
    "long": "Sheppard required a full repair and is without a definitive timetable for a return to action. With Tyrese Haliburton (hamstring) expected to miss at least two weeks, Quenton Jackson figures to see a significant uptick in playing time. Two-way player Braden Smith could also see increased action with the parent club."
   },
   {
+   "player": "Yanic Konan Niederhauser",
+   "team": "LAC",
+   "status": "Out",
+   "date": "2026-12-04T20:51Z",
+   "type": "out",
+   "returnDate": "2026-12-10",
+   "detail": "Soreness",
+   "side": "Right",
+   "injury": "Toe",
+   "fantasyStatus": "OUT",
+   "short": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+   "long": "Niederhauser is under the weather and managing toe soreness. Meanwhile, Isaiah Jackson should have the backup center spot behind Brook Lopez all to himself until Niederhauser is ready to suit back up."
+  },
+  {
    "player": "Darius Garland",
    "team": "LAC",
    "status": "Day-To-Day",
@@ -534,20 +520,6 @@
    "fantasyStatus": "GTD",
    "short": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
    "long": "Hachimura is out with hamstring soreness, but he's not expected to miss much time. His next chance to play will come Sunday in a rematch against the Timberwolves, but that game will be played in Minnesota. With Hachimura out, Kobe Sanders could be in line for a bigger role in the Clippers' frontcourt."
-  },
-  {
-   "player": "Yanic Konan Niederhauser",
-   "team": "LAC",
-   "status": "Out",
-   "date": "2026-12-02T21:23Z",
-   "type": "out",
-   "returnDate": "2026-12-06",
-   "detail": "Soreness",
-   "side": "Right",
-   "injury": "Toe",
-   "fantasyStatus": "GTD",
-   "short": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
-   "long": "Niederhauser is missing a third consecutive contact due to a toe injury Wednesday. Meanwhile, Isaiah Jackson has the backup center role behind Brook Lopez all to himself."
   },
   {
    "player": "Bradley Beal",
@@ -844,6 +816,20 @@
    "long": "Reese dropped a 15-point, 15-rebound double-double in the Squadron's win over the Mexico City Capitanes on Saturday and will return to the parent club ahead of its game Monday. Through five regular-season appearances at the NBA level this season, the big man is averaging 1.2 points and 1.0 rebounds in 5.4 minutes per tilt."
   },
   {
+   "player": "Andre Drummond",
+   "team": "NY",
+   "status": "Out",
+   "date": "2026-12-04T15:10Z",
+   "type": "out",
+   "returnDate": "2026-12-06",
+   "detail": "Not Specified",
+   "side": null,
+   "injury": "Concussion",
+   "fantasyStatus": "GTD",
+   "short": "Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.",
+   "long": "Drummond presumably joined the G League Knicks for practice as he works his way back from a concussion. His eventual return will likely push James Wiseman back out of the rotation."
+  },
+  {
    "player": "Karl-Anthony Towns",
    "team": "NY",
    "status": "Day-To-Day",
@@ -870,20 +856,6 @@
    "fantasyStatus": "GTD",
    "short": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
    "long": "Clarkson will miss his second consecutive contest after briefly returning to action Sunday against Atlanta. Tyler Kolek could see additional minutes off the bench, while Clarkson's next opportunity to return will come Sunday against Washington."
-  },
-  {
-   "player": "Andre Drummond",
-   "team": "NY",
-   "status": "Out",
-   "date": "2026-12-02T18:56Z",
-   "type": "out",
-   "returnDate": "2026-12-06",
-   "detail": "Not Specified",
-   "side": null,
-   "injury": "Concussion",
-   "fantasyStatus": "GTD",
-   "short": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
-   "long": "Drummond's continued absence leaves James Wiseman positioned to handle backup center duties behind Karl-Anthony Towns. The veteran big man's next opportunity to return will come Sunday against Washington."
   },
   {
    "player": "Ajay Mitchell",
@@ -973,15 +945,15 @@
    "player": "Paolo Banchero",
    "team": "ORL",
    "status": "Out",
-   "date": "2026-11-29T18:55Z",
+   "date": "2026-12-04T17:10Z",
    "type": "out",
-   "returnDate": "2026-12-06",
+   "returnDate": "2026-12-14",
    "detail": "Sprain",
    "side": "Right",
    "injury": "Ankle",
-   "fantasyStatus": "GTD",
-   "short": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports.",
-   "long": "Banchero is still working on improving his explosiveness as he recovers from a high-ankle sprain he sustained Oct. 23. He was initially expected to miss four to six weeks, and, barring any setbacks, it appears likely he'll return within that window. Still, it wouldn't be surprising to see the Magic gradually ramp him up toward a full workload upon his return."
+   "fantasyStatus": "OUT",
+   "short": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+   "long": "It was reported in late November that Banchero was \"right on schedule\" in his recovery from a high-ankle sprain, though it now appears he'll miss more time while ramping up. The star forward can be considered week-to-week until the Magic offer another update on his progress."
   },
   {
    "player": "Izaiyah Nelson",
@@ -1194,6 +1166,20 @@
    "long": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA."
   },
   {
+   "player": "Tobias Harris",
+   "team": "SA",
+   "status": "Out",
+   "date": "2026-12-04T15:06Z",
+   "type": "out",
+   "returnDate": "2026-12-13",
+   "detail": "Strain",
+   "side": "Left",
+   "injury": "Calf",
+   "fantasyStatus": "OUT",
+   "short": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+   "long": "Harris presumably joined the G League Spurs for practice as he recovers from a left calf strain. The veteran forward has yet to make his season debut, but his eventual return will leave fewer minutes for guys like Harrison Barnes and Carter Bryant."
+  },
+  {
    "player": "Jayden Quaintance",
    "team": "SA",
    "status": "Out",
@@ -1208,18 +1194,18 @@
    "long": "Quaintance underwent right knee surgery in mid-July and remains without a clear timetable to return. He can be considered week-to-week until the Spurs offer an update on his progress."
   },
   {
-   "player": "Tobias Harris",
-   "team": "SA",
+   "player": "Kawhi Leonard",
+   "team": "TOR",
    "status": "Out",
-   "date": "2026-12-03T23:19Z",
+   "date": "2026-12-04T20:43Z",
    "type": "out",
    "returnDate": "2026-12-13",
-   "detail": "Strain",
+   "detail": "Inflammation",
    "side": "Left",
-   "injury": "Calf",
+   "injury": "Knee",
    "fantasyStatus": "OUT",
-   "short": "Harris (calf) is out for Friday's game against the Mavericks.",
-   "long": "The veteran forward is still waiting to make his season debut for the Spurs. Harris remains in recovery mode due to a preseason calf strain."
+   "short": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+   "long": "Leonard is ramping up his activity level at practice, and he should be cleared to come back from knee swelling at some point in December. Until the star forward makes his long-awaited return, Ja'Kobe Walter is worth holding onto in the majority of fantasy leagues."
   },
   {
    "player": "Collin Murray-Boyles",
@@ -1276,20 +1262,6 @@
    "fantasyStatus": "GTD",
    "short": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
    "long": "Quickley will sit out the second leg of Toronto's back-to-back set. With RJ Barrett (hamstring) and Kawhi Leonard (knee) also sidelined, the Raptors will have to redistribute a significant amount of offensive usage throughout their rotation."
-  },
-  {
-   "player": "Kawhi Leonard",
-   "team": "TOR",
-   "status": "Out",
-   "date": "2026-12-02T00:22Z",
-   "type": "out",
-   "returnDate": "2026-12-07",
-   "detail": "Inflammation",
-   "side": "Left",
-   "injury": "Knee",
-   "fantasyStatus": "GTD",
-   "short": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
-   "long": "Leonard appeared in the first two games of the 2026-27 campaign. However, he has been off the floor ever since due to left knee inflammation. The latest update is a positive indication that the multi-time All-Star is progressing, though it's unclear when he will be available to suit up for the Raptors. In the meantime, Allen Graves and Collin Murray-Boyles should continue to receive more minutes than usual."
   },
   {
    "player": "RJ Barrett",
