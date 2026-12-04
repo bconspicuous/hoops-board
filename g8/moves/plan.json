@@ -1,19 +1,19 @@
 {
  "week": 7,
  "opp": "Brand_New_Neo_HJ",
- "acqLeft": 3,
+ "acqLeft": 2,
  "dropCandidates": [
   "Brandon Miller",
   "Jeremiah Fears",
   "AJ Dybantsa",
   "Jusuf Nurkic",
-  "Brice Sensabaugh"
+  "Daniel Gafford"
  ],
  "base": {
   "wk": 5.5,
-  "champ": 0.0935,
-  "p1": 0.0475,
-  "epct": 0.5125
+  "champ": 0.1188,
+  "p1": 0.0655,
+  "epct": 0.5171
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -30,7 +30,7 @@
   "Jeremiah Fears",
   "AJ Dybantsa",
   "Jusuf Nurkic",
-  "Brice Sensabaugh"
+  "Daniel Gafford"
  ],
  "flags": [
   {
@@ -44,18 +44,45 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Robert Williams III",
-   "addEspnId": 4066211,
+   "add": "Jalen Smith",
+   "addEspnId": 4397189,
    "addOwner": "FA",
    "drop": "Jeremiah Fears",
    "ir": null,
    "weekGain": 0,
-   "titleGain": 0.034,
-   "p1Gain": 0.033,
-   "epctGain": 0.01,
+   "titleGain": 0.0385,
+   "p1Gain": 0.0428,
+   "epctGain": 0.0092,
+   "addTeam": "CHI",
+   "addPos": "PF,C",
+   "dropValue": -4.55,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 18,
+    "min": 25.9
+   },
+   "firstProposedAt": "2026-12-04T21:45:53.746Z"
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "add": "Robert Williams III",
+   "addEspnId": 4066211,
+   "addOwner": "FA",
+   "drop": "Jusuf Nurkic",
+   "ir": null,
+   "weekGain": 0,
+   "titleGain": 0.0364,
+   "p1Gain": 0.0332,
+   "epctGain": 0.009,
    "addTeam": "POR",
    "addPos": "C",
-   "dropValue": -4.55,
+   "dropValue": -4.94,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -66,71 +93,17 @@
     "g": 16,
     "min": 16.6
    },
-   "firstProposedAt": "2026-12-04T10:46:13.938Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
-   "add": "Jabari Smith Jr.",
-   "addEspnId": 4432639,
-   "addOwner": "FA",
-   "drop": "Jusuf Nurkic",
-   "ir": null,
-   "weekGain": 0,
-   "titleGain": 0.0198,
-   "p1Gain": 0.0172,
-   "epctGain": 0.0093,
-   "addTeam": "HOU",
-   "addPos": "PF,C",
-   "dropValue": -4.94,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 22,
-    "min": 32.4
-   },
-   "firstProposedAt": "2026-12-04T10:46:13.938Z"
+   "firstProposedAt": "2026-12-04T21:45:53.746Z"
   },
   {
    "n": 3,
-   "kind": "add/drop",
-   "add": "John Collins",
-   "addEspnId": 3908845,
-   "addOwner": "FA",
-   "drop": "Brice Sensabaugh",
-   "ir": null,
-   "weekGain": 0,
-   "titleGain": 0.0182,
-   "p1Gain": 0.0164,
-   "epctGain": 0.0065,
-   "addTeam": "DET",
-   "addPos": "PF,C",
-   "dropValue": -4.78,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 21,
-    "min": 25.6
-   },
-   "firstProposedAt": "2026-12-04T10:46:13.938Z"
-  },
-  {
-   "n": 4,
    "kind": "activate",
    "ir": "Karl-Anthony Towns",
    "drop": "Brandon Miller",
    "weekGain": 0,
-   "titleGain": 0.1156,
-   "p1Gain": 0.1522,
-   "epctGain": 0.0309,
+   "titleGain": 0.1354,
+   "p1Gain": 0.189,
+   "epctGain": 0.0313,
    "dropValue": -4.99,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
@@ -143,49 +116,49 @@
     "g": 20,
     "min": 32.6
    },
-   "firstProposedAt": "2026-12-03T10:46:40.711Z"
+   "firstProposedAt": "2026-12-04T21:45:53.746Z"
   }
  ],
  "screened": [
   {
-   "add": "Robert Williams III",
+   "add": "Jalen Smith",
    "drop": "Jeremiah Fears",
    "ir": null,
    "wk": 0,
-   "title": 0.034
+   "title": 0.0385
   },
   {
-   "add": "Jabari Smith Jr.",
+   "add": "Robert Williams III",
    "drop": "Jusuf Nurkic",
    "ir": null,
    "wk": 0,
-   "title": 0.0198
+   "title": 0.0364
   },
   {
-   "add": "John Collins",
-   "drop": "Brice Sensabaugh",
+   "add": "Isaiah Hartenstein",
+   "drop": "Daniel Gafford",
    "ir": null,
    "wk": 0,
-   "title": 0.0182
+   "title": 0.0338
+  },
+  {
+   "add": "Jabari Smith Jr.",
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "wk": 0,
+   "title": 0.0199
   },
   {
    "add": "Zach Edey",
    "drop": "Brandon Miller",
    "ir": null,
    "wk": 0,
-   "title": 0.0161
-  },
-  {
-   "add": "Jalen Smith",
-   "drop": "AJ Dybantsa",
-   "ir": null,
-   "wk": 0,
-   "title": 0.0121
+   "title": 0.0145
   }
  ],
- "createdAt": "2026-12-04T10:46:13.938Z",
- "id": "20261204T1046",
- "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|Brice Sensabaugh|James Harden|Jeremiah Fears|Jusuf Nurkic|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Karl-Anthony Towns|Norman Powell",
+ "createdAt": "2026-12-04T21:45:53.746Z",
+ "id": "20261204T2145",
+ "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|Daniel Gafford|James Harden|Jeremiah Fears|Jusuf Nurkic|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Karl-Anthony Towns|Norman Powell",
  "newItems": [
   1,
   2,
