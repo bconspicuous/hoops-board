@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-04T13:46+09:00",
- "scoringPeriodId": 45,
+ "asOf": "2026-12-04T17:13+09:00",
+ "scoringPeriodId": 46,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -117,7 +117,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "5107199",
+     "player": "Daniss Jenkins",
      "from": "FA",
      "to": "Doo"
     },
@@ -141,7 +141,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4870562",
+     "player": "Dominick Barlow",
      "from": "FA",
      "to": "JYP"
     },
@@ -747,7 +747,7 @@
     },
     {
      "type": "DROP",
-     "player": "5107199",
+     "player": "Daniss Jenkins",
      "from": "SONG",
      "to": "FA"
     }
@@ -1061,96 +1061,6 @@
      "type": "DROP",
      "player": "De'Aaron Fox",
      "from": "GGAM",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "9b9e0548-6b46-4d79-b0ec-27f7649ce478",
-   "team": "GTD",
-   "mine": true,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-26 18:11 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Quentin Grimes",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Collin Gillespie",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "51d61108-3ecd-4651-a349-fc623fb47433",
-   "team": "SONG",
-   "mine": false,
-   "type": "WAIVER",
-   "status": "EXECUTED",
-   "proposed": "2026-11-26 17:59 KST",
-   "processed": "2026-11-26 17:59 KST",
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Aday Mara",
-     "from": "FA",
-     "to": "SONG"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "e7b3ec5a-c48e-4684-9c08-52fd9d2b7322",
-   "team": "SONG",
-   "mine": false,
-   "type": "WAIVER",
-   "status": "EXECUTED",
-   "proposed": "2026-11-26 17:59 KST",
-   "processed": "2026-11-26 17:59 KST",
-   "items": [
-    {
-     "type": "ADD",
-     "player": "5107199",
-     "from": "FA",
-     "to": "SONG"
-    },
-    {
-     "type": "DROP",
-     "player": "Brayden Burries",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "a88277ef-b669-422c-87de-b5d7e28c9dce",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "FAILED_INVALIDPLAYERSOURCE",
-   "proposed": "2026-11-26 17:59 KST",
-   "processed": "2026-11-26 17:59 KST",
-   "items": [
-    {
-     "type": "ADD",
-     "player": "5107199",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Klay Thompson",
-     "from": "GTD",
      "to": "FA"
     }
    ],

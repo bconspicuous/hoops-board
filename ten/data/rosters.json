@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T13:44+09:00",
+ "asOf": "2026-12-04T17:12+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -46,7 +46,7 @@
      "7": 4
     },
     "misc": 0,
-    "moveToActive": 245,
+    "moveToActive": 246,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -96,7 +96,7 @@
      "7": 1
     },
     "misc": 0,
-    "moveToActive": 144,
+    "moveToActive": 145,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -146,7 +146,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 200,
+    "moveToActive": 202,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -196,7 +196,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 152,
+    "moveToActive": 154,
     "moveToIR": 18,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -269,7 +269,7 @@
     "Anthony Black",
     "Jusuf Nurkic",
     "Mikal Bridges",
-    "Sam Merrill"
+    "Daniss Jenkins"
    ],
    "ir": [
     "Jalen Duren"
@@ -294,7 +294,7 @@
      "7": 2
     },
     "misc": 0,
-    "moveToActive": 144,
+    "moveToActive": 148,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -344,7 +344,7 @@
      "7": 2
     },
     "misc": 0,
-    "moveToActive": 144,
+    "moveToActive": 145,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -418,8 +418,8 @@
     "OG Anunoby",
     "Naji Marshall",
     "Kel'el Ware",
-    "Bobby Portis",
-    "Pelle Larsson"
+    "Pelle Larsson",
+    "Dominick Barlow"
    ],
    "ir": [
     "Stephen Curry"
@@ -444,7 +444,7 @@
      "7": 4
     },
     "misc": 0,
-    "moveToActive": 127,
+    "moveToActive": 130,
     "moveToIR": 4,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -493,7 +493,7 @@
      "7": 2
     },
     "misc": 0,
-    "moveToActive": 120,
+    "moveToActive": 121,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
