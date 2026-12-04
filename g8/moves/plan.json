@@ -10,10 +10,10 @@
   "Brice Sensabaugh"
  ],
  "base": {
-  "wk": 5.059,
-  "champ": 0.0731,
-  "p1": 0.0398,
-  "epct": 0.5094
+  "wk": 4.99,
+  "champ": 0.0758,
+  "p1": 0.0445,
+  "epct": 0.5106
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -49,10 +49,10 @@
    "addOwner": "FA",
    "drop": "Brandon Miller",
    "ir": null,
-   "weekGain": 0.346,
-   "titleGain": 0.0388,
-   "p1Gain": 0.0454,
-   "epctGain": 0.0158,
+   "weekGain": 0.285,
+   "titleGain": 0.0331,
+   "p1Gain": 0.0406,
+   "epctGain": 0.0146,
    "addTeam": "WAS",
    "addPos": "PF,C",
    "dropValue": -4.99,
@@ -63,8 +63,8 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 20,
-    "min": 26.4
+    "g": 21,
+    "min": 26.5
    },
    "firstProposedAt": "2026-12-03T10:46:40.711Z"
   },
@@ -76,10 +76,10 @@
    "addOwner": "FA",
    "drop": "Jeremiah Fears",
    "ir": null,
-   "weekGain": 0.243,
-   "titleGain": 0.0249,
-   "p1Gain": 0.0325,
-   "epctGain": 0.012,
+   "weekGain": 0.219,
+   "titleGain": 0.0247,
+   "p1Gain": 0.0342,
+   "epctGain": 0.0107,
    "addTeam": "CHI",
    "addPos": "PF,C",
    "dropValue": -4.55,
@@ -90,7 +90,7 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 17,
+    "g": 18,
     "min": 25.9
    },
    "firstProposedAt": "2026-12-03T21:46:03.364Z"
@@ -103,13 +103,13 @@
    "addOwner": "FA",
    "drop": "Brice Sensabaugh",
    "ir": null,
-   "weekGain": 0.079,
-   "titleGain": 0.0277,
-   "p1Gain": 0.0226,
-   "epctGain": 0.0101,
+   "weekGain": 0.068,
+   "titleGain": 0.0266,
+   "p1Gain": 0.0235,
+   "epctGain": 0.0077,
    "addTeam": "SAS",
    "addPos": "SG,SF",
-   "dropValue": -4.9,
+   "dropValue": -4.82,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -128,9 +128,9 @@
    "ir": "Karl-Anthony Towns",
    "drop": "Brandon Miller",
    "weekGain": 0,
-   "titleGain": 0.0996,
-   "p1Gain": 0.152,
-   "epctGain": 0.032,
+   "titleGain": 0.0956,
+   "p1Gain": 0.1459,
+   "epctGain": 0.0285,
    "dropValue": -4.99,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
@@ -151,43 +151,40 @@
    "add": "Alex Sarr",
    "drop": "Brandon Miller",
    "ir": null,
-   "wk": 0.346,
-   "title": 0.0388
+   "wk": 0.285,
+   "title": 0.0331
   },
   {
    "add": "Jalen Smith",
    "drop": "Jeremiah Fears",
    "ir": null,
-   "wk": 0.243,
-   "title": 0.0249
+   "wk": 0.219,
+   "title": 0.0247
   },
   {
    "add": "Devin Vassell",
    "drop": "Brice Sensabaugh",
    "ir": null,
-   "wk": 0.079,
-   "title": 0.0277
+   "wk": 0.068,
+   "title": 0.0266
   },
   {
    "add": "Andrew Wiggins",
    "drop": "Jusuf Nurkic",
    "ir": null,
-   "wk": 0.206,
-   "title": 0.0025
+   "wk": 0.181,
+   "title": 0.0018
   },
   {
-   "add": "Nic Claxton",
+   "add": "Tre Jones",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.006,
-   "title": 0.0032
+   "wk": -0.005,
+   "title": 0.0034
   }
  ],
- "createdAt": "2026-12-03T21:46:03.364Z",
- "id": "20261203T2146",
+ "createdAt": "2026-12-04T04:45:49.165Z",
+ "id": "20261204T0445",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|Brice Sensabaugh|James Harden|Jeremiah Fears|Jusuf Nurkic|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Karl-Anthony Towns|Norman Powell",
- "newItems": [
-  2,
-  3
- ]
+ "newItems": []
 }
