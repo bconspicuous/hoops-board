@@ -1,19 +1,19 @@
 {
- "asOf": "2026-12-05T13:44+09:00",
+ "asOf": "2026-12-05T17:31+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
   {
    "player": "Luguentz Dort",
    "team": "ATL",
-   "status": "Out",
-   "date": "2026-12-05T01:32Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-05T07:00Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-12",
    "detail": "Bruise",
    "side": "Left",
    "injury": "Shoulder",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Dort (shoulder) won't return to Friday's game against the 76ers.",
    "long": "Dort will end his evening with three points (1-1 FG, 1-1 3Pt) and nothing else over four minutes. For now, he should be considered questionable for Saturday's game in Portland."
   },

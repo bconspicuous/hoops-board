@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05T13:44+09:00",
+ "asOf": "2026-12-05T17:31+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -46,7 +46,7 @@
      "7": 4
     },
     "misc": 0,
-    "moveToActive": 246,
+    "moveToActive": 247,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -71,7 +71,7 @@
     "Karl-Anthony Towns",
     "John Collins",
     "Scoot Henderson",
-    "Luguentz Dort"
+    "Kris Murray"
    ],
    "ir": [
     "Paolo Banchero"
@@ -84,8 +84,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 23,
-    "drops": 22,
+    "acquisitions": 24,
+    "drops": 23,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 3,
@@ -93,10 +93,10 @@
      "4": 7,
      "5": 3,
      "6": 3,
-     "7": 1
+     "7": 2
     },
     "misc": 0,
-    "moveToActive": 145,
+    "moveToActive": 148,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -146,7 +146,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 202,
+    "moveToActive": 206,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -196,7 +196,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 154,
+    "moveToActive": 155,
     "moveToIR": 18,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -216,12 +216,12 @@
     "Nickeil Alexander-Walker",
     "Jaden McDaniels",
     "Jabari Smith Jr.",
-    "Jrue Holiday",
     "Giannis Antetokounmpo",
     "Julius Randle",
     "Donovan Mitchell",
     "Jalen Suggs",
-    "Dejounte Murray"
+    "Dejounte Murray",
+    "Mitchell Robinson"
    ],
    "ir": [
     "Tyrese Haliburton"
@@ -234,17 +234,17 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 10,
-    "drops": 9,
+    "acquisitions": 11,
+    "drops": 10,
     "matchupAcquisitionTotals": {
      "1": 1,
      "2": 4,
      "3": 2,
      "4": 1,
-     "7": 2
+     "7": 3
     },
     "misc": 0,
-    "moveToActive": 124,
+    "moveToActive": 125,
     "moveToIR": 4,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -294,7 +294,7 @@
      "7": 2
     },
     "misc": 0,
-    "moveToActive": 148,
+    "moveToActive": 149,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -318,8 +318,8 @@
     "VJ Edgecombe",
     "Christian Braun",
     "Rui Hachimura",
-    "Collin Murray-Boyles",
-    "Ryan Rollins"
+    "Ryan Rollins",
+    "Paul Reed"
    ],
    "ir": [
     "Anthony Edwards"
@@ -332,8 +332,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 22,
-    "drops": 21,
+    "acquisitions": 23,
+    "drops": 22,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 5,
@@ -341,10 +341,10 @@
      "4": 5,
      "5": 3,
      "6": 2,
-     "7": 2
+     "7": 3
     },
     "misc": 0,
-    "moveToActive": 145,
+    "moveToActive": 146,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -444,7 +444,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 131,
+    "moveToActive": 134,
     "moveToIR": 4,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -493,7 +493,7 @@
      "7": 2
     },
     "misc": 0,
-    "moveToActive": 121,
+    "moveToActive": 122,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -505,7 +505,6 @@
   "O": [
    "Evan Mobley",
    "Paolo Banchero",
-   "Luguentz Dort",
    "Myles Turner",
    "Tyrese Haliburton",
    "Dejounte Murray",
@@ -566,16 +565,17 @@
    "Rudy Gobert",
    "Karl-Anthony Towns",
    "Brandon Ingram",
-   "Jrue Holiday",
    "Immanuel Quickley",
    "Rui Hachimura",
-   "Collin Murray-Boyles",
    "Ajay Mitchell",
+   "Jrue Holiday",
    "Jalen Green",
+   "Collin Murray-Boyles",
    "T.J. McConnell",
    "Matisse Thybulle",
    "Pelle Larsson",
    "Bennedict Mathurin",
+   "Luguentz Dort",
    "Herbert Jones",
    "Jordan Clarkson"
   ]
