@@ -1,7 +1,7 @@
 {
- "planId": "20261205T1045",
+ "planId": "20261205T2147",
  "mode": "dry",
- "at": "2026-12-05T05:46-05:00",
+ "at": "2026-12-05T16:48-05:00",
  "items": [
   {
    "n": 1,
@@ -11,8 +11,8 @@
    ],
    "ok": true,
    "add": {
-    "name": "Jalen Smith",
-    "status": "FREEAGENT"
+    "name": "Moussa Diabate",
+    "status": "WAIVERS"
    },
    "drop": "Jeremiah Fears",
    "ir": null
