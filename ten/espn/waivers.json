@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05T19:45+09:00",
+ "asOf": "2026-12-06T05:58+09:00",
  "scoringPeriodId": 47,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -46,7 +46,7 @@
    "team": "IYH",
    "name": "Jongno Karina",
    "rank": 5,
-   "acq": 28
+   "acq": 29
   },
   {
    "team": "GGAM",
@@ -106,6 +106,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "f0c2e031-75ee-49f8-a4b1-1f068d966a31",
+   "team": "IYH",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-06 03:06 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Neemias Queta",
+     "from": "FA",
+     "to": "IYH"
+    },
+    {
+     "type": "DROP",
+     "player": "Alex Sarr",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "d561df97-643f-489c-99d5-90fef125cfd0",
    "team": "KOO",
@@ -1099,6 +1123,17 @@
  ],
  "onWaivers": [
   {
+   "id": 5160992,
+   "name": "Alex Sarr",
+   "pro": "WAS",
+   "waiverClears": "2026-12-07 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "IYH",
+    "at": "2026-12-06 03:06 KST"
+   }
+  },
+  {
    "id": 3995,
    "name": "Jrue Holiday",
    "pro": "POR",
@@ -1114,7 +1149,7 @@
    "name": "Collin Murray-Boyles",
    "pro": "TOR",
    "waiverClears": "2026-12-06 17:00 KST",
-   "inj": "DAY_TO_DAY",
+   "inj": "ACTIVE",
    "droppedBy": {
     "by": "TBG",
     "at": "2026-12-05 13:49 KST"
