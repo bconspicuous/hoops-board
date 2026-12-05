@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-06T05:55+09:00",
+ "asOf": "2026-12-06T06:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -329,15 +329,15 @@
    "player": "Stephen Curry",
    "team": "GS",
    "status": "Out",
-   "date": "2026-11-30T20:31Z",
+   "date": "2026-12-05T21:07Z",
    "type": "out",
    "returnDate": "2026-12-07",
    "detail": null,
    "side": "Right",
    "injury": "Abdomen",
    "fantasyStatus": "GTD",
-   "short": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
-   "long": "Curry hasn't played since Nov. 11 due to an oblique abdominal tear, though he's progressing in his recovery and may need to miss just one more game. The veteran floor general will likely face restrictions upon his return, though his presence would leave fewer minutes for guys like Brandon Williams, Gary Payton and Will Richard."
+   "short": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
+   "long": "Curry has missed the last nine games with an oblique abdominal tear but is nearing a return to action. If he's cleared to play Monday, the superstar point guard's presence would leave fewer minutes available for guys like Brandon Williams, Gary Payton and Will Richard. According to Evans, Curry will be limited to around 30 minutes upon his return."
   },
   {
    "player": "Kristaps Porzingis",
@@ -1054,6 +1054,20 @@
    "long": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks."
   },
   {
+   "player": "Jrue Holiday",
+   "team": "POR",
+   "status": "Out",
+   "date": "2026-12-05T21:00Z",
+   "type": "out",
+   "returnDate": "2026-12-08",
+   "detail": "Soreness",
+   "side": "Left",
+   "injury": "Shoulder",
+   "fantasyStatus": "OUT",
+   "short": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
+   "long": "Holiday's streak of perfect attendance this season will come to an end due to left shoulder soreness. With the veteran guard sidelined, Scoot Henderson, Chris Youngblood and Jayson Kent are all candidates for increased playing time."
+  },
+  {
    "player": "Yang Hansen",
    "team": "POR",
    "status": "Out",
@@ -1066,34 +1080,6 @@
    "fantasyStatus": "OUT",
    "short": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
    "long": "This will be Hansen's fourth consecutive game on the inactive list, and it's not a great sign that he continues to get ruled out 24 hours in advance of tipoff. His next chance to play will come next Saturday against the Hawks."
-  },
-  {
-   "player": "Robert Williams III",
-   "team": "POR",
-   "status": "Out",
-   "date": "2026-12-05T01:10Z",
-   "type": "out",
-   "returnDate": "2026-12-05",
-   "detail": null,
-   "side": null,
-   "injury": "Illness",
-   "fantasyStatus": "GTD",
-   "short": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
-   "long": "Williams has missed each of Portland's last three games while dealing with an illness, and it remains to be seen whether his stretch of absences will continue into the weekend. Micah Potter and Branden Carlson will be candidates to pick up extra playing time if Williams doesn't play."
-  },
-  {
-   "player": "Jrue Holiday",
-   "team": "POR",
-   "status": "Day-To-Day",
-   "date": "2026-12-05T01:09Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-05",
-   "detail": "Soreness",
-   "side": "Left",
-   "injury": "Shoulder",
-   "fantasyStatus": "GTD",
-   "short": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
-   "long": "Holiday is dealing with some inflammation in his left shoulder, but we'll have a better idea on his status based on his activity level at shootaround. If Holiday is forced to the sidelines, that would open up minutes for Scoot Henderson and Sidy Cissoko."
   },
   {
    "player": "Damian Lillard",
@@ -1238,14 +1224,14 @@
   {
    "player": "Josh Green",
    "team": "UTAH",
-   "status": "Day-To-Day",
-   "date": "2026-12-04T05:50Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-06",
+   "status": "Out",
+   "date": "2026-12-05T21:26Z",
+   "type": "out",
+   "returnDate": "2026-12-16",
    "detail": "Sprain",
    "side": "Right",
    "injury": "Ankle",
-   "fantasyStatus": "GTD",
+   "fantasyStatus": "OUT",
    "short": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
    "long": "Green sprained his right ankle during Tuesday's 114-110 win over Golden State. Brice Sensabaugh played 34 minutes off the bench with Green ruled out, and the former is likely to see a similar boost in opportunities versus Portland, while Josh Okogie and Cam Thomas could see their playing time increase as well."
   },
