@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05T13:44+09:00",
+ "asOf": "2026-12-05T17:28+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -58,7 +58,7 @@
     "Tyler Herro",
     "Jusuf Nurkic",
     "OG Anunoby",
-    "Daniel Gafford"
+    "Neemias Queta"
    ],
    "ir": [
     "Karl-Anthony Towns",
@@ -140,8 +140,7 @@
     "Joel Embiid",
     "Payton Pritchard",
     "Paul George",
-    "Jalen Green",
-    "P.J. Washington"
+    "Jalen Green"
    ],
    "ir": [
     "Caleb Wilson",
@@ -199,7 +198,6 @@
   "Jimmy Butler III": "O",
   "Scotty Pippen Jr.": "O",
   "Jerami Grant": "O",
-  "Luguentz Dort": "O",
   "Shaedon Sharpe": "O",
   "Cason Wallace": "O",
   "Andre Drummond": "O",
@@ -234,6 +232,7 @@
   "T.J. McConnell": "DTD",
   "Matisse Thybulle": "DTD",
   "Pelle Larsson": "DTD",
+  "Luguentz Dort": "DTD",
   "Bennedict Mathurin": "DTD",
   "Herbert Jones": "DTD"
  },
@@ -243,7 +242,6 @@
   "Russell Westbrook"
  ],
  "returns": {
-  "Luguentz Dort": "2026-12-12",
   "CJ McCollum": "2026-12-19",
   "Moritz Wagner": "2026-12-07",
   "Nolan Traore": "2027-01-27",
