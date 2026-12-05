@@ -1,11 +1,11 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "week": 7,
  "status": "no-games",
  "roster": [
   {
    "name": "Shai Gilgeous-Alexander",
-   "slot": "G"
+   "slot": "PG"
   },
   {
    "name": "Anthony Davis",
@@ -13,7 +13,7 @@
   },
   {
    "name": "James Harden",
-   "slot": "UTIL"
+   "slot": "G"
   },
   {
    "name": "Austin Reaves",
@@ -21,7 +21,7 @@
   },
   {
    "name": "Kyrie Irving",
-   "slot": "PG"
+   "slot": "UTIL"
   },
   {
    "name": "Michael Porter Jr.",
@@ -52,10 +52,10 @@
    "slot": "F"
   },
   {
-   "name": "Daniel Gafford",
+   "name": "Neemias Queta",
    "slot": "C"
   }
  ],
- "id": "2026-12-04T2145Z",
- "createdAt": "2026-12-04T21:45:58.703Z"
+ "id": "2026-12-05T1045Z",
+ "createdAt": "2026-12-05T10:45:57.929Z"
 }

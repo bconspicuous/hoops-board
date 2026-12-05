@@ -7,13 +7,13 @@
   "Jeremiah Fears",
   "AJ Dybantsa",
   "Jusuf Nurkic",
-  "Daniel Gafford"
+  "Neemias Queta"
  ],
  "base": {
-  "wk": 5.5,
-  "champ": 0.1051,
-  "p1": 0.063,
-  "epct": 0.514
+  "wk": 7,
+  "champ": 0.1711,
+  "p1": 0.1625,
+  "epct": 0.532
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -30,7 +30,7 @@
   "Jeremiah Fears",
   "AJ Dybantsa",
   "Jusuf Nurkic",
-  "Daniel Gafford"
+  "Neemias Queta"
  ],
  "flags": [
   {
@@ -50,12 +50,12 @@
    "drop": "Jeremiah Fears",
    "ir": null,
    "weekGain": 0,
-   "titleGain": 0.0368,
-   "p1Gain": 0.0434,
-   "epctGain": 0.0115,
+   "titleGain": 0.0456,
+   "p1Gain": 0.0859,
+   "epctGain": 0.0111,
    "addTeam": "CHI",
    "addPos": "PF,C",
-   "dropValue": -4.54,
+   "dropValue": -4.55,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -66,7 +66,7 @@
     "g": 18,
     "min": 25.9
    },
-   "firstProposedAt": "2026-12-04T21:45:53.746Z"
+   "firstProposedAt": "2026-12-05T10:45:52.690Z"
   },
   {
    "n": 2,
@@ -74,9 +74,9 @@
    "ir": "Karl-Anthony Towns",
    "drop": "Brandon Miller",
    "weekGain": 0,
-   "titleGain": 0.1338,
-   "p1Gain": 0.1962,
-   "epctGain": 0.0313,
+   "titleGain": 0.1585,
+   "p1Gain": 0.2973,
+   "epctGain": 0.0307,
    "dropValue": -4.98,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
@@ -89,7 +89,7 @@
     "g": 20,
     "min": 32.6
    },
-   "firstProposedAt": "2026-12-04T21:45:53.746Z"
+   "firstProposedAt": "2026-12-05T10:45:52.690Z"
   }
  ],
  "screened": [
@@ -98,39 +98,42 @@
    "drop": "Jeremiah Fears",
    "ir": null,
    "wk": 0,
-   "title": 0.0368
+   "title": 0.0456
   },
   {
    "add": "Robert Williams III",
    "drop": "Jusuf Nurkic",
    "ir": null,
    "wk": 0,
-   "title": 0.0343
+   "title": 0.045
   },
   {
    "add": "Jabari Smith Jr.",
    "drop": "AJ Dybantsa",
    "ir": null,
    "wk": 0,
-   "title": 0.0196
+   "title": 0.026
   },
   {
    "add": "Zach Edey",
    "drop": "Brandon Miller",
    "ir": null,
    "wk": 0,
-   "title": 0.0155
+   "title": 0.022
   },
   {
-   "add": "Neemias Queta",
-   "drop": "Daniel Gafford",
+   "add": "Daniel Gafford",
+   "drop": "Neemias Queta",
    "ir": null,
    "wk": 0,
-   "title": 0.0141
+   "title": 0.0144
   }
  ],
- "createdAt": "2026-12-05T04:45:57.149Z",
- "id": "20261205T0445",
- "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|Daniel Gafford|James Harden|Jeremiah Fears|Jusuf Nurkic|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Karl-Anthony Towns|Norman Powell",
- "newItems": []
+ "createdAt": "2026-12-05T10:45:52.690Z",
+ "id": "20261205T1045",
+ "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Jusuf Nurkic|Kyrie Irving|Michael Porter Jr.|Neemias Queta|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Karl-Anthony Towns|Norman Powell",
+ "newItems": [
+  1,
+  2
+ ]
 }
