@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-06T05:58+09:00",
+ "asOf": "2026-12-06T06:45+09:00",
  "scoringPeriodId": 47,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -1138,7 +1138,7 @@
    "name": "Jrue Holiday",
    "pro": "POR",
    "waiverClears": "2026-12-06 17:00 KST",
-   "inj": "DAY_TO_DAY",
+   "inj": "OUT",
    "droppedBy": {
     "by": "KOO",
     "at": "2026-12-05 15:11 KST"
