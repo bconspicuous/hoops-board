@@ -1,8 +1,8 @@
 {
- "date": "2026-12-04",
- "scoringPeriodId": 46,
- "hash": "ea8a7cd7e8",
- "createdKST": "2026-12-05T13:48+09:00",
+ "date": "2026-12-05",
+ "scoringPeriodId": 47,
+ "hash": "73be228a23",
+ "createdKST": "2026-12-05T19:47+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -27,8 +27,8 @@
   {
    "slot": "SF",
    "cur": "SF",
-   "name": "Julian Champagnie",
-   "pro": "SAS",
+   "name": "Paul George",
+   "pro": "BOS",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -36,8 +36,8 @@
   {
    "slot": "PF",
    "cur": "PF",
-   "name": "Paul George",
-   "pro": "BOS",
+   "name": "Julian Champagnie",
+   "pro": "SAS",
    "game": false,
    "inj": "ACTIVE",
    "out": false
