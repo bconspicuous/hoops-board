@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05T17:32+09:00",
+ "asOf": "2026-12-05T19:45+09:00",
  "scoringPeriodId": 47,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -1129,17 +1129,6 @@
    "droppedBy": {
     "by": "JYP",
     "at": "2026-12-05 01:57 KST"
-   }
-  },
-  {
-   "id": 4997526,
-   "name": "Ousmane Dieng",
-   "pro": "MIL",
-   "waiverClears": "2026-12-05 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "KOO",
-    "at": "2026-12-03 21:48 KST"
    }
   },
   {
