@@ -1,7 +1,7 @@
 {
  "week": 7,
  "opp": "Brand_New_Neo_HJ",
- "acqLeft": 2,
+ "acqLeft": 1,
  "dropCandidates": [
   "Brandon Miller",
   "Jeremiah Fears",
@@ -11,15 +11,15 @@
  ],
  "base": {
   "wk": 5.5,
-  "champ": 0.1188,
-  "p1": 0.0655,
-  "epct": 0.5171
+  "champ": 0.1051,
+  "p1": 0.063,
+  "epct": 0.514
  },
  "protect": [
   "Shai Gilgeous-Alexander",
   "Anthony Davis",
-  "Kyrie Irving",
   "James Harden",
+  "Kyrie Irving",
   "Tyler Herro",
   "Austin Reaves",
   "Michael Porter Jr.",
@@ -50,12 +50,12 @@
    "drop": "Jeremiah Fears",
    "ir": null,
    "weekGain": 0,
-   "titleGain": 0.0385,
-   "p1Gain": 0.0428,
-   "epctGain": 0.0092,
+   "titleGain": 0.0368,
+   "p1Gain": 0.0434,
+   "epctGain": 0.0115,
    "addTeam": "CHI",
    "addPos": "PF,C",
-   "dropValue": -4.55,
+   "dropValue": -4.54,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -70,41 +70,14 @@
   },
   {
    "n": 2,
-   "kind": "add/drop",
-   "add": "Robert Williams III",
-   "addEspnId": 4066211,
-   "addOwner": "FA",
-   "drop": "Jusuf Nurkic",
-   "ir": null,
-   "weekGain": 0,
-   "titleGain": 0.0364,
-   "p1Gain": 0.0332,
-   "epctGain": 0.009,
-   "addTeam": "POR",
-   "addPos": "C",
-   "dropValue": -4.94,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "O",
-    "injury": "Illness",
-    "returnDate": "2026-12-05",
-    "report": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
-    "g": 16,
-    "min": 16.6
-   },
-   "firstProposedAt": "2026-12-04T21:45:53.746Z"
-  },
-  {
-   "n": 3,
    "kind": "activate",
    "ir": "Karl-Anthony Towns",
    "drop": "Brandon Miller",
    "weekGain": 0,
-   "titleGain": 0.1354,
-   "p1Gain": 0.189,
+   "titleGain": 0.1338,
+   "p1Gain": 0.1962,
    "epctGain": 0.0313,
-   "dropValue": -4.99,
+   "dropValue": -4.98,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
    "addHealth": null,
@@ -125,43 +98,39 @@
    "drop": "Jeremiah Fears",
    "ir": null,
    "wk": 0,
-   "title": 0.0385
+   "title": 0.0368
   },
   {
    "add": "Robert Williams III",
    "drop": "Jusuf Nurkic",
    "ir": null,
    "wk": 0,
-   "title": 0.0364
-  },
-  {
-   "add": "Isaiah Hartenstein",
-   "drop": "Daniel Gafford",
-   "ir": null,
-   "wk": 0,
-   "title": 0.0338
+   "title": 0.0343
   },
   {
    "add": "Jabari Smith Jr.",
    "drop": "AJ Dybantsa",
    "ir": null,
    "wk": 0,
-   "title": 0.0199
+   "title": 0.0196
   },
   {
    "add": "Zach Edey",
    "drop": "Brandon Miller",
    "ir": null,
    "wk": 0,
-   "title": 0.0145
+   "title": 0.0155
+  },
+  {
+   "add": "Neemias Queta",
+   "drop": "Daniel Gafford",
+   "ir": null,
+   "wk": 0,
+   "title": 0.0141
   }
  ],
- "createdAt": "2026-12-04T21:45:53.746Z",
- "id": "20261204T2145",
+ "createdAt": "2026-12-05T04:45:57.149Z",
+ "id": "20261205T0445",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|Daniel Gafford|James Harden|Jeremiah Fears|Jusuf Nurkic|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Karl-Anthony Towns|Norman Powell",
- "newItems": [
-  1,
-  2,
-  3
- ]
+ "newItems": []
 }
