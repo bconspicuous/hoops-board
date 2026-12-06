@@ -1,7 +1,7 @@
 {
  "id": 504060248,
  "seasonId": 2027,
- "scoringPeriodId": 47,
+ "scoringPeriodId": 48,
  "status": {
   "activatedDate": 1792386090779,
   "createdAsLeagueType": 3,
@@ -23,10 +23,10 @@
   "isWaiverOrderEdited": false,
   "lastUpdateInfo": {
    "clientAddress": null,
-   "platform": "lm-processor",
-   "source": "NightlyLeagueUpdateTaskProcessor"
+   "platform": null,
+   "source": "{B501DD34-C95D-428E-AD3C-B82D4A93004A}"
   },
-  "latestScoringPeriod": 47,
+  "latestScoringPeriod": 48,
   "previousSeasons": [
    2021,
    2022,
@@ -35,7 +35,7 @@
    2025,
    2026
   ],
-  "standingsUpdateDate": 1796459648969,
+  "standingsUpdateDate": 1796545120245,
   "teamsJoined": 10,
   "transactionScoringPeriod": 48,
   "waiverLastExecutionDate": 1796459648928,

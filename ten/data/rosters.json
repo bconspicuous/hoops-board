@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-06T13:44+09:00",
+ "asOf": "2026-12-06T17:18+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -46,7 +46,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 248,
+    "moveToActive": 253,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -71,7 +71,7 @@
     "Karl-Anthony Towns",
     "John Collins",
     "Scoot Henderson",
-    "Kris Murray"
+    "Kyle Kuzma"
    ],
    "ir": [
     "Paolo Banchero"
@@ -96,7 +96,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 148,
+    "moveToActive": 151,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -116,16 +116,14 @@
     "Kyrie Irving",
     "Desmond Bane",
     "Ty Jerome",
+    "Brandon Ingram",
     "Davion Mitchell",
     "Kyshawn George",
     "Cedric Coward",
     "Aday Mara",
-    "Isaiah Joe",
-    "Toumani Camara"
+    "Wendell Carter Jr."
    ],
-   "ir": [
-    "Brandon Ingram"
-   ],
+   "ir": [],
    "record": {
     "wins": 36,
     "losses": 27,
@@ -146,7 +144,7 @@
      "7": 4
     },
     "misc": 0,
-    "moveToActive": 207,
+    "moveToActive": 214,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -196,7 +194,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 155,
+    "moveToActive": 157,
     "moveToIR": 18,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -244,7 +242,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 125,
+    "moveToActive": 127,
     "moveToIR": 4,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -269,7 +267,7 @@
     "Anthony Black",
     "Jusuf Nurkic",
     "Mikal Bridges",
-    "Daniss Jenkins"
+    "Bones Hyland"
    ],
    "ir": [
     "Jalen Duren"
@@ -294,7 +292,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 149,
+    "moveToActive": 152,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -344,7 +342,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 146,
+    "moveToActive": 148,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -394,7 +392,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 158,
+    "moveToActive": 159,
     "moveToIR": 11,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -469,7 +467,7 @@
     "Dylan Harper",
     "Cameron Johnson",
     "P.J. Washington",
-    "Tre Jones"
+    "Collin Gillespie"
    ],
    "ir": [
     "Zach LaVine"
@@ -482,18 +480,18 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 11,
-    "drops": 10,
+    "acquisitions": 12,
+    "drops": 11,
     "matchupAcquisitionTotals": {
      "2": 2,
      "3": 1,
      "4": 2,
      "5": 1,
      "6": 3,
-     "7": 2
+     "7": 3
     },
     "misc": 0,
-    "moveToActive": 122,
+    "moveToActive": 125,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,

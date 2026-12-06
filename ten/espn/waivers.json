@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-06T13:45+09:00",
- "scoringPeriodId": 47,
+ "asOf": "2026-12-06T17:19+09:00",
+ "scoringPeriodId": 48,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -22,7 +22,7 @@
    "team": "KWNG",
    "name": "Saving PakPaks",
    "rank": 1,
-   "acq": 11
+   "acq": 12
   },
   {
    "team": "TBG",
@@ -107,6 +107,30 @@
  ],
  "transactions": [
   {
+   "id": "f6ec6051-c22b-4243-943c-312132a10663",
+   "team": "KWNG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-06 14:20 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Collin Gillespie",
+     "from": "FA",
+     "to": "KWNG"
+    },
+    {
+     "type": "DROP",
+     "player": "Tre Jones",
+     "from": "KWNG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
    "id": "ccf36b71-3463-48ee-a12c-f21d86a2f9d8",
    "team": "SMS",
    "mine": false,
@@ -117,7 +141,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "3134907",
+     "player": "Kyle Kuzma",
      "from": "FA",
      "to": "SMS"
     },
@@ -159,7 +183,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4592492",
+     "player": "Bones Hyland",
      "from": "FA",
      "to": "Doo"
     },
@@ -183,7 +207,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4277847",
+     "player": "Wendell Carter Jr.",
      "from": "FA",
      "to": "SONG"
     },
@@ -825,7 +849,7 @@
     },
     {
      "type": "DROP",
-     "player": "4277847",
+     "player": "Wendell Carter Jr.",
      "from": "IYH",
      "to": "FA"
     }
@@ -1041,174 +1065,6 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "e7c7107a-9b35-4e40-84e4-42530bfcafe2",
-   "team": "GGAM",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-29 12:29 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Peyton Watson",
-     "from": "FA",
-     "to": "GGAM"
-    },
-    {
-     "type": "DROP",
-     "player": "Nic Claxton",
-     "from": "GGAM",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "e2bbdb55-8c4f-48b1-b8dd-48bfbde9c9b1",
-   "team": "GGAM",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-29 12:01 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Collin Gillespie",
-     "from": "FA",
-     "to": "GGAM"
-    },
-    {
-     "type": "DROP",
-     "player": "Kelly Oubre Jr.",
-     "from": "GGAM",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "57f5a1ac-f5e6-4768-a3ab-15e423f0f45c",
-   "team": "Doo",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-29 09:31 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Mikal Bridges",
-     "from": "FA",
-     "to": "Doo"
-    },
-    {
-     "type": "DROP",
-     "player": "3134907",
-     "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "245fb113-56aa-43fb-a125-915940f7f7f0",
-   "team": "Doo",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-29 09:30 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Jusuf Nurkic",
-     "from": "FA",
-     "to": "Doo"
-    },
-    {
-     "type": "DROP",
-     "player": "Charles Bassey",
-     "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "67502c7a-0e8f-4e17-a9d0-c673824a7371",
-   "team": "SMS",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-29 07:42 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Scoot Henderson",
-     "from": "FA",
-     "to": "SMS"
-    },
-    {
-     "type": "DROP",
-     "player": "Toumani Camara",
-     "from": "SMS",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "ff099a80-6333-4a1c-998e-e3f9f2152977",
-   "team": "SMS",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-29 07:35 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Toumani Camara",
-     "from": "FA",
-     "to": "SMS"
-    },
-    {
-     "type": "DROP",
-     "player": "Ryan Rollins",
-     "from": "SMS",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "9168e604-a023-44e1-9a2a-a873753d6fdb",
-   "team": "GTD",
-   "mine": true,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-11-28 19:56 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Alex Caruso",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Quentin Grimes",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
@@ -1265,6 +1121,17 @@
    "droppedBy": {
     "by": "SONG",
     "at": "2026-12-06 09:56 KST"
+   }
+  },
+  {
+   "id": 4395626,
+   "name": "Tre Jones",
+   "pro": "CHI",
+   "waiverClears": "2026-12-07 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "KWNG",
+    "at": "2026-12-06 14:20 KST"
    }
   },
   {
