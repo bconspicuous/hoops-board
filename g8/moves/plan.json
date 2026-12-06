@@ -11,9 +11,9 @@
  ],
  "base": {
   "wk": 7,
-  "champ": 0.1775,
-  "p1": 0.1694,
-  "epct": 0.5298
+  "champ": 0.1779,
+  "p1": 0.1973,
+  "epct": 0.5323
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -36,7 +36,7 @@
   {
    "kind": "ir-ineligible",
    "player": "Karl-Anthony Towns",
-   "status": "DTD",
+   "status": "정상",
    "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
   }
  ],
@@ -50,12 +50,12 @@
    "drop": "Jeremiah Fears",
    "ir": null,
    "weekGain": 0,
-   "titleGain": 0.065,
-   "p1Gain": 0.1011,
-   "epctGain": 0.0138,
+   "titleGain": 0.0627,
+   "p1Gain": 0.0995,
+   "epctGain": 0.0127,
    "addTeam": "CHA",
    "addPos": "PF,C",
-   "dropValue": -4.55,
+   "dropValue": -4.56,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -74,18 +74,18 @@
    "ir": "Karl-Anthony Towns",
    "drop": "Brandon Miller",
    "weekGain": 0,
-   "titleGain": 0.1661,
-   "p1Gain": 0.2944,
-   "epctGain": 0.0308,
-   "dropValue": -4.98,
+   "titleGain": 0.1652,
+   "p1Gain": 0.2889,
+   "epctGain": 0.0309,
+   "dropValue": -5,
    "status": "proposed",
-   "note": "IR 복귀(상태 DTD)",
+   "note": "IR 복귀(상태 정상)",
    "addHealth": null,
    "irHealth": {
-    "status": "DTD",
-    "injury": "Achilles",
-    "returnDate": "2026-12-06",
-    "report": "Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports.",
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
     "g": 20,
     "min": 32.6
    },
@@ -98,41 +98,39 @@
    "drop": "Jeremiah Fears",
    "ir": null,
    "wk": 0,
-   "title": 0.065
+   "title": 0.0627
   },
   {
    "add": "Robert Williams III",
    "drop": "Jusuf Nurkic",
    "ir": null,
    "wk": 0,
-   "title": 0.0292
-  },
-  {
-   "add": "Jalen Smith",
-   "drop": "AJ Dybantsa",
-   "ir": null,
-   "wk": 0,
-   "title": 0.0262
-  },
-  {
-   "add": "Zach Edey",
-   "drop": "Brandon Miller",
-   "ir": null,
-   "wk": 0,
-   "title": 0.0234
+   "title": 0.0519
   },
   {
    "add": "Daniel Gafford",
    "drop": "Neemias Queta",
    "ir": null,
    "wk": 0,
-   "title": 0.0219
+   "title": 0.0226
+  },
+  {
+   "add": "Jalen Smith",
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "wk": 0,
+   "title": 0.0225
+  },
+  {
+   "add": "Zach Edey",
+   "drop": "Brandon Miller",
+   "ir": null,
+   "wk": 0,
+   "title": 0.0192
   }
  ],
- "createdAt": "2026-12-05T21:47:27.647Z",
- "id": "20261205T2147",
+ "createdAt": "2026-12-06T04:45:49.963Z",
+ "id": "20261206T0445",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Jusuf Nurkic|Kyrie Irving|Michael Porter Jr.|Neemias Queta|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Karl-Anthony Towns|Norman Powell",
- "newItems": [
-  1
- ]
+ "newItems": []
 }
