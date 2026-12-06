@@ -1,7 +1,7 @@
 {
- "planId": "20261206T0445",
+ "planId": "20261206T1045",
  "mode": "dry",
- "at": "2026-12-05T23:46-05:00",
+ "at": "2026-12-06T05:46-05:00",
  "items": [
   {
    "n": 1,
@@ -19,22 +19,20 @@
   },
   {
    "n": 2,
-   "kind": "activate",
+   "kind": "ir",
    "checks": [
-    "✓ checks passed"
+    "✗ Jusuf Nurkic is ACTIVE — not IR-eligible",
+    "✗ not executable"
    ],
-   "ok": true,
+   "ok": false,
    "add": null,
-   "drop": "Brandon Miller",
-   "ir": "Karl-Anthony Towns"
+   "drop": null,
+   "ir": "Jusuf Nurkic"
   }
  ],
- "ok": true,
- "scoringPeriodId": 47,
+ "ok": false,
+ "scoringPeriodId": 48,
  "matchupPeriod": 7,
  "addsUsed": 6,
- "rosterMatchesPlan": true,
- "irNotOut": [
-  "Karl-Anthony Towns (ACTIVE)"
- ]
+ "rosterMatchesPlan": true
 }
