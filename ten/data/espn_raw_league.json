@@ -23,8 +23,8 @@
   "isWaiverOrderEdited": false,
   "lastUpdateInfo": {
    "clientAddress": null,
-   "platform": null,
-   "source": "{B501DD34-C95D-428E-AD3C-B82D4A93004A}"
+   "platform": "lm-processor",
+   "source": "NightlyLeagueUpdateTaskProcessor"
   },
   "latestScoringPeriod": 48,
   "previousSeasons": [
@@ -35,10 +35,10 @@
    2025,
    2026
   ],
-  "standingsUpdateDate": 1796545120245,
+  "standingsUpdateDate": 1796546829822,
   "teamsJoined": 10,
   "transactionScoringPeriod": 48,
-  "waiverLastExecutionDate": 1796459648928,
+  "waiverLastExecutionDate": 1796546829699,
   "waiverProcessStatus": {
    "2026-10-22T07:20:10.595+00:00": 8,
    "2026-11-04T08:03:23.901+00:00": 1,
