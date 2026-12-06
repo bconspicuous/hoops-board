@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-06T06:44+09:00",
+ "asOf": "2026-12-06T13:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -158,6 +158,20 @@
    "long": "The rookie forward went down during Wednesday's loss to the Spurs, and he now needs surgery to repair a fractured right hand. More pressure will likely fall on Josh Giddey going forward, while the likes of Tre Jones and Isaac Okoro will have a chance for added streaming value."
   },
   {
+   "player": "Jarrett Allen",
+   "team": "CLE",
+   "status": "Day-To-Day",
+   "date": "2026-12-05T22:07Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-06",
+   "detail": "Strain",
+   "side": "Right",
+   "injury": "Oblique",
+   "fantasyStatus": "GTD",
+   "short": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
+   "long": "Allen is coming off a 22-point, 12-rebound double-double in Thursday's 116-104 win over the Bulls. He's at risk of missing his first game since the victory over Dallas on Nov. 14. If Allen can't suit up against the Magic, Thomas Bryant may be in line to handle the bulk of the minutes in the middle."
+  },
+  {
    "player": "Norchad Omier",
    "team": "CLE",
    "status": "Out",
@@ -284,6 +298,34 @@
    "long": "Jones is dealing with a thumb sprain, and it sounds like Denver wants him to head for further testing. As a result, the swingman could be facing a multi-week absence. Julian Strawther is worth considering in deeper fantasy leagues while Jones is on the mend."
   },
   {
+   "player": "Paul Reed",
+   "team": "DET",
+   "status": "Day-To-Day",
+   "date": "2026-12-06T04:12Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-10",
+   "detail": null,
+   "side": "Right",
+   "injury": "Ankle",
+   "fantasyStatus": "GTD",
+   "short": "Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes.",
+   "long": "Reed tweaked his ankle in the third quarter. He was initially listed as questionable to return, though he never made it back on the court. With the Pistons still down Jalen Duren (ankle), the team may have to play smaller than normal if Reed is forced to miss time moving forward. Tolu Smith, who logged four minutes Saturday, could also see more action in the middle."
+  },
+  {
+   "player": "Javonte Green",
+   "team": "DET",
+   "status": "Out",
+   "date": "2026-12-06T02:03Z",
+   "type": "out",
+   "returnDate": "2026-12-13",
+   "detail": null,
+   "side": "Left",
+   "injury": "Groin",
+   "fantasyStatus": "OUT",
+   "short": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+   "long": "Green has reached double figures in scoring in two of his last four appearances entering the meeting with Boston, so the injury isn't good news for a Pistons team that is down Cade Cunningham (knee) and Jalen Duren (ankle). With the 33-year-old veteran done for the evening, Elijah Harkless and Ron Holland could see more action."
+  },
+  {
    "player": "Cade Cunningham",
    "team": "DET",
    "status": "Out",
@@ -382,6 +424,34 @@
    "long": "Butler, who underwent surgery after suffering the injury Jan. 19, has progressed to individual court work but still has several rehabilitation milestones to clear. His next step involves landing comfortably after a game-speed jump. Coach Steve Kerr is hopeful Butler can rejoin Golden State for the latter portion of the season, though no official return date has been announced. The 37-year-old forward remains a significant part of the Warriors' plans and could provide a substantial boost during the second half of the campaign."
   },
   {
+   "player": "Tari Eason",
+   "team": "HOU",
+   "status": "Day-To-Day",
+   "date": "2026-12-05T23:21Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-06",
+   "detail": null,
+   "side": null,
+   "injury": "Illness",
+   "fantasyStatus": "GTD",
+   "short": "Eason (illness) is questionable for Sunday's game against the Suns.",
+   "long": "Eason has yet to miss a game this season, but he's iffy for Sunday's home tilt due to an illness. If he's unable to play, Bogdan Bogdanovic and Isaiah Crawford would see an uptick in minutes off the bench."
+  },
+  {
+   "player": "Isaiah Crawford",
+   "team": "HOU",
+   "status": "Day-To-Day",
+   "date": "2026-12-05T23:18Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-06",
+   "detail": null,
+   "side": "Left",
+   "injury": "Knee",
+   "fantasyStatus": "GTD",
+   "short": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
+   "long": "Crawford has missed the last two games. However, he's averaged 5.4 minutes per outing during the 2026-27 campaign, so his status for Sunday's meeting with the Suns won't have much of an effect on the rotation."
+  },
+  {
    "player": "Quenton Jackson",
    "team": "IND",
    "status": "Out",
@@ -452,58 +522,16 @@
    "long": "Niederhauser is under the weather and managing toe soreness. Meanwhile, Isaiah Jackson should have the backup center spot behind Brook Lopez all to himself until Niederhauser is ready to suit back up."
   },
   {
-   "player": "Darius Garland",
-   "team": "LAC",
-   "status": "Day-To-Day",
-   "date": "2026-12-03T15:05Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-06",
-   "detail": "Soreness",
-   "side": "Right",
-   "injury": "Groin",
-   "fantasyStatus": "GTD",
-   "short": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
-   "long": "Garland will have three days to recover before Sunday's rematch against Minnesota. Keaton Wagler, who scored a career-high 29 points Wednesday, would be in line for increased ball-handling responsibilities if Garland misses time."
-  },
-  {
-   "player": "Brandon Ingram",
-   "team": "LAC",
-   "status": "Day-To-Day",
-   "date": "2026-12-03T06:04Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-06",
-   "detail": null,
-   "side": null,
-   "injury": "Achilles",
-   "fantasyStatus": "GTD",
-   "short": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
-   "long": "The star forward is sitting out the second half of this back-to-back set. Kris Dunn is the most likely candidate to rejoin the starting lineup in Ingram's stead Wednesday."
-  },
-  {
-   "player": "Rui Hachimura",
-   "team": "LAC",
-   "status": "Day-To-Day",
-   "date": "2026-12-03T06:04Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-06",
-   "detail": null,
-   "side": null,
-   "injury": "Hamstring",
-   "fantasyStatus": "GTD",
-   "short": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
-   "long": "Hachimura is out with hamstring soreness, but he's not expected to miss much time. His next chance to play will come Sunday in a rematch against the Timberwolves, but that game will be played in Minnesota. With Hachimura out, Kobe Sanders could be in line for a bigger role in the Clippers' frontcourt."
-  },
-  {
    "player": "Bradley Beal",
    "team": "LAC",
    "status": "Out",
    "date": "2026-10-15T01:03Z",
    "type": "out",
-   "returnDate": "2026-12-06",
+   "returnDate": "2026-12-10",
    "detail": "Inflammation",
    "side": "Right",
    "injury": "Knee",
-   "fantasyStatus": "GTD",
+   "fantasyStatus": "OUT",
    "short": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
    "long": "Beal is dealing with knee inflammation that will keep him sidelined for Opening Night. While it's unclear how long the Clippers will be without the veteran guard, Darius Garland, Keaton Wagler and Kris Dunn should dominate the backcourt minutes in his absence. Beal's 2025-26 campaign was cut short by a hip injury after he averaged 8.2 points and 1.7 assists in 20.6 minutes across just six regular-season appearances."
   },
@@ -520,20 +548,6 @@
    "fantasyStatus": "OUT",
    "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "long": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation."
-  },
-  {
-   "player": "Matisse Thybulle",
-   "team": "LAL",
-   "status": "Day-To-Day",
-   "date": "2026-12-03T05:42Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-06",
-   "detail": null,
-   "side": "Right",
-   "injury": "Ribs",
-   "fantasyStatus": "GTD",
-   "short": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 11 minutes.",
-   "long": "Thybulle exited earlier in the contest but managed to return to start the second half. However, after a few minutes, he left the floor and went to the locker room. With Thybulle now out for the remainder of the meeting with New Orleans, Quentin Grimes and Ziaire Williams should see more action."
   },
   {
    "player": "Scotty Pippen Jr.",
@@ -623,29 +637,15 @@
    "player": "Kasparas Jakucionis",
    "team": "MIL",
    "status": "Out",
-   "date": "2026-12-03T15:34Z",
+   "date": "2026-12-05T23:55Z",
    "type": "out",
    "returnDate": "2026-12-06",
    "detail": null,
    "side": null,
    "injury": "Coach's Decision",
    "fantasyStatus": "GTD",
-   "short": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
-   "long": "Jakucionis could return to action at the NBA level Sunday against the Jazz after recovering from an ankle injury and logging 13 minutes in the G League team's win over the Cleveland Charge on Wednesday. His addition to the parent team's rotation will restore some of the squad's depth behind starters Ryan Rollins and Tyler Herro, potentially pushing AJ Green to a limited role. Jakucionis is averaging 8.2 points, 2.5 rebounds and 3.3 assists in 17.6 minutes per game in the NBA season."
-  },
-  {
-   "player": "Cormac Ryan",
-   "team": "MIL",
-   "status": "Day-To-Day",
-   "date": "2026-12-02T16:01Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-05",
-   "detail": "Soreness",
-   "side": "Left",
-   "injury": "Ankle",
-   "fantasyStatus": "GTD",
-   "short": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
-   "long": "Ryan provided Milwaukee with a perimeter scoring option, but he also committed three turnovers and finished without an assist. His outside shooting could help his case for additional opportunities, although his regular-season role remains dicey at best."
+   "short": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
+   "long": "Jakucionis has spent time in the G League of late. He was recalled by the Bucks on Thursday, though he still appeared on the injury report due to an ankle issue. The 20-year-old is averaging 8.2 points, 2.5 rebounds and 3.3 assists over 17.6 minutes per contest."
   },
   {
    "player": "Myles Turner",
@@ -662,32 +662,18 @@
    "long": "Turner's absence should open additional frontcourt opportunities for Kel'el Ware, who delivered a career-best performance Saturday. Ware is the leading candidate for an expanded role, while Pete Nance and Ousmane Dieng could also benefit from the available minutes."
   },
   {
-   "player": "Rudy Gobert",
-   "team": "MIN",
-   "status": "Day-To-Day",
-   "date": "2026-12-03T06:04Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-06",
-   "detail": null,
-   "side": null,
-   "injury": "Foot",
-   "fantasyStatus": "GTD",
-   "short": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",
-   "long": "Gobert is slated to miss just his second contest of the season due to a lingering foot issue. Joan Beringer will likely replace Gobert in the starting lineup, while Trey Lyles and Cody Williams should see an uptick in minutes off the bench."
-  },
-  {
    "player": "LaMelo Ball",
    "team": "MIN",
    "status": "Out",
-   "date": "2026-12-02T15:51Z",
+   "date": "2026-12-05T22:10Z",
    "type": "out",
-   "returnDate": "2026-12-06",
+   "returnDate": "2026-12-10",
    "detail": "Sprain",
    "side": "Left",
    "injury": "Ankle",
-   "fantasyStatus": "GTD",
-   "short": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
-   "long": "Ball will miss a fourth consecutive contest due to a sprained left ankle, though he's still considered day-to-day moving forward. His next opportunity to play will come in Sunday's rematch against the Clippers. Terrence Shannon figures to draw another start Wednesday in Ball's absence."
+   "fantasyStatus": "OUT",
+   "short": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
+   "long": "Ball will miss a fifth consecutive contest due to a left ankle sprain, leaving additional minutes available for the likes of Terrence Shannon, Bones Hyland and Zyon Pullin. Ball's next opportunity to suit up will come Thursday at Sacramento."
   },
   {
    "player": "Jaylen Clark",
@@ -790,44 +776,30 @@
   {
    "player": "Jordan Clarkson",
    "team": "NY",
-   "status": "Day-To-Day",
-   "date": "2026-12-05T18:38Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-06",
-   "detail": null,
+   "status": "Out",
+   "date": "2026-12-05T22:13Z",
+   "type": "out",
+   "returnDate": "2026-12-10",
+   "detail": "Plantar Fasciitis",
    "side": "Right",
    "injury": "Foot",
-   "fantasyStatus": "GTD",
-   "short": "Clarkson (foot) didn't participate in Saturday's practice, Jared Schwartz of the New York Post reports.",
-   "long": "Clarkson is in danger of missing Sunday's game against the Wizards due to right plantar fasciitis, which would mark his third consecutive contest on the inactive list. He can be considered highly questionable for Sunday until the Knicks provide an update on his status."
+   "fantasyStatus": "OUT",
+   "short": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
+   "long": "Clarkson will be held out of a third consecutive contest due to plantar fasciitis. The veteran wing's next opportunity to play will come Thursday at Charlotte."
   },
   {
-   "player": "Karl-Anthony Towns",
+   "player": "OG Anunoby",
    "team": "NY",
    "status": "Day-To-Day",
-   "date": "2026-12-05T18:36Z",
+   "date": "2026-12-05T22:06Z",
    "type": "day-to-day",
    "returnDate": "2026-12-06",
    "detail": "Soreness",
    "side": "Right",
-   "injury": "Achilles",
+   "injury": "Hamstring",
    "fantasyStatus": "GTD",
-   "short": "Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports.",
-   "long": "Towns appears to be trending in the right direction after missing Wednesday's loss to the Bucks in the second leg of a back-to-back set due to Achilles soreness. The star big man has scored at least 19 points in four of his last five outings, averaging 22.2 points, 11.4 rebounds, 5.4 assists, 1.6 blocks and 1.0 steals across 32.2 minutes per game during that span. He can be considered questionable for Sunday's game against Washington until the Knicks provide an update on his status."
-  },
-  {
-   "player": "Andre Drummond",
-   "team": "NY",
-   "status": "Out",
-   "date": "2026-12-05T18:36Z",
-   "type": "out",
-   "returnDate": "2026-12-06",
-   "detail": "Not Specified",
-   "side": null,
-   "injury": "Concussion",
-   "fantasyStatus": "GTD",
-   "short": "Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports.",
-   "long": "After getting some practice reps in with the Knicks' G League affiliate Thursday, Drummond did the same with the parent club on Saturday. It remains to be seen whether he'll return to action Sunday against Washington."
+   "short": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
+   "long": "A calf injury forced Anunoby to miss four games near the end of November, and he seems to be at risk of missing additional games now that he's picked up a hamstring issue. Landry Shamet would likely move back into the starting five if Anunoby is ruled out."
   },
   {
    "player": "Jaden Akins",
@@ -842,20 +814,6 @@
    "fantasyStatus": "GTD",
    "short": null,
    "long": null
-  },
-  {
-   "player": "Ajay Mitchell",
-   "team": "OKC",
-   "status": "Day-To-Day",
-   "date": "2026-12-03T04:05Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-06",
-   "detail": null,
-   "side": null,
-   "injury": "Undisclosed",
-   "fantasyStatus": "GTD",
-   "short": "Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assists over 31 minutes.",
-   "long": "Mitchell played nearly the entire game. However, his night came to an abrupt end due to an undisclosed injury after colliding with Nets forward Danny Wolf late in the fourth quarter. Oklahoma City has already had enough issues keeping players on the floor this season, so losing Mitchell wouldn't be an ideal scenario. If he misses time moving forward, Jared McCain, Nique Clifford and Alex Caruso should see more minutes, with one of them potentially entering the starting lineup."
   },
   {
    "player": "Jaylin Williams",
@@ -1029,15 +987,15 @@
    "player": "Dejounte Murray",
    "team": "PHX",
    "status": "Out",
-   "date": "2026-12-03T05:32Z",
+   "date": "2026-12-05T23:29Z",
    "type": "out",
    "returnDate": "2026-12-06",
    "detail": null,
    "side": null,
-   "injury": "Ankle",
+   "injury": "Not Injury Related",
    "fantasyStatus": "GTD",
-   "short": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
-   "long": "Murray has spent time with the Spurs, Hawks and Pelicans since entering the league in 2016. In 526 combined regular-season appearances for those clubs, he averaged 15.5 points, 5.8 rebounds, 5.4 assists and 1.5 steals over 29.3 minutes per contest. The 30-year-old isn't the most efficient shooter. He has also battled several injuries throughout his career. However, Murray is still considered one of the best two-way players in the NBA, and it's possible he can re-establish himself as an All-Star-caliber producer. His presence in Phoenix will give the team a true point guard and a player capable of taking pressure off Devin Booker moving forward."
+   "short": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
+   "long": "Phoenix acquired Murray from New Orleans on Dec. 2 in exchange for Jalen Green (illness). The former Pelican hasn't played since Nov. 11, and across nine outings in 2026-27, Murray's averaging 13.4 points, 4.6 rebounds, 4.4 assists, 1.6 steals and 0.9 threes in 31.3 minutes. If he does suit up, he'll be making his Suns' debut in Houston."
   },
   {
    "player": "Mark Williams",
@@ -1222,32 +1180,32 @@
    "long": "Toronto is already down a handful of players, but the list has grown a little longer now that Jackson-Davis is ruled out for the remainder of Wednesday's meeting with the Spurs. As a result, Nate Bittle is in line for more minutes."
   },
   {
+   "player": "Svi Mykhailiuk",
+   "team": "UTAH",
+   "status": "Out",
+   "date": "2026-12-06T00:07Z",
+   "type": "out",
+   "returnDate": "2026-12-10",
+   "detail": "Strain",
+   "side": "Left",
+   "injury": "Calf",
+   "fantasyStatus": "OUT",
+   "short": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
+   "long": "Mykhailiuk is set to miss a fourth consecutive game due to his strained left calf. His next opportunity to play will come Thursday in Los Angeles versus the Lakers."
+  },
+  {
    "player": "Josh Green",
    "team": "UTAH",
    "status": "Out",
-   "date": "2026-12-05T21:26Z",
+   "date": "2026-12-05T21:34Z",
    "type": "out",
    "returnDate": "2026-12-16",
    "detail": "Sprain",
    "side": "Right",
    "injury": "Ankle",
    "fantasyStatus": "OUT",
-   "short": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
-   "long": "Green sprained his right ankle during Tuesday's 114-110 win over Golden State. Brice Sensabaugh played 34 minutes off the bench with Green ruled out, and the former is likely to see a similar boost in opportunities versus Portland, while Josh Okogie and Cam Thomas could see their playing time increase as well."
-  },
-  {
-   "player": "Svi Mykhailiuk",
-   "team": "UTAH",
-   "status": "Out",
-   "date": "2026-12-03T01:05Z",
-   "type": "out",
-   "returnDate": "2026-12-06",
-   "detail": "Strain",
-   "side": "Left",
-   "injury": "Calf",
-   "fantasyStatus": "GTD",
-   "short": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
-   "long": "Mykhailiuk will miss a third consecutive game due to a left calf strain. His next chance to suit up will come Sunday against the Bucks."
+   "short": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+   "long": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined."
   },
   {
    "player": "Lauri Markkanen",
@@ -1276,6 +1234,20 @@
    "fantasyStatus": "OUT",
    "short": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
    "long": "Jackson sustained the injury early in Monday's loss to Memphis, and he's now expected to miss at least a month and a half of action. The star big man's absence creates a major void in the Utah lineup, one that is likely to be filled by a timeshare of Jaxson Hayes (shoulder), Kyle Filipowski and Mo Bamba. The Jazz could also shift Lauri Markkanen (wrist), when healthy, to the center spot at times, perhaps allowing Ace Bailey to spend more time at power forward."
+  },
+  {
+   "player": "Deandre Ayton",
+   "team": "WSH",
+   "status": "Day-To-Day",
+   "date": "2026-12-05T21:48Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-06",
+   "detail": null,
+   "side": null,
+   "injury": "Illness",
+   "fantasyStatus": "GTD",
+   "short": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks.",
+   "long": "Ayton is under the weather and could miss his first game of the season. The veteran big man's potential absence would open up additional minutes for Alex Sarr and Anthony Gill, while Anthony Davis could also see increased burn at center."
   },
   {
    "player": "Tristan Vukcevic",
