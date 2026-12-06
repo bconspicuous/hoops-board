@@ -1,7 +1,7 @@
 {
- "planId": "20261205T2147",
+ "planId": "20261206T0445",
  "mode": "dry",
- "at": "2026-12-05T16:48-05:00",
+ "at": "2026-12-05T23:46-05:00",
  "items": [
   {
    "n": 1,
@@ -35,6 +35,6 @@
  "addsUsed": 6,
  "rosterMatchesPlan": true,
  "irNotOut": [
-  "Karl-Anthony Towns (DAY_TO_DAY)"
+  "Karl-Anthony Towns (ACTIVE)"
  ]
 }
