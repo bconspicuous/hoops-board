@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07T05:58+09:00",
+ "asOf": "2026-12-07T06:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -620,6 +620,20 @@
    "long": "Saunders is still on the mend from a torn right ACL that he suffered during his final year at BYU. However, he has been cleared for on-court activities and will be allowed to practice with the Grizzlies now that he's officially signed with the team."
   },
   {
+   "player": "Pelle Larsson",
+   "team": "MIA",
+   "status": "Day-To-Day",
+   "date": "2026-12-06T20:52Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-07",
+   "detail": "Sprain",
+   "side": "Right",
+   "injury": "Ankle",
+   "fantasyStatus": "GTD",
+   "short": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
+   "long": "Larsson sprained his right ankle during Thursday's win over Washington, and he was subsequently limited in Saturday's practice. He's been deemed questionable to suit up in Indiana, and if he's forced to sit, Myron Gardner and Ryan Conwell could earn additional minutes off the bench."
+  },
+  {
    "player": "Giannis Antetokounmpo",
    "team": "MIA",
    "status": "Day-To-Day",
@@ -632,34 +646,6 @@
    "fantasyStatus": "GTD",
    "short": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
    "long": "Antetokounmpo is dealing with toe soreness and could miss his second game of the season. If the superstar forward is unable to give it a go, Bobby Portis, Nikola Jovic and Andrew Wiggins would all be candidates for increased playing time. Antetokounmpo has averaged 29.2 points, 13.6 rebounds, 3.8 assists and 1.8 combined steals-plus-blocks in 33.2 minutes per game over his last five outings."
-  },
-  {
-   "player": "Pelle Larsson",
-   "team": "MIA",
-   "status": "Day-To-Day",
-   "date": "2026-12-05T17:41Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-07",
-   "detail": "Sprain",
-   "side": "Right",
-   "injury": "Ankle",
-   "fantasyStatus": "GTD",
-   "short": "Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports.",
-   "long": "Larsson suffered a sprained right ankle in Thursday's win over the Wizards and did not return. If the third-year swingman is forced to miss Monday's game at Indiana, Myron Gardner and Ryan Conwell could see increased playing time."
-  },
-  {
-   "player": "Kasparas Jakucionis",
-   "team": "MIL",
-   "status": "Out",
-   "date": "2026-12-05T23:55Z",
-   "type": "out",
-   "returnDate": "2026-12-06",
-   "detail": null,
-   "side": null,
-   "injury": "Coach's Decision",
-   "fantasyStatus": "GTD",
-   "short": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
-   "long": "Jakucionis has spent time in the G League of late. He was recalled by the Bucks on Thursday, though he still appeared on the injury report due to an ankle issue. The 20-year-old is averaging 8.2 points, 2.5 rebounds and 3.3 assists over 17.6 minutes per contest."
   },
   {
    "player": "Myles Turner",
@@ -746,46 +732,32 @@
    "long": "Edwards underwent debridement surgery in Minnesota, though the team did not provide a timetable for his return. The star guard is expected to make a full recovery, with additional updates coming as he progresses through rehabilitation. Based on previous reporting from ESPN's Shams Charania, Edwards could miss up to two months. Edwards was off to a scorching start this season, averaging 33.3 points, 4.8 rebounds, 3.5 assists and 2.0 steals across four appearances."
   },
   {
-   "player": "Jalen Green",
-   "team": "NO",
-   "status": "Day-To-Day",
-   "date": "2026-12-05T19:31Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-07",
-   "detail": null,
-   "side": null,
-   "injury": "Illness",
-   "fantasyStatus": "GTD",
-   "short": "Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports.",
-   "long": "The Pelicans traded Dejounte Murray (ankle) and draft capital to the Suns on Wednesday in exchange for Green. The 24-year-old shooting guard struggled in his first 20 regular-season appearances of the season, averaging 13.1 points, 3.6 rebounds, 3.0 assists and 0.9 steals across 27.3 minutes per contest. He'll look to bounce back with New Orleans, though he faces plenty of competition for usage."
-  },
-  {
-   "player": "Herbert Jones",
-   "team": "NO",
-   "status": "Day-To-Day",
-   "date": "2026-12-03T05:52Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-07",
-   "detail": "Tendinitis",
-   "side": "Right",
-   "injury": "Knee",
-   "fantasyStatus": "GTD",
-   "short": "Jones (knee) is out for Wednesday's game against the Lakers.",
-   "long": "Jones is missing back-to-back contests with knee tendinitis. His absence should keep Trendon Watford in the starting lineup and allow the struggling Saddiq Bey to see more playing time off the bench."
-  },
-  {
    "player": "Bennedict Mathurin",
    "team": "NO",
    "status": "Day-To-Day",
-   "date": "2026-12-03T05:51Z",
+   "date": "2026-12-06T21:29Z",
    "type": "day-to-day",
    "returnDate": "2026-12-07",
    "detail": null,
    "side": null,
    "injury": "Foot",
    "fantasyStatus": "GTD",
-   "short": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
-   "long": "Given that Wednesday is neither the front nor back end of a back-to-back for the Pelicans, it's unclear if Mathurin's absence with plantar fasciitis is for maintenance purposes or due to a re-aggravation of the issue. In any case, Jordan Poole should handle a larger role in the backcourt in Mathurin's place."
+   "short": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
+   "long": "Mathurin has missed 10 of the previous 12 games due to left plantar fasciitis, playing a total of just 16 minutes across his two outings during that span. Jalen Green (illness) is expected to make his Pelicans' debut, so if/when Mathurin returns, he'll have added competition for minutes in the backcourt."
+  },
+  {
+   "player": "Karlo Matkovic",
+   "team": "NO",
+   "status": "Day-To-Day",
+   "date": "2026-12-06T21:27Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-07",
+   "detail": "Soreness",
+   "side": "Left",
+   "injury": "Achilles",
+   "fantasyStatus": "GTD",
+   "short": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
+   "long": "Matkovic is dealing with left Achilles soreness but is expected to suit up Monday. He's totaled 14 minutes over two appearances in New Orleans' last four games, so the big man wouldn't be guaranteed a meaningful role if he's cleared to play."
   },
   {
    "player": "Julian Reese",
@@ -802,6 +774,20 @@
    "long": "Reese dropped a 15-point, 15-rebound double-double in the Squadron's win over the Mexico City Capitanes on Saturday and will return to the parent club ahead of its game Monday. Through five regular-season appearances at the NBA level this season, the big man is averaging 1.2 points and 1.0 rebounds in 5.4 minutes per tilt."
   },
   {
+   "player": "OG Anunoby",
+   "team": "NY",
+   "status": "Out",
+   "date": "2026-12-06T21:31Z",
+   "type": "out",
+   "returnDate": "2026-12-10",
+   "detail": "Soreness",
+   "side": "Right",
+   "injury": "Hamstring",
+   "fantasyStatus": "OUT",
+   "short": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+   "long": "After appearing in each of New York's last three games, Anunoby will be held out of Sunday's contest due to right hamstring tightness. Landry Shamet is the top candidate to enter the starting lineup in Anunoby's absence, while Mohamed Diawara could also see increased playing time."
+  },
+  {
    "player": "Jordan Clarkson",
    "team": "NY",
    "status": "Out",
@@ -814,20 +800,6 @@
    "fantasyStatus": "OUT",
    "short": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
    "long": "Clarkson will be held out of a third consecutive contest due to plantar fasciitis. The veteran wing's next opportunity to play will come Thursday at Charlotte."
-  },
-  {
-   "player": "OG Anunoby",
-   "team": "NY",
-   "status": "Day-To-Day",
-   "date": "2026-12-05T22:06Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-06",
-   "detail": "Soreness",
-   "side": "Right",
-   "injury": "Hamstring",
-   "fantasyStatus": "GTD",
-   "short": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
-   "long": "A calf injury forced Anunoby to miss four games near the end of November, and he seems to be at risk of missing additional games now that he's picked up a hamstring issue. Landry Shamet would likely move back into the starting five if Anunoby is ruled out."
   },
   {
    "player": "Jaden Akins",
@@ -1166,18 +1138,32 @@
    "long": "Quaintance underwent right knee surgery in mid-July and remains without a clear timetable to return. He can be considered week-to-week until the Spurs offer an update on his progress."
   },
   {
+   "player": "Trayce Jackson-Davis",
+   "team": "TOR",
+   "status": "Out",
+   "date": "2026-12-06T21:14Z",
+   "type": "out",
+   "returnDate": "2026-12-10",
+   "detail": "Sprain",
+   "side": "Left",
+   "injury": "Ankle",
+   "fantasyStatus": "OUT",
+   "short": "Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "long": "Jackson-Davis sprained his ankle in Wednesday's loss to the Spurs and won't play Monday. The big man's next chance to play will come Thursday at Milwaukee. Collin Murray-Boyles could see a slight bump in minutes in Jackson-Davis' absence."
+  },
+  {
    "player": "RJ Barrett",
    "team": "TOR",
    "status": "Out",
-   "date": "2026-12-05T17:57Z",
+   "date": "2026-12-06T21:14Z",
    "type": "out",
-   "returnDate": "2026-12-13",
+   "returnDate": "2026-12-07",
    "detail": "Strain",
    "side": "Right",
    "injury": "Hamstring",
-   "fantasyStatus": "OUT",
-   "short": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports.",
-   "long": "Barrett hasn't played since Nov. 17 due to a right hamstring strain, though it's encouraging to hear he's making progress. The veteran swingman still has to go through live action in practice and can be considered week-to-week until the Raptors provide another update on his progress."
+   "fantasyStatus": "GTD",
+   "short": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "long": "Barrett continues to work his way back from a right hamstring strain, which has kept him sidelined since Nov. 17. He's missed seven consecutive games due to the injury, and if he's forced to miss an eighth Monday, Barrett's next chance to suit up will come Thursday in Milwaukee."
   },
   {
    "player": "Kawhi Leonard",
@@ -1192,20 +1178,6 @@
    "fantasyStatus": "OUT",
    "short": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
    "long": "Leonard is ramping up his activity level at practice, and he should be cleared to come back from knee swelling at some point in December. Until the star forward makes his long-awaited return, Ja'Kobe Walter is worth holding onto in the majority of fantasy leagues."
-  },
-  {
-   "player": "Trayce Jackson-Davis",
-   "team": "TOR",
-   "status": "Day-To-Day",
-   "date": "2026-12-03T05:54Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-07",
-   "detail": "Sprain",
-   "side": "Left",
-   "injury": "Ankle",
-   "fantasyStatus": "GTD",
-   "short": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "long": "Toronto is already down a handful of players, but the list has grown a little longer now that Jackson-Davis is ruled out for the remainder of Wednesday's meeting with the Spurs. As a result, Nate Bittle is in line for more minutes."
   },
   {
    "player": "Svi Mykhailiuk",
