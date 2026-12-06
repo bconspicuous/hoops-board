@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-06T06:44+09:00",
+ "asOf": "2026-12-06T13:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -84,8 +84,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 24,
-    "drops": 23,
+    "acquisitions": 25,
+    "drops": 24,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 3,
@@ -93,7 +93,7 @@
      "4": 7,
      "5": 3,
      "6": 3,
-     "7": 2
+     "7": 3
     },
     "misc": 0,
     "moveToActive": 148,
@@ -134,8 +134,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 32,
-    "drops": 31,
+    "acquisitions": 33,
+    "drops": 33,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 5,
@@ -143,10 +143,10 @@
      "4": 7,
      "5": 3,
      "6": 5,
-     "7": 3
+     "7": 4
     },
     "misc": 0,
-    "moveToActive": 206,
+    "moveToActive": 207,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -282,8 +282,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 25,
-    "drops": 24,
+    "acquisitions": 26,
+    "drops": 25,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 1,
@@ -291,7 +291,7 @@
      "4": 6,
      "5": 7,
      "6": 5,
-     "7": 2
+     "7": 3
     },
     "misc": 0,
     "moveToActive": 149,
@@ -524,8 +524,8 @@
    "Kon Knueppel",
    "Chet Holmgren",
    "Lauri Markkanen",
-   "Jrue Holiday",
    "CJ McCollum",
+   "Jrue Holiday",
    "Jaren Jackson Jr.",
    "Tobias Harris",
    "Jalen Williams",
@@ -535,7 +535,6 @@
    "Jerami Grant",
    "Shaedon Sharpe",
    "Cason Wallace",
-   "Andre Drummond",
    "Mark Williams",
    "Dereck Lively II",
    "Dennis Schroder",
@@ -547,11 +546,13 @@
    "Kasparas Jakucionis",
    "Jaylin Williams",
    "GG Jackson",
+   "Javonte Green",
    "Dean Wade",
    "Moritz Wagner",
    "Ben Simmons",
    "Justin Champagnie",
    "Svi Mykhailiuk",
+   "Jordan Clarkson",
    "Vit Krejci",
    "Sergio de Larrea",
    "Moses Moody",
@@ -560,20 +561,17 @@
    "Jayden Quaintance"
   ],
   "DTD": [
-   "Darius Garland",
-   "Rudy Gobert",
-   "Karl-Anthony Towns",
-   "Brandon Ingram",
-   "Rui Hachimura",
-   "Ajay Mitchell",
+   "Paul Reed",
+   "Jarrett Allen",
+   "OG Anunoby",
    "Jalen Green",
+   "Tari Eason",
+   "Deandre Ayton",
    "T.J. McConnell",
-   "Matisse Thybulle",
    "Pelle Larsson",
    "Bennedict Mathurin",
    "Luguentz Dort",
-   "Herbert Jones",
-   "Jordan Clarkson"
+   "Herbert Jones"
   ]
  }
 }
