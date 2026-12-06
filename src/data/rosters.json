@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07T05:57+09:00",
+ "asOf": "2026-12-07T06:44+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -176,6 +176,7 @@
   "Lauri Markkanen": "O",
   "Myles Turner": "O",
   "Norman Powell": "O",
+  "OG Anunoby": "O",
   "Chet Holmgren": "O",
   "Jaylen Brown": "O",
   "Zach LaVine": "O",
@@ -209,7 +210,6 @@
   "Quenton Jackson": "O",
   "Caleb Martin": "O",
   "Bradley Beal": "O",
-  "Kasparas Jakucionis": "O",
   "Jaylin Williams": "O",
   "GG Jackson": "O",
   "Dean Wade": "O",
@@ -220,9 +220,7 @@
   "Giannis Antetokounmpo": "DTD",
   "Jrue Holiday": "DTD",
   "Paul Reed": "DTD",
-  "OG Anunoby": "DTD",
   "Jarrett Allen": "DTD",
-  "Jalen Green": "DTD",
   "Jaden McDaniels": "DTD",
   "Egor Demin": "DTD",
   "Meleek Thomas": "DTD",
@@ -230,7 +228,6 @@
   "Pelle Larsson": "DTD",
   "Bennedict Mathurin": "DTD",
   "Luguentz Dort": "DTD",
-  "Herbert Jones": "DTD",
   "Javonte Green": "DTD"
  },
  "unsigned": [
@@ -261,11 +258,11 @@
   "Cameron Boozer": "2026-12-21",
   "Jerami Grant": "2026-12-08",
   "GG Jackson": "2027-01-18",
-  "Kasparas Jakucionis": "2026-12-06",
   "Myles Turner": "2027-01-12",
   "LaMelo Ball": "2026-12-10",
   "Donte DiVincenzo": "2027-01-03",
   "Anthony Edwards": "2026-12-21",
+  "OG Anunoby": "2026-12-10",
   "Jaylin Williams": "2026-12-10",
   "Cason Wallace": "2027-03-02",
   "Chet Holmgren": "2027-01-02",
@@ -279,7 +276,7 @@
   "Zach LaVine": "2026-12-16",
   "Ben Simmons": "2027-10-01",
   "Tobias Harris": "2026-12-08",
-  "RJ Barrett": "2026-12-13",
+  "RJ Barrett": "2026-12-07",
   "Kawhi Leonard": "2026-12-13",
   "Svi Mykhailiuk": "2026-12-10",
   "Lauri Markkanen": "2027-01-04",

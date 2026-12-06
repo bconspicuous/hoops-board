@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07T05:57+09:00",
+ "asOf": "2026-12-07T06:44+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -334,6 +334,7 @@
    "Lauri Markkanen",
    "Myles Turner",
    "Norman Powell",
+   "OG Anunoby",
    "Chet Holmgren",
    "Jaylen Brown",
    "Zach LaVine",
@@ -367,7 +368,6 @@
    "Quenton Jackson",
    "Caleb Martin",
    "Bradley Beal",
-   "Kasparas Jakucionis",
    "Jaylin Williams",
    "GG Jackson",
    "Dean Wade",
@@ -380,9 +380,7 @@
    "Giannis Antetokounmpo",
    "Jrue Holiday",
    "Paul Reed",
-   "OG Anunoby",
    "Jarrett Allen",
-   "Jalen Green",
    "Jaden McDaniels",
    "Egor Demin",
    "Meleek Thomas",
@@ -390,7 +388,6 @@
    "Pelle Larsson",
    "Bennedict Mathurin",
    "Luguentz Dort",
-   "Herbert Jones",
    "Javonte Green"
   ]
  }
