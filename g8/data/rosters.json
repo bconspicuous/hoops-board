@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-06T19:44+09:00",
+ "asOf": "2026-12-07T05:57+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -260,7 +260,8 @@
     "Joel Embiid",
     "Payton Pritchard",
     "Paul George",
-    "Jalen Green"
+    "Jalen Green",
+    "Peyton Watson"
    ],
    "ir": [
     "Caleb Wilson",
@@ -278,9 +279,9 @@
     "4": 5,
     "5": 2,
     "6": 3,
-    "7": 3
+    "7": 4
    },
-   "acqTotal": 16
+   "acqTotal": 17
   },
   {
    "name": "Brand_New_Neo_HJ",
@@ -318,16 +319,16 @@
     "4": 3,
     "5": 2,
     "6": 1,
-    "7": 4
+    "7": 4,
+    "8": 1
    },
-   "acqTotal": 26
+   "acqTotal": 27
   }
  ],
  "status": {
   "O": [
    "Paolo Banchero",
    "Damian Lillard",
-   "Jrue Holiday",
    "Stephen Curry",
    "Evan Mobley",
    "Lauri Markkanen",
@@ -353,6 +354,7 @@
    "Jalen Williams",
    "Kristaps Porzingis",
    "Jimmy Butler III",
+   "Deandre Ayton",
    "Scotty Pippen Jr.",
    "Jerami Grant",
    "Shaedon Sharpe",
@@ -368,7 +370,6 @@
    "Kasparas Jakucionis",
    "Jaylin Williams",
    "GG Jackson",
-   "Javonte Green",
    "Dean Wade",
    "Moritz Wagner",
    "Ben Simmons",
@@ -376,17 +377,21 @@
    "Svi Mykhailiuk"
   ],
   "DTD": [
+   "Giannis Antetokounmpo",
+   "Jrue Holiday",
    "Paul Reed",
    "OG Anunoby",
    "Jarrett Allen",
    "Jalen Green",
-   "Tari Eason",
-   "Deandre Ayton",
+   "Jaden McDaniels",
+   "Egor Demin",
+   "Meleek Thomas",
    "T.J. McConnell",
    "Pelle Larsson",
    "Bennedict Mathurin",
    "Luguentz Dort",
-   "Herbert Jones"
+   "Herbert Jones",
+   "Javonte Green"
   ]
  }
 }
