@@ -7,39 +7,32 @@
   "Jeremiah Fears",
   "AJ Dybantsa",
   "Jusuf Nurkic",
-  "Neemias Queta"
+  "OG Anunoby"
  ],
  "base": {
-  "wk": 7,
-  "champ": 0.1779,
-  "p1": 0.1973,
-  "epct": 0.5323
+  "wk": 5.5,
+  "champ": 0.3266,
+  "p1": 0.216,
+  "epct": 0.5352
  },
  "protect": [
   "Shai Gilgeous-Alexander",
   "Anthony Davis",
+  "Karl-Anthony Towns",
   "James Harden",
   "Kyrie Irving",
   "Tyler Herro",
   "Austin Reaves",
-  "Michael Porter Jr.",
-  "OG Anunoby"
+  "Michael Porter Jr."
  ],
  "droppable": [
   "Brandon Miller",
   "Jeremiah Fears",
   "AJ Dybantsa",
   "Jusuf Nurkic",
-  "Neemias Queta"
+  "OG Anunoby"
  ],
- "flags": [
-  {
-   "kind": "ir-ineligible",
-   "player": "Karl-Anthony Towns",
-   "status": "정상",
-   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
-  }
- ],
+ "flags": [],
  "items": [
   {
    "n": 1,
@@ -50,9 +43,9 @@
    "drop": "Jeremiah Fears",
    "ir": null,
    "weekGain": 0,
-   "titleGain": 0.0627,
-   "p1Gain": 0.0995,
-   "epctGain": 0.0127,
+   "titleGain": 0.0703,
+   "p1Gain": 0.1166,
+   "epctGain": 0.0113,
    "addTeam": "CHA",
    "addPos": "PF,C",
    "dropValue": -4.56,
@@ -66,30 +59,24 @@
     "g": 17,
     "min": 30.5
    },
-   "firstProposedAt": "2026-12-05T21:47:27.647Z"
+   "firstProposedAt": "2026-12-06T10:45:57.196Z"
   },
   {
    "n": 2,
-   "kind": "activate",
-   "ir": "Karl-Anthony Towns",
-   "drop": "Brandon Miller",
-   "weekGain": 0,
-   "titleGain": 0.1652,
-   "p1Gain": 0.2889,
-   "epctGain": 0.0309,
-   "dropValue": -5,
+   "kind": "ir",
+   "ir": "Jusuf Nurkic",
    "status": "proposed",
-   "note": "IR 복귀(상태 정상)",
+   "note": "O 상태 — IR로 이동하면 로스터 1자리가 빔(영입 없이)",
    "addHealth": null,
    "irHealth": {
     "status": "정상",
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 20,
-    "min": 32.6
+    "g": 4,
+    "min": 20.3
    },
-   "firstProposedAt": "2026-12-05T10:45:52.690Z"
+   "firstProposedAt": "2026-12-06T10:45:57.196Z"
   }
  ],
  "screened": [
@@ -98,39 +85,49 @@
    "drop": "Jeremiah Fears",
    "ir": null,
    "wk": 0,
-   "title": 0.0627
+   "title": 0.0703
   },
   {
    "add": "Robert Williams III",
    "drop": "Jusuf Nurkic",
    "ir": null,
    "wk": 0,
-   "title": 0.0519
+   "title": 0.0684
   },
   {
-   "add": "Daniel Gafford",
-   "drop": "Neemias Queta",
-   "ir": null,
+   "add": "Ty Jerome",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
    "wk": 0,
-   "title": 0.0226
+   "title": 0.0442
   },
   {
    "add": "Jalen Smith",
    "drop": "AJ Dybantsa",
    "ir": null,
    "wk": 0,
-   "title": 0.0225
+   "title": 0.034
+  },
+  {
+   "add": "Jabari Smith Jr.",
+   "drop": "OG Anunoby",
+   "ir": null,
+   "wk": 0,
+   "title": 0.0268
   },
   {
    "add": "Zach Edey",
    "drop": "Brandon Miller",
    "ir": null,
    "wk": 0,
-   "title": 0.0192
+   "title": 0.0154
   }
  ],
- "createdAt": "2026-12-06T04:45:49.963Z",
- "id": "20261206T0445",
- "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Jusuf Nurkic|Kyrie Irving|Michael Porter Jr.|Neemias Queta|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Karl-Anthony Towns|Norman Powell",
- "newItems": []
+ "createdAt": "2026-12-06T10:45:57.196Z",
+ "id": "20261206T1045",
+ "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Jusuf Nurkic|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell",
+ "newItems": [
+  1,
+  2
+ ]
 }
