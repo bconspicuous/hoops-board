@@ -11,16 +11,16 @@
  ],
  "base": {
   "wk": 5.5,
-  "champ": 0.3477,
-  "p1": 0.2447,
-  "epct": 0.5366
+  "champ": 0.38,
+  "p1": 0.2944,
+  "epct": 0.5417
  },
  "protect": [
   "Shai Gilgeous-Alexander",
   "Anthony Davis",
   "Karl-Anthony Towns",
-  "James Harden",
   "Kyrie Irving",
+  "James Harden",
   "Tyler Herro",
   "Austin Reaves",
   "Michael Porter Jr."
@@ -37,18 +37,18 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Moussa Diabate",
-   "addEspnId": 4433249,
+   "add": "Robert Williams III",
+   "addEspnId": 4066211,
    "addOwner": "FA",
-   "drop": "Jeremiah Fears",
+   "drop": "Jusuf Nurkic",
    "ir": null,
    "weekGain": 0,
-   "titleGain": 0.0752,
-   "p1Gain": 0.1216,
-   "epctGain": 0.0119,
-   "addTeam": "CHA",
-   "addPos": "PF,C",
-   "dropValue": -4.57,
+   "titleGain": 0.0772,
+   "p1Gain": 0.1129,
+   "epctGain": 0.0109,
+   "addTeam": "POR",
+   "addPos": "C",
+   "dropValue": -4.93,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -57,9 +57,9 @@
     "returnDate": null,
     "report": null,
     "g": 17,
-    "min": 30.5
+    "min": 16.6
    },
-   "firstProposedAt": "2026-12-06T10:45:57.196Z"
+   "firstProposedAt": "2026-12-07T04:46:12.670Z"
   },
   {
    "n": 2,
@@ -73,77 +73,60 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 4,
-    "min": 20.3
+    "g": 5,
+    "min": 20
    },
    "firstProposedAt": "2026-12-06T10:45:57.196Z"
-  },
-  {
-   "n": 3,
-   "kind": "ir",
-   "ir": "OG Anunoby",
-   "status": "proposed",
-   "note": "O 상태 — IR로 이동하면 로스터 1자리가 빔(영입 없이)",
-   "addHealth": null,
-   "irHealth": {
-    "status": "O",
-    "injury": "Hamstring",
-    "returnDate": "2026-12-10",
-    "report": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
-    "g": 18,
-    "min": 34.1
-   },
-   "firstProposedAt": "2026-12-06T21:46:05.944Z"
   }
  ],
  "screened": [
-  {
-   "add": "Moussa Diabate",
-   "drop": "Jeremiah Fears",
-   "ir": null,
-   "wk": 0,
-   "title": 0.0752
-  },
   {
    "add": "Robert Williams III",
    "drop": "Jusuf Nurkic",
    "ir": null,
    "wk": 0,
-   "title": 0.0736
+   "title": 0.0772
   },
   {
-   "add": "Ajay Mitchell",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
+   "add": "Moussa Diabate",
+   "drop": "Jeremiah Fears",
+   "ir": null,
    "wk": 0,
-   "title": 0.0434
+   "title": 0.0739
   },
   {
    "add": "Jabari Smith Jr.",
    "drop": "AJ Dybantsa",
    "ir": null,
    "wk": 0,
-   "title": 0.0364
+   "title": 0.0397
+  },
+  {
+   "add": "Ajay Mitchell",
+   "drop": null,
+   "ir": "Jusuf Nurkic",
+   "wk": 0,
+   "title": 0.0332
   },
   {
    "add": "Zach Edey",
    "drop": "Brandon Miller",
    "ir": null,
    "wk": 0,
-   "title": 0.0288
+   "title": 0.0254
   },
   {
    "add": "Ty Jerome",
    "drop": "OG Anunoby",
    "ir": null,
    "wk": 0,
-   "title": 0.0233
+   "title": 0.0189
   }
  ],
- "createdAt": "2026-12-06T21:46:05.944Z",
- "id": "20261206T2146",
+ "createdAt": "2026-12-07T04:46:12.670Z",
+ "id": "20261207T0446",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Jusuf Nurkic|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell",
  "newItems": [
-  3
+  1
  ]
 }
