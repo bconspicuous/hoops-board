@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07T06:44+09:00",
+ "asOf": "2026-12-07T13:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -116,18 +116,18 @@
    "long": "Traore had a productive start to his second year in the NBA, though he's now set to miss an extended period after sustaining a hamstring injury in Friday's loss to Orlando. With the 20-year-old point guard sidelined, Egor Demin, Mikel Brown and Keon Ellis are candidates for increased playing time."
   },
   {
-   "player": "Dennis Schroder",
+   "player": "Coby White",
    "team": "CHA",
-   "status": "Out",
-   "date": "2026-11-24T22:32Z",
-   "type": "out",
-   "returnDate": "2026-12-12",
-   "detail": "Strain",
-   "side": "Left",
-   "injury": "Hamstring",
-   "fantasyStatus": "OUT",
-   "short": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
-   "long": "Schroder remains out indefinitely with a hamstring strain. With Charlotte already eliminated from knockout-round contention in the NBA Cup, it's possible the veteran's point guard's absence extends into mid-December."
+   "status": "Day-To-Day",
+   "date": "2026-12-06T22:22Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-07",
+   "detail": "Soreness",
+   "side": null,
+   "injury": "Back",
+   "fantasyStatus": "GTD",
+   "short": "White (back) is listed as questionable for Monday's game in Toronto.",
+   "long": "White missed the first seven games of the 2026-27 campaign. He has been on the floor ever since, though he's in danger of being unavailable for Monday's meeting with the Raptors. If White can't suit up, Christian Anderson could work his way into the starting lineup for the first time in his career. Dennis Schroder (hamstring), who is not listed on the injury report after being sidelined for a month, could also be more involved than anticipated."
   },
   {
    "player": "Kon Knueppel",
@@ -175,29 +175,15 @@
    "player": "Meleek Thomas",
    "team": "CLE",
    "status": "Day-To-Day",
-   "date": "2026-12-06T17:49Z",
+   "date": "2026-12-07T03:09Z",
    "type": "day-to-day",
-   "returnDate": "2026-12-06",
+   "returnDate": "2026-12-10",
    "detail": null,
    "side": null,
    "injury": "Illness",
    "fantasyStatus": "GTD",
-   "short": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
-   "long": "Thomas was a late addition to the injury report and could miss his first game since Oct. 29. If the rookie swingman is ultimately ruled out, Jaylon Tyson, Sam Merrill and Tyrese Proctor would be candidates for increased playing time."
-  },
-  {
-   "player": "Jarrett Allen",
-   "team": "CLE",
-   "status": "Day-To-Day",
-   "date": "2026-12-05T22:07Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-06",
-   "detail": "Strain",
-   "side": "Right",
-   "injury": "Oblique",
-   "fantasyStatus": "GTD",
-   "short": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
-   "long": "Allen is coming off a 22-point, 12-rebound double-double in Thursday's 116-104 win over the Bulls. He's at risk of missing his first game since the victory over Dallas on Nov. 14. If Allen can't suit up against the Magic, Thomas Bryant may be in line to handle the bulk of the minutes in the middle."
+   "short": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+   "long": "Thomas has provided a spark off the Cavaliers' bench to begin his NBA career, but he'll be forced to miss his second contest of the season due to an illness. Sam Merrill, Tyrese Proctor and Craig Porter should all see a boost in minutes with Thomas sidelined."
   },
   {
    "player": "Norchad Omier",
@@ -452,6 +438,20 @@
    "long": "Butler, who underwent surgery after suffering the injury Jan. 19, has progressed to individual court work but still has several rehabilitation milestones to clear. His next step involves landing comfortably after a game-speed jump. Coach Steve Kerr is hopeful Butler can rejoin Golden State for the latter portion of the season, though no official return date has been announced. The 37-year-old forward remains a significant part of the Warriors' plans and could provide a substantial boost during the second half of the campaign."
   },
   {
+   "player": "Johnny Furphy",
+   "team": "IND",
+   "status": "Out",
+   "date": "2026-12-06T22:20Z",
+   "type": "out",
+   "returnDate": "2026-12-10",
+   "detail": null,
+   "side": null,
+   "injury": "Knee",
+   "fantasyStatus": "OUT",
+   "short": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+   "long": "Furphy suffered a torn ACL in February and has yet to make his season debut for the parent club. However, he returned to game action with the Pacers' G League affiliate, the Noblesville Boom, on Sunday. In the Boom's win over the Cleveland Charge on Sunday, he posted 14 points (7-7 FG), six rebounds, two assists and a steal in 14 minutes. Furphy's next opportunity to suit up for the Pacers will come Thursday at Washington."
+  },
+  {
    "player": "Quenton Jackson",
    "team": "IND",
    "status": "Out",
@@ -464,34 +464,6 @@
    "fantasyStatus": "OUT",
    "short": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
    "long": "After going down in Wednesday's win over the Hawks, Jackson has since been diagnosed with a Jones fracture in his left foot and will miss multiple months. The timeline for a return likely keeps Jackson out until sometime after the All-Star break in February. Until Johnny Furphy (knee) and Ben Sheppard (knee) are cleared to play, T.J. McConnell (hamstring) and Jalen Slawson should help pick up the slack for the Pacers."
-  },
-  {
-   "player": "T.J. McConnell",
-   "team": "IND",
-   "status": "Day-To-Day",
-   "date": "2026-12-03T05:38Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-07",
-   "detail": null,
-   "side": null,
-   "injury": "Hamstring",
-   "fantasyStatus": "GTD",
-   "short": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-   "long": "With Indiana ruling out Tyrese Haliburton (hamstring) as well Wednesday, McConnell's absence removes a second-unit playmaker from the backcourt rotation. He had posted 14 points and six assists in 18 minutes Tuesday, and his absence frees up minutes for Quenton Jackson at point guard."
-  },
-  {
-   "player": "Tyrese Haliburton",
-   "team": "IND",
-   "status": "Out",
-   "date": "2026-12-02T18:24Z",
-   "type": "out",
-   "returnDate": "2026-12-07",
-   "detail": null,
-   "side": "Left",
-   "injury": "Hamstring",
-   "fantasyStatus": "GTD",
-   "short": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
-   "long": "As expected, Haliburton will sit out the second leg of this back-to-back set after posting 12 points, six assists and two rebounds across 16 minutes in his return from a 16-game absence due to a left hamstring injury Tuesday. With T.J. McConnell (hamstring injury management) also sidelined, Quenton Jackson and Braden Smith are candidates for increased burn, while Andrew Nembhard could take on increased playmaking duties."
   },
   {
    "player": "Ben Sheppard",
@@ -665,15 +637,15 @@
    "player": "Jaden McDaniels",
    "team": "MIN",
    "status": "Day-To-Day",
-   "date": "2026-12-06T17:27Z",
+   "date": "2026-12-07T03:11Z",
    "type": "day-to-day",
-   "returnDate": "2026-12-06",
+   "returnDate": "2026-12-10",
    "detail": null,
    "side": null,
    "injury": "Illness",
    "fantasyStatus": "GTD",
-   "short": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
-   "long": "McDaniels was a late addition to the injury report and could miss his first game of the season due to an illness. If the 26-year-old forward is ultimately ruled out, Trey Lyles and Cody Williams would be candidates for increased playing time."
+   "short": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
+   "long": "McDaniels will miss his first game of the season after being a late addition to the injury report due to an illness. His next chance to play will come Thursday at Sacramento. With the 26-year-old forward sidelined, Trey Lyles, Cody Williams and Terrence Shannon could all see increased playing time."
   },
   {
    "player": "LaMelo Ball",
@@ -776,14 +748,14 @@
   {
    "player": "OG Anunoby",
    "team": "NY",
-   "status": "Out",
-   "date": "2026-12-06T21:31Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-07T03:10Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-10",
    "detail": "Soreness",
    "side": "Right",
    "injury": "Hamstring",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
    "long": "After appearing in each of New York's last three games, Anunoby will be held out of Sunday's contest due to right hamstring tightness. Landry Shamet is the top candidate to enter the starting lineup in Anunoby's absence, while Mohamed Diawara could also see increased playing time."
   },
@@ -797,7 +769,7 @@
    "detail": "Plantar Fasciitis",
    "side": "Right",
    "injury": "Foot",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
    "long": "Clarkson will be held out of a third consecutive contest due to plantar fasciitis. The veteran wing's next opportunity to play will come Thursday at Charlotte."
   },
@@ -825,7 +797,7 @@
    "detail": "Spasms",
    "side": null,
    "injury": "Back",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
    "long": "Williams will miss a sixth consecutive game Wednesday, so unless there is an update from the team stating otherwise, he should be considered week-to-week. In the meantime, Kenrich Williams, Micah Peavy, Alex Caruso and Aday Mara are in line for more minutes."
   },
@@ -993,7 +965,7 @@
    "detail": null,
    "side": null,
    "injury": "Not Injury Related",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.",
    "long": "The veteran point guard is not yet ready to make his Suns debut after being traded to the team Wednesday. Collin Gillespie figures to draw another start in Murray's stead, while Luke Kennard and Jordan Goodwin could see increased playing time off the bench. Murray's next opportunity to play will come Thursday against the Thunder."
   },
@@ -1189,7 +1161,7 @@
    "detail": "Strain",
    "side": "Left",
    "injury": "Calf",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
    "long": "Mykhailiuk is set to miss a fourth consecutive game due to his strained left calf. His next opportunity to play will come Thursday in Los Angeles versus the Lakers."
   },
@@ -1238,14 +1210,14 @@
   {
    "player": "Deandre Ayton",
    "team": "WSH",
-   "status": "Out",
-   "date": "2026-12-06T17:18Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-07T03:10Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-10",
    "detail": null,
    "side": null,
    "injury": "Illness",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
    "long": "The veteran center will miss his first game of the season due to an illness, leaving additional minutes available for guys like Alex Sarr, Anthony Gill and Will Riley. Ayton's next opportunity to suit up will come Thursday against the Pacers."
   },
