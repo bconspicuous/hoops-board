@@ -1,61 +1,61 @@
 {
- "date": "2026-12-06",
- "week": 7,
+ "date": "2026-12-07",
+ "week": 8,
  "status": "no-games",
  "roster": [
   {
    "name": "Shai Gilgeous-Alexander",
-   "slot": "G"
+   "slot": "UTIL"
   },
   {
    "name": "Karl-Anthony Towns",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Anthony Davis",
-   "slot": "PF"
-  },
-  {
-   "name": "James Harden",
-   "slot": "PG"
-  },
-  {
-   "name": "Austin Reaves",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Kyrie Irving",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Michael Porter Jr.",
-   "slot": "BE"
-  },
-  {
-   "name": "Brandon Miller",
-   "slot": "BE"
-  },
-  {
-   "name": "Jeremiah Fears",
-   "slot": "BE"
-  },
-  {
-   "name": "AJ Dybantsa",
-   "slot": "F"
-  },
-  {
-   "name": "Tyler Herro",
-   "slot": "SG"
-  },
-  {
-   "name": "Jusuf Nurkic",
    "slot": "C"
   },
   {
-   "name": "OG Anunoby",
+   "name": "Anthony Davis",
+   "slot": "F"
+  },
+  {
+   "name": "James Harden",
+   "slot": "UTIL"
+  },
+  {
+   "name": "Austin Reaves",
+   "slot": "BE"
+  },
+  {
+   "name": "Kyrie Irving",
+   "slot": "BE"
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "slot": "PF"
+  },
+  {
+   "name": "Brandon Miller",
    "slot": "SF"
+  },
+  {
+   "name": "Jeremiah Fears",
+   "slot": "PG"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "slot": "BE"
+  },
+  {
+   "name": "Tyler Herro",
+   "slot": "UTIL"
+  },
+  {
+   "name": "RJ Barrett",
+   "slot": "G"
+  },
+  {
+   "name": "Klay Thompson",
+   "slot": "SG"
   }
  ],
- "id": "2026-12-06T2146Z",
- "createdAt": "2026-12-06T21:46:12.353Z"
+ "id": "2026-12-07T1046Z",
+ "createdAt": "2026-12-07T10:46:18.069Z"
 }

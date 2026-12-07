@@ -1,26 +1,26 @@
 {
- "week": 7,
- "opp": "Brand_New_Neo_HJ",
- "acqLeft": 1,
+ "week": 8,
+ "opp": "Gatori Team",
+ "acqLeft": 5,
  "dropCandidates": [
   "Brandon Miller",
   "Jeremiah Fears",
   "AJ Dybantsa",
-  "Jusuf Nurkic",
-  "OG Anunoby"
+  "RJ Barrett",
+  "Klay Thompson"
  ],
  "base": {
-  "wk": 5.5,
-  "champ": 0.38,
-  "p1": 0.2944,
-  "epct": 0.5417
+  "wk": 4.806,
+  "champ": 0.2853,
+  "p1": 0.2126,
+  "epct": 0.5349
  },
  "protect": [
   "Shai Gilgeous-Alexander",
   "Anthony Davis",
   "Karl-Anthony Towns",
-  "Kyrie Irving",
   "James Harden",
+  "Kyrie Irving",
   "Tyler Herro",
   "Austin Reaves",
   "Michael Porter Jr."
@@ -29,26 +29,87 @@
   "Brandon Miller",
   "Jeremiah Fears",
   "AJ Dybantsa",
-  "Jusuf Nurkic",
-  "OG Anunoby"
+  "RJ Barrett",
+  "Klay Thompson"
  ],
- "flags": [],
+ "flags": [
+  {
+   "kind": "ir-ineligible",
+   "player": "OG Anunoby",
+   "status": "DTD",
+   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
+  }
+ ],
  "items": [
   {
    "n": 1,
    "kind": "add/drop",
+   "add": "Alex Sarr",
+   "addEspnId": 5160992,
+   "addOwner": "FA",
+   "drop": "RJ Barrett",
+   "ir": null,
+   "weekGain": 0.333,
+   "titleGain": 0.0777,
+   "p1Gain": 0.1272,
+   "epctGain": 0.0096,
+   "addTeam": "WAS",
+   "addPos": "PF,C",
+   "dropValue": -6.06,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 22,
+    "min": 26.2
+   },
+   "firstProposedAt": "2026-12-07T10:46:12.917Z"
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "add": "Jabari Smith Jr.",
+   "addEspnId": 4432639,
+   "addOwner": "FA",
+   "drop": "Jeremiah Fears",
+   "ir": null,
+   "weekGain": 0.322,
+   "titleGain": 0.0495,
+   "p1Gain": 0.0785,
+   "epctGain": 0.0075,
+   "addTeam": "HOU",
+   "addPos": "PF,C",
+   "dropValue": -4.56,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 23,
+    "min": 32.5
+   },
+   "firstProposedAt": "2026-12-07T10:46:12.917Z"
+  },
+  {
+   "n": 3,
+   "kind": "add/drop",
    "add": "Robert Williams III",
    "addEspnId": 4066211,
    "addOwner": "FA",
-   "drop": "Jusuf Nurkic",
+   "drop": "AJ Dybantsa",
    "ir": null,
-   "weekGain": 0,
-   "titleGain": 0.0772,
-   "p1Gain": 0.1129,
-   "epctGain": 0.0109,
+   "weekGain": 0.178,
+   "titleGain": 0.0575,
+   "p1Gain": 0.0906,
+   "epctGain": 0.0069,
    "addTeam": "POR",
    "addPos": "C",
-   "dropValue": -4.93,
+   "dropValue": -3.28,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -59,74 +120,76 @@
     "g": 17,
     "min": 16.6
    },
-   "firstProposedAt": "2026-12-07T04:46:12.670Z"
+   "firstProposedAt": "2026-12-07T10:46:12.917Z"
   },
   {
-   "n": 2,
-   "kind": "ir",
-   "ir": "Jusuf Nurkic",
+   "n": 4,
+   "kind": "activate",
+   "ir": "OG Anunoby",
+   "drop": "RJ Barrett",
+   "weekGain": 0.169,
+   "titleGain": 0.0564,
+   "p1Gain": 0.0954,
+   "epctGain": 0.0089,
+   "dropValue": -6.06,
    "status": "proposed",
-   "note": "O 상태 — IR로 이동하면 로스터 1자리가 빔(영입 없이)",
+   "note": "IR 복귀(상태 DTD)",
    "addHealth": null,
    "irHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 5,
-    "min": 20
+    "status": "DTD",
+    "injury": "Hamstring",
+    "returnDate": "2026-12-10",
+    "report": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+    "g": 18,
+    "min": 34.1
    },
-   "firstProposedAt": "2026-12-06T10:45:57.196Z"
+   "firstProposedAt": "2026-12-07T10:46:12.917Z"
   }
  ],
  "screened": [
   {
-   "add": "Robert Williams III",
-   "drop": "Jusuf Nurkic",
+   "add": "Alex Sarr",
+   "drop": "RJ Barrett",
    "ir": null,
-   "wk": 0,
-   "title": 0.0772
-  },
-  {
-   "add": "Moussa Diabate",
-   "drop": "Jeremiah Fears",
-   "ir": null,
-   "wk": 0,
-   "title": 0.0739
+   "wk": 0.333,
+   "title": 0.0777
   },
   {
    "add": "Jabari Smith Jr.",
+   "drop": "Jeremiah Fears",
+   "ir": null,
+   "wk": 0.322,
+   "title": 0.0495
+  },
+  {
+   "add": "Robert Williams III",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0,
-   "title": 0.0397
-  },
-  {
-   "add": "Ajay Mitchell",
-   "drop": null,
-   "ir": "Jusuf Nurkic",
-   "wk": 0,
-   "title": 0.0332
-  },
-  {
-   "add": "Zach Edey",
-   "drop": "Brandon Miller",
-   "ir": null,
-   "wk": 0,
-   "title": 0.0254
+   "wk": 0.178,
+   "title": 0.0575
   },
   {
    "add": "Ty Jerome",
-   "drop": "OG Anunoby",
+   "drop": "Klay Thompson",
    "ir": null,
-   "wk": 0,
-   "title": 0.0189
+   "wk": 0.173,
+   "title": 0.0524
+  },
+  {
+   "add": "Keegan Murray",
+   "drop": "Brandon Miller",
+   "ir": null,
+   "wk": 0.188,
+   "title": 0.0506
   }
  ],
- "createdAt": "2026-12-07T04:46:12.670Z",
- "id": "20261207T0446",
- "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Jusuf Nurkic|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell",
+ "createdAt": "2026-12-07T10:46:12.917Z",
+ "id": "20261207T1046",
+ "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Karl-Anthony Towns|Klay Thompson|Kyrie Irving|Michael Porter Jr.|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell|OG Anunoby",
  "newItems": [
-  1
+  1,
+  2,
+  3,
+  4
  ]
 }
