@@ -1,10 +1,24 @@
 {
- "planId": "20261207T1046",
+ "planId": "20261207T2145",
  "mode": "dry",
- "at": "2026-12-07T05:46-05:00",
+ "at": "2026-12-07T16:46-05:00",
  "items": [
   {
    "n": 1,
+   "kind": "add/drop",
+   "checks": [
+    "✓ checks passed"
+   ],
+   "ok": true,
+   "add": {
+    "name": "Fred VanVleet",
+    "status": "WAIVERS"
+   },
+   "drop": "Brandon Miller",
+   "ir": null
+  },
+  {
+   "n": 2,
    "kind": "add/drop",
    "checks": [
     "✓ checks passed"
@@ -18,20 +32,6 @@
    "ir": null
   },
   {
-   "n": 2,
-   "kind": "add/drop",
-   "checks": [
-    "✓ checks passed"
-   ],
-   "ok": true,
-   "add": {
-    "name": "Jabari Smith Jr.",
-    "status": "FREEAGENT"
-   },
-   "drop": "Jeremiah Fears",
-   "ir": null
-  },
-  {
    "n": 3,
    "kind": "add/drop",
    "checks": [
@@ -39,10 +39,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Robert Williams III",
+    "name": "Ty Jerome",
     "status": "FREEAGENT"
    },
-   "drop": "AJ Dybantsa",
+   "drop": "Klay Thompson",
    "ir": null
   },
   {
