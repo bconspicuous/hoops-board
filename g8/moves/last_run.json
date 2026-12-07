@@ -1,7 +1,7 @@
 {
- "planId": "20261206T2146",
+ "planId": "20261207T0446",
  "mode": "dry",
- "at": "2026-12-06T16:46-05:00",
+ "at": "2026-12-06T23:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,10 +11,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Moussa Diabate",
-    "status": "WAIVERS"
+    "name": "Robert Williams III",
+    "status": "FREEAGENT"
    },
-   "drop": "Jeremiah Fears",
+   "drop": "Jusuf Nurkic",
    "ir": null
   },
   {
@@ -28,17 +28,6 @@
    "add": null,
    "drop": null,
    "ir": "Jusuf Nurkic"
-  },
-  {
-   "n": 3,
-   "kind": "ir",
-   "checks": [
-    "✓ checks passed"
-   ],
-   "ok": true,
-   "add": null,
-   "drop": null,
-   "ir": "OG Anunoby"
   }
  ],
  "ok": false,
