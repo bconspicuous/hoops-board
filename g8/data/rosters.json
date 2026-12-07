@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07T19:45+09:00",
+ "asOf": "2026-12-08T06:44+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -222,7 +222,7 @@
     "Kel'el Ware",
     "Andrew Nembhard",
     "Scoot Henderson",
-    "Fred VanVleet"
+    "Derik Queen"
    ],
    "ir": [
     "Anthony Edwards",
@@ -241,9 +241,10 @@
     "4": 7,
     "5": 1,
     "6": 5,
-    "7": 5
+    "7": 5,
+    "8": 1
    },
-   "acqTotal": 27
+   "acqTotal": 28
   },
   {
    "name": "Songpa Park kezhang",
@@ -359,8 +360,10 @@
    "Jerami Grant",
    "Shaedon Sharpe",
    "Cason Wallace",
+   "Bennedict Mathurin",
    "Mark Williams",
    "Dereck Lively II",
+   "Luguentz Dort",
    "Nolan Traore",
    "Donte DiVincenzo",
    "Quenton Jackson",
@@ -379,14 +382,12 @@
    "Jrue Holiday",
    "Paul Reed",
    "OG Anunoby",
+   "Jamal Murray",
    "Jaden McDaniels",
    "Coby White",
-   "Egor Demin",
-   "Meleek Thomas",
    "Deandre Ayton",
+   "Meleek Thomas",
    "Pelle Larsson",
-   "Bennedict Mathurin",
-   "Luguentz Dort",
    "Javonte Green"
   ]
  }
