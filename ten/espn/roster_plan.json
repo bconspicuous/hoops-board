@@ -1,13 +1,13 @@
 {
- "createdKST": "2026-12-07T19:49+09:00",
+ "createdKST": "2026-12-08T06:48+09:00",
  "mode": "plan",
  "spid": 49,
  "matchupPeriod": 8,
  "add": {
-  "id": 2991350,
-  "name": "Alex Caruso",
+  "id": 4395702,
+  "name": "Isaiah Joe",
   "status": "FREEAGENT",
-  "pro": "OKC",
+  "pro": "DET",
   "inj": "ACTIVE"
  },
  "type": "FREEAGENT",
@@ -16,12 +16,12 @@
   "matchup": "1/7"
  },
  "drop": {
-  "id": 4433247,
-  "name": "Jonathan Kuminga",
-  "slot": 12,
+  "id": 3135045,
+  "name": "Grayson Allen",
+  "slot": 5,
   "inj": "ACTIVE"
  },
- "hash": "1b5c6b7375",
+ "hash": "12e5f2ad10",
  "errors": [],
  "warnings": [
   "방출 선수는 24시간 웨이버 — 그 사이 다른 팀이 데려갈 수 있어 되돌릴 수 없음"
