@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07T13:45+09:00",
+ "asOf": "2026-12-07T17:58+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -28,10 +28,10 @@
     "Damian Lillard"
    ],
    "record": {
-    "wins": 34,
-    "losses": 32,
-    "ties": 0,
-    "percentage": 0.5151515151515151
+    "wins": 37,
+    "losses": 37,
+    "ties": 3,
+    "percentage": 0.5
    },
    "acqByPeriod": {
     "1": 4,
@@ -69,10 +69,10 @@
     "Lauri Markkanen"
    ],
    "record": {
-    "wins": 31,
-    "losses": 33,
-    "ties": 2,
-    "percentage": 0.48484848484848486
+    "wins": 35,
+    "losses": 39,
+    "ties": 3,
+    "percentage": 0.474025974025974
    },
    "acqByPeriod": {
     "1": 4,
@@ -100,17 +100,18 @@
     "Jeremiah Fears",
     "AJ Dybantsa",
     "Tyler Herro",
-    "Jusuf Nurkic",
-    "OG Anunoby"
+    "RJ Barrett",
+    "Klay Thompson"
    ],
    "ir": [
-    "Norman Powell"
+    "Norman Powell",
+    "OG Anunoby"
    ],
    "record": {
-    "wins": 36,
-    "losses": 29,
+    "wins": 42,
+    "losses": 34,
     "ties": 1,
-    "percentage": 0.553030303030303
+    "percentage": 0.551948051948052
    },
    "acqByPeriod": {
     "1": 6,
@@ -120,9 +121,9 @@
     "5": 7,
     "6": 6,
     "7": 6,
-    "8": 1
+    "8": 2
    },
-   "acqTotal": 46
+   "acqTotal": 47
   },
   {
    "name": "Zero Sugar",
@@ -148,10 +149,10 @@
     "Chet Holmgren"
    ],
    "record": {
-    "wins": 40,
-    "losses": 24,
+    "wins": 43,
+    "losses": 32,
     "ties": 2,
-    "percentage": 0.6212121212121212
+    "percentage": 0.5714285714285714
    },
    "acqByPeriod": {
     "2": 2,
@@ -187,10 +188,10 @@
     "Zach LaVine"
    ],
    "record": {
-    "wins": 33,
-    "losses": 32,
+    "wins": 41,
+    "losses": 35,
     "ties": 1,
-    "percentage": 0.5075757575757576
+    "percentage": 0.538961038961039
    },
    "acqByPeriod": {
     "1": 6,
@@ -228,10 +229,10 @@
     "Jalen Duren"
    ],
    "record": {
-    "wins": 20,
-    "losses": 44,
-    "ties": 2,
-    "percentage": 0.3181818181818182
+    "wins": 25,
+    "losses": 47,
+    "ties": 5,
+    "percentage": 0.35714285714285715
    },
    "acqByPeriod": {
     "1": 6,
@@ -261,18 +262,17 @@
     "Joel Embiid",
     "Payton Pritchard",
     "Paul George",
-    "Jalen Green",
-    "Peyton Watson"
+    "Jalen Green"
    ],
    "ir": [
     "Caleb Wilson",
     "CJ McCollum"
    ],
    "record": {
-    "wins": 25,
-    "losses": 39,
-    "ties": 2,
-    "percentage": 0.3939393939393939
+    "wins": 31,
+    "losses": 43,
+    "ties": 3,
+    "percentage": 0.42207792207792205
    },
    "acqByPeriod": {
     "2": 2,
@@ -296,22 +296,23 @@
     "Ivica Zubac",
     "Donovan Clingan",
     "Brandon Ingram",
-    "Jaden McDaniels",
     "Yaxel Lendeborg",
     "Davion Mitchell",
     "Keyonte George",
     "Coby White",
-    "Ryan Rollins",
-    "Tristan da Silva"
+    "Jalen Smith",
+    "Moussa Diabate",
+    "Buddy Hield"
    ],
    "ir": [
-    "LaMelo Ball"
+    "LaMelo Ball",
+    "Jaden McDaniels"
    ],
    "record": {
-    "wins": 40,
-    "losses": 26,
+    "wins": 45,
+    "losses": 32,
     "ties": 0,
-    "percentage": 0.6060606060606061
+    "percentage": 0.5844155844155844
    },
    "acqByPeriod": {
     "1": 6,
@@ -321,9 +322,9 @@
     "5": 2,
     "6": 1,
     "7": 4,
-    "8": 1
+    "8": 3
    },
-   "acqTotal": 27
+   "acqTotal": 29
   }
  ],
  "status": {
@@ -335,6 +336,7 @@
    "Lauri Markkanen",
    "Myles Turner",
    "Norman Powell",
+   "RJ Barrett",
    "Chet Holmgren",
    "Jaylen Brown",
    "Zach LaVine",

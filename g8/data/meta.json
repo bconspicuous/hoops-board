@@ -1,9 +1,9 @@
 {
- "asOf": "2026-12-07T13:45+09:00",
- "scoringPeriodId": 48,
- "currentMatchupPeriod": 7,
+ "asOf": "2026-12-07T17:58+09:00",
+ "scoringPeriodId": 49,
+ "currentMatchupPeriod": 8,
  "teams": 8,
- "players": 317,
+ "players": 318,
  "auth": true,
  "league": "g8"
 }

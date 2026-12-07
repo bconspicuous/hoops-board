@@ -1,7 +1,7 @@
 {
  "id": 751654965,
  "seasonId": 2027,
- "scoringPeriodId": 48,
+ "scoringPeriodId": 49,
  "status": {
   "activatedDate": 1791950491863,
   "createdAsLeagueType": 3,
@@ -11,7 +11,7 @@
    "source": "{7B5886BF-7290-43F1-BF8F-7FF0BC6D576C}"
   },
   "currentLeagueType": 0,
-  "currentMatchupPeriod": 7,
+  "currentMatchupPeriod": 8,
   "finalScoringPeriod": 139,
   "firstScoringPeriod": 1,
   "isActive": true,
@@ -26,12 +26,12 @@
    "platform": "lm-processor",
    "source": "NightlyLeagueUpdateTaskProcessor"
   },
-  "latestScoringPeriod": 48,
+  "latestScoringPeriod": 49,
   "previousSeasons": [],
-  "standingsUpdateDate": 1796546718724,
+  "standingsUpdateDate": 1796631258913,
   "teamsJoined": 8,
   "transactionScoringPeriod": 49,
-  "waiverLastExecutionDate": 1796546718664,
+  "waiverLastExecutionDate": 1796631258875,
   "waiverProcessStatus": {
    "2026-10-18T07:35:08.893+00:00": 2,
    "2026-10-22T07:38:00.423+00:00": 1,
@@ -41,7 +41,8 @@
    "2026-11-11T08:57:01.742+00:00": 1,
    "2026-11-12T09:09:16.411+00:00": 1,
    "2026-11-22T08:52:46.072+00:00": 1,
-   "2026-11-24T08:51:59.192+00:00": 1
+   "2026-11-24T08:51:59.192+00:00": 1,
+   "2026-12-07T08:14:18.873+00:00": 1
   }
  },
  "samplePlayer": {
