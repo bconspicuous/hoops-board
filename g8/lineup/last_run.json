@@ -1,41 +1,46 @@
 {
- "planId": "2026-11-24T1045Z",
+ "planId": "2026-12-08T2145Z",
  "mode": "dry",
- "date": "2026-11-24",
- "at": "2026-11-24T05:46-05:00",
+ "date": "2026-12-08",
+ "at": "2026-12-08T16:46-05:00",
  "moves": [
   {
-   "name": "Michael Porter Jr.",
-   "from": "UTIL",
-   "to": "F"
-  },
-  {
-   "name": "Tyler Herro",
-   "from": "SG",
+   "name": "Karl-Anthony Towns",
+   "from": "C",
    "to": "UTIL"
   },
   {
-   "name": "Miles Bridges",
-   "from": "F",
+   "name": "Anthony Davis",
+   "from": "PF",
+   "to": "C"
+  },
+  {
+   "name": "Austin Reaves",
+   "from": "UTIL",
    "to": "BE"
   },
   {
-   "name": "Kyshawn George",
+   "name": "AJ Dybantsa",
    "from": "BE",
-   "to": "SG"
+   "to": "SF"
+  },
+  {
+   "name": "Julian Champagnie",
+   "from": "SF",
+   "to": "PF"
   }
  ],
  "skipped": [],
  "ok": true,
- "scoringPeriodId": 36,
+ "scoringPeriodId": 50,
  "finalLineup": [
   [
    "PG",
-   "Kyrie Irving"
+   "Shai Gilgeous-Alexander"
   ],
   [
    "SG",
-   "Kyshawn George"
+   "Tyler Herro"
   ],
   [
    "SF",
@@ -43,51 +48,51 @@
   ],
   [
    "PF",
-   "Anthony Davis"
+   "Julian Champagnie"
   ],
   [
    "C",
-   "Karl-Anthony Towns"
+   "Anthony Davis"
   ],
   [
    "G",
-   "Shai Gilgeous-Alexander"
-  ],
-  [
-   "F",
-   "Michael Porter Jr."
-  ],
-  [
-   "UTIL",
    "James Harden"
   ],
   [
+   "F",
+   "Jabari Smith Jr."
+  ],
+  [
    "UTIL",
+   "Karl-Anthony Towns"
+  ],
+  [
+   "UTIL",
+   "Kyrie Irving"
+  ],
+  [
+   "UTIL",
+   "Michael Porter Jr."
+  ],
+  [
+   "BE",
+   "Austin Reaves"
+  ],
+  [
+   "BE",
    "Jeremiah Fears"
   ],
   [
-   "UTIL",
-   "Tyler Herro"
-  ],
-  [
    "BE",
-   "Brandon Miller"
-  ],
-  [
-   "BE",
-   "Matas Buzelis"
-  ],
-  [
-   "BE",
-   "Miles Bridges"
-  ],
-  [
-   "IR",
-   "Austin Reaves"
+   "RJ Barrett"
   ],
   [
    "IR",
    "Norman Powell"
+  ],
+  [
+   "IR",
+   "OG Anunoby"
   ]
  ],
  "note": "dry run — nothing written"
