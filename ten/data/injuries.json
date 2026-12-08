@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T13:44+09:00",
+ "asOf": "2026-12-08T19:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -118,14 +118,14 @@
   {
    "player": "Josh Giddey",
    "team": "CHI",
-   "status": "Out",
-   "date": "2026-12-07T23:30Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-08T06:48Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-10",
    "detail": null,
    "side": null,
    "injury": "Hamstring",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
    "long": "Giddey will miss his second game of the season due to a hamstring injury after being listed as questionable earlier Monday. Tre Jones will earn another spot-start alongside Buddy Hield in Chicago's backcourt. Giddey's next chance to suit up will come Thursday in Orlando."
   },

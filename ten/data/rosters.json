@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T13:44+09:00",
+ "asOf": "2026-12-08T19:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -21,7 +21,7 @@
     "Coby White",
     "Day'Ron Sharpe",
     "Neemias Queta",
-    "Mikel Brown Jr."
+    "Kingston Flemings"
    ],
    "ir": [
     "Evan Mobley"
@@ -47,7 +47,7 @@
      "8": 2
     },
     "misc": 0,
-    "moveToActive": 259,
+    "moveToActive": 263,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -72,7 +72,7 @@
     "Karl-Anthony Towns",
     "John Collins",
     "Scoot Henderson",
-    "Saddiq Bey"
+    "Kris Murray"
    ],
    "ir": [
     "Paolo Banchero"
@@ -98,7 +98,7 @@
      "8": 2
     },
     "misc": 0,
-    "moveToActive": 153,
+    "moveToActive": 154,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -149,7 +149,7 @@
      "8": 2
     },
     "misc": 0,
-    "moveToActive": 217,
+    "moveToActive": 220,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -224,7 +224,7 @@
     "Julius Randle",
     "Donovan Mitchell",
     "Jalen Suggs",
-    "Draymond Green"
+    "Jordan Walsh"
    ],
    "ir": [
     "Dejounte Murray"
@@ -237,18 +237,18 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 12,
-    "drops": 11,
+    "acquisitions": 13,
+    "drops": 12,
     "matchupAcquisitionTotals": {
      "1": 1,
      "2": 4,
      "3": 2,
      "4": 1,
      "7": 3,
-     "8": 1
+     "8": 2
     },
     "misc": 0,
-    "moveToActive": 132,
+    "moveToActive": 135,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -273,7 +273,7 @@
     "Jusuf Nurkic",
     "Mikal Bridges",
     "Bones Hyland",
-    "Kelly Oubre Jr."
+    "Keldon Johnson"
    ],
    "ir": [
     "Jalen Duren"
@@ -299,7 +299,7 @@
      "8": 2
     },
     "misc": 0,
-    "moveToActive": 159,
+    "moveToActive": 162,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -350,7 +350,7 @@
      "8": 1
     },
     "misc": 0,
-    "moveToActive": 153,
+    "moveToActive": 154,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -374,8 +374,8 @@
     "Jonathan Kuminga",
     "Josh Hart",
     "RJ Barrett",
-    "Klay Thompson",
-    "Buddy Hield"
+    "Jaylen Wells",
+    "Isaiah Joe"
    ],
    "ir": [
     "Kawhi Leonard"
@@ -401,7 +401,7 @@
      "8": 3
     },
     "misc": 0,
-    "moveToActive": 165,
+    "moveToActive": 169,
     "moveToIR": 12,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -451,7 +451,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 136,
+    "moveToActive": 137,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -500,7 +500,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 127,
+    "moveToActive": 129,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -516,7 +516,6 @@
    "Caleb Wilson",
    "Myles Turner",
    "Dejounte Murray",
-   "Josh Giddey",
    "Jalen Duren",
    "Norman Powell",
    "Cade Cunningham",
@@ -570,8 +569,8 @@
    "Cedric Coward",
    "Jaden McDaniels",
    "Giannis Antetokounmpo",
+   "Josh Giddey",
    "Jamal Murray",
-   "Klay Thompson",
    "OG Anunoby",
    "Jrue Holiday",
    "Klay Thompson",
