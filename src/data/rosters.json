@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T19:44+09:00",
+ "asOf": "2026-12-09T04:06+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -75,11 +75,11 @@
     "Franz Wagner",
     "Dyson Daniels",
     "Grayson Allen",
-    "Duncan Robinson",
     "Saddiq Bey",
     "Jonathan Kuminga",
     "Matas Buzelis",
-    "Kyshawn George"
+    "Kyshawn George",
+    "Devin Vassell"
    ],
    "ir": [
     "Chet Holmgren"
@@ -188,6 +188,7 @@
   "Caleb Wilson": "O",
   "CJ McCollum": "O",
   "LaMelo Ball": "O",
+  "Ty Jerome": "O",
   "Kon Knueppel": "O",
   "Dejounte Murray": "O",
   "Jaren Jackson Jr.": "O",
@@ -199,7 +200,6 @@
   "Jerami Grant": "O",
   "Shaedon Sharpe": "O",
   "Cason Wallace": "O",
-  "Bennedict Mathurin": "O",
   "Mark Williams": "O",
   "Dereck Lively II": "O",
   "Luguentz Dort": "O",
@@ -210,6 +210,7 @@
   "Bradley Beal": "O",
   "Jaylin Williams": "O",
   "GG Jackson": "O",
+  "Luke Kornet": "O",
   "Dean Wade": "O",
   "Moritz Wagner": "O",
   "Ben Simmons": "O",
@@ -223,10 +224,10 @@
   "Josh Giddey": "DTD",
   "Jamal Murray": "DTD",
   "Jaden McDaniels": "DTD",
-  "Ty Jerome": "DTD",
   "Klay Thompson": "DTD",
   "Deandre Ayton": "DTD",
   "Meleek Thomas": "DTD",
+  "Bennedict Mathurin": "DTD",
   "Javonte Green": "DTD"
  },
  "unsigned": [
@@ -251,6 +252,7 @@
   "Jimmy Butler III": "2027-01-02",
   "Quenton Jackson": "2027-02-26",
   "Bradley Beal": "2026-12-31",
+  "Ty Jerome": "2026-12-11",
   "Jerami Grant": "2026-12-08",
   "Scotty Pippen Jr.": "2026-12-08",
   "Cameron Boozer": "2026-12-21",
@@ -259,7 +261,6 @@
   "Donte DiVincenzo": "2027-01-03",
   "LaMelo Ball": "2026-12-10",
   "Anthony Edwards": "2026-12-21",
-  "Bennedict Mathurin": "2026-12-10",
   "Jaylin Williams": "2026-12-10",
   "Cason Wallace": "2027-03-02",
   "Chet Holmgren": "2027-01-02",
@@ -272,6 +273,7 @@
   "Shaedon Sharpe": "2027-03-02",
   "Zach LaVine": "2026-12-16",
   "Ben Simmons": "2027-10-01",
+  "Luke Kornet": "2026-12-13",
   "Tobias Harris": "2026-12-13",
   "RJ Barrett": "2026-12-10",
   "Kawhi Leonard": "2026-12-13",

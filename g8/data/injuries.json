@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T19:44+09:00",
+ "asOf": "2026-12-09T04:06+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -83,7 +83,7 @@
    "detail": "Soreness",
    "side": "Left",
    "injury": "Knee",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
    "long": "Wagner will miss his fifth straight game due to left knee injury management. His next chance to take the court will come Thursday against the Pelicans."
   },
@@ -139,7 +139,7 @@
    "detail": "Strain",
    "side": "Right",
    "injury": "Hamstring",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
    "long": "As expected, Powell will remain sidelined Monday due to a right hamstring strain. He hasn't played since Nov. 20, though the veteran swingman participated in portions of Saturday's practice and appears to be inching closer to a return. His next chance to play will come Thursday at Orlando, and Buddy Hield will likely continue starting in Powell's absence."
   },
@@ -384,14 +384,14 @@
   {
    "player": "Gary Payton II",
    "team": "GS",
-   "status": "Out",
-   "date": "2026-12-07T14:59Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-08T15:41Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-10",
    "detail": null,
    "side": "Left",
    "injury": "Knee",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
    "long": "Payton is dealing with swelling in his left knee and will miss his first game since Nov. 11. With the veteran guard sidelined, Brandon Williams and Will Richard could see a slight bump in minutes. Payton's next opportunity to suit up will come Thursday against Denver."
   },
@@ -522,6 +522,20 @@
    "long": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation."
   },
   {
+   "player": "Ty Jerome",
+   "team": "MEM",
+   "status": "Out",
+   "date": "2026-12-08T17:55Z",
+   "type": "out",
+   "returnDate": "2026-12-11",
+   "detail": "Strain",
+   "side": "Right",
+   "injury": "Hamstring",
+   "fantasyStatus": "OUT",
+   "short": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "long": "Jerome will miss his first game since Nov. 19 due to a right hamstring strain. With the 29-year-old guard unavailable for this NBA Cup semifinals matchup, Cam Spencer figures to see a sizable workload, while Javon Small and Jahmai Mashack could also see increased playing time."
+  },
+  {
    "player": "Cedric Coward",
    "team": "MEM",
    "status": "Day-To-Day",
@@ -562,20 +576,6 @@
    "fantasyStatus": "GTD",
    "short": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
    "long": "Pippen is on the verge of ending a lengthy layoff with a significant back injury, per Damichael Cole of The Memphis Commercial Appeal. The guard would likely carry a minutes restriction off the bench if he's cleared to return Tuesday."
-  },
-  {
-   "player": "Ty Jerome",
-   "team": "MEM",
-   "status": "Day-To-Day",
-   "date": "2026-12-07T23:07Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-08",
-   "detail": null,
-   "side": null,
-   "injury": "Hamstring",
-   "fantasyStatus": "GTD",
-   "short": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-   "long": "The upstart point guard is at risk of sitting out Tuesday with hamstring soreness. Cam Spencer would be tasked with the heavy lifting offensively and would be a high-end fantasy play if Jerome is unable to suit up for the Grizzlies."
   },
   {
    "player": "Cameron Boozer",
@@ -734,28 +734,28 @@
   {
    "player": "Karlo Matkovic",
    "team": "NO",
-   "status": "Out",
-   "date": "2026-12-07T17:38Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-08T15:13Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-10",
    "detail": "Soreness",
    "side": "Left",
    "injury": "Achilles",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
    "long": "Matkovic was initially listed as probable but has since been downgraded to out due to left Achilles soreness. His next opportunity to play will come Thursday at Brooklyn."
   },
   {
    "player": "Bennedict Mathurin",
    "team": "NO",
-   "status": "Out",
-   "date": "2026-12-07T17:38Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-08T15:13Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-10",
    "detail": null,
    "side": "Left",
    "injury": "Foot",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
    "long": "Mathurin will miss a second consecutive game due to left plantar fasciitis. Jordan Poole and Jeremiah Fears should continue to handle significant minutes in the backcourt. Mathurin's next opportunity to return will come Thursday against Brooklyn."
   },
@@ -945,29 +945,29 @@
    "player": "Dean Wade",
    "team": "PHI",
    "status": "Out",
-   "date": "2026-12-07T17:57Z",
+   "date": "2026-12-08T17:50Z",
    "type": "out",
    "returnDate": "2026-12-10",
    "detail": null,
    "side": "Not Specified",
-   "injury": "Illness",
+   "injury": "Hamstring",
    "fantasyStatus": "GTD",
-   "short": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
-   "long": "Wade worked out at the team facility over the weekend but was absent from Monday's practice due to an illness. The veteran forward's status will be worth monitoring ahead of Thursday's matchup against Detroit."
+   "short": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
+   "long": "Wade is still working his way back from a hamstring injury but is now under the weather as well. He worked out at the Sixers' facility over the weekend but has since missed back-to-back practices ahead of Thursday's game against Detroit."
   },
   {
    "player": "Jaylen Brown",
    "team": "PHI",
    "status": "Out",
-   "date": "2026-12-07T17:56Z",
+   "date": "2026-12-08T17:45Z",
    "type": "out",
    "returnDate": "2026-12-10",
    "detail": null,
    "side": "Left",
    "injury": "Hamstring",
    "fantasyStatus": "GTD",
-   "short": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
-   "long": "Brown worked out at the Sixers' facility over the weekend but wasn't active at Monday's practice. The star forward hasn't played since Nov. 25 due to a left hamstring injury, and his next opportunity to return will come Thursday against Detroit."
+   "short": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
+   "long": "Brown didn't practice Monday but was able to participate in live action in a half-court setting Tuesday, though he has yet to advance to full-court scrimmaging. The star forward's next chance to play will come Thursday against Detroit. If he remains sidelined, Kentavious Caldwell-Pope and Jabari Walker could continue seeing increased burn."
   },
   {
    "player": "Ariel Hukporti",
@@ -1108,6 +1108,20 @@
    "fantasyStatus": "OFS",
    "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "long": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA."
+  },
+  {
+   "player": "Luke Kornet",
+   "team": "SA",
+   "status": "Out",
+   "date": "2026-12-08T18:19Z",
+   "type": "out",
+   "returnDate": "2026-12-13",
+   "detail": null,
+   "side": null,
+   "injury": "Personal",
+   "fantasyStatus": "OUT",
+   "short": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+   "long": "San Antonio is losing its backup center for Tuesday's contest, leaving the frontcourt a bit thinner behind the starters. Tarris Reed should step into a larger role off the bench in Kornet's absence."
   },
   {
    "player": "Tobias Harris",
