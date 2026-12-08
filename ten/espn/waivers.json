@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T06:45+09:00",
+ "asOf": "2026-12-08T11:40+09:00",
  "scoringPeriodId": 49,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -46,7 +46,7 @@
    "team": "IYH",
    "name": "Jongno Karina",
    "rank": 5,
-   "acq": 30
+   "acq": 31
   },
   {
    "team": "GGAM",
@@ -58,7 +58,7 @@
    "team": "SMS",
    "name": "Samseong Homeless",
    "rank": 7,
-   "acq": 26
+   "acq": 27
   },
   {
    "team": "Doo",
@@ -70,7 +70,7 @@
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 9,
-   "acq": 29
+   "acq": 31
   },
   {
    "team": "SONG",
@@ -106,6 +106,102 @@
   }
  ],
  "transactions": [
+  {
+   "id": "72d9e105-d687-4435-bc9d-384213ad4632",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-08 11:12 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4395702",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Klay Thompson",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "21ae00a5-53a5-4f86-b1f2-93391681a1db",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-08 10:42 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "5112087",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Buddy Hield",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "f5cb019c-6da8-4bcf-bd3b-93a74f164f1e",
+   "team": "SMS",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-08 10:28 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4594326",
+     "from": "FA",
+     "to": "SMS"
+    },
+    {
+     "type": "DROP",
+     "player": "Saddiq Bey",
+     "from": "SMS",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "97f82a5d-e3d1-47d5-a77d-d40594953fd4",
+   "team": "IYH",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-08 10:24 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "5149077",
+     "from": "FA",
+     "to": "IYH"
+    },
+    {
+     "type": "DROP",
+     "player": "Mikel Brown Jr.",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "ace9e2a3-6241-4b0f-a158-7fda5eecb511",
    "team": "IYH",
@@ -333,7 +429,7 @@
     },
     {
      "type": "DROP",
-     "player": "Kris Murray",
+     "player": "4594326",
      "from": "SMS",
      "to": "FA"
     }
@@ -399,7 +495,7 @@
     },
     {
      "type": "DROP",
-     "player": "Isaiah Joe",
+     "player": "4395702",
      "from": "SONG",
      "to": "FA"
     }
@@ -465,7 +561,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "Kris Murray",
+     "player": "4594326",
      "from": "FA",
      "to": "SMS"
     },
@@ -1119,7 +1215,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "Isaiah Joe",
+     "player": "4395702",
      "from": "FA",
      "to": "SONG"
     },
@@ -1172,6 +1268,28 @@
    "droppedBy": {
     "by": "SONG",
     "at": "2026-12-07 13:30 KST"
+   }
+  },
+  {
+   "id": 4397136,
+   "name": "Saddiq Bey",
+   "pro": "NOP",
+   "waiverClears": "2026-12-09 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "SMS",
+    "at": "2026-12-08 10:28 KST"
+   }
+  },
+  {
+   "id": 6475,
+   "name": "Klay Thompson",
+   "pro": "MIA",
+   "waiverClears": "2026-12-09 17:00 KST",
+   "inj": "DAY_TO_DAY",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-12-08 11:12 KST"
    }
   },
   {

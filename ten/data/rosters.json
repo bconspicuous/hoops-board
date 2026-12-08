@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T06:44+09:00",
+ "asOf": "2026-12-08T11:39+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -34,8 +34,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 30,
-    "drops": 29,
+    "acquisitions": 31,
+    "drops": 30,
     "matchupAcquisitionTotals": {
      "1": 2,
      "2": 3,
@@ -44,7 +44,7 @@
      "5": 6,
      "6": 1,
      "7": 5,
-     "8": 1
+     "8": 2
     },
     "misc": 0,
     "moveToActive": 259,
@@ -85,8 +85,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 26,
-    "drops": 25,
+    "acquisitions": 27,
+    "drops": 26,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 3,
@@ -95,7 +95,7 @@
      "5": 3,
      "6": 3,
      "7": 3,
-     "8": 1
+     "8": 2
     },
     "misc": 0,
     "moveToActive": 153,
@@ -388,8 +388,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 29,
-    "drops": 28,
+    "acquisitions": 31,
+    "drops": 30,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 6,
@@ -398,10 +398,10 @@
      "5": 4,
      "6": 4,
      "7": 3,
-     "8": 1
+     "8": 3
     },
     "misc": 0,
-    "moveToActive": 164,
+    "moveToActive": 165,
     "moveToIR": 12,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -416,7 +416,7 @@
    "players": [
     "Jalen Johnson",
     "Tyrese Maxey",
-    "LaMelo Ball",
+    "Stephen Curry",
     "LeBron James",
     "Jarrett Allen",
     "Damian Lillard",
@@ -429,7 +429,7 @@
     "Daniel Gafford"
    ],
    "ir": [
-    "Stephen Curry"
+    "LaMelo Ball"
    ],
    "record": {
     "wins": 31,
@@ -451,8 +451,8 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 134,
-    "moveToIR": 4,
+    "moveToActive": 136,
+    "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
     "trades": 0
@@ -516,6 +516,7 @@
    "Caleb Wilson",
    "Myles Turner",
    "Dejounte Murray",
+   "Josh Giddey",
    "Jalen Duren",
    "Norman Powell",
    "Cade Cunningham",
@@ -524,7 +525,6 @@
    "Kawhi Leonard",
    "RJ Barrett",
    "LaMelo Ball",
-   "Stephen Curry",
    "Damian Lillard",
    "Zach LaVine",
    "Kon Knueppel",
@@ -566,16 +566,18 @@
    "Yanic Konan Niederhauser"
   ],
   "DTD": [
-   "Coby White",
+   "Ty Jerome",
+   "Cedric Coward",
    "Jaden McDaniels",
    "Giannis Antetokounmpo",
    "Jamal Murray",
+   "Klay Thompson",
    "OG Anunoby",
    "Jrue Holiday",
+   "Klay Thompson",
    "Paul Reed",
    "Deandre Ayton",
    "Meleek Thomas",
-   "Pelle Larsson",
    "Javonte Green",
    "Dalton Knecht"
   ]
