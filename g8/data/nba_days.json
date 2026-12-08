@@ -1,5 +1,5 @@
 {
- "asOfET": "2026-12-07T16:44-05:00",
+ "asOfET": "2026-12-07T21:36-05:00",
  "days": {
   "2026-12-06": [
    {
@@ -50,25 +50,25 @@
     "id": "401937103",
     "start": "2026-12-08T00:00Z",
     "name": "MIA @ IND",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401937104",
     "start": "2026-12-08T00:30Z",
     "name": "CHA @ TOR",
-    "state": "pre"
+    "state": "in"
    },
    {
     "id": "401937105",
     "start": "2026-12-08T01:00Z",
     "name": "BKN @ CHI",
-    "state": "pre"
+    "state": "in"
    },
    {
     "id": "401937106",
     "start": "2026-12-08T01:00Z",
     "name": "GS @ NO",
-    "state": "pre"
+    "state": "in"
    }
   ]
  },

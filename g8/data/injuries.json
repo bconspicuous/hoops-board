@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T06:44+09:00",
+ "asOf": "2026-12-08T11:36+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -102,20 +102,6 @@
    "long": "Traore had a productive start to his second year in the NBA, though he's now set to miss an extended period after sustaining a hamstring injury in Friday's loss to Orlando. With the 20-year-old point guard sidelined, Egor Demin, Mikel Brown and Keon Ellis are candidates for increased playing time."
   },
   {
-   "player": "Coby White",
-   "team": "CHA",
-   "status": "Day-To-Day",
-   "date": "2026-12-06T22:22Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-07",
-   "detail": "Soreness",
-   "side": null,
-   "injury": "Back",
-   "fantasyStatus": "GTD",
-   "short": "White (back) is listed as questionable for Monday's game in Toronto.",
-   "long": "White missed the first seven games of the 2026-27 campaign. He has been on the floor ever since, though he's in danger of being unavailable for Monday's meeting with the Raptors. If White can't suit up, Christian Anderson could work his way into the starting lineup for the first time in his career. Dennis Schroder (hamstring), who is not listed on the injury report after being sidelined for a month, could also be more involved than anticipated."
-  },
-  {
    "player": "Kon Knueppel",
    "team": "CHA",
    "status": "Out",
@@ -128,6 +114,20 @@
    "fantasyStatus": "OUT",
    "short": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
    "long": "Knueppel missed the first eight games of the 2026-27 campaign. He returned for the 114-104 loss to Brooklyn on Wednesday, though he exited the contest after just six minutes of work and didn't return. With Knueppel out of commission for at least a month, Grayson Allen and Sion James are candidates to replace him in the starting lineup, especially with Dennis Schroder (hamstring) sidelined for a minimum of two weeks."
+  },
+  {
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "status": "Out",
+   "date": "2026-12-07T23:30Z",
+   "type": "out",
+   "returnDate": "2026-12-10",
+   "detail": null,
+   "side": null,
+   "injury": "Hamstring",
+   "fantasyStatus": "OUT",
+   "short": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+   "long": "Giddey will miss his second game of the season due to a hamstring injury after being listed as questionable earlier Monday. Tre Jones will earn another spot-start alongside Buddy Hield in Chicago's backcourt. Giddey's next chance to suit up will come Thursday in Orlando."
   },
   {
    "player": "Norman Powell",
@@ -396,20 +396,6 @@
    "long": "Payton is dealing with swelling in his left knee and will miss his first game since Nov. 11. With the veteran guard sidelined, Brandon Williams and Will Richard could see a slight bump in minutes. Payton's next opportunity to suit up will come Thursday against Denver."
   },
   {
-   "player": "Stephen Curry",
-   "team": "GS",
-   "status": "Out",
-   "date": "2026-12-05T21:07Z",
-   "type": "out",
-   "returnDate": "2026-12-07",
-   "detail": null,
-   "side": "Right",
-   "injury": "Abdomen",
-   "fantasyStatus": "GTD",
-   "short": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
-   "long": "Curry has missed the last nine games with an oblique abdominal tear but is nearing a return to action. If he's cleared to play Monday, the superstar point guard's presence would leave fewer minutes available for guys like Brandon Williams, Gary Payton and Will Richard. According to Evans, Curry will be limited to around 30 minutes upon his return."
-  },
-  {
    "player": "Kristaps Porzingis",
    "team": "GS",
    "status": "Out",
@@ -536,18 +522,60 @@
    "long": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation."
   },
   {
+   "player": "Cedric Coward",
+   "team": "MEM",
+   "status": "Day-To-Day",
+   "date": "2026-12-07T23:14Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-08",
+   "detail": "Soreness",
+   "side": "Right",
+   "injury": "Calf",
+   "fantasyStatus": "GTD",
+   "short": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "long": "Coward is dealing with soreness in his right calf, leaving his status for Tuesday's NBA Cup Semifinals tilt up in the air. If the 2025 first-round pick can't play, Cam Spencer and Jahmai Mashack would earn more minutes, with the former a strong candidate to join the starting lineup."
+  },
+  {
+   "player": "Jerami Grant",
+   "team": "MEM",
+   "status": "Out",
+   "date": "2026-12-07T23:09Z",
+   "type": "out",
+   "returnDate": "2026-12-08",
+   "detail": "Strain",
+   "side": "Left",
+   "injury": "Calf",
+   "fantasyStatus": "GTD",
+   "short": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "long": "Grant has missed the last eight games due to a strained left calf, but an upgrade to questionable is a positive sign that he's inching closer to a return. If he's unable to go, however, his next chance to play will come against the Bucks on Saturday."
+  },
+  {
    "player": "Scotty Pippen Jr.",
    "team": "MEM",
    "status": "Out",
-   "date": "2026-11-24T23:04Z",
+   "date": "2026-12-07T23:08Z",
    "type": "out",
-   "returnDate": "2026-12-12",
+   "returnDate": "2026-12-08",
    "detail": "Soreness",
    "side": null,
    "injury": "Back",
-   "fantasyStatus": "OUT",
-   "short": "Pippen (back) is out for Wednesday's game against the Clippers.",
-   "long": "Pippen hasn't been available for Memphis since Oct. 29 due to a lumbar disc herniation and remains without a clear timeline to return. He can be deemed week-to-week going forward, though his absence could extend into mid-December if the Grizzlies don't advance in the NBA Cup."
+   "fantasyStatus": "GTD",
+   "short": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
+   "long": "Pippen is on the verge of ending a lengthy layoff with a significant back injury, per Damichael Cole of The Memphis Commercial Appeal. The guard would likely carry a minutes restriction off the bench if he's cleared to return Tuesday."
+  },
+  {
+   "player": "Ty Jerome",
+   "team": "MEM",
+   "status": "Day-To-Day",
+   "date": "2026-12-07T23:07Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-08",
+   "detail": null,
+   "side": null,
+   "injury": "Hamstring",
+   "fantasyStatus": "GTD",
+   "short": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
+   "long": "The upstart point guard is at risk of sitting out Tuesday with hamstring soreness. Cam Spencer would be tasked with the heavy lifting offensively and would be a high-end fantasy play if Jerome is unable to suit up for the Grizzlies."
   },
   {
    "player": "Cameron Boozer",
@@ -562,20 +590,6 @@
    "fantasyStatus": "OUT",
    "short": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
    "long": "The rookie standout has been diagnosed with a moderate-grade ankle sprain, and he'll be sidelined for at least the next month or so. It's a tough blow for an upstart Grizzlies team, which will now rely even more heavily on Ty Jerome's playmaking for the foreseeable future. Taylor Hendricks has a chance to nail down a consistent role off the bench as well."
-  },
-  {
-   "player": "Jerami Grant",
-   "team": "MEM",
-   "status": "Out",
-   "date": "2026-11-23T04:04Z",
-   "type": "out",
-   "returnDate": "2026-12-12",
-   "detail": "Not Specified",
-   "side": "Left",
-   "injury": "Calf",
-   "fantasyStatus": "OUT",
-   "short": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
-   "long": "Grant suffered the injury during Thursday's 126-98 victory over Golden State. He will now be sidelined for at least two weeks, with the team expected to provide an update on his condition at that time. While Grant is on the shelf, Taylor Hendricks and Kris Murray are candidates for more minutes."
   },
   {
    "player": "GG Jackson",
@@ -606,32 +620,32 @@
    "long": "Saunders is still on the mend from a torn right ACL that he suffered during his final year at BYU. However, he has been cleared for on-court activities and will be allowed to practice with the Grizzlies now that he's officially signed with the team."
   },
   {
-   "player": "Pelle Larsson",
+   "player": "Klay Thompson",
    "team": "MIA",
    "status": "Day-To-Day",
-   "date": "2026-12-07T16:23Z",
+   "date": "2026-12-08T02:21Z",
    "type": "day-to-day",
-   "returnDate": "2026-12-07",
-   "detail": "Sprain",
-   "side": "Right",
+   "returnDate": "2026-12-10",
+   "detail": null,
+   "side": "Left",
    "injury": "Ankle",
    "fantasyStatus": "GTD",
-   "short": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
-   "long": "Larsson is trending toward playing Monday after exiting Thursday's win over Washington due to a sprained right ankle. The third-year swingman has averaged 8.8 points, 2.8 assists and 2.2 rebounds across 26.8 minutes per contest over his last five appearances."
+   "short": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+   "long": "Thompson played 19 minutes prior to exiting due to a left ankle injury, tallying six points, one rebound, four assists and one block. Ryan Conwell, Nikola Jovic and Andrew Wiggins should all see an uptick in playing time with Thompson ruled out."
   },
   {
    "player": "Giannis Antetokounmpo",
    "team": "MIA",
-   "status": "Day-To-Day",
-   "date": "2026-12-06T20:51Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-07",
+   "status": "Out",
+   "date": "2026-12-07T23:03Z",
+   "type": "out",
+   "returnDate": "2026-12-10",
    "detail": "Soreness",
    "side": "Left",
    "injury": "Toe",
-   "fantasyStatus": "GTD",
-   "short": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
-   "long": "Antetokounmpo is dealing with toe soreness and could miss his second game of the season. If the superstar forward is unable to give it a go, Bobby Portis, Nikola Jovic and Andrew Wiggins would all be candidates for increased playing time. Antetokounmpo has averaged 29.2 points, 13.6 rebounds, 3.8 assists and 1.8 combined steals-plus-blocks in 33.2 minutes per game over his last five outings."
+   "fantasyStatus": "OUT",
+   "short": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+   "long": "Antetokounmpo will miss just his second game of the 2026-27 campaign due to left toe soreness. Bobby Portis is the likely candidate to join Miami's starting five, while Andrew Wiggins and Nikola Jovic should earn additional opportunities off the bench."
   },
   {
    "player": "Myles Turner",
@@ -1099,15 +1113,15 @@
    "player": "Tobias Harris",
    "team": "SA",
    "status": "Out",
-   "date": "2026-12-06T18:52Z",
+   "date": "2026-12-07T22:59Z",
    "type": "out",
-   "returnDate": "2026-12-08",
+   "returnDate": "2026-12-13",
    "detail": "Strain",
    "side": "Left",
    "injury": "Calf",
-   "fantasyStatus": "GTD",
-   "short": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
-   "long": "Harris is still working his way back from a left calf strain he suffered during training camp, though he appears to be nearing a return to game action. The veteran forward may face restrictions upon his return, though his presence would still leave fewer minutes for Harrison Barnes and Carter Bryant. Harris' next chance to play will come in Tuesday's NBA Cup game at Memphis."
+   "fantasyStatus": "OUT",
+   "short": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
+   "long": "Harris is still sidelined by the preseason calf strain that has delayed his Spurs debut. However, he was a full participant in Sunday's practice, so the veteran forward appears to be closing in on making his return to action. Meanwhile, Julian Champagnie remains worth holding in most fantasy leagues."
   },
   {
    "player": "Jayden Quaintance",
@@ -1124,6 +1138,20 @@
    "long": "Quaintance underwent right knee surgery in mid-July and remains without a clear timetable to return. He can be considered week-to-week until the Spurs offer an update on his progress."
   },
   {
+   "player": "RJ Barrett",
+   "team": "TOR",
+   "status": "Out",
+   "date": "2026-12-07T22:57Z",
+   "type": "out",
+   "returnDate": "2026-12-10",
+   "detail": null,
+   "side": "Not Specified",
+   "injury": "Hamstring",
+   "fantasyStatus": "OUT",
+   "short": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "long": "As expected, Barrett will miss an eighth consecutive game due to a right hamstring strain and return to competition reconditioning. His next chance to suit up will come Thursday against the Bucks."
+  },
+  {
    "player": "Trayce Jackson-Davis",
    "team": "TOR",
    "status": "Out",
@@ -1136,20 +1164,6 @@
    "fantasyStatus": "OUT",
    "short": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
    "long": "Jackson-Davis suffered a sprained left ankle in Wednesday's loss to the Spurs and will hit the inactive list for at least the next two weeks. Collin Murray-Boyles could see a slight bump in minutes in Jackson-Davis' stead."
-  },
-  {
-   "player": "RJ Barrett",
-   "team": "TOR",
-   "status": "Out",
-   "date": "2026-12-06T21:14Z",
-   "type": "out",
-   "returnDate": "2026-12-07",
-   "detail": "Strain",
-   "side": "Right",
-   "injury": "Hamstring",
-   "fantasyStatus": "GTD",
-   "short": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-   "long": "Barrett continues to work his way back from a right hamstring strain, which has kept him sidelined since Nov. 17. He's missed seven consecutive games due to the injury, and if he's forced to miss an eighth Monday, Barrett's next chance to suit up will come Thursday in Milwaukee."
   },
   {
    "player": "Kawhi Leonard",
