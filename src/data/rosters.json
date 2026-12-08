@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09T04:06+09:00",
+ "asOf": "2026-12-09T06:44+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -220,7 +220,9 @@
   "Jrue Holiday": "DTD",
   "Cedric Coward": "DTD",
   "Paul Reed": "DTD",
+  "Austin Reaves": "DTD",
   "OG Anunoby": "DTD",
+  "Luka Doncic": "DTD",
   "Josh Giddey": "DTD",
   "Jamal Murray": "DTD",
   "Jaden McDaniels": "DTD",
@@ -240,7 +242,7 @@
   "CJ McCollum": "2026-12-19",
   "Moritz Wagner": "2026-12-10",
   "Nolan Traore": "2027-01-27",
-  "Kon Knueppel": "2026-12-12",
+  "Kon Knueppel": "2026-12-16",
   "Norman Powell": "2026-12-10",
   "Caleb Wilson": "2026-12-13",
   "Evan Mobley": "2026-12-10",
@@ -277,9 +279,9 @@
   "Tobias Harris": "2026-12-13",
   "RJ Barrett": "2026-12-10",
   "Kawhi Leonard": "2026-12-13",
-  "Svi Mykhailiuk": "2026-12-10",
   "Lauri Markkanen": "2027-01-04",
-  "Jaren Jackson Jr.": "2026-12-14",
+  "Jaren Jackson Jr.": "2026-12-23",
+  "Svi Mykhailiuk": "2026-12-10",
   "Justin Champagnie": "2027-02-25"
  },
  "acqRate": {

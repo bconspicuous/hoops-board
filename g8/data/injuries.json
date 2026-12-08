@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09T04:06+09:00",
+ "asOf": "2026-12-09T06:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -105,15 +105,15 @@
    "player": "Kon Knueppel",
    "team": "CHA",
    "status": "Out",
-   "date": "2026-11-08T22:31Z",
+   "date": "2026-12-08T20:35Z",
    "type": "out",
-   "returnDate": "2026-12-12",
+   "returnDate": "2026-12-16",
    "detail": "Strain",
    "side": "Left",
    "injury": "Hamstring",
    "fantasyStatus": "OUT",
-   "short": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
-   "long": "Knueppel missed the first eight games of the 2026-27 campaign. He returned for the 114-104 loss to Brooklyn on Wednesday, though he exited the contest after just six minutes of work and didn't return. With Knueppel out of commission for at least a month, Grayson Allen and Sion James are candidates to replace him in the starting lineup, especially with Dennis Schroder (hamstring) sidelined for a minimum of two weeks."
+   "short": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
+   "long": "With Knueppel still working back from the left hamstring strain he suffered in November, this update from the Hornets points to positive movement in his recovery but doesn't quite establish a return date. His progression to individual work suggests he remains in the rehab phase rather than being close to game action, so Charlotte may still be without him for multiple weeks. Grayson Allen should be rostered in most fantasy leagues while Knueppel is on the mend."
   },
   {
    "player": "Josh Giddey",
@@ -287,15 +287,15 @@
    "player": "Jamal Murray",
    "team": "DEN",
    "status": "Day-To-Day",
-   "date": "2026-12-07T19:30Z",
+   "date": "2026-12-08T19:45Z",
    "type": "day-to-day",
    "returnDate": "2026-12-10",
    "detail": null,
    "side": "Left",
    "injury": "Ankle",
    "fantasyStatus": "GTD",
-   "short": "Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings.",
-   "long": "Murray finished with 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one steal and one block across 31 minutes during Sunday's 115-102 win over Sacramento."
+   "short": "Murray (ankle) did not participate in Tuesday's practice, per Bennett Durando of The Denver Post",
+   "long": "Murray's status for Thursday's game against Golden State remains uncertain. Ryan Nembhard would be the leading candidate to enter the starting lineup if Murray is sidelined, while Tyus Jones and Julian Strawther could see increased minutes."
   },
   {
    "player": "Spencer Jones",
@@ -520,6 +520,34 @@
    "fantasyStatus": "OUT",
    "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "long": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation."
+  },
+  {
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "status": "Day-To-Day",
+   "date": "2026-12-08T20:48Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-10",
+   "detail": null,
+   "side": null,
+   "injury": "Calf",
+   "fantasyStatus": "GTD",
+   "short": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
+   "long": "With Doncic having played through the issue after taking a knee to the back of his right leg Sunday, his absence from practice is worth monitoring ahead of the Lakers' next game Thursday against Utah. The superstar guard is nursing a right calf bruise, so he could merely be having his reps managed."
+  },
+  {
+   "player": "Austin Reaves",
+   "team": "LAL",
+   "status": "Day-To-Day",
+   "date": "2026-12-08T20:43Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-10",
+   "detail": null,
+   "side": null,
+   "injury": "Heel",
+   "fantasyStatus": "GTD",
+   "short": "Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.",
+   "long": "Reaves sat out Tuesday's practice due to heel soreness, so his status is worth monitoring after he previously missed time in November with a heel issue. Any potential absence would threaten the Lakers' backcourt depth and open more minutes for Quentin Grimes if Reaves is unable to ramp back up in time for Thursday's matchup with Utah."
   },
   {
    "player": "Ty Jerome",
@@ -774,6 +802,20 @@
    "long": "Reese dropped a 15-point, 15-rebound double-double in the Squadron's win over the Mexico City Capitanes on Saturday and will return to the parent club ahead of its game Monday. Through five regular-season appearances at the NBA level this season, the big man is averaging 1.2 points and 1.0 rebounds in 5.4 minutes per tilt."
   },
   {
+   "player": "OG Anunoby",
+   "team": "NY",
+   "status": "Day-To-Day",
+   "date": "2026-12-08T19:45Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-10",
+   "detail": "Soreness",
+   "side": "Right",
+   "injury": "Hamstring",
+   "fantasyStatus": "GTD",
+   "short": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
+   "long": "Anunoby is a full participant in practice as well. Based on his progress, Anunoby can be tentatively deemed probable for Thursday's tilt in Charlotte until the Knicks release an official injury report."
+  },
+  {
    "player": "Dalton Knecht",
    "team": "NY",
    "status": "Day-To-Day",
@@ -786,20 +828,6 @@
    "fantasyStatus": "GTD",
    "short": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
    "long": "Knecht provided a spark off the bench, knocking down two triples while collecting seven rebounds in limited action. The second-year wing made efficient use of his opportunities, but his 16-minute workload highlights the challenges of carving out consistent production in New York's crowded rotation. He remains a situational fantasy option unless his role expands."
-  },
-  {
-   "player": "OG Anunoby",
-   "team": "NY",
-   "status": "Day-To-Day",
-   "date": "2026-12-07T03:10Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-10",
-   "detail": "Soreness",
-   "side": "Right",
-   "injury": "Hamstring",
-   "fantasyStatus": "GTD",
-   "short": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
-   "long": "After appearing in each of New York's last three games, Anunoby will be held out of Sunday's contest due to right hamstring tightness. Landry Shamet is the top candidate to enter the starting lineup in Anunoby's absence, while Mohamed Diawara could also see increased playing time."
   },
   {
    "player": "Jordan Clarkson",
@@ -987,15 +1015,15 @@
    "player": "Dejounte Murray",
    "team": "PHX",
    "status": "Out",
-   "date": "2026-12-06T19:12Z",
+   "date": "2026-12-08T21:00Z",
    "type": "out",
    "returnDate": "2026-12-10",
    "detail": null,
    "side": null,
    "injury": "Not Injury Related",
    "fantasyStatus": "GTD",
-   "short": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.",
-   "long": "The veteran point guard is not yet ready to make his Suns debut after being traded to the team Wednesday. Collin Gillespie figures to draw another start in Murray's stead, while Luke Kennard and Jordan Goodwin could see increased playing time off the bench. Murray's next opportunity to play will come Thursday against the Thunder."
+   "short": "Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, Duane Rankin of The Arizona Republic reports",
+   "long": "Murray missed Sunday's game against Houston while ramping up, but this is an encouraging step toward his first appearance with Phoenix. Head coach Jordan Ott's comments Tuesday suggest the veteran point guard is progressing in his return-to-competition work, though his availability still appears contingent on how he responds before Thursday. Collin Gillespie would likely revert back to a bench role if Murray is given the green light to play."
   },
   {
    "player": "Mark Williams",
@@ -1194,6 +1222,34 @@
    "long": "Leonard is ramping up his activity level at practice, and he should be cleared to come back from knee swelling at some point in December. Until the star forward makes his long-awaited return, Ja'Kobe Walter is worth holding onto in the majority of fantasy leagues."
   },
   {
+   "player": "Lauri Markkanen",
+   "team": "UTAH",
+   "status": "Out",
+   "date": "2026-12-08T19:12Z",
+   "type": "out",
+   "returnDate": "2027-01-04",
+   "detail": "Fracture",
+   "side": "Right",
+   "injury": "Hand",
+   "fantasyStatus": "OUT",
+   "short": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
+   "long": "Markkanen has been sidelined for nearly one month after being diagnosed with a non-displaced fracture in his right hand, but this marks a positive step in his recovery process. However, the Jazz are stopping short of providing a return timeline, so the star forward could still be several weeks away from returning to the court. Brice Sensabaugh remains worthy of streaming consideration in most fantasy leagues."
+  },
+  {
+   "player": "Jaren Jackson Jr.",
+   "team": "UTAH",
+   "status": "Out",
+   "date": "2026-12-08T19:08Z",
+   "type": "out",
+   "returnDate": "2026-12-23",
+   "detail": "Not Specified",
+   "side": "Right",
+   "injury": "Knee",
+   "fantasyStatus": "OUT",
+   "short": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+   "long": "It's the first sign of progression for Jackson, who has not yet been cleared for a full return to practice. This still marks a positive step in his recovery from the torn right MCL that was previously expected to sideline him for six-to-eight weeks, and the star big man could still be multiple weeks away from game action. Meanwhile, Jaxson Hayes remains worth holding in most fantasy leagues."
+  },
+  {
    "player": "Svi Mykhailiuk",
    "team": "UTAH",
    "status": "Out",
@@ -1220,34 +1276,6 @@
    "fantasyStatus": "OUT",
    "short": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "long": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined."
-  },
-  {
-   "player": "Lauri Markkanen",
-   "team": "UTAH",
-   "status": "Out",
-   "date": "2026-11-11T18:22Z",
-   "type": "out",
-   "returnDate": "2027-01-04",
-   "detail": "Fracture",
-   "side": "Right",
-   "injury": "Hand",
-   "fantasyStatus": "OUT",
-   "short": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
-   "long": "Markkanen has missed two straight games due to what was being described as a right wrist sprain, but it appears the issue was much worse than initially thought. The talented big man now joins Jusuf Nurkic (foot) and Jaren Jackson (knee) on Utah's long-term injury list, while Keyonte George's status moving forward is unclear while dealing with an ankle sprain. Given all of the injuries, Ace Bailey and Darryn Peterson will have to lead the offense, while Isaiah Collier, Brice Sensabaugh, Svi Mykhailiuk, Josh Okogie and Josh Green are candidates for increased roles."
-  },
-  {
-   "player": "Jaren Jackson Jr.",
-   "team": "UTAH",
-   "status": "Out",
-   "date": "2026-10-27T19:25Z",
-   "type": "out",
-   "returnDate": "2026-12-14",
-   "detail": "Not Specified",
-   "side": "Right",
-   "injury": "Knee",
-   "fantasyStatus": "OUT",
-   "short": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
-   "long": "Jackson sustained the injury early in Monday's loss to Memphis, and he's now expected to miss at least a month and a half of action. The star big man's absence creates a major void in the Utah lineup, one that is likely to be filled by a timeshare of Jaxson Hayes (shoulder), Kyle Filipowski and Mo Bamba. The Jazz could also shift Lauri Markkanen (wrist), when healthy, to the center spot at times, perhaps allowing Ace Bailey to spend more time at power forward."
   },
   {
    "player": "Deandre Ayton",
