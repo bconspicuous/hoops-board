@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "week": 8,
  "opp": "Gatori Team",
- "status": "minor",
+ "status": "pending",
  "playing": 12,
  "starters": [
   "Shai Gilgeous-Alexander",
@@ -20,59 +20,61 @@
   "Austin Reaves",
   "Jeremiah Fears"
  ],
- "dtd": [],
+ "dtd": [
+  "Austin Reaves"
+ ],
  "expected": {
-  "best": 5.61,
-  "current": 5.594,
-  "gain": 0.017,
+  "best": 5.635,
+  "current": 5.605,
+  "gain": 0.03,
   "pcBest": {
-   "FG": 0.311,
-   "FT": 0.948,
-   "TPM": 0.861,
-   "REB": 0.186,
-   "AST": 0.151,
-   "STL": 0.075,
-   "BLK": 0.459,
-   "TO": 0.413,
-   "DD": 0.467,
-   "PTS": 0.881,
-   "PF": 0.858
+   "FG": 0.348,
+   "FT": 0.931,
+   "TPM": 0.811,
+   "REB": 0.214,
+   "AST": 0.165,
+   "STL": 0.073,
+   "BLK": 0.503,
+   "TO": 0.401,
+   "DD": 0.486,
+   "PTS": 0.857,
+   "PF": 0.847
   },
   "pcCurrent": {
-   "FG": 0.321,
-   "FT": 0.956,
-   "TPM": 0.877,
-   "REB": 0.161,
-   "AST": 0.167,
-   "STL": 0.073,
-   "BLK": 0.435,
-   "TO": 0.399,
-   "DD": 0.461,
-   "PTS": 0.884,
-   "PF": 0.859
+   "FG": 0.358,
+   "FT": 0.941,
+   "TPM": 0.824,
+   "REB": 0.181,
+   "AST": 0.171,
+   "STL": 0.068,
+   "BLK": 0.475,
+   "TO": 0.404,
+   "DD": 0.479,
+   "PTS": 0.849,
+   "PF": 0.856
   }
  },
  "alternatives": [
   {
    "bench": [
     "Jeremiah Fears",
-    "Tyler Herro"
+    "AJ Dybantsa"
    ],
-   "W": 5.599
+   "W": 5.605
   },
   {
    "bench": [
     "Jeremiah Fears",
-    "AJ Dybantsa"
+    "Tyler Herro"
    ],
-   "W": 5.594
+   "W": 5.605
   },
   {
    "bench": [
-    "Michael Porter Jr.",
-    "Jeremiah Fears"
+    "Austin Reaves",
+    "AJ Dybantsa"
    ],
-   "W": 5.591
+   "W": 5.602
   }
  ],
  "currentBench": [
@@ -161,6 +163,6 @@
    "slot": "BE"
   }
  ],
- "id": "2026-12-08T1045Z",
- "createdAt": "2026-12-08T10:45:54.054Z"
+ "id": "2026-12-08T2145Z",
+ "createdAt": "2026-12-08T21:45:41.762Z"
 }

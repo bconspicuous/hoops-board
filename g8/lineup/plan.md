@@ -1,8 +1,8 @@
-# 라인업 제안 2026-12-08 (미국 동부) · 8주차 vs Gatori Team · 상태: minor · 기준: 프로젝션 오차 보정(실제 기록 반영)
-출전 12명 · 기대 카테고리 승 5.61 (현재 ESPN 라인업 5.59, +0.02)
-벤치(출전 선수 중): Austin Reaves, Jeremiah Fears
+# 라인업 제안 2026-12-08 (미국 동부) · 8주차 vs Gatori Team · 상태: pending · 기준: 프로젝션 오차 보정(실제 기록 반영)
+출전 12명 · 기대 카테고리 승 5.63 (현재 ESPN 라인업 5.61, +0.03)
+벤치(출전 선수 중): Austin Reaves, Jeremiah Fears · DTD: Austin Reaves
 변경: Karl-Anthony Towns C→UTIL, Anthony Davis PF→C, Austin Reaves UTIL→BE, AJ Dybantsa BE→SF, Julian Champagnie SF→PF
-차선: 벤치 Jeremiah Fears·Tyler Herro 5.60 / 벤치 Jeremiah Fears·AJ Dybantsa 5.59 / 벤치 Michael Porter Jr.·Jeremiah Fears 5.59
+차선: 벤치 Jeremiah Fears·AJ Dybantsa 5.61 / 벤치 Jeremiah Fears·Tyler Herro 5.61 / 벤치 Austin Reaves·AJ Dybantsa 5.60
 
 | 슬롯 | 선수 |
 |---|---|
