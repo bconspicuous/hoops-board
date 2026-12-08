@@ -1,30 +1,24 @@
 {
- "createdKST": "2026-12-08T06:48+09:00",
+ "createdKST": "2026-12-08T13:49+09:00",
  "mode": "plan",
  "spid": 49,
  "matchupPeriod": 8,
- "add": {
-  "id": 2991350,
-  "name": "Alex Caruso",
-  "status": "FREEAGENT",
-  "pro": "OKC",
-  "inj": "ACTIVE"
- },
- "type": "FREEAGENT",
  "limits": {
-  "season": "29/70",
-  "matchup": "1/7"
+  "season": "31/70",
+  "matchup": "3/7"
  },
  "drop": {
-  "id": 4433247,
-  "name": "Jonathan Kuminga",
-  "slot": 12,
-  "inj": "ACTIVE"
+  "id": 4395625,
+  "name": "RJ Barrett",
+  "slot": 2,
+  "inj": "OUT"
  },
- "hash": "1b5c6b7375",
- "errors": [],
+ "hash": "e6a6b6d210",
+ "errors": [
+  "영입 대상 Isaiah Joe: FA·웨이버 명단에 없음(다른 팀 소속이거나 이름 불일치)"
+ ],
  "warnings": [
   "방출 선수는 24시간 웨이버 — 그 사이 다른 팀이 데려갈 수 있어 되돌릴 수 없음"
  ],
- "status": "planned"
+ "status": "invalid"
 }
