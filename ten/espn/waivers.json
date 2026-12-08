@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T19:45+09:00",
+ "asOf": "2026-12-09T04:09+09:00",
  "scoringPeriodId": 50,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -76,11 +76,84 @@
    "team": "SONG",
    "name": "Kfinco_ThePianist",
    "rank": 10,
-   "acq": 35
+   "acq": 36
   }
  ],
- "myPending": [],
+ "myPending": [
+  {
+   "id": "7b7e446e-4f19-4ca0-9404-19c40ba2679e",
+   "team": "GTD",
+   "mine": true,
+   "type": "WAIVER",
+   "status": "PENDING",
+   "proposed": "2026-12-08 22:02 KST",
+   "processed": "2026-12-10 17:00 KST",
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Caleb Wilson",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Jaylen Wells",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  }
+ ],
  "transactions": [
+  {
+   "id": "7b7e446e-4f19-4ca0-9404-19c40ba2679e",
+   "team": "GTD",
+   "mine": true,
+   "type": "WAIVER",
+   "status": "PENDING",
+   "proposed": "2026-12-08 22:02 KST",
+   "processed": "2026-12-10 17:00 KST",
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Caleb Wilson",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Jaylen Wells",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "62d15062-af95-4f69-8627-db468f987845",
+   "team": "SONG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-08 21:44 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Ajay Mitchell",
+     "from": "FA",
+     "to": "SONG"
+    },
+    {
+     "type": "DROP",
+     "player": "Caleb Wilson",
+     "from": "SONG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "b91477fd-44bc-4518-a893-b3b729473401",
    "team": "KOO",
@@ -1068,6 +1141,17 @@
  ],
  "onWaivers": [
   {
+   "id": 5095151,
+   "name": "Caleb Wilson",
+   "pro": "CHI",
+   "waiverClears": "2026-12-10 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2026-12-08 21:44 KST"
+   }
+  },
+  {
    "id": 4397136,
    "name": "Saddiq Bey",
    "pro": "NOP",
@@ -1139,6 +1223,7 @@
   "gameId",
   "id",
   "members",
+  "pendingTransactions",
   "scoringPeriodId",
   "seasonId",
   "segmentId",

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T19:44+09:00",
+ "asOf": "2026-12-09T04:08+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -123,7 +123,7 @@
     "Kyshawn George",
     "Cedric Coward",
     "Aday Mara",
-    "Caleb Wilson"
+    "Ajay Mitchell"
    ],
    "ir": [
     "Cameron Boozer"
@@ -136,8 +136,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 35,
-    "drops": 34,
+    "acquisitions": 36,
+    "drops": 35,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 5,
@@ -146,10 +146,10 @@
      "5": 3,
      "6": 5,
      "7": 4,
-     "8": 2
+     "8": 3
     },
     "misc": 0,
-    "moveToActive": 220,
+    "moveToActive": 221,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -512,8 +512,8 @@
   "O": [
    "Evan Mobley",
    "Paolo Banchero",
+   "Ty Jerome",
    "Cameron Boozer",
-   "Caleb Wilson",
    "Myles Turner",
    "Dejounte Murray",
    "Jalen Duren",
@@ -526,6 +526,7 @@
    "LaMelo Ball",
    "Damian Lillard",
    "Zach LaVine",
+   "Caleb Wilson",
    "Kon Knueppel",
    "Chet Holmgren",
    "Lauri Markkanen",
@@ -539,7 +540,6 @@
    "Jerami Grant",
    "Shaedon Sharpe",
    "Cason Wallace",
-   "Bennedict Mathurin",
    "Mark Williams",
    "Dereck Lively II",
    "Luguentz Dort",
@@ -550,13 +550,13 @@
    "Bradley Beal",
    "Jaylin Williams",
    "GG Jackson",
+   "Luke Kornet",
    "Dean Wade",
    "Moritz Wagner",
    "Ben Simmons",
    "Justin Champagnie",
    "Svi Mykhailiuk",
    "Jordan Clarkson",
-   "Karlo Matkovic",
    "Vit Krejci",
    "Sergio de Larrea",
    "Moses Moody",
@@ -565,7 +565,6 @@
    "Yanic Konan Niederhauser"
   ],
   "DTD": [
-   "Ty Jerome",
    "Cedric Coward",
    "Jaden McDaniels",
    "Giannis Antetokounmpo",
@@ -577,7 +576,9 @@
    "Paul Reed",
    "Deandre Ayton",
    "Meleek Thomas",
+   "Bennedict Mathurin",
    "Javonte Green",
+   "Karlo Matkovic",
    "Dalton Knecht"
   ]
  }
