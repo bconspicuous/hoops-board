@@ -1,7 +1,7 @@
 {
  "planId": "20261207T2145",
  "mode": "dry",
- "at": "2026-12-07T16:46-05:00",
+ "at": "2026-12-07T23:45-05:00",
  "items": [
   {
    "n": 1,
@@ -35,12 +35,13 @@
    "n": 3,
    "kind": "add/drop",
    "checks": [
-    "✓ checks passed"
+    "✗ Ty Jerome is no longer available (ONTEAM, team 8)",
+    "✗ not executable"
    ],
-   "ok": true,
+   "ok": false,
    "add": {
     "name": "Ty Jerome",
-    "status": "FREEAGENT"
+    "status": "ONTEAM"
    },
    "drop": "Klay Thompson",
    "ir": null
@@ -57,10 +58,10 @@
    "ir": "OG Anunoby"
   }
  ],
- "ok": true,
+ "ok": false,
  "scoringPeriodId": 49,
  "matchupPeriod": 8,
- "addsUsed": 2,
+ "addsUsed": 4,
  "rosterMatchesPlan": true,
  "irNotOut": [
   "OG Anunoby (DAY_TO_DAY)"
