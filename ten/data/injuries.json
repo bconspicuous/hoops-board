@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T11:39+09:00",
+ "asOf": "2026-12-08T13:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -447,7 +447,7 @@
    "detail": null,
    "side": null,
    "injury": "Knee",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
    "long": "Furphy suffered a torn ACL in February and has yet to make his season debut for the parent club. However, he returned to game action with the Pacers' G League affiliate, the Noblesville Boom, on Sunday. In the Boom's win over the Cleveland Charge on Sunday, he posted 14 points (7-7 FG), six rebounds, two assists and a steal in 14 minutes. Furphy's next opportunity to suit up for the Pacers will come Thursday at Washington."
   },
@@ -1147,7 +1147,7 @@
    "detail": null,
    "side": "Not Specified",
    "injury": "Hamstring",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
    "long": "As expected, Barrett will miss an eighth consecutive game due to a right hamstring strain and return to competition reconditioning. His next chance to suit up will come Thursday against the Bucks."
   },
