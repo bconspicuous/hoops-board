@@ -1,7 +1,7 @@
 {
  "week": 8,
  "opp": "Gatori Team",
- "acqLeft": 5,
+ "acqLeft": 3,
  "dropCandidates": [
   "Brandon Miller",
   "Jeremiah Fears",
@@ -10,10 +10,10 @@
   "Klay Thompson"
  ],
  "base": {
-  "wk": 4.811,
-  "champ": 0.2949,
-  "p1": 0.2561,
-  "epct": 0.5365
+  "wk": 4.771,
+  "champ": 0.291,
+  "p1": 0.2505,
+  "epct": 0.5342
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -47,15 +47,15 @@
    "add": "Fred VanVleet",
    "addEspnId": 2991230,
    "addOwner": "FA",
-   "drop": "Brandon Miller",
+   "drop": "Klay Thompson",
    "ir": null,
-   "weekGain": 0.256,
-   "titleGain": 0.0745,
-   "p1Gain": 0.1035,
-   "epctGain": 0.0114,
+   "weekGain": 0.286,
+   "titleGain": 0.0762,
+   "p1Gain": 0.1053,
+   "epctGain": 0.0103,
    "addTeam": "HOU",
    "addPos": "PG,SG",
-   "dropValue": -5,
+   "dropValue": -3.85,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -66,7 +66,7 @@
     "g": 19,
     "min": 29.7
    },
-   "firstProposedAt": "2026-12-07T21:45:41.763Z"
+   "firstProposedAt": "2026-12-08T04:45:36.114Z"
   },
   {
    "n": 2,
@@ -76,13 +76,13 @@
    "addOwner": "FA",
    "drop": "RJ Barrett",
    "ir": null,
-   "weekGain": 0.311,
-   "titleGain": 0.055,
-   "p1Gain": 0.0765,
-   "epctGain": 0.007,
+   "weekGain": 0.337,
+   "titleGain": 0.0611,
+   "p1Gain": 0.0963,
+   "epctGain": 0.0087,
    "addTeam": "WAS",
    "addPos": "PF,C",
-   "dropValue": -6.06,
+   "dropValue": -6.07,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -99,39 +99,39 @@
    "n": 3,
    "kind": "add/drop",
    "add": "Ty Jerome",
-   "addEspnId": 4065733,
+   "addEspnId": null,
    "addOwner": "FA",
-   "drop": "Klay Thompson",
+   "drop": "Brandon Miller",
    "ir": null,
-   "weekGain": 0.176,
-   "titleGain": 0.0631,
-   "p1Gain": 0.1024,
-   "epctGain": 0.0087,
+   "weekGain": 0.192,
+   "titleGain": 0.0565,
+   "p1Gain": 0.0887,
+   "epctGain": 0.0091,
    "addTeam": "MEM",
    "addPos": "PG,SG",
-   "dropValue": -3.77,
+   "dropValue": -5.02,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
     "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 19,
-    "min": 29.2
+    "injury": "Hamstring",
+    "returnDate": "2026-12-08",
+    "report": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
+    "g": null,
+    "min": null
    },
-   "firstProposedAt": "2026-12-07T21:45:41.763Z"
+   "firstProposedAt": "2026-12-08T04:45:36.114Z"
   },
   {
    "n": 4,
    "kind": "activate",
    "ir": "OG Anunoby",
    "drop": "RJ Barrett",
-   "weekGain": 0.154,
-   "titleGain": 0.0541,
-   "p1Gain": 0.0921,
-   "epctGain": 0.0078,
-   "dropValue": -6.06,
+   "weekGain": 0.178,
+   "titleGain": 0.0612,
+   "p1Gain": 0.0971,
+   "epctGain": 0.0094,
+   "dropValue": -6.07,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
    "addHealth": null,
@@ -149,42 +149,42 @@
  "screened": [
   {
    "add": "Fred VanVleet",
-   "drop": "Brandon Miller",
+   "drop": "Klay Thompson",
    "ir": null,
-   "wk": 0.256,
-   "title": 0.0745
+   "wk": 0.286,
+   "title": 0.0762
   },
   {
    "add": "Alex Sarr",
    "drop": "RJ Barrett",
    "ir": null,
-   "wk": 0.311,
-   "title": 0.055
+   "wk": 0.337,
+   "title": 0.0611
   },
   {
    "add": "Ty Jerome",
-   "drop": "Klay Thompson",
+   "drop": "Brandon Miller",
    "ir": null,
-   "wk": 0.176,
-   "title": 0.0631
-  },
-  {
-   "add": "Jabari Smith Jr.",
-   "drop": "Jeremiah Fears",
-   "ir": null,
-   "wk": 0.299,
-   "title": 0.0463
+   "wk": 0.192,
+   "title": 0.0565
   },
   {
    "add": "Robert Williams III",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.168,
-   "title": 0.0489
+   "wk": 0.154,
+   "title": 0.0536
+  },
+  {
+   "add": "Jabari Smith Jr.",
+   "drop": "Jeremiah Fears",
+   "ir": null,
+   "wk": 0.216,
+   "title": 0.0327
   }
  ],
- "createdAt": "2026-12-07T21:45:41.763Z",
- "id": "20261207T2145",
+ "createdAt": "2026-12-08T04:45:36.114Z",
+ "id": "20261208T0445",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Brandon Miller|James Harden|Jeremiah Fears|Karl-Anthony Towns|Klay Thompson|Kyrie Irving|Michael Porter Jr.|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell|OG Anunoby",
  "newItems": [
   1,
