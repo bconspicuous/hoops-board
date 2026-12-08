@@ -2,7 +2,7 @@
  "date": "2026-12-07",
  "scoringPeriodId": 49,
  "hash": "3067deabc1",
- "createdKST": "2026-12-08T06:47+09:00",
+ "createdKST": "2026-12-08T13:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -21,7 +21,7 @@
    "name": "Klay Thompson",
    "pro": "MIA",
    "game": false,
-   "inj": "ACTIVE",
+   "inj": "DAY_TO_DAY",
    "out": false
   },
   {
@@ -72,15 +72,6 @@
   {
    "slot": "UTIL",
    "cur": "UTIL",
-   "name": "Paul George",
-   "pro": "BOS",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "UTIL",
-   "cur": "UTIL",
    "name": "Julian Champagnie",
    "pro": "SAS",
    "game": false,
@@ -97,10 +88,19 @@
    "out": false
   },
   {
-   "slot": "BE",
-   "cur": "BE",
+   "slot": "UTIL",
+   "cur": "UTIL",
    "name": "Isaiah Hartenstein",
    "pro": "OKC",
+   "game": false,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
+   "name": "Paul George",
+   "pro": "BOS",
    "game": false,
    "inj": "ACTIVE",
    "out": false
