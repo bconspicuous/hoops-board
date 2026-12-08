@@ -1,25 +1,73 @@
 {
  "date": "2026-12-08",
  "scoringPeriodId": 50,
- "hash": "01e6d80746",
- "createdKST": "2026-12-08T13:48+09:00",
+ "hash": "a62ce90da2",
+ "createdKST": "2026-12-08T19:49+09:00",
  "mode": "plan",
  "moves": [
-  {
-   "playerId": 4395712,
-   "name": "Andrew Nembhard",
-   "from": 0,
-   "to": 1,
-   "fromSlot": "PG",
-   "toSlot": "SG"
-  },
   {
    "playerId": 3135045,
    "name": "Grayson Allen",
    "from": 12,
-   "to": 0,
+   "to": 5,
    "fromSlot": "BE",
-   "toSlot": "PG"
+   "toSlot": "G"
+  },
+  {
+   "playerId": 4251,
+   "name": "Paul George",
+   "from": 3,
+   "to": 6,
+   "fromSlot": "PF",
+   "toSlot": "F"
+  },
+  {
+   "playerId": 4592479,
+   "name": "Julian Champagnie",
+   "from": 2,
+   "to": 3,
+   "fromSlot": "SF",
+   "toSlot": "PF"
+  },
+  {
+   "playerId": 3059318,
+   "name": "Joel Embiid",
+   "from": 4,
+   "to": 11,
+   "fromSlot": "C",
+   "toSlot": "UTIL"
+  },
+  {
+   "playerId": 4222252,
+   "name": "Isaiah Hartenstein",
+   "from": 11,
+   "to": 4,
+   "fromSlot": "UTIL",
+   "toSlot": "C"
+  },
+  {
+   "playerId": 4711294,
+   "name": "Matas Buzelis",
+   "from": 6,
+   "to": 11,
+   "fromSlot": "F",
+   "toSlot": "UTIL"
+  },
+  {
+   "playerId": 4433247,
+   "name": "Jonathan Kuminga",
+   "from": 11,
+   "to": 12,
+   "fromSlot": "UTIL",
+   "toSlot": "BE"
+  },
+  {
+   "playerId": 3062679,
+   "name": "Josh Hart",
+   "from": 5,
+   "to": 2,
+   "fromSlot": "G",
+   "toSlot": "SF"
   },
   {
    "playerId": 5112087,
@@ -28,20 +76,19 @@
    "to": 12,
    "fromSlot": "SG",
    "toSlot": "BE"
+  },
+  {
+   "playerId": 4395702,
+   "name": "Isaiah Joe",
+   "from": 12,
+   "to": 1,
+   "fromSlot": "BE",
+   "toSlot": "SG"
   }
  ],
  "lineup": [
   {
    "slot": "PG",
-   "cur": "BE",
-   "name": "Grayson Allen",
-   "pro": "CHA",
-   "game": true,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "SG",
    "cur": "PG",
    "name": "Andrew Nembhard",
    "pro": "IND",
@@ -50,34 +97,16 @@
    "out": false
   },
   {
+   "slot": "SG",
+   "cur": "BE",
+   "name": "Isaiah Joe",
+   "pro": "DET",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
    "slot": "SF",
-   "cur": "SF",
-   "name": "Julian Champagnie",
-   "pro": "SAS",
-   "game": true,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "PF",
-   "cur": "PF",
-   "name": "Paul George",
-   "pro": "BOS",
-   "game": true,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "C",
-   "cur": "C",
-   "name": "Joel Embiid",
-   "pro": "PHI",
-   "game": true,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "G",
    "cur": "G",
    "name": "Josh Hart",
    "pro": "NYK",
@@ -86,10 +115,37 @@
    "out": false
   },
   {
+   "slot": "PF",
+   "cur": "SF",
+   "name": "Julian Champagnie",
+   "pro": "SAS",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "C",
+   "cur": "UTIL",
+   "name": "Isaiah Hartenstein",
+   "pro": "OKC",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "G",
+   "cur": "BE",
+   "name": "Grayson Allen",
+   "pro": "CHA",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
    "slot": "F",
-   "cur": "F",
-   "name": "Matas Buzelis",
-   "pro": "CHI",
+   "cur": "PF",
+   "name": "Paul George",
+   "pro": "BOS",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -105,15 +161,24 @@
   },
   {
    "slot": "UTIL",
-   "cur": "UTIL",
-   "name": "Isaiah Hartenstein",
-   "pro": "OKC",
+   "cur": "C",
+   "name": "Joel Embiid",
+   "pro": "PHI",
    "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "UTIL",
+   "cur": "F",
+   "name": "Matas Buzelis",
+   "pro": "CHI",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "BE",
    "cur": "UTIL",
    "name": "Jonathan Kuminga",
    "pro": "MIN",
@@ -135,15 +200,6 @@
    "cur": "SG",
    "name": "Jaylen Wells",
    "pro": "MEM",
-   "game": true,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "BE",
-   "cur": "BE",
-   "name": "Isaiah Joe",
-   "pro": "DET",
    "game": true,
    "inj": "ACTIVE",
    "out": false
