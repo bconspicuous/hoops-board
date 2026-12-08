@@ -1,22 +1,151 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "week": 8,
- "status": "no-games",
- "roster": [
+ "opp": "Gatori Team",
+ "status": "minor",
+ "playing": 12,
+ "starters": [
+  "Shai Gilgeous-Alexander",
+  "Karl-Anthony Towns",
+  "Anthony Davis",
+  "James Harden",
+  "Kyrie Irving",
+  "Michael Porter Jr.",
+  "AJ Dybantsa",
+  "Tyler Herro",
+  "Julian Champagnie",
+  "Jabari Smith Jr."
+ ],
+ "bench": [
+  "Austin Reaves",
+  "Jeremiah Fears"
+ ],
+ "dtd": [],
+ "expected": {
+  "best": 5.61,
+  "current": 5.594,
+  "gain": 0.017,
+  "pcBest": {
+   "FG": 0.311,
+   "FT": 0.948,
+   "TPM": 0.861,
+   "REB": 0.186,
+   "AST": 0.151,
+   "STL": 0.075,
+   "BLK": 0.459,
+   "TO": 0.413,
+   "DD": 0.467,
+   "PTS": 0.881,
+   "PF": 0.858
+  },
+  "pcCurrent": {
+   "FG": 0.321,
+   "FT": 0.956,
+   "TPM": 0.877,
+   "REB": 0.161,
+   "AST": 0.167,
+   "STL": 0.073,
+   "BLK": 0.435,
+   "TO": 0.399,
+   "DD": 0.461,
+   "PTS": 0.884,
+   "PF": 0.859
+  }
+ },
+ "alternatives": [
   {
-   "name": "Shai Gilgeous-Alexander",
-   "slot": "UTIL"
+   "bench": [
+    "Jeremiah Fears",
+    "Tyler Herro"
+   ],
+   "W": 5.599
   },
   {
+   "bench": [
+    "Jeremiah Fears",
+    "AJ Dybantsa"
+   ],
+   "W": 5.594
+  },
+  {
+   "bench": [
+    "Michael Porter Jr.",
+    "Jeremiah Fears"
+   ],
+   "W": 5.591
+  }
+ ],
+ "currentBench": [
+  "Jeremiah Fears",
+  "AJ Dybantsa"
+ ],
+ "sameStarters": false,
+ "moves": [
+  {
    "name": "Karl-Anthony Towns",
-   "slot": "C"
+   "from": "C",
+   "to": "UTIL"
   },
   {
    "name": "Anthony Davis",
-   "slot": "F"
+   "from": "PF",
+   "to": "C"
+  },
+  {
+   "name": "Austin Reaves",
+   "from": "UTIL",
+   "to": "BE"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "from": "BE",
+   "to": "SF"
+  },
+  {
+   "name": "Julian Champagnie",
+   "from": "SF",
+   "to": "PF"
+  }
+ ],
+ "slots": [
+  {
+   "name": "Shai Gilgeous-Alexander",
+   "slot": "PG"
+  },
+  {
+   "name": "Tyler Herro",
+   "slot": "SG"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "slot": "SF"
+  },
+  {
+   "name": "Julian Champagnie",
+   "slot": "PF"
+  },
+  {
+   "name": "Anthony Davis",
+   "slot": "C"
   },
   {
    "name": "James Harden",
+   "slot": "G"
+  },
+  {
+   "name": "Jabari Smith Jr.",
+   "slot": "F"
+  },
+  {
+   "name": "Karl-Anthony Towns",
+   "slot": "UTIL"
+  },
+  {
+   "name": "Kyrie Irving",
+   "slot": "UTIL"
+  },
+  {
+   "name": "Michael Porter Jr.",
    "slot": "UTIL"
   },
   {
@@ -24,38 +153,14 @@
    "slot": "BE"
   },
   {
-   "name": "Kyrie Irving",
-   "slot": "BE"
-  },
-  {
-   "name": "Michael Porter Jr.",
-   "slot": "PF"
-  },
-  {
-   "name": "Brandon Miller",
-   "slot": "SF"
-  },
-  {
    "name": "Jeremiah Fears",
-   "slot": "PG"
-  },
-  {
-   "name": "AJ Dybantsa",
    "slot": "BE"
-  },
-  {
-   "name": "Tyler Herro",
-   "slot": "UTIL"
   },
   {
    "name": "RJ Barrett",
-   "slot": "G"
-  },
-  {
-   "name": "Klay Thompson",
-   "slot": "SG"
+   "slot": "BE"
   }
  ],
- "id": "2026-12-07T2145Z",
- "createdAt": "2026-12-07T21:45:46.409Z"
+ "id": "2026-12-08T1045Z",
+ "createdAt": "2026-12-08T10:45:54.054Z"
 }
