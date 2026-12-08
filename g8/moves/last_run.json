@@ -1,7 +1,7 @@
 {
- "planId": "20261208T0445",
+ "planId": "20261208T1045",
  "mode": "dry",
- "at": "2026-12-07T23:46-05:00",
+ "at": "2026-12-08T05:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,10 +11,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Fred VanVleet",
-    "status": "WAIVERS"
+    "name": "Robert Williams III",
+    "status": "FREEAGENT"
    },
-   "drop": "Klay Thompson",
+   "drop": "Jeremiah Fears",
    "ir": null
   },
   {
@@ -25,7 +25,7 @@
    ],
    "ok": true,
    "add": {
-    "name": "Alex Sarr",
+    "name": "Isaiah Hartenstein",
     "status": "FREEAGENT"
    },
    "drop": "RJ Barrett",
@@ -35,12 +35,14 @@
    "n": 3,
    "kind": "add/drop",
    "checks": [
-    "✗ Ty Jerome not found in the player pool",
-    "✗ not executable"
+    "✓ checks passed"
    ],
-   "ok": false,
-   "add": null,
-   "drop": "Brandon Miller",
+   "ok": true,
+   "add": {
+    "name": "Jalen Smith",
+    "status": "WAIVERS"
+   },
+   "drop": "AJ Dybantsa",
    "ir": null
   },
   {
@@ -55,8 +57,8 @@
    "ir": "OG Anunoby"
   }
  ],
- "ok": false,
- "scoringPeriodId": 49,
+ "ok": true,
+ "scoringPeriodId": 50,
  "matchupPeriod": 8,
  "addsUsed": 4,
  "rosterMatchesPlan": true,
