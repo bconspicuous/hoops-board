@@ -1,15 +1,16 @@
 {
  "planId": "20261209T0445",
  "mode": "dry",
- "at": "2026-12-08T23:46-05:00",
+ "at": "2026-12-09T05:46-05:00",
  "items": [
   {
    "n": 1,
    "kind": "add/drop",
    "checks": [
-    "✓ checks passed"
+    "✗ our ESPN roster changed since the plan was made — re-plan",
+    "✗ not executable"
    ],
-   "ok": true,
+   "ok": false,
    "add": {
     "name": "Robert Williams III",
     "status": "FREEAGENT"
@@ -21,9 +22,10 @@
    "n": 2,
    "kind": "add/drop",
    "checks": [
-    "✓ checks passed"
+    "✗ our ESPN roster changed since the plan was made — re-plan",
+    "✗ not executable"
    ],
-   "ok": true,
+   "ok": false,
    "add": {
     "name": "Isaiah Hartenstein",
     "status": "FREEAGENT"
@@ -35,19 +37,20 @@
    "n": 3,
    "kind": "activate",
    "checks": [
-    "✓ checks passed"
+    "✗ our ESPN roster changed since the plan was made — re-plan",
+    "✗ not executable"
    ],
-   "ok": true,
+   "ok": false,
    "add": null,
    "drop": "RJ Barrett",
    "ir": "OG Anunoby"
   }
  ],
- "ok": true,
- "scoringPeriodId": 50,
+ "ok": false,
+ "scoringPeriodId": 51,
  "matchupPeriod": 8,
  "addsUsed": 5,
- "rosterMatchesPlan": true,
+ "rosterMatchesPlan": false,
  "irNotOut": [
   "OG Anunoby (DAY_TO_DAY)"
  ]
