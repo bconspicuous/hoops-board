@@ -1,10 +1,18 @@
 {
  "date": "2026-12-08",
  "scoringPeriodId": 50,
- "hash": "a62ce90da2",
- "createdKST": "2026-12-09T06:49+09:00",
+ "hash": "570008bdbb",
+ "createdKST": "2026-12-09T13:48+09:00",
  "mode": "plan",
  "moves": [
+  {
+   "playerId": 4017837,
+   "name": "Ivica Zubac",
+   "from": 11,
+   "to": 4,
+   "fromSlot": "UTIL",
+   "toSlot": "C"
+  },
   {
    "playerId": 3135045,
    "name": "Grayson Allen",
@@ -36,14 +44,6 @@
    "to": 11,
    "fromSlot": "C",
    "toSlot": "UTIL"
-  },
-  {
-   "playerId": 4222252,
-   "name": "Isaiah Hartenstein",
-   "from": 11,
-   "to": 4,
-   "fromSlot": "UTIL",
-   "toSlot": "C"
   },
   {
    "playerId": 4711294,
@@ -126,8 +126,8 @@
   {
    "slot": "C",
    "cur": "UTIL",
-   "name": "Isaiah Hartenstein",
-   "pro": "OKC",
+   "name": "Ivica Zubac",
+   "pro": "IND",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -152,18 +152,18 @@
   },
   {
    "slot": "UTIL",
-   "cur": "UTIL",
-   "name": "Ivica Zubac",
-   "pro": "IND",
+   "cur": "C",
+   "name": "Joel Embiid",
+   "pro": "PHI",
    "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "UTIL",
-   "cur": "C",
-   "name": "Joel Embiid",
-   "pro": "PHI",
+   "cur": "UTIL",
+   "name": "Isaiah Hartenstein",
+   "pro": "OKC",
    "game": true,
    "inj": "ACTIVE",
    "out": false
