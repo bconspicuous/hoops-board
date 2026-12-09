@@ -6,14 +6,14 @@
   "Jeremiah Fears",
   "AJ Dybantsa",
   "RJ Barrett",
-  "Julian Champagnie",
-  "Jabari Smith Jr."
+  "Jabari Smith Jr.",
+  "Dejounte Murray"
  ],
  "base": {
-  "wk": 5.692,
-  "champ": 0.4121,
-  "p1": 0.299,
-  "epct": 0.5466
+  "wk": 4.759,
+  "champ": 0.3462,
+  "p1": 0.1977,
+  "epct": 0.5384
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -29,8 +29,8 @@
   "Jeremiah Fears",
   "AJ Dybantsa",
   "RJ Barrett",
-  "Julian Champagnie",
-  "Jabari Smith Jr."
+  "Jabari Smith Jr.",
+  "Dejounte Murray"
  ],
  "flags": [
   {
@@ -44,44 +44,17 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Robert Williams III",
-   "addEspnId": 4066211,
-   "addOwner": "FA",
-   "drop": "Jeremiah Fears",
-   "ir": null,
-   "weekGain": 0.345,
-   "titleGain": 0.0713,
-   "p1Gain": 0.1365,
-   "epctGain": 0.0102,
-   "addTeam": "POR",
-   "addPos": "C",
-   "dropValue": -4.39,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 17,
-    "min": 16.6
-   },
-   "firstProposedAt": "2026-12-08T10:45:49.124Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
-   "add": "Isaiah Hartenstein",
-   "addEspnId": 4222252,
+   "add": "Fred VanVleet",
+   "addEspnId": 2991230,
    "addOwner": "FA",
    "drop": "RJ Barrett",
    "ir": null,
-   "weekGain": 0.292,
-   "titleGain": 0.0623,
-   "p1Gain": 0.1334,
-   "epctGain": 0.0089,
-   "addTeam": "OKC",
-   "addPos": "C",
+   "weekGain": 0.176,
+   "titleGain": 0.0737,
+   "p1Gain": 0.0967,
+   "epctGain": 0.0095,
+   "addTeam": "HOU",
+   "addPos": "PG,SG",
    "dropValue": -6.07,
    "status": "proposed",
    "conflicts": [],
@@ -90,21 +63,48 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 23,
-    "min": 26.4
+    "g": 19,
+    "min": 29.7
    },
-   "firstProposedAt": "2026-12-08T10:45:49.124Z"
+   "firstProposedAt": "2026-12-09T10:45:52.259Z"
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "add": "Alex Sarr",
+   "addEspnId": 5160992,
+   "addOwner": "FA",
+   "drop": "Dejounte Murray",
+   "ir": null,
+   "weekGain": 0.236,
+   "titleGain": 0.0565,
+   "p1Gain": 0.0781,
+   "epctGain": 0.0089,
+   "addTeam": "WAS",
+   "addPos": "PF,C",
+   "dropValue": -2.96,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 22,
+    "min": 26.2
+   },
+   "firstProposedAt": "2026-12-09T10:45:52.259Z"
   },
   {
    "n": 3,
    "kind": "activate",
    "ir": "OG Anunoby",
-   "drop": "RJ Barrett",
-   "weekGain": 0.083,
-   "titleGain": 0.0413,
-   "p1Gain": 0.1151,
-   "epctGain": 0.0079,
-   "dropValue": -6.07,
+   "drop": "Dejounte Murray",
+   "weekGain": 0.127,
+   "titleGain": 0.0529,
+   "p1Gain": 0.0957,
+   "epctGain": 0.0086,
+   "dropValue": -2.96,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
    "addHealth": null,
@@ -116,48 +116,52 @@
     "g": 18,
     "min": 34.1
    },
-   "firstProposedAt": "2026-12-08T10:45:49.124Z"
+   "firstProposedAt": "2026-12-09T10:45:52.259Z"
   }
  ],
  "screened": [
   {
-   "add": "Robert Williams III",
-   "drop": "Jeremiah Fears",
-   "ir": null,
-   "wk": 0.345,
-   "title": 0.0713
-  },
-  {
-   "add": "Isaiah Hartenstein",
+   "add": "Fred VanVleet",
    "drop": "RJ Barrett",
    "ir": null,
-   "wk": 0.292,
-   "title": 0.0623
+   "wk": 0.176,
+   "title": 0.0737
+  },
+  {
+   "add": "Alex Sarr",
+   "drop": "Dejounte Murray",
+   "ir": null,
+   "wk": 0.236,
+   "title": 0.0565
   },
   {
    "add": "Jalen Smith",
+   "drop": "Jeremiah Fears",
+   "ir": null,
+   "wk": 0.214,
+   "title": 0.0557
+  },
+  {
+   "add": "Robert Williams III",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.156,
-   "title": 0.0372
+   "wk": 0.126,
+   "title": 0.054
   },
   {
-   "add": "Fred VanVleet",
-   "drop": "Julian Champagnie",
-   "ir": null,
-   "wk": 0.104,
-   "title": 0.0336
-  },
-  {
-   "add": "Dejounte Murray",
+   "add": "Julian Champagnie",
    "drop": "Jabari Smith Jr.",
    "ir": null,
-   "wk": -0.012,
-   "title": 0.0049
+   "wk": -0.068,
+   "title": -0.0385
   }
  ],
- "createdAt": "2026-12-09T04:45:49.830Z",
- "id": "20261209T0445",
- "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jeremiah Fears|Julian Champagnie|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell|OG Anunoby",
- "newItems": []
+ "createdAt": "2026-12-09T10:45:52.259Z",
+ "id": "20261209T1045",
+ "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Dejounte Murray|Jabari Smith Jr.|James Harden|Jeremiah Fears|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell|OG Anunoby",
+ "newItems": [
+  1,
+  2,
+  3
+ ]
 }
