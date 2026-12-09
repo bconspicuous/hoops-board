@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09T06:46+09:00",
+ "asOf": "2026-12-09T13:46+09:00",
  "scoringPeriodId": 50,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -106,6 +106,24 @@
   }
  ],
  "transactions": [
+  {
+   "id": "9d4524e7-7a6d-4fb8-a08b-6bc9371ef46a",
+   "team": "IYH",
+   "mine": false,
+   "type": "ROSTER",
+   "status": "EXECUTED",
+   "proposed": "2026-12-09 11:32 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "DROP",
+     "player": "Kingston Flemings",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "7b7e446e-4f19-4ca0-9404-19c40ba2679e",
    "team": "GTD",
@@ -1215,6 +1233,17 @@
    "droppedBy": {
     "by": "IYH",
     "at": "2026-12-07 21:42 KST"
+   }
+  },
+  {
+   "id": 5149077,
+   "name": "Kingston Flemings",
+   "pro": "ATL",
+   "waiverClears": "2026-12-10 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "IYH",
+    "at": "2026-12-09 11:32 KST"
    }
   }
  ],

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09T06:44+09:00",
+ "asOf": "2026-12-09T13:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -550,6 +550,20 @@
    "long": "Reaves sat out Tuesday's practice due to heel soreness, so his status is worth monitoring after he previously missed time in November with a heel issue. Any potential absence would threaten the Lakers' backcourt depth and open more minutes for Quentin Grimes if Reaves is unable to ramp back up in time for Thursday's matchup with Utah."
   },
   {
+   "player": "Jerami Grant",
+   "team": "MEM",
+   "status": "Out",
+   "date": "2026-12-09T01:36Z",
+   "type": "out",
+   "returnDate": "2026-12-11",
+   "detail": "Strain",
+   "side": "Left",
+   "injury": "Calf",
+   "fantasyStatus": "OUT",
+   "short": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
+   "long": "Grant was upgraded to questionable on Memphis' initial report, though he'll still miss a ninth consecutive contest due to a left calf strain. With the veteran forward remaining sidelined, Kris Murray, Olivier-Maxence Prosper and Taylor Hendricks will likely continue seeing increased burn."
+  },
+  {
    "player": "Ty Jerome",
    "team": "MEM",
    "status": "Out",
@@ -562,48 +576,6 @@
    "fantasyStatus": "OUT",
    "short": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
    "long": "Jerome will miss his first game since Nov. 19 due to a right hamstring strain. With the 29-year-old guard unavailable for this NBA Cup semifinals matchup, Cam Spencer figures to see a sizable workload, while Javon Small and Jahmai Mashack could also see increased playing time."
-  },
-  {
-   "player": "Cedric Coward",
-   "team": "MEM",
-   "status": "Day-To-Day",
-   "date": "2026-12-07T23:14Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-08",
-   "detail": "Soreness",
-   "side": "Right",
-   "injury": "Calf",
-   "fantasyStatus": "GTD",
-   "short": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
-   "long": "Coward is dealing with soreness in his right calf, leaving his status for Tuesday's NBA Cup Semifinals tilt up in the air. If the 2025 first-round pick can't play, Cam Spencer and Jahmai Mashack would earn more minutes, with the former a strong candidate to join the starting lineup."
-  },
-  {
-   "player": "Jerami Grant",
-   "team": "MEM",
-   "status": "Out",
-   "date": "2026-12-07T23:09Z",
-   "type": "out",
-   "returnDate": "2026-12-08",
-   "detail": "Strain",
-   "side": "Left",
-   "injury": "Calf",
-   "fantasyStatus": "GTD",
-   "short": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
-   "long": "Grant has missed the last eight games due to a strained left calf, but an upgrade to questionable is a positive sign that he's inching closer to a return. If he's unable to go, however, his next chance to play will come against the Bucks on Saturday."
-  },
-  {
-   "player": "Scotty Pippen Jr.",
-   "team": "MEM",
-   "status": "Out",
-   "date": "2026-12-07T23:08Z",
-   "type": "out",
-   "returnDate": "2026-12-08",
-   "detail": "Soreness",
-   "side": null,
-   "injury": "Back",
-   "fantasyStatus": "GTD",
-   "short": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
-   "long": "Pippen is on the verge of ending a lengthy layoff with a significant back injury, per Damichael Cole of The Memphis Commercial Appeal. The guard would likely carry a minutes restriction off the bench if he's cleared to return Tuesday."
   },
   {
    "player": "Cameron Boozer",
@@ -1138,12 +1110,26 @@
    "long": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA."
   },
   {
+   "player": "Dylan Harper",
+   "team": "SA",
+   "status": "Day-To-Day",
+   "date": "2026-12-09T03:43Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-11",
+   "detail": null,
+   "side": "Right",
+   "injury": "Ankle",
+   "fantasyStatus": "GTD",
+   "short": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
+   "long": "Harper turned his right ankle in the opening quarter and slowly limped to the locker room. According to Richardson, the second-year guard had his ankle re-taped and switched shoes before testing his ankle out, though he ultimately was unable to return. With the 20-year-old sidelined, Julian Champagnie, Keldon Johnson and Jordan McLaughlin are all candidates to see a bump in minutes."
+  },
+  {
    "player": "Luke Kornet",
    "team": "SA",
    "status": "Out",
    "date": "2026-12-08T18:19Z",
    "type": "out",
-   "returnDate": "2026-12-13",
+   "returnDate": "2026-12-11",
    "detail": null,
    "side": null,
    "injury": "Personal",
@@ -1157,7 +1143,7 @@
    "status": "Out",
    "date": "2026-12-07T22:59Z",
    "type": "out",
-   "returnDate": "2026-12-13",
+   "returnDate": "2026-12-11",
    "detail": "Strain",
    "side": "Left",
    "injury": "Calf",
