@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09T13:44+09:00",
+ "asOf": "2026-12-09T19:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -550,32 +550,32 @@
    "long": "Reaves sat out Tuesday's practice due to heel soreness, so his status is worth monitoring after he previously missed time in November with a heel issue. Any potential absence would threaten the Lakers' backcourt depth and open more minutes for Quentin Grimes if Reaves is unable to ramp back up in time for Thursday's matchup with Utah."
   },
   {
+   "player": "Ty Jerome",
+   "team": "MEM",
+   "status": "Day-To-Day",
+   "date": "2026-12-09T05:33Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-12",
+   "detail": "Strain",
+   "side": "Right",
+   "injury": "Hamstring",
+   "fantasyStatus": "GTD",
+   "short": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "long": "Jerome will miss his first game since Nov. 19 due to a right hamstring strain. With the 29-year-old guard unavailable for this NBA Cup semifinals matchup, Cam Spencer figures to see a sizable workload, while Javon Small and Jahmai Mashack could also see increased playing time."
+  },
+  {
    "player": "Jerami Grant",
    "team": "MEM",
    "status": "Out",
    "date": "2026-12-09T01:36Z",
    "type": "out",
-   "returnDate": "2026-12-11",
+   "returnDate": "2026-12-12",
    "detail": "Strain",
    "side": "Left",
    "injury": "Calf",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
    "long": "Grant was upgraded to questionable on Memphis' initial report, though he'll still miss a ninth consecutive contest due to a left calf strain. With the veteran forward remaining sidelined, Kris Murray, Olivier-Maxence Prosper and Taylor Hendricks will likely continue seeing increased burn."
-  },
-  {
-   "player": "Ty Jerome",
-   "team": "MEM",
-   "status": "Out",
-   "date": "2026-12-08T17:55Z",
-   "type": "out",
-   "returnDate": "2026-12-11",
-   "detail": "Strain",
-   "side": "Right",
-   "injury": "Hamstring",
-   "fantasyStatus": "OUT",
-   "short": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-   "long": "Jerome will miss his first game since Nov. 19 due to a right hamstring strain. With the 29-year-old guard unavailable for this NBA Cup semifinals matchup, Cam Spencer figures to see a sizable workload, while Javon Small and Jahmai Mashack could also see increased playing time."
   },
   {
    "player": "Cameron Boozer",
@@ -793,7 +793,7 @@
    "status": "Day-To-Day",
    "date": "2026-12-07T16:31Z",
    "type": "day-to-day",
-   "returnDate": "2026-12-08",
+   "returnDate": "2026-12-11",
    "detail": null,
    "side": "Left",
    "injury": "Knee",
@@ -1110,6 +1110,34 @@
    "long": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA."
   },
   {
+   "player": "Luke Kornet",
+   "team": "SA",
+   "status": "Day-To-Day",
+   "date": "2026-12-09T05:33Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-11",
+   "detail": null,
+   "side": null,
+   "injury": "Personal",
+   "fantasyStatus": "GTD",
+   "short": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+   "long": "San Antonio is losing its backup center for Tuesday's contest, leaving the frontcourt a bit thinner behind the starters. Tarris Reed should step into a larger role off the bench in Kornet's absence."
+  },
+  {
+   "player": "Keldon Johnson",
+   "team": "SA",
+   "status": "Day-To-Day",
+   "date": "2026-12-09T05:03Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-11",
+   "detail": null,
+   "side": "Right",
+   "injury": "Hamstring",
+   "fantasyStatus": "GTD",
+   "short": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
+   "long": "Johnson sustained a right hamstring injury early in the fourth quarter and won't return. If he's forced to miss additional time, Carter Bryant and Julian Champagnie would be candidates for increased burn."
+  },
+  {
    "player": "Dylan Harper",
    "team": "SA",
    "status": "Day-To-Day",
@@ -1124,20 +1152,6 @@
    "long": "Harper turned his right ankle in the opening quarter and slowly limped to the locker room. According to Richardson, the second-year guard had his ankle re-taped and switched shoes before testing his ankle out, though he ultimately was unable to return. With the 20-year-old sidelined, Julian Champagnie, Keldon Johnson and Jordan McLaughlin are all candidates to see a bump in minutes."
   },
   {
-   "player": "Luke Kornet",
-   "team": "SA",
-   "status": "Out",
-   "date": "2026-12-08T18:19Z",
-   "type": "out",
-   "returnDate": "2026-12-11",
-   "detail": null,
-   "side": null,
-   "injury": "Personal",
-   "fantasyStatus": "OUT",
-   "short": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-   "long": "San Antonio is losing its backup center for Tuesday's contest, leaving the frontcourt a bit thinner behind the starters. Tarris Reed should step into a larger role off the bench in Kornet's absence."
-  },
-  {
    "player": "Tobias Harris",
    "team": "SA",
    "status": "Out",
@@ -1147,7 +1161,7 @@
    "detail": "Strain",
    "side": "Left",
    "injury": "Calf",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
    "long": "Harris is still sidelined by the preseason calf strain that has delayed his Spurs debut. However, he was a full participant in Sunday's practice, so the veteran forward appears to be closing in on making his return to action. Meanwhile, Julian Champagnie remains worth holding in most fantasy leagues."
   },
