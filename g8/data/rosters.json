@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09T06:44+09:00",
+ "asOf": "2026-12-09T13:44+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -121,9 +121,9 @@
     "5": 7,
     "6": 6,
     "7": 6,
-    "8": 4
+    "8": 5
    },
-   "acqTotal": 49
+   "acqTotal": 50
   },
   {
    "name": "Zero Sugar",
@@ -351,13 +351,11 @@
    "LaMelo Ball",
    "Ty Jerome",
    "Kon Knueppel",
-   "Dejounte Murray",
    "Jaren Jackson Jr.",
    "Tobias Harris",
    "Jalen Williams",
    "Kristaps Porzingis",
    "Jimmy Butler III",
-   "Scotty Pippen Jr.",
    "Jerami Grant",
    "Shaedon Sharpe",
    "Cason Wallace",
@@ -366,8 +364,8 @@
    "Luguentz Dort",
    "Nolan Traore",
    "Donte DiVincenzo",
-   "Quenton Jackson",
    "Caleb Martin",
+   "Quenton Jackson",
    "Bradley Beal",
    "Jaylin Williams",
    "GG Jackson",
@@ -381,11 +379,11 @@
   "DTD": [
    "Giannis Antetokounmpo",
    "Jrue Holiday",
-   "Cedric Coward",
    "Paul Reed",
    "Austin Reaves",
    "OG Anunoby",
    "Luka Doncic",
+   "Dylan Harper",
    "Josh Giddey",
    "Jamal Murray",
    "Jaden McDaniels",
