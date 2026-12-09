@@ -1,5 +1,5 @@
 {
- "planId": "20261209T0445",
+ "planId": "20261209T1045",
  "mode": "dry",
  "at": "2026-12-09T05:46-05:00",
  "items": [
@@ -7,50 +7,47 @@
    "n": 1,
    "kind": "add/drop",
    "checks": [
-    "✗ our ESPN roster changed since the plan was made — re-plan",
-    "✗ not executable"
+    "✓ checks passed"
    ],
-   "ok": false,
+   "ok": true,
    "add": {
-    "name": "Robert Williams III",
+    "name": "Fred VanVleet",
     "status": "FREEAGENT"
    },
-   "drop": "Jeremiah Fears",
+   "drop": "RJ Barrett",
    "ir": null
   },
   {
    "n": 2,
    "kind": "add/drop",
    "checks": [
-    "✗ our ESPN roster changed since the plan was made — re-plan",
-    "✗ not executable"
+    "✓ checks passed"
    ],
-   "ok": false,
+   "ok": true,
    "add": {
-    "name": "Isaiah Hartenstein",
+    "name": "Alex Sarr",
     "status": "FREEAGENT"
    },
-   "drop": "RJ Barrett",
+   "drop": "Dejounte Murray",
    "ir": null
   },
   {
    "n": 3,
    "kind": "activate",
    "checks": [
-    "✗ our ESPN roster changed since the plan was made — re-plan",
-    "✗ not executable"
+    "✓ checks passed"
    ],
-   "ok": false,
+   "ok": true,
    "add": null,
-   "drop": "RJ Barrett",
+   "drop": "Dejounte Murray",
    "ir": "OG Anunoby"
   }
  ],
- "ok": false,
+ "ok": true,
  "scoringPeriodId": 51,
  "matchupPeriod": 8,
  "addsUsed": 5,
- "rosterMatchesPlan": false,
+ "rosterMatchesPlan": true,
  "irNotOut": [
   "OG Anunoby (DAY_TO_DAY)"
  ]
