@@ -1,5 +1,5 @@
 {
- "createdKST": "2026-12-10T06:50+09:00",
+ "createdKST": "2026-12-10T13:47+09:00",
  "mode": "plan",
  "spid": 51,
  "matchupPeriod": 8,
@@ -12,13 +12,13 @@
  },
  "type": "FREEAGENT",
  "limits": {
-  "season": "31/70",
-  "matchup": "3/7"
+  "season": "32/70",
+  "matchup": "4/7"
  },
  "drop": {
   "id": 4433247,
   "name": "Jonathan Kuminga",
-  "slot": 11,
+  "slot": 12,
   "inj": "ACTIVE"
  },
  "hash": "8dfc40064a",
