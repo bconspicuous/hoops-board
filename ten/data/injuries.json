@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11T06:44+09:00",
+ "asOf": "2026-12-11T08:36+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -105,15 +105,15 @@
    "player": "Kon Knueppel",
    "team": "CHA",
    "status": "Out",
-   "date": "2026-12-08T20:35Z",
+   "date": "2026-12-10T22:44Z",
    "type": "out",
-   "returnDate": "2026-12-16",
+   "returnDate": "2026-12-18",
    "detail": "Strain",
    "side": "Left",
    "injury": "Hamstring",
    "fantasyStatus": "OUT",
-   "short": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
-   "long": "With Knueppel still working back from the left hamstring strain he suffered in November, this update from the Hornets points to positive movement in his recovery but doesn't quite establish a return date. His progression to individual work suggests he remains in the rehab phase rather than being close to game action, so Charlotte may still be without him for multiple weeks. Grayson Allen should be rostered in most fantasy leagues while Knueppel is on the mend."
+   "short": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
+   "long": "Knueppel was cleared to resume individual basketball activities earlier in the week, but it appears he's not yet close to appearing in a game. He'll presumably need to progress to 5-on-5 work before the team considers clearing him."
   },
   {
    "player": "Caleb Wilson",
@@ -132,16 +132,16 @@
   {
    "player": "Meleek Thomas",
    "team": "CLE",
-   "status": "Day-To-Day",
-   "date": "2026-12-10T18:04Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-10",
+   "status": "Out",
+   "date": "2026-12-10T23:15Z",
+   "type": "out",
+   "returnDate": "2026-12-12",
    "detail": null,
    "side": null,
    "injury": "Illness",
-   "fantasyStatus": "GTD",
-   "short": "Thomas (illness) is doubtful for Thursday's game in Miami.",
-   "long": "After initially being deemed questionable, Thomas is now unlikely to be able to play through an illness Thursday. His expected absence should free up a few extra minutes for the likes of Jaylon Tyson, Mario Hezonja and Tyrese Proctor."
+   "fantasyStatus": "OUT",
+   "short": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "long": "Thomas will miss his second straight game due to an illness, which should allow Tyrese Proctor and Jaylon Tyson to earn additional minutes off the Cavaliers' bench."
   },
   {
    "player": "Craig Porter Jr.",
@@ -156,20 +156,6 @@
    "fantasyStatus": "OUT",
    "short": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
    "long": "Porter is an inconsistent part of the Cavs' rotation, so his absence from the active roster won't impact fantasy leagues. His next chance to play will come Saturday against the Warriors."
-  },
-  {
-   "player": "Evan Mobley",
-   "team": "CLE",
-   "status": "Out",
-   "date": "2026-12-09T21:49Z",
-   "type": "out",
-   "returnDate": "2026-12-10",
-   "detail": "Sprain",
-   "side": "Left",
-   "injury": "Toe",
-   "fantasyStatus": "GTD",
-   "short": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-   "long": "With Mobley having missed Cleveland's last 11 games, a probable designation puts him on track to return to the lineup Thursday. His availability would likely force Jaylon Tyson to the bench and also give the Cavaliers a key frontcourt piece back after an extended absence, during which the Cavs went just 4-7."
   },
   {
    "player": "Norchad Omier",
@@ -198,34 +184,6 @@
    "fantasyStatus": "OUT",
    "short": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
    "long": "Tomlin was diagnosed with a lower-back stress reaction Oct. 20 after not playing in the preseason. He has yet to make his season debut and can still be considered week-to-week."
-  },
-  {
-   "player": "Walter Clayton Jr.",
-   "team": "DAL",
-   "status": "Day-To-Day",
-   "date": "2026-12-09T22:21Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-10",
-   "detail": "Sprain",
-   "side": "Left",
-   "injury": "Knee",
-   "fantasyStatus": "GTD",
-   "short": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
-   "long": "Clayton has been questionable for the past two games, but has played in each of them, so he feels a bit closer to probable for Thursday's game. Clayton is averaging 6.8 points and 3.0 assists per game this season."
-  },
-  {
-   "player": "P.J. Washington",
-   "team": "DAL",
-   "status": "Day-To-Day",
-   "date": "2026-12-09T22:19Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-10",
-   "detail": null,
-   "side": null,
-   "injury": "Illness",
-   "fantasyStatus": "GTD",
-   "short": "Washington (illness) is questionable for Thursday's game against Portland.",
-   "long": "Washington is under the weather Wednesday, so Dallas could take his status all the way down the tipoff Thursday. Daniel Gafford and Zaccharie Risacher would be in line for more playing time in the frontcourt if Washington isn't feeling well enough to give it a go."
   },
   {
    "player": "Dereck Lively II",
@@ -581,15 +539,15 @@
    "player": "Giannis Antetokounmpo",
    "team": "MIA",
    "status": "Day-To-Day",
-   "date": "2026-12-09T18:26Z",
+   "date": "2026-12-10T23:23Z",
    "type": "day-to-day",
    "returnDate": "2026-12-10",
    "detail": "Soreness",
    "side": "Left",
    "injury": "Toe",
    "fantasyStatus": "GTD",
-   "short": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-   "long": "Antetokounmpo is still managing toe soreness after working on the side during Wednesday's practice, and Miami appears set to take his status into Thursday. Another absence would again leave extra frontcourt minutes available for Bobby Portis at power forward."
+   "short": "Antetokounmpo (toe) has been upgraded to probable for Thursday's game against the Cavaliers, Zachary Weinberger of ClutchPoints.com reports.",
+   "long": "Antetokounmpo evidently felt comfortable during his pregame warmups, as the team now expects him to suit up Thursday night. Expect confirmation on his availability as tipoff approaches."
   },
   {
    "player": "Gary Trent Jr.",
@@ -690,6 +648,20 @@
    "long": "Edwards underwent debridement surgery in Minnesota, though the team did not provide a timetable for his return. The star guard is expected to make a full recovery, with additional updates coming as he progresses through rehabilitation. Based on previous reporting from ESPN's Shams Charania, Edwards could miss up to two months. Edwards was off to a scorching start this season, averaging 33.3 points, 4.8 rebounds, 3.5 assists and 2.0 steals across four appearances."
   },
   {
+   "player": "Karlo Matkovic",
+   "team": "NO",
+   "status": "Out",
+   "date": "2026-12-10T23:33Z",
+   "type": "out",
+   "returnDate": "2026-12-13",
+   "detail": "Soreness",
+   "side": "Left",
+   "injury": "Achilles",
+   "fantasyStatus": "OUT",
+   "short": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+   "long": "Matkovic was initially listed as probable but is now trending in the wrong direction for Thursday's tilt after sitting out Monday's loss to the Warriors. His potential absence wouldn't cause any significant waves in the rotation, though Derik Queen could see a slight uptick in playing time."
+  },
+  {
    "player": "DeAndre Jordan",
    "team": "NO",
    "status": "Day-To-Day",
@@ -702,20 +674,6 @@
    "fantasyStatus": "GTD",
    "short": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
    "long": "Jordan was a late addition to the injury report due to an illness. Considering the veteran center has made just one appearance over New Orleans' last eight games, his potential absence wouldn't affect the rotation."
-  },
-  {
-   "player": "Karlo Matkovic",
-   "team": "NO",
-   "status": "Day-To-Day",
-   "date": "2026-12-10T15:39Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-10",
-   "detail": "Soreness",
-   "side": "Left",
-   "injury": "Achilles",
-   "fantasyStatus": "GTD",
-   "short": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
-   "long": "Matkovic was initially listed as probable but is now trending in the wrong direction for Thursday's tilt after sitting out Monday's loss to the Warriors. His potential absence wouldn't cause any significant waves in the rotation, though Derik Queen could see a slight uptick in playing time."
   },
   {
    "player": "Bennedict Mathurin",
@@ -744,6 +702,20 @@
    "fantasyStatus": "GTD",
    "short": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
    "long": "Reese dropped a 15-point, 15-rebound double-double in the Squadron's win over the Mexico City Capitanes on Saturday and will return to the parent club ahead of its game Monday. Through five regular-season appearances at the NBA level this season, the big man is averaging 1.2 points and 1.0 rebounds in 5.4 minutes per tilt."
+  },
+  {
+   "player": "OG Anunoby",
+   "team": "NY",
+   "status": "Out",
+   "date": "2026-12-10T21:45Z",
+   "type": "out",
+   "returnDate": "2026-12-12",
+   "detail": null,
+   "side": null,
+   "injury": "Hamstring",
+   "fantasyStatus": "OUT",
+   "short": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
+   "long": "Despite logging back-to-back full practices, Anunoby won't suit up Thursday due to hamstring soreness. Mohamed Diawara could draw a second consecutive start, though Landry Shamet could see the larger rise in playing time off the bench."
   },
   {
    "player": "Jordan Clarkson",
@@ -903,29 +875,15 @@
    "player": "Dean Wade",
    "team": "PHI",
    "status": "Out",
-   "date": "2026-12-09T22:22Z",
+   "date": "2026-12-10T22:32Z",
    "type": "out",
    "returnDate": "2026-12-12",
    "detail": null,
    "side": "Not Specified",
    "injury": "Hamstring",
    "fantasyStatus": "OUT",
-   "short": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
-   "long": "Wade is set to miss his sixth consecutive game due to left hamstring injury management and an illness. Jabari Walker and Justin Edwards should continue seeing additional minutes off the bench. Wade's next chance to suit up will come Saturday against Orlando."
-  },
-  {
-   "player": "Adem Bona",
-   "team": "PHI",
-   "status": "Day-To-Day",
-   "date": "2026-12-09T22:14Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-10",
-   "detail": null,
-   "side": null,
-   "injury": "Back",
-   "fantasyStatus": "GTD",
-   "short": "Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
-   "long": "Despite nursing cervical spine soreness, Bona appears on track to remain available in a reserve center role. The big man most recently recorded two rebounds and three blocks in 13 minutes Friday, but his fantasy relevance is bolstered by the fact that Jaylen Brown (hamstring) and Dean Wade (hamstring) are out for the 76ers."
+   "short": "Wade (hamstring/illness) completed an on-court workout Thursday, Noah Levick of NBC Sports Philadelphia reports.",
+   "long": "This is a step in the right direction for Wade, who'd been down the last few days while fighting off an illness. However, he's also on the mend from a hamstring injury and has already been ruled out for Thursday's matchup against Detroit. The team has yet to provide a concrete timetable for Wade's return."
   },
   {
    "player": "Jaylen Brown",
@@ -959,7 +917,7 @@
    "player": "Luke Kennard",
    "team": "PHX",
    "status": "Day-To-Day",
-   "date": "2026-12-10T21:01Z",
+   "date": "2026-12-10T23:23Z",
    "type": "day-to-day",
    "returnDate": "2026-12-10",
    "detail": null,
@@ -1248,20 +1206,6 @@
    "fantasyStatus": "OUT",
    "short": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "long": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined."
-  },
-  {
-   "player": "AJ Dybantsa",
-   "team": "WSH",
-   "status": "Day-To-Day",
-   "date": "2026-12-10T17:36Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-10",
-   "detail": null,
-   "side": null,
-   "injury": "Illness",
-   "fantasyStatus": "GTD",
-   "short": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
-   "long": "Dybantsa was a late addition to the injury report and could miss his first game since Oct. 26. The rookie No. 1 overall pick has supplied at least 20 points in six of his last 10 appearances, averaging 19.6 points, 8.7 rebounds, 3.7 assists and 1.1 steals in 35.0 minutes per showing during that span. His absence would leave additional minutes available for the likes of Bilal Coulibaly, Will Riley and Khris Middleton."
   },
   {
    "player": "Tristan Vukcevic",
