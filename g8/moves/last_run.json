@@ -1,7 +1,7 @@
 {
- "planId": "20261210T1053",
+ "planId": "20261210T2145",
  "mode": "dry",
- "at": "2026-12-10T05:54-05:00",
+ "at": "2026-12-10T16:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,10 +11,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Fred VanVleet",
+    "name": "Jalen Smith",
     "status": "FREEAGENT"
    },
-   "drop": "Jeremiah Fears",
+   "drop": "RJ Barrett",
    "ir": null
   },
   {
@@ -28,7 +28,7 @@
     "name": "Alex Sarr",
     "status": "FREEAGENT"
    },
-   "drop": "RJ Barrett",
+   "drop": "Jeremiah Fears",
    "ir": null
   },
   {
@@ -61,6 +61,6 @@
  "rosterMatchesPlan": true,
  "irNotOut": [
   "Norman Powell (ACTIVE)",
-  "OG Anunoby (DAY_TO_DAY)"
+  "OG Anunoby (ACTIVE)"
  ]
 }
