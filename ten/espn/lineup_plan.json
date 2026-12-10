@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "scoringPeriodId": 51,
  "hash": "6d53e982f7",
- "createdKST": "2026-12-10T06:50+09:00",
+ "createdKST": "2026-12-10T13:47+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -18,8 +18,8 @@
   {
    "slot": "SG",
    "cur": "SG",
-   "name": "Jaylen Wells",
-   "pro": "MEM",
+   "name": "Grayson Allen",
+   "pro": "CHA",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -90,8 +90,8 @@
   {
    "slot": "UTIL",
    "cur": "UTIL",
-   "name": "Jonathan Kuminga",
-   "pro": "MIN",
+   "name": "Wendell Carter Jr.",
+   "pro": "ORL",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -99,8 +99,8 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Grayson Allen",
-   "pro": "CHA",
+   "name": "Jonathan Kuminga",
+   "pro": "MIN",
    "game": false,
    "inj": "ACTIVE",
    "out": false
