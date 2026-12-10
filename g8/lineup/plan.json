@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "week": 8,
  "status": "no-games",
  "roster": [
@@ -17,15 +17,15 @@
   },
   {
    "name": "James Harden",
-   "slot": "G"
+   "slot": "BE"
   },
   {
    "name": "Austin Reaves",
-   "slot": "UTIL"
+   "slot": "SG"
   },
   {
    "name": "Kyrie Irving",
-   "slot": "UTIL"
+   "slot": "G"
   },
   {
    "name": "Michael Porter Jr.",
@@ -37,11 +37,11 @@
   },
   {
    "name": "AJ Dybantsa",
-   "slot": "BE"
+   "slot": "F"
   },
   {
    "name": "Tyler Herro",
-   "slot": "SG"
+   "slot": "UTIL"
   },
   {
    "name": "RJ Barrett",
@@ -49,13 +49,13 @@
   },
   {
    "name": "Jabari Smith Jr.",
-   "slot": "F"
+   "slot": "UTIL"
   },
   {
    "name": "Dejounte Murray",
    "slot": "BE"
   }
  ],
- "id": "2026-12-09T2145Z",
- "createdAt": "2026-12-09T21:45:49.597Z"
+ "id": "2026-12-10T1046Z",
+ "createdAt": "2026-12-10T10:46:03.413Z"
 }
