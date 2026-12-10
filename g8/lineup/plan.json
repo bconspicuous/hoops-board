@@ -20,36 +20,38 @@
   "Jeremiah Fears",
   "Dejounte Murray"
  ],
- "dtd": [],
+ "dtd": [
+  "AJ Dybantsa"
+ ],
  "expected": {
-  "best": 4.695,
-  "current": 4.609,
-  "gain": 0.086,
+  "best": 4.642,
+  "current": 4.558,
+  "gain": 0.085,
   "pcBest": {
-   "FG": 0.305,
-   "FT": 0.948,
-   "TPM": 0.36,
-   "REB": 0.035,
-   "AST": 0.073,
-   "STL": 0.081,
-   "BLK": 0.296,
-   "TO": 0.707,
-   "DD": 0.307,
-   "PTS": 0.638,
-   "PF": 0.944
+   "FG": 0.307,
+   "FT": 0.95,
+   "TPM": 0.349,
+   "REB": 0.029,
+   "AST": 0.066,
+   "STL": 0.072,
+   "BLK": 0.28,
+   "TO": 0.734,
+   "DD": 0.302,
+   "PTS": 0.601,
+   "PF": 0.952
   },
   "pcCurrent": {
-   "FG": 0.309,
-   "FT": 0.939,
-   "TPM": 0.302,
-   "REB": 0.035,
-   "AST": 0.059,
-   "STL": 0.087,
-   "BLK": 0.294,
-   "TO": 0.728,
-   "DD": 0.298,
-   "PTS": 0.622,
-   "PF": 0.936
+   "FG": 0.312,
+   "FT": 0.941,
+   "TPM": 0.291,
+   "REB": 0.029,
+   "AST": 0.053,
+   "STL": 0.078,
+   "BLK": 0.278,
+   "TO": 0.754,
+   "DD": 0.293,
+   "PTS": 0.584,
+   "PF": 0.945
   }
  },
  "alternatives": [
@@ -58,21 +60,21 @@
     "AJ Dybantsa",
     "Dejounte Murray"
    ],
-   "W": 4.668
+   "W": 4.64
   },
   {
    "bench": [
     "Jeremiah Fears",
     "AJ Dybantsa"
    ],
-   "W": 4.659
+   "W": 4.631
   },
   {
    "bench": [
     "Tyler Herro",
     "Dejounte Murray"
    ],
-   "W": 4.639
+   "W": 4.588
   }
  ],
  "currentBench": [
@@ -166,6 +168,6 @@
    "slot": "BE"
   }
  ],
- "id": "2026-12-10T1054Z",
- "createdAt": "2026-12-10T10:54:00.798Z"
+ "id": "2026-12-10T2145Z",
+ "createdAt": "2026-12-10T21:45:59.628Z"
 }
