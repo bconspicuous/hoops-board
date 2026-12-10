@@ -10,9 +10,9 @@
   "Dejounte Murray"
  ],
  "base": {
-  "wk": 4.759,
-  "champ": 0.3522,
-  "p1": 0.2178,
+  "wk": 4.777,
+  "champ": 0.3557,
+  "p1": 0.2195,
   "epct": 0.5409
  },
  "protect": [
@@ -56,8 +56,8 @@
    "drop": "RJ Barrett",
    "ir": null,
    "weekGain": 0.176,
-   "titleGain": 0.0714,
-   "p1Gain": 0.098,
+   "titleGain": 0.0681,
+   "p1Gain": 0.0995,
    "epctGain": 0.0092,
    "addTeam": "HOU",
    "addPos": "PG,SG",
@@ -82,10 +82,10 @@
    "addOwner": "FA",
    "drop": "Dejounte Murray",
    "ir": null,
-   "weekGain": 0.236,
+   "weekGain": 0.235,
    "titleGain": 0.0534,
-   "p1Gain": 0.0746,
-   "epctGain": 0.008,
+   "p1Gain": 0.0748,
+   "epctGain": 0.0081,
    "addTeam": "WAS",
    "addPos": "PF,C",
    "dropValue": -2.96,
@@ -106,9 +106,9 @@
    "kind": "activate",
    "ir": "Norman Powell",
    "drop": "Dejounte Murray",
-   "weekGain": 0.15,
-   "titleGain": 0.0061,
-   "p1Gain": 0.0252,
+   "weekGain": 0.146,
+   "titleGain": 0.0024,
+   "p1Gain": 0.0257,
    "epctGain": 0.0005,
    "dropValue": -2.96,
    "status": "proposed",
@@ -130,9 +130,9 @@
    "ir": "OG Anunoby",
    "drop": "Dejounte Murray",
    "weekGain": 0.127,
-   "titleGain": 0.0489,
-   "p1Gain": 0.0998,
-   "epctGain": 0.0083,
+   "titleGain": 0.0529,
+   "p1Gain": 0.1005,
+   "epctGain": 0.0092,
    "dropValue": -2.96,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
@@ -141,7 +141,7 @@
     "status": "DTD",
     "injury": "Hamstring",
     "returnDate": "2026-12-10",
-    "report": "Anunoby (hamstring) was a full participant in Wednesday's practice, Steve Popper of Newsday reports.",
+    "report": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
     "g": 18,
     "min": 34.1
    },
@@ -154,41 +154,39 @@
    "drop": "RJ Barrett",
    "ir": null,
    "wk": 0.176,
-   "title": 0.0714
+   "title": 0.0681
   },
   {
    "add": "Alex Sarr",
    "drop": "Dejounte Murray",
    "ir": null,
-   "wk": 0.236,
+   "wk": 0.235,
    "title": 0.0534
   },
   {
    "add": "Jalen Smith",
    "drop": "Jeremiah Fears",
    "ir": null,
-   "wk": 0.214,
-   "title": 0.0531
+   "wk": 0.211,
+   "title": 0.0537
   },
   {
    "add": "Robert Williams III",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.126,
-   "title": 0.0584
+   "wk": 0.127,
+   "title": 0.0567
   },
   {
    "add": "Julian Champagnie",
    "drop": "Jabari Smith Jr.",
    "ir": null,
    "wk": -0.068,
-   "title": -0.0414
+   "title": -0.0415
   }
  ],
- "createdAt": "2026-12-09T21:45:45.096Z",
- "id": "20261209T2145",
+ "createdAt": "2026-12-10T04:45:56.451Z",
+ "id": "20261210T0445",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Dejounte Murray|Jabari Smith Jr.|James Harden|Jeremiah Fears|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell|OG Anunoby",
- "newItems": [
-  3
- ]
+ "newItems": []
 }
