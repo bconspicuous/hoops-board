@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T13:44+09:00",
+ "asOf": "2026-12-10T19:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -45,7 +45,7 @@
      "8": 2
     },
     "misc": 0,
-    "moveToActive": 264,
+    "moveToActive": 274,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -96,7 +96,7 @@
      "8": 2
     },
     "misc": 0,
-    "moveToActive": 154,
+    "moveToActive": 157,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -147,7 +147,7 @@
      "8": 3
     },
     "misc": 0,
-    "moveToActive": 221,
+    "moveToActive": 231,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -197,7 +197,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 159,
+    "moveToActive": 161,
     "moveToIR": 18,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -246,7 +246,7 @@
      "8": 2
     },
     "misc": 0,
-    "moveToActive": 137,
+    "moveToActive": 140,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -297,7 +297,7 @@
      "8": 4
     },
     "misc": 0,
-    "moveToActive": 165,
+    "moveToActive": 167,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -348,7 +348,7 @@
      "8": 1
     },
     "misc": 0,
-    "moveToActive": 154,
+    "moveToActive": 156,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -399,7 +399,7 @@
      "8": 4
     },
     "misc": 0,
-    "moveToActive": 172,
+    "moveToActive": 176,
     "moveToIR": 12,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -449,7 +449,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 137,
+    "moveToActive": 139,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -472,9 +472,9 @@
     "Aaron Wiggins",
     "Tyler Herro",
     "Dylan Harper",
-    "Cameron Johnson",
     "P.J. Washington",
-    "Collin Gillespie"
+    "Collin Gillespie",
+    "Caleb Wilson"
    ],
    "ir": [
     "Zach LaVine"
@@ -487,18 +487,19 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 12,
-    "drops": 11,
+    "acquisitions": 13,
+    "drops": 12,
     "matchupAcquisitionTotals": {
      "2": 2,
      "3": 1,
      "4": 2,
      "5": 1,
      "6": 3,
-     "7": 3
+     "7": 3,
+     "8": 1
     },
     "misc": 0,
-    "moveToActive": 129,
+    "moveToActive": 131,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -539,9 +540,9 @@
    "Cason Wallace",
    "Mark Williams",
    "Dereck Lively II",
+   "Donte DiVincenzo",
    "Nolan Traore",
    "Luguentz Dort",
-   "Donte DiVincenzo",
    "Quenton Jackson",
    "Bradley Beal",
    "Jaylin Williams",
