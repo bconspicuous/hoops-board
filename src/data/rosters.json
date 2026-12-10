@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11T06:44+09:00",
+ "asOf": "2026-12-11T08:34+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -55,14 +55,14 @@
     "Michael Porter Jr.",
     "Jeremiah Fears",
     "AJ Dybantsa",
+    "Norman Powell",
     "Tyler Herro",
-    "RJ Barrett",
     "Jabari Smith Jr.",
     "Dejounte Murray"
    ],
    "ir": [
-    "Norman Powell",
-    "OG Anunoby"
+    "OG Anunoby",
+    "RJ Barrett"
    ]
   },
   "Zero Sugar": {
@@ -140,7 +140,8 @@
     "Joel Embiid",
     "Payton Pritchard",
     "Paul George",
-    "Jalen Green"
+    "Jalen Green",
+    "Brandon Miller"
    ],
    "ir": [
     "Caleb Wilson",
@@ -151,6 +152,7 @@
    "active": [
     "Jayson Tatum",
     "Cooper Flagg",
+    "LaMelo Ball",
     "Kevin Durant",
     "Ivica Zubac",
     "Donovan Clingan",
@@ -160,11 +162,10 @@
     "Davion Mitchell",
     "Keyonte George",
     "Coby White",
-    "Moussa Diabate",
-    "Ty Jerome"
+    "Moussa Diabate"
    ],
    "ir": [
-    "LaMelo Ball"
+    "Ty Jerome"
    ]
   }
  },
@@ -172,11 +173,10 @@
   "Paolo Banchero": "O",
   "Damian Lillard": "O",
   "Jrue Holiday": "O",
-  "Evan Mobley": "O",
   "Lauri Markkanen": "O",
   "Myles Turner": "O",
   "Paul Reed": "O",
-  "RJ Barrett": "O",
+  "OG Anunoby": "O",
   "Chet Holmgren": "O",
   "Luka Doncic": "O",
   "Jaylen Brown": "O",
@@ -197,6 +197,7 @@
   "Kristaps Porzingis": "O",
   "Jimmy Butler III": "O",
   "Keldon Johnson": "O",
+  "Meleek Thomas": "O",
   "Jerami Grant": "O",
   "Shaedon Sharpe": "O",
   "Cason Wallace": "O",
@@ -218,15 +219,10 @@
   "Javonte Green": "O",
   "Svi Mykhailiuk": "O",
   "Giannis Antetokounmpo": "DTD",
-  "AJ Dybantsa": "DTD",
   "Victor Wembanyama": "DTD",
   "Dylan Harper": "DTD",
-  "P.J. Washington": "DTD",
-  "Meleek Thomas": "DTD",
   "Bennedict Mathurin": "DTD",
-  "Walter Clayton Jr.": "DTD",
-  "Luke Kennard": "DTD",
-  "Adem Bona": "DTD"
+  "Luke Kennard": "DTD"
  },
  "unsigned": [
   "Chris Paul",
@@ -239,9 +235,9 @@
   "CJ McCollum": "2026-12-19",
   "Moritz Wagner": "2026-12-18",
   "Nolan Traore": "2027-01-27",
-  "Kon Knueppel": "2026-12-16",
+  "Kon Knueppel": "2026-12-18",
   "Caleb Wilson": "2026-12-21",
-  "Evan Mobley": "2026-12-10",
+  "Meleek Thomas": "2026-12-12",
   "Dereck Lively II": "2026-12-22",
   "Cade Cunningham": "2026-12-27",
   "Jalen Duren": "2026-12-16",
@@ -261,6 +257,7 @@
   "LaMelo Ball": "2026-12-12",
   "Donte DiVincenzo": "2027-01-03",
   "Anthony Edwards": "2026-12-21",
+  "OG Anunoby": "2026-12-12",
   "Jaylin Williams": "2026-12-13",
   "Cason Wallace": "2027-03-02",
   "Chet Holmgren": "2027-01-02",
@@ -276,7 +273,6 @@
   "Luke Kornet": "2026-12-13",
   "Tobias Harris": "2026-12-13",
   "Keldon Johnson": "2027-01-01",
-  "RJ Barrett": "2026-12-10",
   "Kawhi Leonard": "2026-12-22",
   "Lauri Markkanen": "2026-12-10",
   "Svi Mykhailiuk": "2026-12-12",
