@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T06:47+09:00",
+ "asOf": "2026-12-10T12:46+09:00",
  "scoringPeriodId": 51,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -64,13 +64,13 @@
    "team": "Doo",
    "name": "Helio honeymoons",
    "rank": 8,
-   "acq": 29
+   "acq": 30
   },
   {
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 9,
-   "acq": 31
+   "acq": 32
   },
   {
    "team": "SONG",
@@ -87,7 +87,7 @@
    "type": "WAIVER",
    "status": "PENDING",
    "proposed": "2026-12-08 22:02 KST",
-   "processed": "2026-12-10 17:00 KST",
+   "processed": null,
    "items": [
     {
      "type": "ADD",
@@ -106,6 +106,78 @@
   }
  ],
  "transactions": [
+  {
+   "id": "e836e534-8eee-4653-aa8a-4d18bfdfc459",
+   "team": "Doo",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-10 10:52 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Lauri Markkanen",
+     "from": "FA",
+     "to": "Doo"
+    },
+    {
+     "type": "DROP",
+     "player": "Bones Hyland",
+     "from": "Doo",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "e0fd3a27-1028-4b35-8c7d-8da0ac8da838",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-10 08:11 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Wendell Carter Jr.",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Jaylen Wells",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "570a582e-0a76-4127-8df2-9b1ba19cdca0",
+   "team": "GTD",
+   "mine": true,
+   "type": "WAIVER",
+   "status": "CANCELED",
+   "proposed": "2026-12-10 08:11 KST",
+   "processed": "2026-12-10 17:00 KST",
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Caleb Wilson",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Jaylen Wells",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "a0a4356b-a5e9-4726-a093-1e28acbb8b61",
    "team": "Doo",
@@ -155,7 +227,7 @@
    "type": "WAIVER",
    "status": "PENDING",
    "proposed": "2026-12-08 22:02 KST",
-   "processed": "2026-12-10 17:00 KST",
+   "processed": null,
    "items": [
     {
      "type": "ADD",
@@ -1076,6 +1148,28 @@
    "droppedBy": {
     "by": "KOO",
     "at": "2026-12-08 18:34 KST"
+   }
+  },
+  {
+   "id": 4592492,
+   "name": "Bones Hyland",
+   "pro": "MIN",
+   "waiverClears": "2026-12-11 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "Doo",
+    "at": "2026-12-10 10:52 KST"
+   }
+  },
+  {
+   "id": 5112087,
+   "name": "Jaylen Wells",
+   "pro": "MEM",
+   "waiverClears": "2026-12-11 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-12-10 08:11 KST"
    }
   },
   {

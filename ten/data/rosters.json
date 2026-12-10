@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T06:44+09:00",
+ "asOf": "2026-12-10T12:46+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -210,7 +210,6 @@
    "espnId": 5,
    "me": false,
    "players": [
-    "Luka Doncic",
     "Tyrese Haliburton",
     "Derrick White",
     "Walker Kessler",
@@ -222,10 +221,11 @@
     "Julius Randle",
     "Donovan Mitchell",
     "Jalen Suggs",
+    "Dejounte Murray",
     "Jordan Walsh"
    ],
    "ir": [
-    "Dejounte Murray"
+    "Luka Doncic"
    ],
    "record": {
     "wins": 52,
@@ -246,8 +246,8 @@
      "8": 2
     },
     "misc": 0,
-    "moveToActive": 136,
-    "moveToIR": 5,
+    "moveToActive": 137,
+    "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
     "trades": 2
@@ -270,8 +270,8 @@
     "Anthony Black",
     "Jusuf Nurkic",
     "Mikal Bridges",
-    "Bones Hyland",
-    "De'Andre Hunter"
+    "De'Andre Hunter",
+    "Lauri Markkanen"
    ],
    "ir": [
     "Jalen Duren"
@@ -284,8 +284,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 29,
-    "drops": 28,
+    "acquisitions": 30,
+    "drops": 29,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 1,
@@ -294,10 +294,10 @@
      "5": 7,
      "6": 5,
      "7": 3,
-     "8": 3
+     "8": 4
     },
     "misc": 0,
-    "moveToActive": 164,
+    "moveToActive": 165,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -372,8 +372,8 @@
     "Jonathan Kuminga",
     "Josh Hart",
     "RJ Barrett",
-    "Jaylen Wells",
-    "Isaiah Joe"
+    "Isaiah Joe",
+    "Wendell Carter Jr."
    ],
    "ir": [
     "Kawhi Leonard"
@@ -386,8 +386,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 31,
-    "drops": 30,
+    "acquisitions": 32,
+    "drops": 31,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 6,
@@ -396,10 +396,10 @@
      "5": 4,
      "6": 4,
      "7": 3,
-     "8": 3
+     "8": 4
     },
     "misc": 0,
-    "moveToActive": 169,
+    "moveToActive": 172,
     "moveToIR": 12,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -512,8 +512,10 @@
    "Paolo Banchero",
    "Cameron Boozer",
    "Myles Turner",
+   "Luka Doncic",
    "Jalen Duren",
    "Cade Cunningham",
+   "Lauri Markkanen",
    "Anthony Edwards",
    "Jaylen Brown",
    "Kawhi Leonard",
@@ -524,11 +526,12 @@
    "Caleb Wilson",
    "Kon Knueppel",
    "Chet Holmgren",
-   "Lauri Markkanen",
    "CJ McCollum",
    "Jaren Jackson Jr.",
+   "Jrue Holiday",
    "Tobias Harris",
    "Jalen Williams",
+   "Paul Reed",
    "Kristaps Porzingis",
    "Jimmy Butler III",
    "Jerami Grant",
@@ -539,7 +542,6 @@
    "Luguentz Dort",
    "Nolan Traore",
    "Donte DiVincenzo",
-   "Caleb Martin",
    "Quenton Jackson",
    "Bradley Beal",
    "Jaylin Williams",
@@ -548,6 +550,7 @@
    "Moritz Wagner",
    "Ben Simmons",
    "Justin Champagnie",
+   "Javonte Green",
    "Svi Mykhailiuk",
    "Jordan Clarkson",
    "Vit Krejci",
@@ -558,24 +561,21 @@
    "Yang Hansen"
   ],
   "DTD": [
-   "Austin Reaves",
    "Ty Jerome",
-   "Luka Doncic",
-   "Jaden McDaniels",
    "Giannis Antetokounmpo",
    "Josh Giddey",
-   "Jamal Murray",
    "OG Anunoby",
    "Dylan Harper",
-   "Jrue Holiday",
+   "P.J. Washington",
    "Klay Thompson",
-   "Paul Reed",
    "Keldon Johnson",
-   "Deandre Ayton",
+   "Terrence Shannon Jr.",
    "Meleek Thomas",
    "Bennedict Mathurin",
+   "Joan Beringer",
+   "Walter Clayton Jr.",
    "Luke Kornet",
-   "Javonte Green",
+   "Adem Bona",
    "Karlo Matkovic",
    "Dalton Knecht"
   ]
