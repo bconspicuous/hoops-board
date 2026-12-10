@@ -2,7 +2,7 @@
  "date": "2026-12-10",
  "scoringPeriodId": 52,
  "hash": "89cec21ac6",
- "createdKST": "2026-12-10T13:49+09:00",
+ "createdKST": "2026-12-10T19:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -18,20 +18,20 @@
   {
    "slot": "SG",
    "cur": "SG",
+   "name": "Grayson Allen",
+   "pro": "CHA",
+   "game": false,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "SF",
+   "cur": "SF",
    "name": "RJ Barrett",
    "pro": "TOR",
    "game": false,
    "inj": "OUT",
    "out": true
-  },
-  {
-   "slot": "SF",
-   "cur": "SF",
-   "name": "Matas Buzelis",
-   "pro": "CHI",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
   },
   {
    "slot": "PF",
@@ -99,15 +99,6 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Grayson Allen",
-   "pro": "CHA",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "BE",
-   "cur": "BE",
    "name": "Paul George",
    "pro": "BOS",
    "game": false,
@@ -119,6 +110,15 @@
    "cur": "BE",
    "name": "Julian Champagnie",
    "pro": "SAS",
+   "game": false,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
+   "name": "Matas Buzelis",
+   "pro": "CHI",
    "game": false,
    "inj": "ACTIVE",
    "out": false
