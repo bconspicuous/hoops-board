@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T19:44+09:00",
+ "asOf": "2026-12-11T06:44+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -298,17 +298,16 @@
     "Ivica Zubac",
     "Donovan Clingan",
     "Brandon Ingram",
+    "Jaden McDaniels",
     "Yaxel Lendeborg",
     "Davion Mitchell",
     "Keyonte George",
     "Coby White",
     "Moussa Diabate",
-    "Ty Jerome",
-    "Kingston Flemings"
+    "Ty Jerome"
    ],
    "ir": [
-    "LaMelo Ball",
-    "Jaden McDaniels"
+    "LaMelo Ball"
    ],
    "record": {
     "wins": 45,
@@ -351,17 +350,20 @@
    "Caleb Wilson",
    "CJ McCollum",
    "LaMelo Ball",
+   "Ty Jerome",
    "Kon Knueppel",
    "Jaren Jackson Jr.",
    "Tobias Harris",
    "Jalen Williams",
    "Kristaps Porzingis",
    "Jimmy Butler III",
+   "Keldon Johnson",
    "Jerami Grant",
    "Shaedon Sharpe",
    "Cason Wallace",
    "Mark Williams",
    "Dereck Lively II",
+   "Joan Beringer",
    "Donte DiVincenzo",
    "Nolan Traore",
    "Luguentz Dort",
@@ -370,6 +372,7 @@
    "Jaylin Williams",
    "GG Jackson",
    "Dean Wade",
+   "Luke Kornet",
    "Moritz Wagner",
    "Ben Simmons",
    "Justin Champagnie",
@@ -378,19 +381,14 @@
   ],
   "DTD": [
    "Giannis Antetokounmpo",
-   "OG Anunoby",
+   "AJ Dybantsa",
+   "Victor Wembanyama",
    "Dylan Harper",
-   "Josh Giddey",
-   "Ty Jerome",
-   "Klay Thompson",
    "P.J. Washington",
-   "Keldon Johnson",
-   "Terrence Shannon Jr.",
    "Meleek Thomas",
    "Bennedict Mathurin",
-   "Joan Beringer",
    "Walter Clayton Jr.",
-   "Luke Kornet",
+   "Luke Kennard",
    "Adem Bona"
   ]
  }
