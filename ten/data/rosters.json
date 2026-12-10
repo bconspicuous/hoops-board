@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T19:51+09:00",
+ "asOf": "2026-12-11T06:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -96,7 +96,7 @@
      "8": 2
     },
     "misc": 0,
-    "moveToActive": 157,
+    "moveToActive": 158,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -115,13 +115,13 @@
     "Michael Porter Jr.",
     "Kyrie Irving",
     "Desmond Bane",
-    "Ty Jerome",
     "Brandon Ingram",
     "Davion Mitchell",
     "Kyshawn George",
     "Cedric Coward",
     "Aday Mara",
-    "Ajay Mitchell"
+    "Ajay Mitchell",
+    "Daniss Jenkins"
    ],
    "ir": [
     "Cameron Boozer"
@@ -134,8 +134,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 36,
-    "drops": 35,
+    "acquisitions": 37,
+    "drops": 36,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 5,
@@ -144,7 +144,7 @@
      "5": 3,
      "6": 5,
      "7": 4,
-     "8": 3
+     "8": 4
     },
     "misc": 0,
     "moveToActive": 231,
@@ -525,6 +525,7 @@
    "Damian Lillard",
    "Zach LaVine",
    "Caleb Wilson",
+   "Ty Jerome",
    "Kon Knueppel",
    "Chet Holmgren",
    "CJ McCollum",
@@ -535,11 +536,13 @@
    "Paul Reed",
    "Kristaps Porzingis",
    "Jimmy Butler III",
+   "Keldon Johnson",
    "Jerami Grant",
    "Shaedon Sharpe",
    "Cason Wallace",
    "Mark Williams",
    "Dereck Lively II",
+   "Joan Beringer",
    "Donte DiVincenzo",
    "Nolan Traore",
    "Luguentz Dort",
@@ -548,34 +551,29 @@
    "Jaylin Williams",
    "GG Jackson",
    "Dean Wade",
+   "Luke Kornet",
    "Moritz Wagner",
    "Ben Simmons",
    "Justin Champagnie",
    "Javonte Green",
    "Svi Mykhailiuk",
    "Jordan Clarkson",
-   "Vit Krejci",
    "Sergio de Larrea",
+   "Vit Krejci",
    "Moses Moody",
    "Jayden Quaintance",
-   "Yanic Konan Niederhauser",
-   "Yang Hansen"
+   "Yanic Konan Niederhauser"
   ],
   "DTD": [
-   "Ty Jerome",
+   "Victor Wembanyama",
    "Giannis Antetokounmpo",
-   "Josh Giddey",
-   "OG Anunoby",
+   "AJ Dybantsa",
    "Dylan Harper",
    "P.J. Washington",
-   "Klay Thompson",
-   "Keldon Johnson",
-   "Terrence Shannon Jr.",
    "Meleek Thomas",
    "Bennedict Mathurin",
-   "Joan Beringer",
    "Walter Clayton Jr.",
-   "Luke Kornet",
+   "Luke Kennard",
    "Adem Bona",
    "Karlo Matkovic",
    "Dalton Knecht"

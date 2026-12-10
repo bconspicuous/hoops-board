@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T19:51+09:00",
+ "asOf": "2026-12-11T06:45+09:00",
  "scoringPeriodId": 52,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -70,7 +70,7 @@
    "team": "SONG",
    "name": "Kfinco_ThePianist",
    "rank": 9,
-   "acq": 36
+   "acq": 37
   },
   {
    "team": "KWNG",
@@ -107,24 +107,24 @@
  ],
  "transactions": [
   {
-   "id": "f9cc9065-2e20-40ba-8228-b02d10303e59",
-   "team": "KWNG",
+   "id": "f0433f25-2792-4fe5-90c1-ef445ade4249",
+   "team": "SONG",
    "mine": false,
-   "type": "WAIVER",
+   "type": "FREEAGENT",
    "status": "EXECUTED",
-   "proposed": "2026-12-10 17:16 KST",
-   "processed": "2026-12-10 17:16 KST",
+   "proposed": "2026-12-11 06:18 KST",
+   "processed": null,
    "items": [
     {
      "type": "ADD",
-     "player": "Caleb Wilson",
+     "player": "Daniss Jenkins",
      "from": "FA",
-     "to": "KWNG"
+     "to": "SONG"
     },
     {
      "type": "DROP",
-     "player": "Cameron Johnson",
-     "from": "KWNG",
+     "player": "Ty Jerome",
+     "from": "SONG",
      "to": "FA"
     }
    ],
@@ -149,6 +149,30 @@
      "type": "DROP",
      "player": "Jordan Walsh",
      "from": "KOO",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "f9cc9065-2e20-40ba-8228-b02d10303e59",
+   "team": "KWNG",
+   "mine": false,
+   "type": "WAIVER",
+   "status": "EXECUTED",
+   "proposed": "2026-12-10 17:16 KST",
+   "processed": "2026-12-10 17:16 KST",
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Caleb Wilson",
+     "from": "FA",
+     "to": "KWNG"
+    },
+    {
+     "type": "DROP",
+     "player": "Cameron Johnson",
+     "from": "KWNG",
      "to": "FA"
     }
    ],
@@ -955,6 +979,17 @@
  ],
  "onWaivers": [
   {
+   "id": 4065733,
+   "name": "Ty Jerome",
+   "pro": "MEM",
+   "waiverClears": "2026-12-12 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2026-12-11 06:18 KST"
+   }
+  },
+  {
    "id": 4592492,
    "name": "Bones Hyland",
    "pro": "MIN",
@@ -992,7 +1027,7 @@
    "name": "Keldon Johnson",
    "pro": "SAS",
    "waiverClears": "2026-12-11 17:00 KST",
-   "inj": "DAY_TO_DAY",
+   "inj": "OUT",
    "droppedBy": {
     "by": "Doo",
     "at": "2026-12-09 19:30 KST"
