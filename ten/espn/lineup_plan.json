@@ -1,17 +1,34 @@
 {
  "date": "2026-12-10",
  "scoringPeriodId": 52,
- "hash": "89cec21ac6",
- "createdKST": "2026-12-10T19:48+09:00",
+ "hash": "fd534dd6b2",
+ "createdKST": "2026-12-10T19:54+09:00",
  "mode": "plan",
- "moves": [],
+ "moves": [
+  {
+   "playerId": 4711294,
+   "name": "Matas Buzelis",
+   "from": 12,
+   "to": 2,
+   "fromSlot": "BE",
+   "toSlot": "SF"
+  },
+  {
+   "playerId": 4395625,
+   "name": "RJ Barrett",
+   "from": 2,
+   "to": 12,
+   "fromSlot": "SF",
+   "toSlot": "BE"
+  }
+ ],
  "lineup": [
   {
    "slot": "PG",
    "cur": "PG",
    "name": "Andrew Nembhard",
    "pro": "IND",
-   "game": false,
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
@@ -20,25 +37,25 @@
    "cur": "SG",
    "name": "Grayson Allen",
    "pro": "CHA",
-   "game": false,
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "SF",
-   "cur": "SF",
-   "name": "RJ Barrett",
-   "pro": "TOR",
-   "game": false,
-   "inj": "OUT",
-   "out": true
+   "cur": "BE",
+   "name": "Matas Buzelis",
+   "pro": "CHI",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
   },
   {
    "slot": "PF",
    "cur": "PF",
    "name": "Jonathan Kuminga",
    "pro": "MIN",
-   "game": false,
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
@@ -47,7 +64,7 @@
    "cur": "C",
    "name": "Joel Embiid",
    "pro": "PHI",
-   "game": false,
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
@@ -56,7 +73,7 @@
    "cur": "G",
    "name": "Isaiah Joe",
    "pro": "DET",
-   "game": false,
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
@@ -65,7 +82,7 @@
    "cur": "F",
    "name": "Josh Hart",
    "pro": "NYK",
-   "game": false,
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
@@ -74,7 +91,7 @@
    "cur": "UTIL",
    "name": "Ivica Zubac",
    "pro": "IND",
-   "game": false,
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
@@ -83,7 +100,7 @@
    "cur": "UTIL",
    "name": "Isaiah Hartenstein",
    "pro": "OKC",
-   "game": false,
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
@@ -92,7 +109,7 @@
    "cur": "UTIL",
    "name": "Wendell Carter Jr.",
    "pro": "ORL",
-   "game": false,
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
@@ -116,18 +133,18 @@
   },
   {
    "slot": "BE",
-   "cur": "BE",
-   "name": "Matas Buzelis",
-   "pro": "CHI",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
+   "cur": "SF",
+   "name": "RJ Barrett",
+   "pro": "TOR",
+   "game": true,
+   "inj": "OUT",
+   "out": true
   }
  ],
  "ir": [
   "Kawhi Leonard"
  ],
  "irReturn": [],
- "playing": 0,
+ "playing": 10,
  "status": "planned"
 }
