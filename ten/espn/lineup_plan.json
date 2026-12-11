@@ -1,93 +1,44 @@
 {
- "date": "2026-12-10",
- "scoringPeriodId": 52,
- "hash": "db58f49e03",
+ "date": "2026-12-11",
+ "scoringPeriodId": 53,
+ "hash": "5a084e0fe1",
  "createdKST": "2026-12-11T13:48+09:00",
  "mode": "plan",
- "moves": [
-  {
-   "playerId": 4395712,
-   "name": "Andrew Nembhard",
-   "from": 0,
-   "to": 1,
-   "fromSlot": "PG",
-   "toSlot": "SG"
-  },
-  {
-   "playerId": 3135045,
-   "name": "Grayson Allen",
-   "from": 12,
-   "to": 0,
-   "fromSlot": "BE",
-   "toSlot": "PG"
-  },
-  {
-   "playerId": 4711294,
-   "name": "Matas Buzelis",
-   "from": 2,
-   "to": 3,
-   "fromSlot": "SF",
-   "toSlot": "PF"
-  },
-  {
-   "playerId": 4433247,
-   "name": "Jonathan Kuminga",
-   "from": 3,
-   "to": 6,
-   "fromSlot": "PF",
-   "toSlot": "F"
-  },
-  {
-   "playerId": 3062679,
-   "name": "Josh Hart",
-   "from": 1,
-   "to": 2,
-   "fromSlot": "SG",
-   "toSlot": "SF"
-  },
-  {
-   "playerId": 4395625,
-   "name": "RJ Barrett",
-   "from": 6,
-   "to": 12,
-   "fromSlot": "F",
-   "toSlot": "BE"
-  }
- ],
+ "moves": [],
  "lineup": [
   {
    "slot": "PG",
-   "cur": "BE",
-   "name": "Grayson Allen",
-   "pro": "CHA",
-   "game": true,
+   "cur": "PG",
+   "name": "Andrew Nembhard",
+   "pro": "IND",
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "SG",
-   "cur": "PG",
-   "name": "Andrew Nembhard",
-   "pro": "IND",
-   "game": true,
+   "cur": "SG",
+   "name": "Grayson Allen",
+   "pro": "CHA",
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "SF",
-   "cur": "SG",
-   "name": "Josh Hart",
-   "pro": "NYK",
-   "game": true,
+   "cur": "SF",
+   "name": "Julian Champagnie",
+   "pro": "SAS",
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "PF",
-   "cur": "SF",
-   "name": "Matas Buzelis",
-   "pro": "CHI",
-   "game": true,
+   "cur": "PF",
+   "name": "Paul George",
+   "pro": "BOS",
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
@@ -96,25 +47,25 @@
    "cur": "C",
    "name": "Joel Embiid",
    "pro": "PHI",
-   "game": true,
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "G",
    "cur": "G",
-   "name": "Isaiah Joe",
-   "pro": "DET",
-   "game": true,
+   "name": "Josh Hart",
+   "pro": "NYK",
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "F",
-   "cur": "PF",
-   "name": "Jonathan Kuminga",
-   "pro": "MIN",
-   "game": true,
+   "cur": "F",
+   "name": "Matas Buzelis",
+   "pro": "CHI",
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
@@ -123,7 +74,7 @@
    "cur": "UTIL",
    "name": "Ivica Zubac",
    "pro": "IND",
-   "game": true,
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
@@ -132,7 +83,7 @@
    "cur": "UTIL",
    "name": "Isaiah Hartenstein",
    "pro": "OKC",
-   "game": true,
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
@@ -141,15 +92,6 @@
    "cur": "UTIL",
    "name": "Wendell Carter Jr.",
    "pro": "ORL",
-   "game": true,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "BE",
-   "cur": "BE",
-   "name": "Paul George",
-   "pro": "BOS",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -157,18 +99,27 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Julian Champagnie",
-   "pro": "SAS",
+   "name": "Jonathan Kuminga",
+   "pro": "MIN",
    "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "BE",
-   "cur": "F",
+   "cur": "BE",
    "name": "RJ Barrett",
    "pro": "TOR",
-   "game": true,
+   "game": false,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
+   "name": "Isaiah Joe",
+   "pro": "DET",
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   }
@@ -177,6 +128,6 @@
   "Kawhi Leonard"
  ],
  "irReturn": [],
- "playing": 11,
+ "playing": 0,
  "status": "planned"
 }
