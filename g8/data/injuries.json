@@ -1,8 +1,22 @@
 {
- "asOf": "2026-12-12T00:49+09:00",
+ "asOf": "2026-12-12T06:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
+  {
+   "player": "Mouhamed Gueye",
+   "team": "ATL",
+   "status": "Out",
+   "date": "2026-12-11T20:12Z",
+   "type": "out",
+   "returnDate": "2027-01-07",
+   "detail": "Fracture",
+   "side": "Left",
+   "injury": "Foot",
+   "fantasyStatus": "OUT",
+   "short": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
+   "long": "With Gueye still working through recovery from the fractured left foot he sustained July 8, the big man remains several weeks out from his season debut. Meanwhile, Zuby Ejiofor is serving as Atlanta's clear-cut backup center behind Onyeka Okongwu."
+  },
   {
    "player": "Luguentz Dort",
    "team": "ATL",
@@ -44,20 +58,6 @@
    "fantasyStatus": "OUT",
    "short": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
    "long": "The veteran combo guard has been diagnosed with a left calf strain, and he's in line to miss the next month or so. Once rookie first-rounder Kingston Flemings (back) is healthy, he'll have a long runway as Atlanta's top point guard. Aaron Wiggins remains worth holding in nearly all fantasy leagues as well."
-  },
-  {
-   "player": "Mouhamed Gueye",
-   "team": "ATL",
-   "status": "Out",
-   "date": "2026-11-13T00:06Z",
-   "type": "out",
-   "returnDate": "2026-12-19",
-   "detail": "Fracture",
-   "side": "Left",
-   "injury": "Foot",
-   "fantasyStatus": "OUT",
-   "short": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
-   "long": "The team stated in July that the big man would remain sidelined for the next 3-to-4 months after undergoing surgery to repair a fractured left foot, and he's continuing to make progress in his rehab. A timetable for Gueye's 2026-27 debut has yet to be established, thought a date could come into focus following his next evaluation in mid-December."
   },
   {
    "player": "Henri Veesaar",
@@ -144,32 +144,32 @@
    "long": "Wilson hasn't played since Nov. 11 due to a fractured right hand. Considering he has yet to advance to contact work, the rookie No. 4 overall pick can be considered week-to-week until the Bulls provide an update on his progress. Patrick Williams and Noa Essengue will likely continue seeing increased roles for as long as Wilson is sidelined."
   },
   {
-   "player": "Meleek Thomas",
-   "team": "CLE",
-   "status": "Day-To-Day",
-   "date": "2026-12-11T04:14Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-12",
-   "detail": null,
-   "side": null,
-   "injury": "Illness",
-   "fantasyStatus": "GTD",
-   "short": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
-   "long": "Thomas will miss his second straight game due to an illness, which should allow Tyrese Proctor and Jaylon Tyson to earn additional minutes off the Cavaliers' bench."
-  },
-  {
    "player": "Craig Porter Jr.",
    "team": "CLE",
    "status": "Day-To-Day",
-   "date": "2026-12-11T04:14Z",
+   "date": "2026-12-11T19:49Z",
    "type": "day-to-day",
    "returnDate": "2026-12-12",
    "detail": null,
    "side": null,
    "injury": "Illness",
    "fantasyStatus": "GTD",
-   "short": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
-   "long": "Porter is an inconsistent part of the Cavs' rotation, so his absence from the active roster won't impact fantasy leagues. His next chance to play will come Saturday against the Warriors."
+   "short": "Porter (illness) is questionable for Saturday's game against the Warriors.",
+   "long": "Porter joins Meleek Thomas on the Cavaliers' injury report due to an illness. Cleveland is essentially at full strength as it pertains to its key contributors, so Porter may not be part of the rotation once healthy."
+  },
+  {
+   "player": "Meleek Thomas",
+   "team": "CLE",
+   "status": "Day-To-Day",
+   "date": "2026-12-11T19:47Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-12",
+   "detail": null,
+   "side": null,
+   "injury": "Illness",
+   "fantasyStatus": "GTD",
+   "short": "Thomas (illness) is questionable for Saturday's game against the Warriors.",
+   "long": "Thomas is trying to avoid a third consecutive absence with an illness. Now that Evan Mobley is back in the fold for Cleveland, it's unknown if Thomas has a rotation role awaiting him once healthy enough to play."
   },
   {
    "player": "Norchad Omier",
@@ -237,7 +237,7 @@
    "detail": "Strain",
    "side": "Right",
    "injury": "Knee",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "De Larrea (knee) is out for Friday's game against the Suns.",
    "long": "De Larrea continues to miss time with a right knee strain, and it's not clear at this time where he's at in his rehab. He can be considered week-to-week until further notice."
   },
@@ -254,6 +254,20 @@
    "fantasyStatus": "OUT",
    "short": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
    "long": "Jones is dealing with a thumb sprain, and it sounds like Denver wants him to head for further testing. As a result, the swingman could be facing a multi-week absence. Julian Strawther is worth considering in deeper fantasy leagues while Jones is on the mend."
+  },
+  {
+   "player": "Jalen Duren",
+   "team": "DET",
+   "status": "Out",
+   "date": "2026-12-11T20:19Z",
+   "type": "out",
+   "returnDate": "2026-12-13",
+   "detail": "Sprain",
+   "side": "Left",
+   "injury": "Ankle",
+   "fantasyStatus": "GTD",
+   "short": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports.",
+   "long": "With Duren advancing in his recovery, Detroit's starting center appears to be moving closer to a return after also missing time with a hamstring issue. The Pistons are stopping short of confirming his availability for Sunday's game in Indiana, but this does signal that the star big man has progressed beyond the rehab stage and is nearing a return to the lineup."
   },
   {
    "player": "Paul Reed",
@@ -298,20 +312,6 @@
    "long": "Cunningham has already piled up seven consecutive absences for the Pistons, and he'll remain sidelined for another extended period of time. The superstar point guard's continued absence should keep more backcourt playmaking responsibilities available particularly for Daniss Jenkins and Ausar Thompson."
   },
   {
-   "player": "Jalen Duren",
-   "team": "DET",
-   "status": "Out",
-   "date": "2026-12-09T22:35Z",
-   "type": "out",
-   "returnDate": "2026-12-16",
-   "detail": "Sprain",
-   "side": "Left",
-   "injury": "Ankle",
-   "fantasyStatus": "OUT",
-   "short": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
-   "long": "As of Dec. 2, the star big man was expected to stay sidelined for at least one more week due to a left ankle sprain suffered during rehab for a right hamstring strain. Until the Pistons offer up another update on Duren's rehab, he can be deemed week-to-week. Meanwhile, Detroit should continue to lean more heavily upon John Collins for the center minutes."
-  },
-  {
    "player": "Taurean Prince",
    "team": "DET",
    "status": "Out",
@@ -329,29 +329,43 @@
    "player": "De'Anthony Melton",
    "team": "GS",
    "status": "Day-To-Day",
-   "date": "2026-12-11T05:54Z",
+   "date": "2026-12-11T18:39Z",
    "type": "day-to-day",
    "returnDate": "2026-12-12",
    "detail": "Spasms",
    "side": "Not Specified",
    "injury": "Back",
    "fantasyStatus": "GTD",
-   "short": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
-   "long": "Melton wasn't listed on the injury report leading up to tipoff, but he evidently had a back issue emerge. Gary Payton and Will Richard should see more playing time in Melton's absence."
+   "short": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
+   "long": "Melton could go through pregame warmups before Golden State makes a final decision on his playing status. The likes of Georges Niang, Gui Santos and Brandon Williams would all have an opportunity to step up if Melton sits out."
+  },
+  {
+   "player": "Charles Bassey",
+   "team": "GS",
+   "status": "Day-To-Day",
+   "date": "2026-12-11T18:36Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-12",
+   "detail": null,
+   "side": null,
+   "injury": "Quadriceps",
+   "fantasyStatus": "GTD",
+   "short": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
+   "long": "The Warriors are likely to re-evaluate Bassey closer to tipoff Saturday. With Draymond Green (neck) also a question mark for Saturday, Al Horford could log the lion's share of the center minutes for Golden State."
   },
   {
    "player": "Draymond Green",
    "team": "GS",
    "status": "Day-To-Day",
-   "date": "2026-12-11T05:54Z",
+   "date": "2026-12-11T18:33Z",
    "type": "day-to-day",
    "returnDate": "2026-12-12",
    "detail": "Not Specified",
    "side": "Not Specified",
    "injury": "Neck",
    "fantasyStatus": "GTD",
-   "short": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
-   "long": "Green went through pregame warmups and evidently felt something pop up, preventing him from taking the court Thursday. Charles Bassey will draw the start at center and Al Horford could also slot in for more chances given Green's absence."
+   "short": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
+   "long": "Green wound up being a late scratch for Thursday's tilt against Denver with the issue. With Charles Bassey (quad) also uncertain for Saturday, Al Horford could play the bulk of the center minutes for the Warriors."
   },
   {
    "player": "Moses Moody",
@@ -553,15 +567,29 @@
    "player": "Gary Trent Jr.",
    "team": "MIL",
    "status": "Day-To-Day",
-   "date": "2026-12-11T04:19Z",
+   "date": "2026-12-11T21:38Z",
    "type": "day-to-day",
    "returnDate": "2026-12-12",
    "detail": null,
    "side": null,
    "injury": "Groin",
    "fantasyStatus": "GTD",
-   "short": "Trent (adductor) is out for Thursday's game against Toronto.",
-   "long": "With Trent sidelined, Milwaukee will be without a depth wing for Thursday's matchup. He has mostly worked in a limited role this season, so his absence is unlikely to result in a major fantasy ripple besides potentially leading to a few extra reserve minutes elsewhere in the rotation."
+   "short": "Trent (adductor) is listed as questionable for Saturday's game at Memphis.",
+   "long": "With Trent having already missed Thursday's game due to an adductor issue, his status remains uncertain for Milwaukee's next contest. He has mostly filled a limited depth role this season, so his potential absence would be unlikely to create a major fantasy ripple beyond a few extra reserve minutes elsewhere in the rotation."
+  },
+  {
+   "player": "Kyle Kuzma",
+   "team": "MIL",
+   "status": "Out",
+   "date": "2026-12-11T21:36Z",
+   "type": "out",
+   "returnDate": "2026-12-14",
+   "detail": null,
+   "side": "Not Specified",
+   "injury": "Groin",
+   "fantasyStatus": "OUT",
+   "short": "Kuzma (adductor) is out for Saturday's game at Memphis.",
+   "long": "Kuzma will be unavailable for the Bucks' matchup at Memphis due to right adductor soreness. His absence removes a regular frontcourt option from the lineup, which could lead to a starting assignment for Ousmane Dieng."
   },
   {
    "player": "Myles Turner",
@@ -716,20 +744,6 @@
    "fantasyStatus": "GTD",
    "short": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
    "long": "Clarkson will miss his fourth consecutive game due to right plantar fasciitis Thursday. Landry Shamet will continue earning more minutes with Clarkson on the shelf."
-  },
-  {
-   "player": "Dalton Knecht",
-   "team": "NY",
-   "status": "Day-To-Day",
-   "date": "2026-12-07T16:31Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-11",
-   "detail": null,
-   "side": "Left",
-   "injury": "Knee",
-   "fantasyStatus": "GTD",
-   "short": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
-   "long": "Knecht provided a spark off the bench, knocking down two triples while collecting seven rebounds in limited action. The second-year wing made efficient use of his opportunities, but his 16-minute workload highlights the challenges of carving out consistent production in New York's crowded rotation. He remains a situational fantasy option unless his role expands."
   },
   {
    "player": "Jaylin Williams",
@@ -903,7 +917,7 @@
    "player": "Luke Kennard",
    "team": "PHX",
    "status": "Day-To-Day",
-   "date": "2026-12-11T15:01Z",
+   "date": "2026-12-11T21:01Z",
    "type": "day-to-day",
    "returnDate": "2026-12-12",
    "detail": null,
@@ -1012,6 +1026,34 @@
    "long": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA."
   },
   {
+   "player": "Dylan Harper",
+   "team": "SA",
+   "status": "Day-To-Day",
+   "date": "2026-12-11T19:09Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-11",
+   "detail": null,
+   "side": "Right",
+   "injury": "Ankle",
+   "fantasyStatus": "GTD",
+   "short": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
+   "long": "Harper turned his right ankle during Tuesday's matchup with Memphis, but it sounds like he'll avoid missing time with the issue. Before going down Tuesday, the second-year guard had dropped 31 points in back-to-back appearances and will be looking to get back on track Friday."
+  },
+  {
+   "player": "Victor Wembanyama",
+   "team": "SA",
+   "status": "Day-To-Day",
+   "date": "2026-12-11T19:05Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-11",
+   "detail": null,
+   "side": "Left",
+   "injury": "Knee",
+   "fantasyStatus": "GTD",
+   "short": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
+   "long": "After going through morning shootaround, the superstar big man is on track to suit up Friday. Wembanyama is aiming for his 11th consecutive 25-point game Friday and 10th double-double during that stretch."
+  },
+  {
    "player": "Luke Kornet",
    "team": "SA",
    "status": "Out",
@@ -1038,34 +1080,6 @@
    "fantasyStatus": "OUT",
    "short": "Harris (calf) has been ruled out for Friday's game against Boston.",
    "long": "Harris appears to be nearing a return to game action after logging a full practice Sunday, though he won't play in Friday's NBA Cup Championship. The veteran forward's next opportunity to make his Spurs debut will come Sunday against the Clippers."
-  },
-  {
-   "player": "Dylan Harper",
-   "team": "SA",
-   "status": "Day-To-Day",
-   "date": "2026-12-10T17:26Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-11",
-   "detail": null,
-   "side": "Right",
-   "injury": "Ankle",
-   "fantasyStatus": "GTD",
-   "short": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
-   "long": "Harper sprained his right ankle in the first quarter of Tuesday's win over the Grizzlies but has a chance to play in Friday's NBA Cup Championship. The second-year guard had posted 31 points in each of his last two games entering Tuesday's contest, and his absence would be a significant loss for a San Antonio team that's already without Keldon Johnson (hamstring), Tobias Harris (calf) and Luke Kornet (personal). Moreover, Victor Wembanyama is also listed as questionable due to a left knee contusion. If Harper is unable to give it a go, Julian Champagnie and Jordan McLaughlin would likely see increased playing time."
-  },
-  {
-   "player": "Victor Wembanyama",
-   "team": "SA",
-   "status": "Day-To-Day",
-   "date": "2026-12-10T17:25Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-11",
-   "detail": null,
-   "side": "Left",
-   "injury": "Knee",
-   "fantasyStatus": "GTD",
-   "short": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
-   "long": "Wembanyama posted 35 points, 14 rebounds and three blocks in Tuesday's semifinal win over Memphis. With Luke Kornet (personal) ruled out, Tarris Reed and Carter Bryant could see increased playing time if Wembanyama is unavailable."
   },
   {
    "player": "Keldon Johnson",

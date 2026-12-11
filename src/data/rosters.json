@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11T19:44+09:00",
+ "asOf": "2026-12-12T06:44+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -191,6 +191,7 @@
   "Jalen Williams": "O",
   "Kristaps Porzingis": "O",
   "Jimmy Butler III": "O",
+  "Kyle Kuzma": "O",
   "Keldon Johnson": "O",
   "Jerami Grant": "O",
   "Shaedon Sharpe": "O",
@@ -221,6 +222,7 @@
   "Draymond Green": "DTD",
   "De'Anthony Melton": "DTD",
   "Meleek Thomas": "DTD",
+  "Charles Bassey": "DTD",
   "Joan Beringer": "DTD",
   "Luke Kennard": "DTD",
   "Javonte Green": "DTD"
@@ -239,8 +241,8 @@
   "Kon Knueppel": "2026-12-18",
   "Caleb Wilson": "2026-12-21",
   "Dereck Lively II": "2026-12-22",
+  "Jalen Duren": "2026-12-13",
   "Cade Cunningham": "2026-12-27",
-  "Jalen Duren": "2026-12-16",
   "Jimmy Butler III": "2027-01-15",
   "Kristaps Porzingis": "2027-01-02",
   "Quenton Jackson": "2027-03-02",
@@ -249,6 +251,7 @@
   "Jerami Grant": "2026-12-12",
   "Cameron Boozer": "2026-12-21",
   "GG Jackson": "2027-01-18",
+  "Kyle Kuzma": "2026-12-14",
   "Myles Turner": "2027-01-12",
   "LaMelo Ball": "2026-12-12",
   "Donte DiVincenzo": "2027-01-03",
