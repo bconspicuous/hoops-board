@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-11T13:45+09:00",
- "scoringPeriodId": 52,
+ "asOf": "2026-12-11T19:45+09:00",
+ "scoringPeriodId": 53,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -28,7 +28,7 @@
    "team": "KOO",
    "name": "Seoul Dreamers",
    "rank": 2,
-   "acq": 13
+   "acq": 14
   },
   {
    "team": "JYP",
@@ -40,7 +40,7 @@
    "team": "IYH",
    "name": "Jongno Karina",
    "rank": 4,
-   "acq": 32
+   "acq": 33
   },
   {
    "team": "GGAM",
@@ -107,6 +107,48 @@
  ],
  "transactions": [
   {
+   "id": "c77e20f5-02d0-4f92-8f75-d02badeced00",
+   "team": "KOO",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-11 16:35 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Toumani Camara",
+     "from": "FA",
+     "to": "KOO"
+    },
+    {
+     "type": "DROP",
+     "player": "Jordan Walsh",
+     "from": "KOO",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "41b2f683-2f8d-4845-b1c9-16d43dcfefb7",
+   "team": "IYH",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-11 14:02 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Danny Wolf",
+     "from": "FA",
+     "to": "IYH"
+    }
+   ],
+   "bid": 0
+  },
+  {
    "id": "1d6609fc-2c1b-470d-9e82-afe32e8c59e0",
    "team": "Doo",
    "mine": false,
@@ -117,7 +159,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4432848",
+     "player": "Jaime Jaquez Jr.",
      "from": "FA",
      "to": "Doo"
     },
@@ -951,78 +993,6 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "124faa47-5fd9-495a-9267-af4f9978dad8",
-   "team": "Doo",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-04 10:46 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Daniss Jenkins",
-     "from": "FA",
-     "to": "Doo"
-    },
-    {
-     "type": "DROP",
-     "player": "Sam Merrill",
-     "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "a5d507eb-be94-4c72-b392-2730db64a83e",
-   "team": "JYP",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-04 09:43 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Dominick Barlow",
-     "from": "FA",
-     "to": "JYP"
-    },
-    {
-     "type": "DROP",
-     "player": "Bobby Portis",
-     "from": "JYP",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "4a5dad9a-b72e-4152-8fba-d257bdb12cfa",
-   "team": "KOO",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-03 21:48 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Dejounte Murray",
-     "from": "FA",
-     "to": "KOO"
-    },
-    {
-     "type": "DROP",
-     "player": "Ousmane Dieng",
-     "from": "KOO",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
@@ -1049,28 +1019,6 @@
    }
   },
   {
-   "id": 4592492,
-   "name": "Bones Hyland",
-   "pro": "MIN",
-   "waiverClears": "2026-12-11 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "Doo",
-    "at": "2026-12-10 10:52 KST"
-   }
-  },
-  {
-   "id": 3138196,
-   "name": "Cameron Johnson",
-   "pro": "DEN",
-   "waiverClears": "2026-12-11 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "KWNG",
-    "at": "2026-12-10 17:16 KST"
-   }
-  },
-  {
    "id": 4065732,
    "name": "De'Andre Hunter",
    "pro": "SAC",
@@ -1082,25 +1030,14 @@
    }
   },
   {
-   "id": 5112087,
-   "name": "Jaylen Wells",
-   "pro": "MEM",
-   "waiverClears": "2026-12-11 17:00 KST",
+   "id": 4683689,
+   "name": "Jordan Walsh",
+   "pro": "BOS",
+   "waiverClears": "2026-12-12 17:00 KST",
    "inj": "ACTIVE",
    "droppedBy": {
-    "by": "GTD",
-    "at": "2026-12-10 08:11 KST"
-   }
-  },
-  {
-   "id": 4395723,
-   "name": "Keldon Johnson",
-   "pro": "SAS",
-   "waiverClears": "2026-12-11 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "Doo",
-    "at": "2026-12-09 19:30 KST"
+    "by": "KOO",
+    "at": "2026-12-11 16:35 KST"
    }
   }
  ],

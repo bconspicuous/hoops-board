@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11T13:44+09:00",
+ "asOf": "2026-12-11T19:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -21,9 +21,11 @@
     "Jeremiah Fears",
     "Coby White",
     "Day'Ron Sharpe",
+    "Danny Wolf"
+   ],
+   "ir": [
     "Draymond Green"
    ],
-   "ir": [],
    "record": {
     "wins": 37,
     "losses": 40,
@@ -32,7 +34,7 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 32,
+    "acquisitions": 33,
     "drops": 32,
     "matchupAcquisitionTotals": {
      "1": 2,
@@ -42,10 +44,10 @@
      "5": 6,
      "6": 1,
      "7": 5,
-     "8": 3
+     "8": 4
     },
     "misc": 0,
-    "moveToActive": 275,
+    "moveToActive": 276,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -197,7 +199,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 161,
+    "moveToActive": 163,
     "moveToIR": 18,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -222,7 +224,7 @@
     "Donovan Mitchell",
     "Jalen Suggs",
     "Dejounte Murray",
-    "Jordan Walsh"
+    "Toumani Camara"
    ],
    "ir": [
     "Luka Doncic"
@@ -235,18 +237,18 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 13,
-    "drops": 12,
+    "acquisitions": 14,
+    "drops": 13,
     "matchupAcquisitionTotals": {
      "1": 1,
      "2": 4,
      "3": 2,
      "4": 1,
      "7": 3,
-     "8": 2
+     "8": 3
     },
     "misc": 0,
-    "moveToActive": 140,
+    "moveToActive": 143,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -261,20 +263,20 @@
    "players": [
     "Alperen Sengun",
     "Josh Giddey",
+    "Jalen Duren",
     "Brandon Miller",
     "AJ Dybantsa",
     "Darryn Peterson",
     "Norman Powell",
-    "Cade Cunningham",
     "Dillon Brooks",
     "Anthony Black",
     "Jusuf Nurkic",
     "Mikal Bridges",
-    "De'Andre Hunter",
-    "Lauri Markkanen"
+    "Lauri Markkanen",
+    "Jaime Jaquez Jr."
    ],
    "ir": [
-    "Jalen Duren"
+    "Cade Cunningham"
    ],
    "record": {
     "wins": 27,
@@ -297,7 +299,7 @@
      "8": 5
     },
     "misc": 0,
-    "moveToActive": 168,
+    "moveToActive": 169,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -348,7 +350,7 @@
      "8": 1
     },
     "misc": 0,
-    "moveToActive": 156,
+    "moveToActive": 158,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -399,7 +401,7 @@
      "8": 4
     },
     "misc": 0,
-    "moveToActive": 178,
+    "moveToActive": 181,
     "moveToIR": 12,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -449,7 +451,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 139,
+    "moveToActive": 141,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -499,7 +501,7 @@
      "8": 1
     },
     "misc": 0,
-    "moveToActive": 131,
+    "moveToActive": 133,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -509,11 +511,9 @@
  ],
  "status": {
   "O": [
-   "Draymond Green",
    "Paolo Banchero",
    "Cameron Boozer",
    "Myles Turner",
-   "Luka Doncic",
    "Jalen Duren",
    "Cade Cunningham",
    "Anthony Edwards",
@@ -521,7 +521,6 @@
    "Kawhi Leonard",
    "LaMelo Ball",
    "Damian Lillard",
-   "OG Anunoby",
    "Zach LaVine",
    "Caleb Wilson",
    "Ty Jerome",
@@ -534,14 +533,12 @@
    "Kristaps Porzingis",
    "Jimmy Butler III",
    "Keldon Johnson",
-   "De'Anthony Melton",
    "Jerami Grant",
    "Shaedon Sharpe",
    "Cason Wallace",
    "Bennedict Mathurin",
    "Mark Williams",
    "Dereck Lively II",
-   "Joan Beringer",
    "Donte DiVincenzo",
    "Nolan Traore",
    "Luguentz Dort",
@@ -549,7 +546,6 @@
    "Bradley Beal",
    "Jaylin Williams",
    "GG Jackson",
-   "Luke Kennard",
    "Dean Wade",
    "Luke Kornet",
    "Moritz Wagner",
@@ -565,11 +561,17 @@
    "Yanic Konan Niederhauser"
   ],
   "DTD": [
+   "Draymond Green",
    "Victor Wembanyama",
+   "Luka Doncic",
+   "OG Anunoby",
    "Dylan Harper",
    "Jrue Holiday",
    "Paul Reed",
+   "De'Anthony Melton",
    "Meleek Thomas",
+   "Joan Beringer",
+   "Luke Kennard",
    "Javonte Green",
    "Dalton Knecht"
   ]
