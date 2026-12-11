@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11T08:37+09:00",
+ "asOf": "2026-12-11T13:45+09:00",
  "scoringPeriodId": 52,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -40,7 +40,7 @@
    "team": "IYH",
    "name": "Jongno Karina",
    "rank": 4,
-   "acq": 31
+   "acq": 32
   },
   {
    "team": "GGAM",
@@ -58,7 +58,7 @@
    "team": "Doo",
    "name": "Helio honeymoons",
    "rank": 7,
-   "acq": 30
+   "acq": 31
   },
   {
    "team": "GTD",
@@ -107,6 +107,54 @@
  ],
  "transactions": [
   {
+   "id": "1d6609fc-2c1b-470d-9e82-afe32e8c59e0",
+   "team": "Doo",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-11 09:18 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4432848",
+     "from": "FA",
+     "to": "Doo"
+    },
+    {
+     "type": "DROP",
+     "player": "De'Andre Hunter",
+     "from": "Doo",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "d047f3ad-10c5-4bf7-a8f3-b34949bb1d42",
+   "team": "IYH",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-11 08:55 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Draymond Green",
+     "from": "FA",
+     "to": "IYH"
+    },
+    {
+     "type": "DROP",
+     "player": "Neemias Queta",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
    "id": "f0433f25-2792-4fe5-90c1-ef445ade4249",
    "team": "SONG",
    "mine": false,
@@ -131,30 +179,6 @@
    "bid": 0
   },
   {
-   "id": "1aefdd8f-e4e8-482f-b486-fb46c7ca845f",
-   "team": "KOO",
-   "mine": false,
-   "type": "WAIVER",
-   "status": "FAILED_INVALIDPLAYERSOURCE",
-   "proposed": "2026-12-10 17:16 KST",
-   "processed": "2026-12-10 17:16 KST",
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Caleb Wilson",
-     "from": "FA",
-     "to": "KOO"
-    },
-    {
-     "type": "DROP",
-     "player": "Jordan Walsh",
-     "from": "KOO",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
    "id": "f9cc9065-2e20-40ba-8228-b02d10303e59",
    "team": "KWNG",
    "mine": false,
@@ -173,6 +197,30 @@
      "type": "DROP",
      "player": "Cameron Johnson",
      "from": "KWNG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "1aefdd8f-e4e8-482f-b486-fb46c7ca845f",
+   "team": "KOO",
+   "mine": false,
+   "type": "WAIVER",
+   "status": "FAILED_INVALIDPLAYERSOURCE",
+   "proposed": "2026-12-10 17:16 KST",
+   "processed": "2026-12-10 17:16 KST",
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Caleb Wilson",
+     "from": "FA",
+     "to": "KOO"
+    },
+    {
+     "type": "DROP",
+     "player": "Jordan Walsh",
+     "from": "KOO",
      "to": "FA"
     }
    ],
@@ -990,6 +1038,17 @@
    }
   },
   {
+   "id": 4397424,
+   "name": "Neemias Queta",
+   "pro": "BOS",
+   "waiverClears": "2026-12-12 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "IYH",
+    "at": "2026-12-11 08:55 KST"
+   }
+  },
+  {
    "id": 4592492,
    "name": "Bones Hyland",
    "pro": "MIN",
@@ -1009,6 +1068,17 @@
    "droppedBy": {
     "by": "KWNG",
     "at": "2026-12-10 17:16 KST"
+   }
+  },
+  {
+   "id": 4065732,
+   "name": "De'Andre Hunter",
+   "pro": "SAC",
+   "waiverClears": "2026-12-12 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "Doo",
+    "at": "2026-12-11 09:18 KST"
    }
   },
   {
