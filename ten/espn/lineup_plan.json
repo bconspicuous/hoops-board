@@ -2,15 +2,15 @@
  "date": "2026-12-11",
  "scoringPeriodId": 53,
  "hash": "5a084e0fe1",
- "createdKST": "2026-12-11T19:48+09:00",
+ "createdKST": "2026-12-12T06:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
   {
    "slot": "PG",
    "cur": "PG",
-   "name": "Andrew Nembhard",
-   "pro": "IND",
+   "name": "Bones Hyland",
+   "pro": "MIN",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -18,8 +18,8 @@
   {
    "slot": "SG",
    "cur": "SG",
-   "name": "Grayson Allen",
-   "pro": "CHA",
+   "name": "Andrew Nembhard",
+   "pro": "IND",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -27,8 +27,8 @@
   {
    "slot": "SF",
    "cur": "SF",
-   "name": "Julian Champagnie",
-   "pro": "SAS",
+   "name": "Paul George",
+   "pro": "BOS",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -36,8 +36,8 @@
   {
    "slot": "PF",
    "cur": "PF",
-   "name": "Paul George",
-   "pro": "BOS",
+   "name": "Matas Buzelis",
+   "pro": "CHI",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -63,8 +63,8 @@
   {
    "slot": "F",
    "cur": "F",
-   "name": "Matas Buzelis",
-   "pro": "CHI",
+   "name": "Jonathan Kuminga",
+   "pro": "MIN",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -99,8 +99,8 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Jonathan Kuminga",
-   "pro": "MIN",
+   "name": "Grayson Allen",
+   "pro": "CHA",
    "game": false,
    "inj": "ACTIVE",
    "out": false
