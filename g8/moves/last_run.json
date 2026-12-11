@@ -1,7 +1,7 @@
 {
- "planId": "20261210T2145",
+ "planId": "20261211T0446",
  "mode": "dry",
- "at": "2026-12-10T16:46-05:00",
+ "at": "2026-12-10T23:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,10 +11,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Jalen Smith",
+    "name": "Alex Sarr",
     "status": "FREEAGENT"
    },
-   "drop": "RJ Barrett",
+   "drop": "AJ Dybantsa",
    "ir": null
   },
   {
@@ -25,7 +25,7 @@
    ],
    "ok": true,
    "add": {
-    "name": "Alex Sarr",
+    "name": "Neemias Queta",
     "status": "FREEAGENT"
    },
    "drop": "Jeremiah Fears",
@@ -40,18 +40,7 @@
    "ok": true,
    "add": null,
    "drop": "Dejounte Murray",
-   "ir": "Norman Powell"
-  },
-  {
-   "n": 4,
-   "kind": "activate",
-   "checks": [
-    "✓ checks passed"
-   ],
-   "ok": true,
-   "add": null,
-   "drop": "Dejounte Murray",
-   "ir": "OG Anunoby"
+   "ir": "RJ Barrett"
   }
  ],
  "ok": true,
@@ -60,7 +49,6 @@
  "addsUsed": 5,
  "rosterMatchesPlan": true,
  "irNotOut": [
-  "Norman Powell (ACTIVE)",
-  "OG Anunoby (ACTIVE)"
+  "RJ Barrett (ACTIVE)"
  ]
 }
