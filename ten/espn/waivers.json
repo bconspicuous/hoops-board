@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11T19:45+09:00",
+ "asOf": "2026-12-12T00:54+09:00",
  "scoringPeriodId": 53,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -64,7 +64,7 @@
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 8,
-   "acq": 32
+   "acq": 33
   },
   {
    "team": "SONG",
@@ -106,6 +106,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "4474b99a-6413-4966-92b5-97ed3be3e833",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-11 21:27 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Bones Hyland",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Julian Champagnie",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "c77e20f5-02d0-4f92-8f75-d02badeced00",
    "team": "KOO",
@@ -1005,6 +1029,17 @@
    "droppedBy": {
     "by": "SONG",
     "at": "2026-12-11 06:18 KST"
+   }
+  },
+  {
+   "id": 4592479,
+   "name": "Julian Champagnie",
+   "pro": "SAS",
+   "waiverClears": "2026-12-13 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-12-11 21:27 KST"
    }
   },
   {
