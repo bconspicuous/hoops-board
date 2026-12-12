@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12T18:55+09:00",
+ "asOf": "2026-12-13T06:44+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -152,7 +152,6 @@
    "active": [
     "Jayson Tatum",
     "Cooper Flagg",
-    "LaMelo Ball",
     "Kevin Durant",
     "Ivica Zubac",
     "Donovan Clingan",
@@ -165,6 +164,7 @@
     "Moussa Diabate"
    ],
    "ir": [
+    "LaMelo Ball",
     "Ty Jerome"
    ]
   }
@@ -174,6 +174,7 @@
   "Damian Lillard": "O",
   "Jrue Holiday": "O",
   "Myles Turner": "O",
+  "Norman Powell": "O",
   "Chet Holmgren": "O",
   "Jaylen Brown": "O",
   "Zach LaVine": "O",
@@ -192,11 +193,13 @@
   "Jalen Williams": "O",
   "Kristaps Porzingis": "O",
   "Jimmy Butler III": "O",
+  "Draymond Green": "O",
   "Kyle Kuzma": "O",
   "Keldon Johnson": "O",
   "Shaedon Sharpe": "O",
   "Cason Wallace": "O",
   "Bennedict Mathurin": "O",
+  "Pelle Larsson": "O",
   "Mark Williams": "O",
   "Dereck Lively II": "O",
   "Donte DiVincenzo": "O",
@@ -212,21 +215,23 @@
   "Moritz Wagner": "O",
   "Ben Simmons": "O",
   "Justin Champagnie": "O",
+  "Javonte Green": "O",
   "Svi Mykhailiuk": "O",
-  "Jordan Clarkson": "O",
   "De'Aaron Fox": "DTD",
   "Paul Reed": "DTD",
+  "Kyrie Irving": "DTD",
   "OG Anunoby": "DTD",
   "Luka Doncic": "DTD",
+  "Paul George": "DTD",
   "Jusuf Nurkic": "DTD",
-  "Draymond Green": "DTD",
+  "Neemias Queta": "DTD",
+  "Terrence Shannon Jr.": "DTD",
   "De'Anthony Melton": "DTD",
+  "Deandre Ayton": "DTD",
   "Meleek Thomas": "DTD",
   "Charles Bassey": "DTD",
-  "Pelle Larsson": "DTD",
   "Joan Beringer": "DTD",
-  "Luke Kennard": "DTD",
-  "Javonte Green": "DTD"
+  "Luke Kennard": "DTD"
  },
  "unsigned": [
   "Chris Paul",
@@ -240,10 +245,13 @@
   "Moritz Wagner": "2026-12-18",
   "Nolan Traore": "2027-01-27",
   "Kon Knueppel": "2026-12-18",
+  "Norman Powell": "2026-12-14",
   "Caleb Wilson": "2026-12-21",
   "Dereck Lively II": "2026-12-22",
   "Jalen Duren": "2026-12-13",
+  "Javonte Green": "2026-12-14",
   "Cade Cunningham": "2026-12-27",
+  "Draymond Green": "2026-12-14",
   "Jimmy Butler III": "2027-01-15",
   "Kristaps Porzingis": "2027-01-02",
   "Quenton Jackson": "2027-03-02",
@@ -251,6 +259,7 @@
   "Ty Jerome": "2027-01-03",
   "Cameron Boozer": "2026-12-21",
   "GG Jackson": "2027-01-18",
+  "Pelle Larsson": "2026-12-14",
   "Kyle Kuzma": "2026-12-14",
   "Myles Turner": "2027-01-12",
   "LaMelo Ball": "2026-12-14",
@@ -258,7 +267,6 @@
   "Anthony Edwards": "2026-12-21",
   "Bennedict Mathurin": "2026-12-13",
   "Miles McBride": "2026-12-14",
-  "Jordan Clarkson": "2026-12-14",
   "Jaylin Williams": "2026-12-13",
   "Cason Wallace": "2027-03-02",
   "Chet Holmgren": "2027-01-02",
