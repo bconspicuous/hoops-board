@@ -1,92 +1,62 @@
 {
- "asOfET": "2026-12-11T23:44-05:00",
+ "asOfET": "2026-12-12T04:56-05:00",
  "days": {
-  "2026-12-10": [
-   {
-    "id": "401937107",
-    "start": "2026-12-11T00:00Z",
-    "name": "NY @ CHA",
-    "state": "post"
-   },
-   {
-    "id": "401937108",
-    "start": "2026-12-11T00:00Z",
-    "name": "CHI @ ORL",
-    "state": "post"
-   },
-   {
-    "id": "401937109",
-    "start": "2026-12-11T00:00Z",
-    "name": "IND @ WSH",
-    "state": "post"
-   },
-   {
-    "id": "401938680",
-    "start": "2026-12-11T00:00Z",
-    "name": "DET @ PHI",
-    "state": "post"
-   },
-   {
-    "id": "401937110",
-    "start": "2026-12-11T00:30Z",
-    "name": "NO @ BKN",
-    "state": "post"
-   },
-   {
-    "id": "401937111",
-    "start": "2026-12-11T00:30Z",
-    "name": "CLE @ MIA",
-    "state": "post"
-   },
-   {
-    "id": "401937112",
-    "start": "2026-12-11T01:00Z",
-    "name": "TOR @ MIL",
-    "state": "post"
-   },
-   {
-    "id": "401938765",
-    "start": "2026-12-11T01:00Z",
-    "name": "POR @ DAL",
-    "state": "post"
-   },
-   {
-    "id": "401937113",
-    "start": "2026-12-11T02:00Z",
-    "name": "OKC @ PHX",
-    "state": "post"
-   },
-   {
-    "id": "401937114",
-    "start": "2026-12-11T03:00Z",
-    "name": "DEN @ GS",
-    "state": "post"
-   },
-   {
-    "id": "401937115",
-    "start": "2026-12-11T03:00Z",
-    "name": "UTAH @ LAL",
-    "state": "post"
-   },
-   {
-    "id": "401937116",
-    "start": "2026-12-11T03:00Z",
-    "name": "MIN @ SAC",
-    "state": "post"
-   },
-   {
-    "id": "401937117",
-    "start": "2026-12-11T03:30Z",
-    "name": "HOU @ LAC",
-    "state": "post"
-   }
-  ],
   "2026-12-11": [
    {
     "id": "401909456",
     "start": "2026-12-12T01:00Z",
     "name": "SA VS BOS",
     "state": "post"
+   }
+  ],
+  "2026-12-12": [
+   {
+    "id": "401910090",
+    "start": "2026-12-12T22:00Z",
+    "name": "MIL @ MEM",
+    "state": "pre"
+   },
+   {
+    "id": "401910091",
+    "start": "2026-12-13T00:00Z",
+    "name": "CHA @ WSH",
+    "state": "pre"
+   },
+   {
+    "id": "401910092",
+    "start": "2026-12-13T00:30Z",
+    "name": "ORL @ PHI",
+    "state": "pre"
+   },
+   {
+    "id": "401910093",
+    "start": "2026-12-13T01:00Z",
+    "name": "GS @ CLE",
+    "state": "pre"
+   },
+   {
+    "id": "401910094",
+    "start": "2026-12-13T01:30Z",
+    "name": "NY @ MIA",
+    "state": "pre"
+   },
+   {
+    "id": "401910095",
+    "start": "2026-12-13T02:00Z",
+    "name": "MIN @ PHX",
+    "state": "pre"
+   },
+   {
+    "id": "401910096",
+    "start": "2026-12-13T02:30Z",
+    "name": "DEN @ UTAH",
+    "state": "pre"
+   },
+   {
+    "id": "401910097",
+    "start": "2026-12-13T03:00Z",
+    "name": "ATL @ POR",
+    "state": "pre"
    }
   ]
  },

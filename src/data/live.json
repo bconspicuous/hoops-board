@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-11T19:44+09:00",
+ "asOf": "2026-12-12T18:55+09:00",
  "week": 8,
- "through": "2026-12-10",
+ "through": "2026-12-11",
  "source": "ESPN API sync — current matchup totals through yesterday (US Eastern)",
  "cats": {
   "ChaRDaddy": {
@@ -19,7 +19,7 @@
   },
   "Junyoung's Scary Team": {
    "PTS": 250.0,
-   "BLK": 12.0,
+   "BLK": 11.0,
    "STL": 13.0,
    "AST": 39.0,
    "DD": 3.0,
@@ -36,7 +36,7 @@
    "STL": 11.0,
    "AST": 41.0,
    "DD": 3.0,
-   "REB": 68.0,
+   "REB": 69.0,
    "PF": 29.0,
    "TO": 11.0,
    "TPM": 10.0,
@@ -53,7 +53,7 @@
    "PF": 15.0,
    "TO": 28.0,
    "TPM": 27.0,
-   "FG": 0.44134078,
+   "FG": 0.43888889,
    "FT": 0.85185185
   },
   "Zero Sugar": {
@@ -77,7 +77,7 @@
    "DD": 6.0,
    "REB": 122.0,
    "PF": 45.0,
-   "TO": 56.0,
+   "TO": 57.0,
    "TPM": 27.0,
    "FG": 0.47867299,
    "FT": 0.84507042
@@ -113,7 +113,7 @@
   "Junyoung's Scary Team": 0,
   "Gatori Team": 0,
   "Garak Twindragons": 5,
-  "Zero Sugar": 1,
+  "Zero Sugar": 2,
   "ChaRDaddy": 0,
   "Kunhyo's Chokeslam": 1,
   "Songpa Park Kezhang": 1,
