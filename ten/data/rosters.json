@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12T19:44+09:00",
+ "asOf": "2026-12-13T06:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -511,10 +511,12 @@
  ],
  "status": {
   "O": [
+   "Draymond Green",
    "Paolo Banchero",
    "Cameron Boozer",
    "Myles Turner",
    "Jalen Duren",
+   "Norman Powell",
    "Cade Cunningham",
    "Anthony Edwards",
    "Jaylen Brown",
@@ -538,6 +540,7 @@
    "Shaedon Sharpe",
    "Cason Wallace",
    "Bennedict Mathurin",
+   "Pelle Larsson",
    "Mark Williams",
    "Dereck Lively II",
    "Donte DiVincenzo",
@@ -553,6 +556,7 @@
    "Moritz Wagner",
    "Ben Simmons",
    "Justin Champagnie",
+   "Javonte Green",
    "Svi Mykhailiuk",
    "Jordan Clarkson",
    "Karlo Matkovic",
@@ -563,19 +567,21 @@
    "Yanic Konan Niederhauser"
   ],
   "DTD": [
-   "Draymond Green",
+   "Kyrie Irving",
    "De'Aaron Fox",
    "Luka Doncic",
    "Jusuf Nurkic",
+   "Paul George",
    "OG Anunoby",
    "Paul Reed",
+   "Neemias Queta",
+   "Terrence Shannon Jr.",
    "De'Anthony Melton",
+   "Deandre Ayton",
    "Meleek Thomas",
    "Charles Bassey",
-   "Pelle Larsson",
    "Joan Beringer",
-   "Luke Kennard",
-   "Javonte Green"
+   "Luke Kennard"
   ]
  }
 }
