@@ -1,7 +1,7 @@
 {
- "planId": "20261211T2145",
+ "planId": "20261212T0445",
  "mode": "dry",
- "at": "2026-12-11T16:46-05:00",
+ "at": "2026-12-11T23:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,10 +11,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Neemias Queta",
+    "name": "Fred VanVleet",
     "status": "FREEAGENT"
    },
-   "drop": "Norman Powell",
+   "drop": "Dejounte Murray",
    "ir": null
   },
   {
@@ -28,7 +28,7 @@
     "name": "Julian Champagnie",
     "status": "FREEAGENT"
    },
-   "drop": "Dejounte Murray",
+   "drop": "Norman Powell",
    "ir": null
   },
   {
@@ -39,7 +39,7 @@
    ],
    "ok": true,
    "add": null,
-   "drop": "Dejounte Murray",
+   "drop": "Norman Powell",
    "ir": "OG Anunoby"
   },
   {
@@ -50,7 +50,7 @@
    ],
    "ok": true,
    "add": null,
-   "drop": "Dejounte Murray",
+   "drop": "Norman Powell",
    "ir": "RJ Barrett"
   }
  ],
