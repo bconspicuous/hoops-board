@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-12T13:45+09:00",
- "scoringPeriodId": 53,
+ "asOf": "2026-12-12T18:58+09:00",
+ "scoringPeriodId": 54,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -921,116 +921,9 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "d561df97-643f-489c-99d5-90fef125cfd0",
-   "team": "KOO",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-05 15:11 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Mitchell Robinson",
-     "from": "FA",
-     "to": "KOO"
-    },
-    {
-     "type": "DROP",
-     "player": "Jrue Holiday",
-     "from": "KOO",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "f70cbc0e-1eda-4456-acae-4c4739b0a066",
-   "team": "SMS",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-05 14:12 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Kris Murray",
-     "from": "FA",
-     "to": "SMS"
-    },
-    {
-     "type": "DROP",
-     "player": "Luguentz Dort",
-     "from": "SMS",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "80dbd23a-3699-412a-9eb3-6a2cd15e8361",
-   "team": "TBG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-05 13:49 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Paul Reed",
-     "from": "FA",
-     "to": "TBG"
-    },
-    {
-     "type": "DROP",
-     "player": "Collin Murray-Boyles",
-     "from": "TBG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "388036a3-e624-4c55-af45-5ae903ff5b83",
-   "team": "JYP",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-05 01:57 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Daniel Gafford",
-     "from": "FA",
-     "to": "JYP"
-    },
-    {
-     "type": "DROP",
-     "player": "Pelle Larsson",
-     "from": "JYP",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
-  {
-   "id": 4065733,
-   "name": "Ty Jerome",
-   "pro": "MEM",
-   "waiverClears": "2026-12-12 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "SONG",
-    "at": "2026-12-11 06:18 KST"
-   }
-  },
   {
    "id": 4592479,
    "name": "Julian Champagnie",
@@ -1040,39 +933,6 @@
    "droppedBy": {
     "by": "GTD",
     "at": "2026-12-11 21:27 KST"
-   }
-  },
-  {
-   "id": 4397424,
-   "name": "Neemias Queta",
-   "pro": "BOS",
-   "waiverClears": "2026-12-12 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "IYH",
-    "at": "2026-12-11 08:55 KST"
-   }
-  },
-  {
-   "id": 4065732,
-   "name": "De'Andre Hunter",
-   "pro": "SAC",
-   "waiverClears": "2026-12-12 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "Doo",
-    "at": "2026-12-11 09:18 KST"
-   }
-  },
-  {
-   "id": 4683689,
-   "name": "Jordan Walsh",
-   "pro": "BOS",
-   "waiverClears": "2026-12-12 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "KOO",
-    "at": "2026-12-11 16:35 KST"
    }
   }
  ],

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12T13:45+09:00",
+ "asOf": "2026-12-12T18:57+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -47,7 +47,7 @@
      "8": 4
     },
     "misc": 0,
-    "moveToActive": 276,
+    "moveToActive": 277,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -98,7 +98,7 @@
      "8": 2
     },
     "misc": 0,
-    "moveToActive": 158,
+    "moveToActive": 160,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -149,7 +149,7 @@
      "8": 4
     },
     "misc": 0,
-    "moveToActive": 231,
+    "moveToActive": 236,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -199,7 +199,7 @@
      "7": 3
     },
     "misc": 0,
-    "moveToActive": 163,
+    "moveToActive": 166,
     "moveToIR": 19,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -248,7 +248,7 @@
      "8": 3
     },
     "misc": 0,
-    "moveToActive": 143,
+    "moveToActive": 145,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -299,7 +299,7 @@
      "8": 5
     },
     "misc": 0,
-    "moveToActive": 169,
+    "moveToActive": 172,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -350,7 +350,7 @@
      "8": 1
     },
     "misc": 0,
-    "moveToActive": 158,
+    "moveToActive": 160,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -401,7 +401,7 @@
      "8": 5
     },
     "misc": 0,
-    "moveToActive": 183,
+    "moveToActive": 184,
     "moveToIR": 12,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -451,7 +451,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 141,
+    "moveToActive": 143,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -501,7 +501,7 @@
      "8": 1
     },
     "misc": 0,
-    "moveToActive": 133,
+    "moveToActive": 135,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -514,7 +514,6 @@
    "Paolo Banchero",
    "Cameron Boozer",
    "Myles Turner",
-   "De'Aaron Fox",
    "Jalen Duren",
    "Cade Cunningham",
    "Anthony Edwards",
@@ -565,6 +564,7 @@
   ],
   "DTD": [
    "Draymond Green",
+   "De'Aaron Fox",
    "Luka Doncic",
    "Jusuf Nurkic",
    "OG Anunoby",

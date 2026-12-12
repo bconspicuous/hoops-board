@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12T13:45+09:00",
+ "asOf": "2026-12-12T18:57+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -945,7 +945,7 @@
    "player": "Luke Kennard",
    "team": "PHX",
    "status": "Day-To-Day",
-   "date": "2026-12-12T04:00Z",
+   "date": "2026-12-12T09:01Z",
    "type": "day-to-day",
    "returnDate": "2026-12-12",
    "detail": null,
@@ -1056,14 +1056,14 @@
   {
    "player": "De'Aaron Fox",
    "team": "SA",
-   "status": "Out",
-   "date": "2026-12-12T02:48Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-12T06:43Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-13",
    "detail": null,
    "side": "Right",
    "injury": "Hamstring",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
    "long": "Fox came up lame on a layup attempt, retreated to the locker room, and was ruled out shortly after. For now, he should be considered questionable for Sunday's game against the Clippers. If he needs to miss time, Stephon Castle and Dylan Harper would see an uptick in usage and there will be more minutes available for Julian Champagnie and Carter Bryant."
   },
