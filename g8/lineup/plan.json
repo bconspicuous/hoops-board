@@ -1,61 +1,128 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "week": 8,
- "status": "no-games",
- "roster": [
+ "opp": "Gatori Team",
+ "status": "nochange-starters",
+ "playing": 5,
+ "starters": [
+  "Karl-Anthony Towns",
+  "Anthony Davis",
+  "James Harden",
+  "AJ Dybantsa",
+  "Tyler Herro"
+ ],
+ "bench": [],
+ "dtd": [],
+ "expected": {
+  "best": 7.312,
+  "current": 7.312,
+  "gain": 0,
+  "pcBest": {
+   "FG": 0.031,
+   "FT": 1,
+   "TPM": 0.814,
+   "REB": 0.656,
+   "AST": 0.473,
+   "STL": 0.41,
+   "BLK": 0.998,
+   "TO": 0.083,
+   "DD": 0.903,
+   "PTS": 0.994,
+   "PF": 0.95
+  },
+  "pcCurrent": {
+   "FG": 0.031,
+   "FT": 1,
+   "TPM": 0.814,
+   "REB": 0.656,
+   "AST": 0.473,
+   "STL": 0.41,
+   "BLK": 0.998,
+   "TO": 0.083,
+   "DD": 0.903,
+   "PTS": 0.994,
+   "PF": 0.95
+  }
+ },
+ "alternatives": [],
+ "currentBench": [],
+ "sameStarters": true,
+ "moves": [
   {
    "name": "Shai Gilgeous-Alexander",
+   "from": "UTIL",
+   "to": "G"
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "from": "UTIL",
+   "to": "F"
+  },
+  {
+   "name": "Jabari Smith Jr.",
+   "from": "F",
+   "to": "UTIL"
+  },
+  {
+   "name": "Dejounte Murray",
+   "from": "G",
+   "to": "UTIL"
+  }
+ ],
+ "slots": [
+  {
+   "name": "Tyler Herro",
    "slot": "PG"
   },
   {
-   "name": "Karl-Anthony Towns",
-   "slot": "C"
+   "name": "James Harden",
+   "slot": "SG"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "slot": "SF"
   },
   {
    "name": "Anthony Davis",
    "slot": "PF"
   },
   {
-   "name": "James Harden",
+   "name": "Karl-Anthony Towns",
+   "slot": "C"
+  },
+  {
+   "name": "Shai Gilgeous-Alexander",
    "slot": "G"
   },
   {
-   "name": "Austin Reaves",
-   "slot": "UTIL"
+   "name": "Michael Porter Jr.",
+   "slot": "F"
   },
   {
    "name": "Kyrie Irving",
    "slot": "UTIL"
   },
   {
-   "name": "Michael Porter Jr.",
-   "slot": "SF"
-  },
-  {
-   "name": "Jeremiah Fears",
+   "name": "Jabari Smith Jr.",
    "slot": "UTIL"
   },
   {
-   "name": "AJ Dybantsa",
+   "name": "Dejounte Murray",
+   "slot": "UTIL"
+  },
+  {
+   "name": "Austin Reaves",
+   "slot": "BE"
+  },
+  {
+   "name": "Jeremiah Fears",
    "slot": "BE"
   },
   {
    "name": "Norman Powell",
    "slot": "BE"
-  },
-  {
-   "name": "Tyler Herro",
-   "slot": "SG"
-  },
-  {
-   "name": "Jabari Smith Jr.",
-   "slot": "F"
-  },
-  {
-   "name": "Dejounte Murray",
-   "slot": "BE"
   }
  ],
- "id": "2026-12-11T2145Z",
- "createdAt": "2026-12-11T21:45:59.304Z"
+ "id": "2026-12-12T1046Z",
+ "createdAt": "2026-12-12T10:46:34.241Z"
 }

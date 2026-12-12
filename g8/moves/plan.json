@@ -10,10 +10,10 @@
   "Dejounte Murray"
  ],
  "base": {
-  "wk": 6.38,
-  "champ": 0.4032,
-  "p1": 0.3094,
-  "epct": 0.5493
+  "wk": 7.327,
+  "champ": 0.4293,
+  "p1": 0.4132,
+  "epct": 0.5534
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -53,15 +53,15 @@
    "add": "Fred VanVleet",
    "addEspnId": 2991230,
    "addOwner": "FA",
-   "drop": "Dejounte Murray",
+   "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.178,
-   "titleGain": 0.0417,
-   "p1Gain": 0.0977,
-   "epctGain": 0.0087,
+   "weekGain": 0.176,
+   "titleGain": 0.0585,
+   "p1Gain": 0.1018,
+   "epctGain": 0.0085,
    "addTeam": "HOU",
    "addPos": "PG,SG",
-   "dropValue": -2.91,
+   "dropValue": -3.64,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -72,23 +72,23 @@
     "g": 20,
     "min": 29.7
    },
-   "firstProposedAt": "2026-12-12T04:45:46.324Z"
+   "firstProposedAt": "2026-12-12T10:46:27.782Z"
   },
   {
    "n": 2,
    "kind": "add/drop",
-   "add": "Julian Champagnie",
-   "addEspnId": 4592479,
+   "add": "Kevin Porter Jr.",
+   "addEspnId": 4397140,
    "addOwner": "FA",
-   "drop": "Norman Powell",
+   "drop": "Dejounte Murray",
    "ir": null,
-   "weekGain": 0.374,
-   "titleGain": 0.0129,
-   "p1Gain": 0.0068,
-   "epctGain": 0.0031,
-   "addTeam": "SAS",
-   "addPos": "SF,PF",
-   "dropValue": -3.64,
+   "weekGain": 0.095,
+   "titleGain": 0.0493,
+   "p1Gain": 0.0741,
+   "epctGain": 0.0076,
+   "addTeam": "MIL",
+   "addPos": "PG,SG",
+   "dropValue": -2.91,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -96,20 +96,20 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 25,
-    "min": 27.7
+    "g": 3,
+    "min": 16.3
    },
-   "firstProposedAt": "2026-12-12T04:45:46.324Z"
+   "firstProposedAt": "2026-12-12T10:46:27.782Z"
   },
   {
    "n": 3,
    "kind": "activate",
    "ir": "OG Anunoby",
    "drop": "Norman Powell",
-   "weekGain": 0.021,
-   "titleGain": 0.0452,
-   "p1Gain": 0.0997,
-   "epctGain": 0.0085,
+   "weekGain": 0.025,
+   "titleGain": 0.0608,
+   "p1Gain": 0.1065,
+   "epctGain": 0.0086,
    "dropValue": -3.64,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
@@ -129,10 +129,10 @@
    "kind": "activate",
    "ir": "RJ Barrett",
    "drop": "Norman Powell",
-   "weekGain": 0.079,
-   "titleGain": 0.0014,
-   "p1Gain": 0.0293,
-   "epctGain": 0.0017,
+   "weekGain": 0.078,
+   "titleGain": -0.0062,
+   "p1Gain": -0.0043,
+   "epctGain": -0.0002,
    "dropValue": -3.64,
    "status": "proposed",
    "note": "IR 복귀(상태 정상)",
@@ -151,47 +151,45 @@
  "screened": [
   {
    "add": "Fred VanVleet",
-   "drop": "Dejounte Murray",
-   "ir": null,
-   "wk": 0.178,
-   "title": 0.0417
-  },
-  {
-   "add": "Julian Champagnie",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.374,
-   "title": 0.0129
+   "wk": 0.176,
+   "title": 0.0585
   },
   {
-   "add": "Zach Edey",
-   "drop": "Jeremiah Fears",
+   "add": "Kevin Porter Jr.",
+   "drop": "Dejounte Murray",
    "ir": null,
-   "wk": 0.127,
-   "title": 0.0217
+   "wk": 0.095,
+   "title": 0.0493
   },
   {
-   "add": "Neemias Queta",
+   "add": "Isaiah Hartenstein",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.221,
-   "title": 0.0039
+   "wk": 0.1,
+   "title": 0.0449
+  },
+  {
+   "add": "Ajay Mitchell",
+   "drop": "Jeremiah Fears",
+   "ir": null,
+   "wk": 0.043,
+   "title": 0.0467
   },
   {
    "add": "Josh Hart",
    "drop": "Jabari Smith Jr.",
    "ir": null,
-   "wk": 0.1,
-   "title": 0.0035
+   "wk": 0.135,
+   "title": 0.0083
   }
  ],
- "createdAt": "2026-12-12T04:45:46.324Z",
- "id": "20261212T0445",
+ "createdAt": "2026-12-12T10:46:27.782Z",
+ "id": "20261212T1046",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Dejounte Murray|Jabari Smith Jr.|James Harden|Jeremiah Fears|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|Norman Powell|Shai Gilgeous-Alexander|Tyler Herro#OG Anunoby|RJ Barrett",
  "newItems": [
   1,
-  2,
-  3,
-  4
+  2
  ]
 }
