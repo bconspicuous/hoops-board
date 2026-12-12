@@ -1,5 +1,5 @@
 {
- "createdKST": "2026-12-12T06:49+09:00",
+ "createdKST": "2026-12-12T13:48+09:00",
  "mode": "plan",
  "spid": 53,
  "matchupPeriod": 8,
@@ -16,12 +16,12 @@
   "matchup": "5/7"
  },
  "drop": {
-  "id": 4433247,
-  "name": "Jonathan Kuminga",
-  "slot": 6,
+  "id": 4395625,
+  "name": "RJ Barrett",
+  "slot": 12,
   "inj": "ACTIVE"
  },
- "hash": "76bb962115",
+ "hash": "43da8fac5e",
  "errors": [],
  "warnings": [
   "Julian Champagnie은(는) 웨이버 상태 — 즉시 영입이 아니라 웨이버 신청(ESPN 처리 시각 8시, 순번 우선)",
