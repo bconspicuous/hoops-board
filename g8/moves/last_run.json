@@ -1,5 +1,5 @@
 {
- "planId": "20261212T1046",
+ "planId": "20261212T2146",
  "mode": "dry",
  "at": "2026-12-12T16:46-05:00",
  "items": [
@@ -25,10 +25,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Kevin Porter Jr.",
+    "name": "Josh Hart",
     "status": "FREEAGENT"
    },
-   "drop": "Dejounte Murray",
+   "drop": "AJ Dybantsa",
    "ir": null
   },
   {
