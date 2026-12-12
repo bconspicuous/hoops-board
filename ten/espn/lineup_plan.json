@@ -1,43 +1,43 @@
 {
- "date": "2026-12-11",
- "scoringPeriodId": 53,
- "hash": "5a084e0fe1",
- "createdKST": "2026-12-12T13:48+09:00",
+ "date": "2026-12-12",
+ "scoringPeriodId": 54,
+ "hash": "454da620e8",
+ "createdKST": "2026-12-12T19:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
   {
    "slot": "PG",
    "cur": "PG",
-   "name": "Bones Hyland",
-   "pro": "MIN",
-   "game": false,
+   "name": "Grayson Allen",
+   "pro": "CHA",
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "SG",
    "cur": "SG",
-   "name": "Andrew Nembhard",
-   "pro": "IND",
-   "game": false,
+   "name": "Josh Hart",
+   "pro": "NYK",
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "SF",
    "cur": "SF",
-   "name": "Paul George",
-   "pro": "BOS",
-   "game": false,
+   "name": "Jonathan Kuminga",
+   "pro": "MIN",
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "PF",
    "cur": "PF",
-   "name": "Matas Buzelis",
-   "pro": "CHI",
+   "name": "Paul George",
+   "pro": "BOS",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -47,24 +47,24 @@
    "cur": "C",
    "name": "Joel Embiid",
    "pro": "PHI",
-   "game": false,
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "G",
    "cur": "G",
-   "name": "Josh Hart",
-   "pro": "NYK",
-   "game": false,
+   "name": "Bones Hyland",
+   "pro": "MIN",
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "F",
    "cur": "F",
-   "name": "Jonathan Kuminga",
-   "pro": "MIN",
+   "name": "Matas Buzelis",
+   "pro": "CHI",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -92,15 +92,15 @@
    "cur": "UTIL",
    "name": "Wendell Carter Jr.",
    "pro": "ORL",
-   "game": false,
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Grayson Allen",
-   "pro": "CHA",
+   "name": "Andrew Nembhard",
+   "pro": "IND",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -128,6 +128,6 @@
   "Kawhi Leonard"
  ],
  "irReturn": [],
- "playing": 0,
+ "playing": 6,
  "status": "planned"
 }
