@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13T13:46+09:00",
+ "asOf": "2026-12-13T13:58+09:00",
  "scoringPeriodId": 54,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -64,7 +64,7 @@
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 8,
-   "acq": 33
+   "acq": 35
   },
   {
    "team": "SONG",
@@ -106,6 +106,54 @@
   }
  ],
  "transactions": [
+  {
+   "id": "41d70663-53c7-4aec-8b92-24290916045f",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-13 13:56 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4433192",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Wendell Carter Jr.",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "7a45374b-07d5-4a25-a8ee-b26981eee48a",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-13 13:51 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "6440",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Grayson Allen",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "3307f378-da12-498e-b56d-d94a5036b597",
    "team": "SMS",
@@ -984,6 +1032,17 @@
    }
   },
   {
+   "id": 4277847,
+   "name": "Wendell Carter Jr.",
+   "pro": "ORL",
+   "waiverClears": "2026-12-14 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-12-13 13:56 KST"
+   }
+  },
+  {
    "id": 4592479,
    "name": "Julian Champagnie",
    "pro": "SAS",
@@ -992,6 +1051,17 @@
    "droppedBy": {
     "by": "GTD",
     "at": "2026-12-11 21:27 KST"
+   }
+  },
+  {
+   "id": 3135045,
+   "name": "Grayson Allen",
+   "pro": "CHA",
+   "waiverClears": "2026-12-14 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-12-13 13:51 KST"
    }
   },
   {
