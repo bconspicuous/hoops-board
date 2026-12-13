@@ -10,10 +10,10 @@
   "Dejounte Murray"
  ],
  "base": {
-  "wk": 7.068,
-  "champ": 0.4386,
-  "p1": 0.4742,
-  "epct": 0.5572
+  "wk": 7.47,
+  "champ": 0.459,
+  "p1": 0.5777,
+  "epct": 0.5649
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -21,8 +21,8 @@
   "Karl-Anthony Towns",
   "James Harden",
   "Kyrie Irving",
-  "Tyler Herro",
   "Austin Reaves",
+  "Tyler Herro",
   "Michael Porter Jr."
  ],
  "droppable": [
@@ -36,7 +36,7 @@
   {
    "kind": "ir-ineligible",
    "player": "OG Anunoby",
-   "status": "DTD",
+   "status": "정상",
    "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
   },
   {
@@ -55,13 +55,13 @@
    "addOwner": "FA",
    "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.417,
-   "titleGain": 0.0513,
-   "p1Gain": 0.1152,
-   "epctGain": 0.0097,
+   "weekGain": 0.351,
+   "titleGain": 0.0441,
+   "p1Gain": 0.0955,
+   "epctGain": 0.0082,
    "addTeam": "HOU",
    "addPos": "PG,SG",
-   "dropValue": -3.64,
+   "dropValue": -3.63,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -82,13 +82,13 @@
    "addOwner": "FA",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "weekGain": 0.153,
-   "titleGain": 0.0282,
-   "p1Gain": 0.058,
-   "epctGain": 0.004,
+   "weekGain": 0.133,
+   "titleGain": 0.0243,
+   "p1Gain": 0.0505,
+   "epctGain": 0.0033,
    "addTeam": "NYK",
    "addPos": "SG,SF",
-   "dropValue": -3.09,
+   "dropValue": -3.12,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -96,7 +96,7 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 19,
+    "g": 20,
     "min": 31.3
    },
    "firstProposedAt": "2026-12-12T21:46:00.582Z"
@@ -106,21 +106,21 @@
    "kind": "activate",
    "ir": "OG Anunoby",
    "drop": "Norman Powell",
-   "weekGain": 0.254,
-   "titleGain": 0.049,
-   "p1Gain": 0.1107,
-   "epctGain": 0.0077,
-   "dropValue": -3.64,
+   "weekGain": 0.272,
+   "titleGain": 0.0529,
+   "p1Gain": 0.0915,
+   "epctGain": 0.007,
+   "dropValue": -3.63,
    "status": "proposed",
-   "note": "IR 복귀(상태 DTD)",
+   "note": "IR 복귀(상태 정상)",
    "addHealth": null,
    "irHealth": {
-    "status": "DTD",
-    "injury": "Hamstring",
-    "returnDate": "2026-12-12",
-    "report": "Anunoby (hamstring) is questionable for Saturday's game against the Heat.",
-    "g": 18,
-    "min": 34.1
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 19,
+    "min": 33.7
    },
    "firstProposedAt": "2026-12-12T04:45:46.324Z"
   },
@@ -129,11 +129,11 @@
    "kind": "activate",
    "ir": "RJ Barrett",
    "drop": "Norman Powell",
-   "weekGain": 0.307,
-   "titleGain": 0.0016,
-   "p1Gain": 0.0185,
-   "epctGain": 0.0007,
-   "dropValue": -3.64,
+   "weekGain": 0.242,
+   "titleGain": -0.0044,
+   "p1Gain": -0.0291,
+   "epctGain": -0.0009,
+   "dropValue": -3.63,
    "status": "proposed",
    "note": "IR 복귀(상태 정상)",
    "addHealth": null,
@@ -153,42 +153,40 @@
    "add": "Fred VanVleet",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.417,
-   "title": 0.0513
+   "wk": 0.351,
+   "title": 0.0441
   },
   {
    "add": "Josh Hart",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.153,
-   "title": 0.0282
-  },
-  {
-   "add": "Kevin Porter Jr.",
-   "drop": "Jeremiah Fears",
-   "ir": null,
-   "wk": 0.04,
-   "title": 0.0352
+   "wk": 0.133,
+   "title": 0.0243
   },
   {
    "add": "Collin Gillespie",
    "drop": "Dejounte Murray",
    "ir": null,
-   "wk": 0.106,
-   "title": 0.0169
+   "wk": 0.115,
+   "title": 0.022
+  },
+  {
+   "add": "Kevin Porter Jr.",
+   "drop": "Jeremiah Fears",
+   "ir": null,
+   "wk": 0.032,
+   "title": 0.0134
   },
   {
    "add": "Ajay Mitchell",
    "drop": "Jabari Smith Jr.",
    "ir": null,
-   "wk": 0.079,
-   "title": 0.0001
+   "wk": 0.09,
+   "title": -0.0162
   }
  ],
- "createdAt": "2026-12-12T21:46:00.582Z",
- "id": "20261212T2146",
+ "createdAt": "2026-12-13T04:46:20.715Z",
+ "id": "20261213T0446",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Dejounte Murray|Jabari Smith Jr.|James Harden|Jeremiah Fears|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|Norman Powell|Shai Gilgeous-Alexander|Tyler Herro#OG Anunoby|RJ Barrett",
- "newItems": [
-  2
- ]
+ "newItems": []
 }
