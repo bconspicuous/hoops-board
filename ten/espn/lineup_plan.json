@@ -2,7 +2,7 @@
  "date": "2026-12-13",
  "scoringPeriodId": 55,
  "hash": "5f4303a273",
- "createdKST": "2026-12-13T19:48+09:00",
+ "createdKST": "2026-12-14T06:47+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -30,8 +30,8 @@
    "name": "Paul George",
    "pro": "BOS",
    "game": true,
-   "inj": "DAY_TO_DAY",
-   "out": false
+   "inj": "OUT",
+   "out": true
   },
   {
    "slot": "PF",
@@ -48,8 +48,8 @@
    "name": "Isaiah Hartenstein",
    "pro": "OKC",
    "game": true,
-   "inj": "ACTIVE",
-   "out": false
+   "inj": "OUT",
+   "out": true
   },
   {
    "slot": "G",
@@ -128,6 +128,6 @@
   "Kawhi Leonard"
  ],
  "irReturn": [],
- "playing": 8,
+ "playing": 6,
  "status": "planned"
 }
