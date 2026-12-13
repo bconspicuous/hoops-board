@@ -1,18 +1,20 @@
 {
  "planId": "20261213T0446",
  "mode": "dry",
- "at": "2026-12-12T23:46-05:00",
+ "at": "2026-12-13T05:46-05:00",
  "items": [
   {
    "n": 1,
    "kind": "add/drop",
    "checks": [
-    "✓ checks passed"
+    "✗ our ESPN roster changed since the plan was made — re-plan",
+    "✗ Fred VanVleet is no longer available (ONTEAM, team 6)",
+    "✗ not executable"
    ],
-   "ok": true,
+   "ok": false,
    "add": {
     "name": "Fred VanVleet",
-    "status": "FREEAGENT"
+    "status": "ONTEAM"
    },
    "drop": "Norman Powell",
    "ir": null
@@ -21,46 +23,21 @@
    "n": 2,
    "kind": "add/drop",
    "checks": [
-    "✓ checks passed"
+    "✗ our ESPN roster changed since the plan was made — re-plan",
+    "✗ not executable"
    ],
-   "ok": true,
+   "ok": false,
    "add": {
     "name": "Josh Hart",
     "status": "FREEAGENT"
    },
    "drop": "AJ Dybantsa",
    "ir": null
-  },
-  {
-   "n": 3,
-   "kind": "activate",
-   "checks": [
-    "✓ checks passed"
-   ],
-   "ok": true,
-   "add": null,
-   "drop": "Norman Powell",
-   "ir": "OG Anunoby"
-  },
-  {
-   "n": 4,
-   "kind": "activate",
-   "checks": [
-    "✓ checks passed"
-   ],
-   "ok": true,
-   "add": null,
-   "drop": "Norman Powell",
-   "ir": "RJ Barrett"
   }
  ],
- "ok": true,
- "scoringPeriodId": 54,
+ "ok": false,
+ "scoringPeriodId": 55,
  "matchupPeriod": 8,
  "addsUsed": 5,
- "rosterMatchesPlan": true,
- "irNotOut": [
-  "OG Anunoby (ACTIVE)",
-  "RJ Barrett (ACTIVE)"
- ]
+ "rosterMatchesPlan": false
 }
