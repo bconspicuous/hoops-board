@@ -1,24 +1,10 @@
 {
- "planId": "20261213T1046",
+ "planId": "20261213T2145",
  "mode": "dry",
- "at": "2026-12-13T05:47-05:00",
+ "at": "2026-12-13T16:46-05:00",
  "items": [
   {
    "n": 1,
-   "kind": "add/drop",
-   "checks": [
-    "✓ checks passed"
-   ],
-   "ok": true,
-   "add": {
-    "name": "Devin Vassell",
-    "status": "FREEAGENT"
-   },
-   "drop": "RJ Barrett",
-   "ir": null
-  },
-  {
-   "n": 2,
    "kind": "add/drop",
    "checks": [
     "✓ checks passed"
@@ -29,6 +15,20 @@
     "status": "WAIVERS"
    },
    "drop": "AJ Dybantsa",
+   "ir": null
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "checks": [
+    "✓ checks passed"
+   ],
+   "ok": true,
+   "add": {
+    "name": "Devin Vassell",
+    "status": "FREEAGENT"
+   },
+   "drop": "RJ Barrett",
    "ir": null
   }
  ],
