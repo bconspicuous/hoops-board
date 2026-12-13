@@ -3150,6 +3150,51 @@
      "epct": 0.3782
     }
    }
+  },
+  {
+   "asOf": "2026-12-13T19:45+09:00",
+   "teams": {
+    "Garak Twindragons": {
+     "champ": 0.4827,
+     "p1": 0.5314,
+     "epct": 0.5593
+    },
+    "Zero Sugar": {
+     "champ": 0.1516,
+     "p1": 0.2977,
+     "epct": 0.5472
+    },
+    "Brand_New_Neo_HJ": {
+     "champ": 0.0833,
+     "p1": 0.1247,
+     "epct": 0.5331
+    },
+    "ChaRDaddy": {
+     "champ": 0.0703,
+     "p1": 0.0264,
+     "epct": 0.5086
+    },
+    "Gatori Team": {
+     "champ": 0.1313,
+     "p1": 0.0147,
+     "epct": 0.5034
+    },
+    "Songpa Park Kezhang": {
+     "champ": 0.073,
+     "p1": 0.0029,
+     "epct": 0.4881
+    },
+    "Junyoung's Scary Team": {
+     "champ": 0.008,
+     "p1": 0.0022,
+     "epct": 0.482
+    },
+    "Kunhyo's Chokeslam": {
+     "champ": 0,
+     "p1": 0,
+     "epct": 0.3783
+    }
+   }
   }
  ]
 }
