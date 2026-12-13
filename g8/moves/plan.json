@@ -10,10 +10,10 @@
   "Jabari Smith Jr."
  ],
  "base": {
-  "wk": 6.324,
-  "champ": 0.4827,
-  "p1": 0.5314,
-  "epct": 0.5593
+  "wk": 6.298,
+  "champ": 0.5036,
+  "p1": 0.6049,
+  "epct": 0.5616
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -37,42 +37,15 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Devin Vassell",
-   "addEspnId": 4395630,
-   "addOwner": "FA",
-   "drop": "RJ Barrett",
-   "ir": null,
-   "weekGain": 0.179,
-   "titleGain": 0.0334,
-   "p1Gain": 0.0731,
-   "epctGain": 0.0075,
-   "addTeam": "SAS",
-   "addPos": "SG,SF",
-   "dropValue": -6.14,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 23,
-    "min": 31.1
-   },
-   "firstProposedAt": "2026-12-13T10:46:26.246Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
    "add": "Dejounte Murray",
    "addEspnId": 3907497,
    "addOwner": "FA",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "weekGain": 0.345,
-   "titleGain": 0.0079,
-   "p1Gain": 0.052,
-   "epctGain": 0.0024,
+   "weekGain": 0.35,
+   "titleGain": 0.0111,
+   "p1Gain": 0.0544,
+   "epctGain": 0.0029,
    "addTeam": "NOR",
    "addPos": "PG,SG",
    "dropValue": -3.12,
@@ -87,50 +60,74 @@
     "min": 29.2
    },
    "firstProposedAt": "2026-12-13T10:46:26.246Z"
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "add": "Devin Vassell",
+   "addEspnId": 4395630,
+   "addOwner": "FA",
+   "drop": "RJ Barrett",
+   "ir": null,
+   "weekGain": 0.174,
+   "titleGain": 0.0179,
+   "p1Gain": 0.0217,
+   "epctGain": 0.0034,
+   "addTeam": "SAS",
+   "addPos": "SG,SF",
+   "dropValue": -6.22,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 23,
+    "min": 31.1
+   },
+   "firstProposedAt": "2026-12-13T10:46:26.246Z"
   }
  ],
  "screened": [
   {
-   "add": "Devin Vassell",
-   "drop": "RJ Barrett",
-   "ir": null,
-   "wk": 0.179,
-   "title": 0.0334
-  },
-  {
    "add": "Dejounte Murray",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.345,
-   "title": 0.0079
+   "wk": 0.35,
+   "title": 0.0111
+  },
+  {
+   "add": "Devin Vassell",
+   "drop": "RJ Barrett",
+   "ir": null,
+   "wk": 0.174,
+   "title": 0.0179
   },
   {
    "add": "Reed Sheppard",
    "drop": "OG Anunoby",
    "ir": null,
-   "wk": 0.318,
-   "title": -0.0052
+   "wk": 0.322,
+   "title": -0.0067
   },
   {
    "add": "Alex Caruso",
    "drop": "Jeremiah Fears",
    "ir": null,
-   "wk": 0.056,
-   "title": 0.0086
+   "wk": 0.055,
+   "title": 0.0111
   },
   {
    "add": "Tre Jones",
    "drop": "Jabari Smith Jr.",
    "ir": null,
-   "wk": 0.208,
-   "title": -0.0234
+   "wk": 0.2,
+   "title": -0.0186
   }
  ],
- "createdAt": "2026-12-13T10:46:26.246Z",
- "id": "20261213T1046",
+ "createdAt": "2026-12-13T21:45:40.807Z",
+ "id": "20261213T2145",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jeremiah Fears|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell",
- "newItems": [
-  1,
-  2
- ]
+ "newItems": []
 }
