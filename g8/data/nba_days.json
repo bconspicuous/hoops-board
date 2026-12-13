@@ -1,5 +1,5 @@
 {
- "asOfET": "2026-12-12T16:44-05:00",
+ "asOfET": "2026-12-12T23:45-05:00",
  "days": {
   "2026-12-11": [
    {
@@ -14,49 +14,49 @@
     "id": "401910090",
     "start": "2026-12-12T22:00Z",
     "name": "MIL @ MEM",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910091",
     "start": "2026-12-13T00:00Z",
     "name": "CHA @ WSH",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910092",
     "start": "2026-12-13T00:30Z",
     "name": "ORL @ PHI",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910093",
     "start": "2026-12-13T01:00Z",
     "name": "GS @ CLE",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910094",
     "start": "2026-12-13T01:30Z",
     "name": "NY @ MIA",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910095",
     "start": "2026-12-13T02:00Z",
     "name": "MIN @ PHX",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910096",
     "start": "2026-12-13T02:30Z",
     "name": "DEN @ UTAH",
-    "state": "pre"
+    "state": "in"
    },
    {
     "id": "401910097",
     "start": "2026-12-13T03:00Z",
     "name": "ATL @ POR",
-    "state": "pre"
+    "state": "in"
    }
   ]
  },
