@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13T13:57+09:00",
+ "asOf": "2026-12-13T19:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -47,7 +47,7 @@
      "8": 4
     },
     "misc": 0,
-    "moveToActive": 277,
+    "moveToActive": 285,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -72,7 +72,7 @@
     "Karl-Anthony Towns",
     "John Collins",
     "Scoot Henderson",
-    "Kris Murray"
+    "Mikel Brown Jr."
    ],
    "ir": [
     "Paolo Banchero"
@@ -98,7 +98,7 @@
      "8": 3
     },
     "misc": 0,
-    "moveToActive": 160,
+    "moveToActive": 164,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -149,7 +149,7 @@
      "8": 4
     },
     "misc": 0,
-    "moveToActive": 236,
+    "moveToActive": 242,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -169,12 +169,12 @@
     "Franz Wagner",
     "Zion Williamson",
     "Darius Acuff Jr.",
-    "Myles Turner",
     "Jalen Smith",
     "Devin Vassell",
     "Tristan da Silva",
     "Peyton Watson",
-    "Ja Morant"
+    "Ja Morant",
+    "Duncan Robinson"
    ],
    "ir": [
     "De'Aaron Fox"
@@ -187,8 +187,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 29,
-    "drops": 28,
+    "acquisitions": 30,
+    "drops": 29,
     "matchupAcquisitionTotals": {
      "1": 6,
      "2": 2,
@@ -196,10 +196,11 @@
      "4": 4,
      "5": 6,
      "6": 7,
-     "7": 3
+     "7": 3,
+     "8": 1
     },
     "misc": 0,
-    "moveToActive": 166,
+    "moveToActive": 169,
     "moveToIR": 19,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -248,7 +249,7 @@
      "8": 3
     },
     "misc": 0,
-    "moveToActive": 145,
+    "moveToActive": 148,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -269,11 +270,11 @@
     "Darryn Peterson",
     "Norman Powell",
     "Dillon Brooks",
-    "Anthony Black",
     "Jusuf Nurkic",
     "Mikal Bridges",
     "Lauri Markkanen",
-    "Jaime Jaquez Jr."
+    "Jared McCain",
+    "De'Andre Hunter"
    ],
    "ir": [
     "Cade Cunningham"
@@ -286,8 +287,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 32,
-    "drops": 31,
+    "acquisitions": 33,
+    "drops": 32,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 1,
@@ -296,10 +297,10 @@
      "5": 7,
      "6": 5,
      "7": 3,
-     "8": 6
+     "8": 7
     },
     "misc": 0,
-    "moveToActive": 172,
+    "moveToActive": 177,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -350,7 +351,7 @@
      "8": 1
     },
     "misc": 0,
-    "moveToActive": 160,
+    "moveToActive": 163,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -365,7 +366,6 @@
    "players": [
     "Ivica Zubac",
     "Andrew Nembhard",
-    "Grayson Allen",
     "Paul George",
     "Joel Embiid",
     "Isaiah Hartenstein",
@@ -374,8 +374,9 @@
     "Josh Hart",
     "RJ Barrett",
     "Isaiah Joe",
-    "Wendell Carter Jr.",
-    "Bones Hyland"
+    "Bones Hyland",
+    "Tobias Harris",
+    "Tari Eason"
    ],
    "ir": [
     "Kawhi Leonard"
@@ -401,7 +402,7 @@
      "8": 7
     },
     "misc": 0,
-    "moveToActive": 184,
+    "moveToActive": 189,
     "moveToIR": 12,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -451,7 +452,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 143,
+    "moveToActive": 145,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -470,16 +471,16 @@
     "Naz Reid",
     "Trey Murphy III",
     "Derik Queen",
+    "Zach LaVine",
     "Ayo Dosunmu",
     "Aaron Wiggins",
     "Tyler Herro",
     "Dylan Harper",
     "P.J. Washington",
-    "Collin Gillespie",
-    "Caleb Wilson"
+    "Collin Gillespie"
    ],
    "ir": [
-    "Zach LaVine"
+    "Caleb Wilson"
    ],
    "record": {
     "wins": 33,
@@ -501,7 +502,7 @@
      "8": 1
     },
     "misc": 0,
-    "moveToActive": 136,
+    "moveToActive": 139,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -515,7 +516,6 @@
    "Paolo Banchero",
    "Cameron Boozer",
    "Franz Wagner",
-   "Myles Turner",
    "De'Aaron Fox",
    "Jalen Duren",
    "Norman Powell",
@@ -523,6 +523,7 @@
    "Anthony Edwards",
    "Jaylen Brown",
    "Kawhi Leonard",
+   "Tobias Harris",
    "Jalen Johnson",
    "LaMelo Ball",
    "Damian Lillard",
@@ -534,12 +535,13 @@
    "Jaren Jackson Jr.",
    "Jrue Holiday",
    "Jalen Williams",
+   "Myles Turner",
    "Kristaps Porzingis",
    "Paul Reed",
    "Jimmy Butler III",
    "Kyle Kuzma",
-   "Terrence Shannon Jr.",
    "Keldon Johnson",
+   "Terrence Shannon Jr.",
    "Shaedon Sharpe",
    "Cason Wallace",
    "Bennedict Mathurin",

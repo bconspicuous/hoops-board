@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-13T13:58+09:00",
- "scoringPeriodId": 54,
+ "asOf": "2026-12-13T19:45+09:00",
+ "scoringPeriodId": 55,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -46,7 +46,7 @@
    "team": "GGAM",
    "name": "Garibong CHaRdaddy",
    "rank": 5,
-   "acq": 29
+   "acq": 30
   },
   {
    "team": "SMS",
@@ -58,7 +58,7 @@
    "team": "Doo",
    "name": "Helio honeymoons",
    "rank": 7,
-   "acq": 32
+   "acq": 33
   },
   {
    "team": "GTD",
@@ -107,6 +107,66 @@
  ],
  "transactions": [
   {
+   "id": "ce23ea21-d1eb-4858-b75b-87534e2e8f08",
+   "team": "GGAM",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-13 14:33 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Duncan Robinson",
+     "from": "FA",
+     "to": "GGAM"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "f415c637-d80f-4ea4-be30-90bf71d759d2",
+   "team": "GGAM",
+   "mine": false,
+   "type": "ROSTER",
+   "status": "EXECUTED",
+   "proposed": "2026-12-13 14:32 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "DROP",
+     "player": "Myles Turner",
+     "from": "GGAM",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "87864318-c3fd-4c2c-897d-fd8e0b554094",
+   "team": "Doo",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-13 14:20 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "De'Andre Hunter",
+     "from": "FA",
+     "to": "Doo"
+    },
+    {
+     "type": "DROP",
+     "player": "Jaime Jaquez Jr.",
+     "from": "Doo",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
    "id": "41d70663-53c7-4aec-8b92-24290916045f",
    "team": "GTD",
    "mine": true,
@@ -117,7 +177,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4433192",
+     "player": "Tari Eason",
      "from": "FA",
      "to": "GTD"
     },
@@ -141,7 +201,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "6440",
+     "player": "Tobias Harris",
      "from": "FA",
      "to": "GTD"
     },
@@ -165,7 +225,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "5101761",
+     "player": "Mikel Brown Jr.",
      "from": "FA",
      "to": "SMS"
     },
@@ -189,7 +249,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4683778",
+     "player": "Jared McCain",
      "from": "FA",
      "to": "Doo"
     },
@@ -687,7 +747,7 @@
     },
     {
      "type": "DROP",
-     "player": "5101761",
+     "player": "Mikel Brown Jr.",
      "from": "IYH",
      "to": "FA"
     }
@@ -705,7 +765,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "5101761",
+     "player": "Mikel Brown Jr.",
      "from": "FA",
      "to": "IYH"
     },
@@ -879,144 +939,6 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "f6ec6051-c22b-4243-943c-312132a10663",
-   "team": "KWNG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-06 14:20 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Collin Gillespie",
-     "from": "FA",
-     "to": "KWNG"
-    },
-    {
-     "type": "DROP",
-     "player": "Tre Jones",
-     "from": "KWNG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "ccf36b71-3463-48ee-a12c-f21d86a2f9d8",
-   "team": "SMS",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-06 13:39 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Kyle Kuzma",
-     "from": "FA",
-     "to": "SMS"
-    },
-    {
-     "type": "DROP",
-     "player": "Kris Murray",
-     "from": "SMS",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "c582f409-1ca9-4aca-97ad-edeb941e3e80",
-   "team": "SONG",
-   "mine": false,
-   "type": "ROSTER",
-   "status": "EXECUTED",
-   "proposed": "2026-12-06 10:53 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "DROP",
-     "player": "Toumani Camara",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "202d2d7d-07b8-4408-a301-ecfdff77c5c7",
-   "team": "Doo",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-06 10:23 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Bones Hyland",
-     "from": "FA",
-     "to": "Doo"
-    },
-    {
-     "type": "DROP",
-     "player": "Daniss Jenkins",
-     "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "72ce0049-6d4c-4b21-8629-04400c01ffa9",
-   "team": "SONG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-06 09:56 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Wendell Carter Jr.",
-     "from": "FA",
-     "to": "SONG"
-    },
-    {
-     "type": "DROP",
-     "player": "Isaiah Joe",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "f0c2e031-75ee-49f8-a4b1-1f068d966a31",
-   "team": "IYH",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-06 03:06 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Neemias Queta",
-     "from": "FA",
-     "to": "IYH"
-    },
-    {
-     "type": "DROP",
-     "player": "Alex Sarr",
-     "from": "IYH",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
@@ -1043,14 +965,25 @@
    }
   },
   {
-   "id": 4592479,
-   "name": "Julian Champagnie",
-   "pro": "SAS",
-   "waiverClears": "2026-12-13 17:00 KST",
+   "id": 4432848,
+   "name": "Jaime Jaquez Jr.",
+   "pro": "MIL",
+   "waiverClears": "2026-12-14 17:00 KST",
    "inj": "ACTIVE",
    "droppedBy": {
-    "by": "GTD",
-    "at": "2026-12-11 21:27 KST"
+    "by": "Doo",
+    "at": "2026-12-13 14:20 KST"
+   }
+  },
+  {
+   "id": 3133628,
+   "name": "Myles Turner",
+   "pro": "MIL",
+   "waiverClears": "2026-12-14 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "GGAM",
+    "at": "2026-12-13 14:32 KST"
    }
   },
   {
