@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T06:44+09:00",
+ "asOf": "2026-12-14T07:19+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -208,7 +208,6 @@
   "Cason Wallace": "O",
   "Bennedict Mathurin": "O",
   "Mark Williams": "O",
-  "Pelle Larsson": "O",
   "Dereck Lively II": "O",
   "Joan Beringer": "O",
   "Donte DiVincenzo": "O",
@@ -226,9 +225,12 @@
   "Javonte Green": "O",
   "Kyrie Irving": "DTD",
   "Victor Wembanyama": "DTD",
+  "Kyshawn George": "DTD",
   "Luka Doncic": "DTD",
   "Dylan Harper": "DTD",
-  "Jalen Johnson": "DTD"
+  "Jalen Johnson": "DTD",
+  "Dominick Barlow": "DTD",
+  "Pelle Larsson": "DTD"
  },
  "unsigned": [
   "Chris Paul",
@@ -260,7 +262,6 @@
   "Ty Jerome": "2027-01-03",
   "Cameron Boozer": "2026-12-21",
   "GG Jackson": "2027-01-18",
-  "Pelle Larsson": "2026-12-14",
   "Kyle Kuzma": "2026-12-14",
   "Myles Turner": "2027-01-12",
   "Joan Beringer": "2026-12-14",
