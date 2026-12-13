@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13T13:45+09:00",
+ "asOf": "2026-12-13T19:45+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -55,14 +55,13 @@
     "Michael Porter Jr.",
     "Jeremiah Fears",
     "AJ Dybantsa",
-    "Norman Powell",
     "Tyler Herro",
-    "Jabari Smith Jr.",
-    "Dejounte Murray"
+    "OG Anunoby",
+    "RJ Barrett",
+    "Jabari Smith Jr."
    ],
    "ir": [
-    "OG Anunoby",
-    "RJ Barrett"
+    "Norman Powell"
    ]
   },
   "Zero Sugar": {
@@ -95,15 +94,14 @@
     "Deni Avdija",
     "Julius Randle",
     "Ja Morant",
-    "Darryn Peterson",
-    "Ace Bailey",
+    "Zach LaVine",
     "Jakob Poeltl",
     "Miles Bridges",
-    "Daniss Jenkins"
+    "Daniss Jenkins",
+    "Jalen Smith"
    ],
    "ir": [
-    "Jaylen Brown",
-    "Zach LaVine"
+    "Jaylen Brown"
    ]
   },
   "Kunhyo's Chokeslam": {
@@ -119,8 +117,8 @@
     "Stephon Castle",
     "Kel'el Ware",
     "Andrew Nembhard",
-    "Scoot Henderson",
-    "Derik Queen"
+    "Derik Queen",
+    "Fred VanVleet"
    ],
    "ir": [
     "Anthony Edwards",
@@ -198,8 +196,8 @@
   "Jimmy Butler III": "O",
   "Draymond Green": "O",
   "Kyle Kuzma": "O",
-  "Terrence Shannon Jr.": "O",
   "Keldon Johnson": "O",
+  "Terrence Shannon Jr.": "O",
   "Shaedon Sharpe": "O",
   "Cason Wallace": "O",
   "Bennedict Mathurin": "O",

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13T13:55+09:00",
+ "asOf": "2026-12-13T19:45+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -98,14 +98,13 @@
     "Michael Porter Jr.",
     "Jeremiah Fears",
     "AJ Dybantsa",
-    "Norman Powell",
     "Tyler Herro",
-    "Jabari Smith Jr.",
-    "Dejounte Murray"
+    "OG Anunoby",
+    "RJ Barrett",
+    "Jabari Smith Jr."
    ],
    "ir": [
-    "OG Anunoby",
-    "RJ Barrett"
+    "Norman Powell"
    ],
    "record": {
     "wins": 42,
@@ -178,15 +177,14 @@
     "Deni Avdija",
     "Julius Randle",
     "Ja Morant",
-    "Darryn Peterson",
-    "Ace Bailey",
+    "Zach LaVine",
     "Jakob Poeltl",
     "Miles Bridges",
-    "Daniss Jenkins"
+    "Daniss Jenkins",
+    "Jalen Smith"
    ],
    "ir": [
-    "Jaylen Brown",
-    "Zach LaVine"
+    "Jaylen Brown"
    ],
    "record": {
     "wins": 41,
@@ -201,9 +199,10 @@
     "4": 7,
     "5": 7,
     "6": 6,
-    "7": 5
+    "7": 5,
+    "8": 1
    },
-   "acqTotal": 44
+   "acqTotal": 45
   },
   {
    "name": "Kunhyo's Chokeslam",
@@ -222,8 +221,8 @@
     "Stephon Castle",
     "Kel'el Ware",
     "Andrew Nembhard",
-    "Scoot Henderson",
-    "Derik Queen"
+    "Derik Queen",
+    "Fred VanVleet"
    ],
    "ir": [
     "Anthony Edwards",
@@ -243,9 +242,9 @@
     "5": 1,
     "6": 5,
     "7": 5,
-    "8": 1
+    "8": 2
    },
-   "acqTotal": 28
+   "acqTotal": 29
   },
   {
    "name": "Songpa Park kezhang",
@@ -360,8 +359,8 @@
    "Jimmy Butler III",
    "Draymond Green",
    "Kyle Kuzma",
-   "Terrence Shannon Jr.",
    "Keldon Johnson",
+   "Terrence Shannon Jr.",
    "Shaedon Sharpe",
    "Cason Wallace",
    "Bennedict Mathurin",

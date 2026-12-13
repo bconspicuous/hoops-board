@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13T13:55+09:00",
+ "asOf": "2026-12-13T19:45+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -973,7 +973,7 @@
    "player": "Luke Kennard",
    "team": "PHX",
    "status": "Out",
-   "date": "2026-12-13T04:05Z",
+   "date": "2026-12-13T10:01Z",
    "type": "out",
    "returnDate": "2026-12-14",
    "detail": null,
