@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T07:22+09:00",
+ "asOf": "2026-12-14T13:46+09:00",
  "scoringPeriodId": 55,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -40,7 +40,7 @@
    "team": "IYH",
    "name": "Jongno Karina",
    "rank": 4,
-   "acq": 33
+   "acq": 34
   },
   {
    "team": "GGAM",
@@ -64,7 +64,7 @@
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 8,
-   "acq": 35
+   "acq": 37
   },
   {
    "team": "SONG",
@@ -106,6 +106,78 @@
   }
  ],
  "transactions": [
+  {
+   "id": "d7f86a01-70b0-41d7-af04-3f70d509a5b8",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-14 11:30 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4433255",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Isaiah Joe",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "961cfd5f-217b-40ed-afcd-df1d1abc5b36",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-14 11:28 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "5149077",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Tobias Harris",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "a1018522-e1cc-4cca-996e-523b31913c59",
+   "team": "IYH",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-14 09:53 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4277961",
+     "from": "FA",
+     "to": "IYH"
+    },
+    {
+     "type": "DROP",
+     "player": "Ace Bailey",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "1e4f5971-f400-4f79-98a3-6bccd39e57d3",
    "team": "KOO",
@@ -579,7 +651,7 @@
    "items": [
     {
      "type": "DROP",
-     "player": "Kingston Flemings",
+     "player": "5149077",
      "from": "IYH",
      "to": "FA"
     }
@@ -765,7 +837,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "Kingston Flemings",
+     "player": "5149077",
      "from": "FA",
      "to": "IYH"
     },
@@ -967,6 +1039,17 @@
  ],
  "onWaivers": [
   {
+   "id": 4873138,
+   "name": "Ace Bailey",
+   "pro": "UTA",
+   "waiverClears": "2026-12-15 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "IYH",
+    "at": "2026-12-14 09:53 KST"
+   }
+  },
+  {
    "id": 4712849,
    "name": "Anthony Black",
    "pro": "ORL",
@@ -1019,6 +1102,17 @@
    "droppedBy": {
     "by": "KOO",
     "at": "2026-12-13 22:05 KST"
+   }
+  },
+  {
+   "id": 4395702,
+   "name": "Isaiah Joe",
+   "pro": "DET",
+   "waiverClears": "2026-12-15 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-12-14 11:30 KST"
    }
   },
   {
