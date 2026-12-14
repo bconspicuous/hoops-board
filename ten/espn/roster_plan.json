@@ -4,11 +4,11 @@
  "spid": 56,
  "matchupPeriod": 9,
  "add": {
-  "id": 4278562,
-  "name": "Paul Reed",
+  "id": 3907498,
+  "name": "Matisse Thybulle",
   "status": "FREEAGENT",
-  "pro": "DET",
-  "inj": "OUT"
+  "pro": "LAL",
+  "inj": "ACTIVE"
  },
  "type": "FREEAGENT",
  "limits": {
@@ -16,15 +16,14 @@
   "matchup": "2/7"
  },
  "drop": {
-  "id": 4395625,
-  "name": "RJ Barrett",
-  "slot": 1,
+  "id": 4433247,
+  "name": "Jonathan Kuminga",
+  "slot": 11,
   "inj": "ACTIVE"
  },
- "hash": "f8fd9a115e",
+ "hash": "d8e4d57080",
  "errors": [],
  "warnings": [
-  "Paul Reed 현재 OUT",
   "방출 선수는 24시간 웨이버 — 그 사이 다른 팀이 데려갈 수 있어 되돌릴 수 없음"
  ],
  "status": "planned"
