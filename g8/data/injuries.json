@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T19:44+09:00",
+ "asOf": "2026-12-14T23:55+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -132,14 +132,14 @@
   {
    "player": "Grant Nelson",
    "team": "BKN",
-   "status": "Out",
-   "date": "2026-12-12T21:49Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-14T14:22Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-14",
    "detail": "Sprain",
    "side": "Right",
    "injury": "Ankle",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
    "long": "Nelson suffered a right ankle sprain during Brooklyn's most recent game against the Pelicans, and he won't be fully healthy in time to contribute in Sunday's contest. Josh Minott will be the next man up for more minutes while Nelson is out."
   },
@@ -1057,7 +1057,7 @@
    "player": "Luke Kennard",
    "team": "PHX",
    "status": "Out",
-   "date": "2026-12-14T10:00Z",
+   "date": "2026-12-14T14:40Z",
    "type": "out",
    "returnDate": "2026-12-16",
    "detail": null,

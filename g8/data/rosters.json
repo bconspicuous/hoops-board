@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T19:44+09:00",
+ "asOf": "2026-12-14T23:55+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -96,15 +96,16 @@
     "Austin Reaves",
     "Kyrie Irving",
     "Michael Porter Jr.",
-    "Jeremiah Fears",
     "AJ Dybantsa",
     "Tyler Herro",
     "OG Anunoby",
     "RJ Barrett",
-    "Jabari Smith Jr."
+    "Jabari Smith Jr.",
+    "John Collins"
    ],
    "ir": [
-    "Norman Powell"
+    "Norman Powell",
+    "Jaren Jackson Jr."
    ],
    "record": {
     "wins": 48,
@@ -120,9 +121,10 @@
     "5": 7,
     "6": 6,
     "7": 6,
-    "8": 5
+    "8": 5,
+    "9": 2
    },
-   "acqTotal": 50
+   "acqTotal": 52
   },
   {
    "name": "Zero Sugar",
@@ -169,7 +171,6 @@
    "espnId": 5,
    "me": false,
    "players": [
-    "Luka Doncic",
     "Donovan Mitchell",
     "Alperen Sengun",
     "Devin Booker",
@@ -181,9 +182,11 @@
     "Jakob Poeltl",
     "Miles Bridges",
     "Daniss Jenkins",
-    "Jalen Smith"
+    "Jalen Smith",
+    "Quentin Grimes"
    ],
    "ir": [
+    "Luka Doncic",
     "Jaylen Brown"
    ],
    "record": {
@@ -200,9 +203,10 @@
     "5": 7,
     "6": 6,
     "7": 5,
-    "8": 1
+    "8": 1,
+    "9": 1
    },
-   "acqTotal": 45
+   "acqTotal": 46
   },
   {
    "name": "Kunhyo's Chokeslam",
@@ -340,6 +344,7 @@
    "Myles Turner",
    "Paul Reed",
    "Norman Powell",
+   "Jaren Jackson Jr.",
    "Chet Holmgren",
    "Franz Wagner",
    "Luka Doncic",
@@ -359,7 +364,6 @@
    "Ty Jerome",
    "Kon Knueppel",
    "Isaiah Hartenstein",
-   "Jaren Jackson Jr.",
    "Jalen Williams",
    "Keegan Murray",
    "Kristaps Porzingis",
