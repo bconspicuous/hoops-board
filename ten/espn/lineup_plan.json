@@ -2,7 +2,7 @@
  "date": "2026-12-13",
  "scoringPeriodId": 55,
  "hash": "5f4303a273",
- "createdKST": "2026-12-14T06:47+09:00",
+ "createdKST": "2026-12-14T13:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -66,8 +66,8 @@
    "name": "Tobias Harris",
    "pro": "SAS",
    "game": true,
-   "inj": "OUT",
-   "out": true
+   "inj": "ACTIVE",
+   "out": false
   },
   {
    "slot": "UTIL",
@@ -127,7 +127,9 @@
  "ir": [
   "Kawhi Leonard"
  ],
- "irReturn": [],
- "playing": 6,
+ "irReturn": [
+  "Kawhi Leonard"
+ ],
+ "playing": 7,
  "status": "planned"
 }
