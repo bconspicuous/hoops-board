@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T23:55+09:00",
+ "asOf": "2026-12-15T06:44+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -226,7 +226,7 @@
     "Kel'el Ware",
     "Andrew Nembhard",
     "Derik Queen",
-    "Fred VanVleet"
+    "Darryn Peterson"
    ],
    "ir": [
     "Anthony Edwards",
@@ -246,9 +246,10 @@
     "5": 1,
     "6": 5,
     "7": 5,
-    "8": 2
+    "8": 2,
+    "9": 1
    },
-   "acqTotal": 29
+   "acqTotal": 30
   },
   {
    "name": "Songpa Park kezhang",
@@ -297,7 +298,6 @@
    "espnId": 8,
    "me": false,
    "players": [
-    "Jayson Tatum",
     "Cooper Flagg",
     "Kevin Durant",
     "Ivica Zubac",
@@ -309,11 +309,12 @@
     "Keyonte George",
     "Coby White",
     "Moussa Diabate",
-    "Bones Hyland"
+    "Bones Hyland",
+    "Daniel Gafford"
    ],
    "ir": [
-    "LaMelo Ball",
-    "Ty Jerome"
+    "Jayson Tatum",
+    "LaMelo Ball"
    ],
    "record": {
     "wins": 51,
@@ -330,9 +331,9 @@
     "6": 1,
     "7": 4,
     "8": 5,
-    "9": 2
+    "9": 3
    },
-   "acqTotal": 33
+   "acqTotal": 34
   }
  ],
  "status": {
@@ -340,10 +341,11 @@
    "Paolo Banchero",
    "Damian Lillard",
    "Jrue Holiday",
+   "Trey Murphy III",
    "De'Aaron Fox",
    "Myles Turner",
    "Paul Reed",
-   "Norman Powell",
+   "RJ Barrett",
    "Jaren Jackson Jr.",
    "Chet Holmgren",
    "Franz Wagner",
@@ -352,25 +354,25 @@
    "Anthony Edwards",
    "Cade Cunningham",
    "Jalen Duren",
+   "Kawhi Leonard",
    "Cameron Boozer",
-   "Dylan Harper",
    "Jalen Johnson",
-   "Tyrese Haliburton",
    "Caleb Wilson",
    "Payton Pritchard",
-   "Paul George",
    "CJ McCollum",
+   "Jayson Tatum",
    "LaMelo Ball",
    "Ty Jerome",
    "Kon Knueppel",
-   "Isaiah Hartenstein",
+   "Fred VanVleet",
+   "Jaime Jaquez Jr.",
    "Jalen Williams",
-   "Keegan Murray",
    "Kristaps Porzingis",
    "Jimmy Butler III",
-   "Neemias Queta",
-   "Collin Murray-Boyles",
+   "Kyle Kuzma",
+   "Mitchell Robinson",
    "Keldon Johnson",
+   "Terrence Shannon Jr.",
    "Shaedon Sharpe",
    "Cason Wallace",
    "Bennedict Mathurin",
@@ -379,14 +381,15 @@
    "Donte DiVincenzo",
    "Nolan Traore",
    "Luguentz Dort",
+   "Bronny James",
    "Bradley Beal",
    "Quenton Jackson",
    "GG Jackson",
    "Miles McBride",
    "Luke Kennard",
    "Dean Wade",
-   "Moritz Wagner",
    "Ben Simmons",
+   "Moritz Wagner",
    "Justin Champagnie",
    "Javonte Green"
   ],
@@ -394,11 +397,16 @@
    "Kyrie Irving",
    "Jalen Brunson",
    "Kyshawn George",
+   "Alperen Sengun",
+   "Dylan Harper",
+   "Tyrese Haliburton",
+   "Joel Embiid",
+   "Isaiah Hartenstein",
+   "Keegan Murray",
    "Draymond Green",
-   "Kyle Kuzma",
-   "Terrence Shannon Jr.",
+   "Collin Murray-Boyles",
    "Dominick Barlow",
-   "Pelle Larsson",
+   "Andre Drummond",
    "Khaman Maluach",
    "Joan Beringer"
   ]
