@@ -1,7 +1,7 @@
 {
- "week": 8,
- "opp": "Gatori Team",
- "acqLeft": 2,
+ "week": 9,
+ "opp": "Kunhyo's Chokeslam",
+ "acqLeft": 7,
  "dropCandidates": [
   "Jeremiah Fears",
   "AJ Dybantsa",
@@ -10,10 +10,10 @@
   "Jabari Smith Jr."
  ],
  "base": {
-  "wk": 6.009,
-  "champ": 0.4495,
-  "p1": 0.4318,
-  "epct": 0.5524
+  "wk": 6.257,
+  "champ": 0.4116,
+  "p1": 0.4716,
+  "epct": 0.5528
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -37,17 +37,17 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Devin Vassell",
-   "addEspnId": 4395630,
+   "add": "Daniel Gafford",
+   "addEspnId": 4278049,
    "addOwner": "FA",
    "drop": "RJ Barrett",
    "ir": null,
-   "weekGain": 0.16,
-   "titleGain": 0.0363,
-   "p1Gain": 0.0907,
-   "epctGain": 0.0065,
-   "addTeam": "SAS",
-   "addPos": "SG,SF",
+   "weekGain": 0.413,
+   "titleGain": 0.0576,
+   "p1Gain": 0.1149,
+   "epctGain": 0.0086,
+   "addTeam": "DAL",
+   "addPos": "C",
    "dropValue": -6.3,
    "status": "proposed",
    "conflicts": [],
@@ -56,26 +56,26 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 24,
-    "min": 31.4
+    "g": 23,
+    "min": 23.5
    },
-   "firstProposedAt": "2026-12-13T10:46:26.246Z"
+   "firstProposedAt": "2026-12-14T10:46:19.873Z"
   },
   {
    "n": 2,
    "kind": "add/drop",
-   "add": "Dejounte Murray",
-   "addEspnId": 3907497,
+   "add": "Day'Ron Sharpe",
+   "addEspnId": 4432194,
    "addOwner": "FA",
-   "drop": "AJ Dybantsa",
+   "drop": "OG Anunoby",
    "ir": null,
-   "weekGain": 0.325,
-   "titleGain": 0.0116,
-   "p1Gain": 0.0593,
-   "epctGain": 0.0041,
-   "addTeam": "NOR",
-   "addPos": "PG,SG",
-   "dropValue": -3.12,
+   "weekGain": 0.319,
+   "titleGain": 0.0212,
+   "p1Gain": 0.0446,
+   "epctGain": 0.0031,
+   "addTeam": "BKN",
+   "addPos": "C",
+   "dropValue": -1.57,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -83,51 +83,82 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 11,
-    "min": 29.2
+    "g": 24,
+    "min": 25.3
    },
-   "firstProposedAt": "2026-12-13T10:46:26.246Z"
+   "firstProposedAt": "2026-12-14T10:46:19.873Z"
+  },
+  {
+   "n": 3,
+   "kind": "add/drop",
+   "add": "Kevin Porter Jr.",
+   "addEspnId": 4397140,
+   "addOwner": "FA",
+   "drop": "Jeremiah Fears",
+   "ir": null,
+   "weekGain": 0.158,
+   "titleGain": 0.0252,
+   "p1Gain": 0.0468,
+   "epctGain": 0.003,
+   "addTeam": "MIL",
+   "addPos": "PG,SG",
+   "dropValue": -4.66,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 4,
+    "min": 16.5
+   },
+   "firstProposedAt": "2026-12-14T10:46:19.873Z"
   }
  ],
  "screened": [
   {
-   "add": "Devin Vassell",
+   "add": "Daniel Gafford",
    "drop": "RJ Barrett",
    "ir": null,
-   "wk": 0.16,
-   "title": 0.0363
+   "wk": 0.413,
+   "title": 0.0576
   },
   {
-   "add": "Dejounte Murray",
-   "drop": "AJ Dybantsa",
-   "ir": null,
-   "wk": 0.325,
-   "title": 0.0116
-  },
-  {
-   "add": "Reed Sheppard",
+   "add": "Day'Ron Sharpe",
    "drop": "OG Anunoby",
    "ir": null,
-   "wk": 0.286,
-   "title": -0.0035
+   "wk": 0.319,
+   "title": 0.0212
   },
   {
-   "add": "Alex Caruso",
+   "add": "Kevin Porter Jr.",
    "drop": "Jeremiah Fears",
    "ir": null,
-   "wk": 0.07,
-   "title": 0.0142
+   "wk": 0.158,
+   "title": 0.0252
   },
   {
    "add": "Tre Jones",
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "wk": 0.024,
+   "title": -0.0023
+  },
+  {
+   "add": "Dejounte Murray",
    "drop": "Jabari Smith Jr.",
    "ir": null,
-   "wk": 0.192,
-   "title": -0.0215
+   "wk": 0.077,
+   "title": -0.0194
   }
  ],
- "createdAt": "2026-12-14T04:46:05.725Z",
- "id": "20261214T0446",
+ "createdAt": "2026-12-14T10:46:19.873Z",
+ "id": "20261214T1046",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jeremiah Fears|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell",
- "newItems": []
+ "newItems": [
+  1,
+  2,
+  3
+ ]
 }

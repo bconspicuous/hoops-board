@@ -1,7 +1,9 @@
-# 로스터 이동 제안 · 8주차 vs Gatori Team · 이번 주 남은 영입 2회 · 기준: 프로젝션 오차 보정(실제 기록 반영)
-1. 영입 Devin Vassell(SAS SG,SF) / 방출 RJ Barrett — 이번 주 +0.16승 · 우승 +3.6%p · 1위 +9.1%p [proposed]
-2. 영입 Dejounte Murray(NOR PG,SG) / 방출 AJ Dybantsa — 이번 주 +0.33승 · 우승 +1.2%p · 1위 +5.9%p [proposed]
-   1번 Devin Vassell 상태: 정상 · 올 시즌 24경기 31.4분
-   2번 Dejounte Murray 상태: 정상 · 올 시즌 11경기 29.2분
+# 로스터 이동 제안 · 9주차 vs Kunhyo's Chokeslam · 이번 주 남은 영입 7회 · 기준: 프로젝션 오차 보정(실제 기록 반영)
+1. 영입 Daniel Gafford(DAL C) / 방출 RJ Barrett — 이번 주 +0.41승 · 우승 +5.8%p · 1위 +11.5%p [proposed]
+2. 영입 Day'Ron Sharpe(BKN C) / 방출 OG Anunoby — 이번 주 +0.32승 · 우승 +2.1%p · 1위 +4.5%p [proposed]
+3. 영입 Kevin Porter Jr.(MIL PG,SG) / 방출 Jeremiah Fears — 이번 주 +0.16승 · 우승 +2.5%p · 1위 +4.7%p [proposed]
+   1번 Daniel Gafford 상태: 정상 · 올 시즌 23경기 23.5분
+   2번 Day'Ron Sharpe 상태: 정상 · 올 시즌 24경기 25.3분
+   3번 Kevin Porter Jr. 상태: 정상 · 올 시즌 4경기 16.5분
 
 보호(방출 후보 제외): Shai Gilgeous-Alexander, Anthony Davis, Karl-Anthony Towns, James Harden, Kyrie Irving, Austin Reaves, Tyler Herro, Michael Porter Jr.
