@@ -1,16 +1,16 @@
 {
- "date": "2026-12-13",
- "scoringPeriodId": 55,
- "hash": "5f4303a273",
- "createdKST": "2026-12-14T13:48+09:00",
+ "date": "2026-12-14",
+ "scoringPeriodId": 56,
+ "hash": "fae91cdc32",
+ "createdKST": "2026-12-14T19:49+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
   {
    "slot": "PG",
    "cur": "PG",
-   "name": "Andrew Nembhard",
-   "pro": "IND",
+   "name": "Kingston Flemings",
+   "pro": "ATL",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -45,17 +45,17 @@
   {
    "slot": "C",
    "cur": "C",
-   "name": "Isaiah Hartenstein",
-   "pro": "OKC",
+   "name": "Joel Embiid",
+   "pro": "PHI",
    "game": true,
-   "inj": "OUT",
-   "out": true
+   "inj": "ACTIVE",
+   "out": false
   },
   {
    "slot": "G",
    "cur": "G",
-   "name": "Isaiah Joe",
-   "pro": "DET",
+   "name": "Bones Hyland",
+   "pro": "MIN",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -63,8 +63,8 @@
   {
    "slot": "F",
    "cur": "F",
-   "name": "Tobias Harris",
-   "pro": "SAS",
+   "name": "Kawhi Leonard",
+   "pro": "TOR",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -72,8 +72,8 @@
   {
    "slot": "UTIL",
    "cur": "UTIL",
-   "name": "Ivica Zubac",
-   "pro": "IND",
+   "name": "Jonathan Kuminga",
+   "pro": "MIN",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -81,9 +81,9 @@
   {
    "slot": "UTIL",
    "cur": "UTIL",
-   "name": "Joel Embiid",
-   "pro": "PHI",
-   "game": false,
+   "name": "Josh Hart",
+   "pro": "NYK",
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
@@ -99,8 +99,8 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Jonathan Kuminga",
-   "pro": "MIN",
+   "name": "Ivica Zubac",
+   "pro": "IND",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -108,8 +108,8 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Josh Hart",
-   "pro": "NYK",
+   "name": "Andrew Nembhard",
+   "pro": "IND",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -117,19 +117,17 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Bones Hyland",
-   "pro": "MIN",
+   "name": "Isaiah Hartenstein",
+   "pro": "OKC",
    "game": false,
-   "inj": "ACTIVE",
-   "out": false
+   "inj": "OUT",
+   "out": true
   }
  ],
  "ir": [
-  "Kawhi Leonard"
+  "Chet Holmgren"
  ],
- "irReturn": [
-  "Kawhi Leonard"
- ],
- "playing": 7,
+ "irReturn": [],
+ "playing": 9,
  "status": "planned"
 }
