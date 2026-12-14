@@ -1,59 +1,79 @@
 {
- "planId": "2026-12-10T2145Z",
+ "planId": "2026-12-14T1046Z",
  "mode": "dry",
- "date": "2026-12-10",
- "at": "2026-12-10T16:46-05:00",
+ "date": "2026-12-14",
+ "at": "2026-12-14T05:47-05:00",
  "moves": [
   {
    "name": "Shai Gilgeous-Alexander",
    "from": "PG",
-   "to": "UTIL"
+   "to": "BE"
   },
   {
    "name": "James Harden",
-   "from": "BE",
-   "to": "SG"
-  },
-  {
-   "name": "Austin Reaves",
-   "from": "SG",
-   "to": "G"
-  },
-  {
-   "name": "Kyrie Irving",
-   "from": "G",
-   "to": "UTIL"
-  },
-  {
-   "name": "Jeremiah Fears",
    "from": "UTIL",
    "to": "BE"
   },
   {
+   "name": "Austin Reaves",
+   "from": "UTIL",
+   "to": "G"
+  },
+  {
+   "name": "Kyrie Irving",
+   "from": "BE",
+   "to": "PG"
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "from": "SF",
+   "to": "UTIL"
+  },
+  {
+   "name": "Jeremiah Fears",
+   "from": "G",
+   "to": "UTIL"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "from": "BE",
+   "to": "SF"
+  },
+  {
    "name": "Tyler Herro",
    "from": "UTIL",
-   "to": "PG"
+   "to": "SG"
+  },
+  {
+   "name": "OG Anunoby",
+   "from": "BE",
+   "to": "UTIL"
+  },
+  {
+   "name": "RJ Barrett",
+   "from": "SG",
+   "to": "BE"
   }
  ],
  "skipped": [],
  "ok": true,
- "scoringPeriodId": 52,
+ "scoringPeriodId": 56,
  "finalLineup": [
   [
    "PG",
-   "Tyler Herro"
+   "Kyrie Irving"
   ],
   [
    "SG",
-   "James Harden"
+   "Tyler Herro"
   ],
   [
    "SF",
-   "Michael Porter Jr."
+   "AJ Dybantsa"
   ],
   [
    "PF",
-   "Anthony Davis"
+   "Jabari Smith Jr."
   ],
   [
    "C",
@@ -65,39 +85,35 @@
   ],
   [
    "F",
-   "AJ Dybantsa"
+   "Anthony Davis"
   ],
   [
    "UTIL",
-   "Shai Gilgeous-Alexander"
+   "Michael Porter Jr."
   ],
   [
    "UTIL",
-   "Kyrie Irving"
+   "Jeremiah Fears"
   ],
   [
    "UTIL",
-   "Jabari Smith Jr."
+   "OG Anunoby"
   ],
   [
    "BE",
-   "Jeremiah Fears"
+   "Shai Gilgeous-Alexander"
+  ],
+  [
+   "BE",
+   "James Harden"
   ],
   [
    "BE",
    "RJ Barrett"
   ],
   [
-   "BE",
-   "Dejounte Murray"
-  ],
-  [
    "IR",
    "Norman Powell"
-  ],
-  [
-   "IR",
-   "OG Anunoby"
   ]
  ],
  "note": "dry run — nothing written"
