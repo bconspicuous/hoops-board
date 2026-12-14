@@ -1,19 +1,19 @@
 {
  "week": 9,
  "opp": "Kunhyo's Chokeslam",
- "acqLeft": 7,
+ "acqLeft": 5,
  "dropCandidates": [
-  "Jeremiah Fears",
   "AJ Dybantsa",
   "OG Anunoby",
   "RJ Barrett",
-  "Jabari Smith Jr."
+  "Jabari Smith Jr.",
+  "John Collins"
  ],
  "base": {
-  "wk": 6.257,
-  "champ": 0.4116,
-  "p1": 0.4716,
-  "epct": 0.5528
+  "wk": 6.792,
+  "champ": 0.4537,
+  "p1": 0.5661,
+  "epct": 0.5619
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -26,27 +26,34 @@
   "Michael Porter Jr."
  ],
  "droppable": [
-  "Jeremiah Fears",
   "AJ Dybantsa",
   "OG Anunoby",
   "RJ Barrett",
-  "Jabari Smith Jr."
+  "Jabari Smith Jr.",
+  "John Collins"
  ],
- "flags": [],
+ "flags": [
+  {
+   "kind": "ir-ineligible",
+   "player": "Norman Powell",
+   "status": "정상",
+   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
+  }
+ ],
  "items": [
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Daniel Gafford",
-   "addEspnId": 4278049,
+   "add": "Robert Williams III",
+   "addEspnId": 4066211,
    "addOwner": "FA",
    "drop": "RJ Barrett",
    "ir": null,
-   "weekGain": 0.413,
-   "titleGain": 0.0576,
-   "p1Gain": 0.1149,
-   "epctGain": 0.0086,
-   "addTeam": "DAL",
+   "weekGain": 0.377,
+   "titleGain": 0.0755,
+   "p1Gain": 0.1225,
+   "epctGain": 0.0079,
+   "addTeam": "POR",
    "addPos": "C",
    "dropValue": -6.3,
    "status": "proposed",
@@ -56,25 +63,25 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 23,
-    "min": 23.5
+    "g": 19,
+    "min": 16.5
    },
-   "firstProposedAt": "2026-12-14T10:46:19.873Z"
+   "firstProposedAt": "2026-12-14T21:46:16.966Z"
   },
   {
    "n": 2,
    "kind": "add/drop",
-   "add": "Day'Ron Sharpe",
-   "addEspnId": 4432194,
+   "add": "Alex Sarr",
+   "addEspnId": 5160992,
    "addOwner": "FA",
    "drop": "OG Anunoby",
    "ir": null,
-   "weekGain": 0.319,
-   "titleGain": 0.0212,
-   "p1Gain": 0.0446,
-   "epctGain": 0.0031,
-   "addTeam": "BKN",
-   "addPos": "C",
+   "weekGain": 0.285,
+   "titleGain": 0.0398,
+   "p1Gain": 0.0386,
+   "epctGain": 0.0038,
+   "addTeam": "WAS",
+   "addPos": "PF,C",
    "dropValue": -1.57,
    "status": "proposed",
    "conflicts": [],
@@ -84,25 +91,25 @@
     "returnDate": null,
     "report": null,
     "g": 24,
-    "min": 25.3
+    "min": 26.3
    },
-   "firstProposedAt": "2026-12-14T10:46:19.873Z"
+   "firstProposedAt": "2026-12-14T21:46:16.966Z"
   },
   {
    "n": 3,
    "kind": "add/drop",
-   "add": "Kevin Porter Jr.",
-   "addEspnId": 4397140,
+   "add": "Matisse Thybulle",
+   "addEspnId": 3907498,
    "addOwner": "FA",
-   "drop": "Jeremiah Fears",
+   "drop": "John Collins",
    "ir": null,
-   "weekGain": 0.158,
-   "titleGain": 0.0252,
-   "p1Gain": 0.0468,
-   "epctGain": 0.003,
-   "addTeam": "MIL",
-   "addPos": "PG,SG",
-   "dropValue": -4.66,
+   "weekGain": 0.109,
+   "titleGain": 0.0275,
+   "p1Gain": -0.0112,
+   "epctGain": 0.0007,
+   "addTeam": "LAL",
+   "addPos": "SF",
+   "dropValue": -4.14,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -110,55 +117,79 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 4,
-    "min": 16.5
+    "g": 24,
+    "min": 24
    },
-   "firstProposedAt": "2026-12-14T10:46:19.873Z"
+   "firstProposedAt": "2026-12-14T21:46:16.966Z"
+  },
+  {
+   "n": 4,
+   "kind": "activate",
+   "ir": "Norman Powell",
+   "drop": "RJ Barrett",
+   "weekGain": -0.058,
+   "titleGain": 0.0103,
+   "p1Gain": 0.0232,
+   "epctGain": 0.0024,
+   "dropValue": -6.3,
+   "status": "proposed",
+   "note": "IR 복귀(상태 정상)",
+   "addHealth": null,
+   "irHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 14,
+    "min": 29.3
+   },
+   "firstProposedAt": "2026-12-14T21:46:16.966Z"
   }
  ],
  "screened": [
   {
-   "add": "Daniel Gafford",
+   "add": "Robert Williams III",
    "drop": "RJ Barrett",
    "ir": null,
-   "wk": 0.413,
-   "title": 0.0576
+   "wk": 0.377,
+   "title": 0.0755
   },
   {
-   "add": "Day'Ron Sharpe",
+   "add": "Alex Sarr",
    "drop": "OG Anunoby",
    "ir": null,
-   "wk": 0.319,
-   "title": 0.0212
+   "wk": 0.285,
+   "title": 0.0398
+  },
+  {
+   "add": "Matisse Thybulle",
+   "drop": "John Collins",
+   "ir": null,
+   "wk": 0.109,
+   "title": 0.0275
   },
   {
    "add": "Kevin Porter Jr.",
-   "drop": "Jeremiah Fears",
-   "ir": null,
-   "wk": 0.158,
-   "title": 0.0252
-  },
-  {
-   "add": "Tre Jones",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.024,
+   "wk": 0.01,
    "title": -0.0023
   },
   {
-   "add": "Dejounte Murray",
+   "add": "P.J. Washington",
    "drop": "Jabari Smith Jr.",
    "ir": null,
-   "wk": 0.077,
-   "title": -0.0194
+   "wk": 0.045,
+   "title": -0.0131
   }
  ],
- "createdAt": "2026-12-14T10:46:19.873Z",
- "id": "20261214T1046",
- "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jeremiah Fears|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Norman Powell",
+ "createdAt": "2026-12-14T21:46:16.966Z",
+ "id": "20261214T2146",
+ "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|John Collins|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Jaren Jackson Jr.|Norman Powell",
  "newItems": [
   1,
   2,
-  3
+  3,
+  4
  ]
 }
