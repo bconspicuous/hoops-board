@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T13:45+09:00",
+ "asOf": "2026-12-14T19:45+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -16,26 +16,26 @@
     "Stephon Castle",
     "Darius Garland",
     "Brandin Podziemski",
-    "Ace Bailey",
     "Rudy Gobert",
     "Jeremiah Fears",
     "Coby White",
     "Day'Ron Sharpe",
-    "Danny Wolf"
+    "Danny Wolf",
+    "Anthony Black"
    ],
    "ir": [
-    "Draymond Green"
+    "Jaren Jackson Jr."
    ],
    "record": {
-    "wins": 37,
-    "losses": 40,
+    "wins": 46,
+    "losses": 42,
     "ties": 0,
-    "percentage": 0.4805194805194805
+    "percentage": 0.5227272727272727
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 34,
-    "drops": 33,
+    "acquisitions": 35,
+    "drops": 34,
     "matchupAcquisitionTotals": {
      "1": 2,
      "2": 3,
@@ -45,11 +45,11 @@
      "6": 1,
      "7": 5,
      "8": 4,
-     "9": 1
+     "9": 2
     },
     "misc": 0,
-    "moveToActive": 285,
-    "moveToIR": 7,
+    "moveToActive": 290,
+    "moveToIR": 8,
     "paid": 0.0,
     "teamCharges": 0.0,
     "trades": 1
@@ -79,10 +79,10 @@
     "Paolo Banchero"
    ],
    "record": {
-    "wins": 48,
-    "losses": 28,
+    "wins": 56,
+    "losses": 31,
     "ties": 1,
-    "percentage": 0.6298701298701299
+    "percentage": 0.6420454545454546
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -99,7 +99,7 @@
      "8": 3
     },
     "misc": 0,
-    "moveToActive": 164,
+    "moveToActive": 166,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -123,22 +123,22 @@
     "Kyshawn George",
     "Cedric Coward",
     "Aday Mara",
-    "Ajay Mitchell",
-    "Daniss Jenkins"
+    "Daniss Jenkins",
+    "Charles Bassey"
    ],
    "ir": [
     "Cameron Boozer"
    ],
    "record": {
-    "wins": 45,
-    "losses": 29,
+    "wins": 53,
+    "losses": 32,
     "ties": 3,
-    "percentage": 0.6038961038961039
+    "percentage": 0.6193181818181818
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 37,
-    "drops": 36,
+    "acquisitions": 38,
+    "drops": 37,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 5,
@@ -147,10 +147,11 @@
      "5": 3,
      "6": 5,
      "7": 4,
-     "8": 4
+     "8": 4,
+     "9": 1
     },
     "misc": 0,
-    "moveToActive": 242,
+    "moveToActive": 250,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -167,7 +168,6 @@
     "Domantas Sabonis",
     "Devin Booker",
     "Pascal Siakam",
-    "Franz Wagner",
     "Zion Williamson",
     "Darius Acuff Jr.",
     "Jalen Smith",
@@ -175,16 +175,17 @@
     "Tristan da Silva",
     "Peyton Watson",
     "Ja Morant",
+    "De'Aaron Fox",
     "Duncan Robinson"
    ],
    "ir": [
-    "De'Aaron Fox"
+    "Franz Wagner"
    ],
    "record": {
-    "wins": 43,
-    "losses": 32,
-    "ties": 2,
-    "percentage": 0.5714285714285714
+    "wins": 50,
+    "losses": 34,
+    "ties": 4,
+    "percentage": 0.5909090909090909
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -214,7 +215,7 @@
    "espnId": 5,
    "me": false,
    "players": [
-    "Tyrese Haliburton",
+    "Luka Doncic",
     "Derrick White",
     "Walker Kessler",
     "Donovan Clingan",
@@ -229,13 +230,13 @@
     "Reed Sheppard"
    ],
    "ir": [
-    "Luka Doncic"
+    "Tyrese Haliburton"
    ],
    "record": {
-    "wins": 52,
-    "losses": 25,
+    "wins": 54,
+    "losses": 34,
     "ties": 0,
-    "percentage": 0.6753246753246753
+    "percentage": 0.6136363636363636
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -275,21 +276,21 @@
     "Mikal Bridges",
     "Lauri Markkanen",
     "Jared McCain",
-    "De'Andre Hunter"
+    "Cameron Johnson"
    ],
    "ir": [
     "Cade Cunningham"
    ],
    "record": {
-    "wins": 27,
-    "losses": 49,
-    "ties": 1,
-    "percentage": 0.35714285714285715
+    "wins": 31,
+    "losses": 54,
+    "ties": 3,
+    "percentage": 0.3693181818181818
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 33,
-    "drops": 32,
+    "acquisitions": 34,
+    "drops": 33,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 1,
@@ -298,10 +299,11 @@
      "5": 7,
      "6": 5,
      "7": 3,
-     "8": 7
+     "8": 7,
+     "9": 1
     },
     "misc": 0,
-    "moveToActive": 177,
+    "moveToActive": 180,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -332,10 +334,10 @@
     "Anthony Edwards"
    ],
    "record": {
-    "wins": 31,
-    "losses": 42,
+    "wins": 34,
+    "losses": 50,
     "ties": 4,
-    "percentage": 0.42857142857142855
+    "percentage": 0.4090909090909091
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -365,6 +367,7 @@
    "espnId": 8,
    "me": true,
    "players": [
+    "Kawhi Leonard",
     "Ivica Zubac",
     "Andrew Nembhard",
     "Paul George",
@@ -374,19 +377,18 @@
     "Jonathan Kuminga",
     "Josh Hart",
     "RJ Barrett",
-    "Isaiah Joe",
     "Bones Hyland",
-    "Tobias Harris",
-    "Tari Eason"
+    "Tari Eason",
+    "Kingston Flemings"
    ],
    "ir": [
-    "Kawhi Leonard"
+    "Chet Holmgren"
    ],
    "record": {
-    "wins": 29,
-    "losses": 48,
+    "wins": 32,
+    "losses": 56,
     "ties": 0,
-    "percentage": 0.37662337662337664
+    "percentage": 0.36363636363636365
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -404,7 +406,7 @@
      "9": 2
     },
     "misc": 0,
-    "moveToActive": 189,
+    "moveToActive": 194,
     "moveToIR": 14,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -435,10 +437,10 @@
     "LaMelo Ball"
    ],
    "record": {
-    "wins": 31,
-    "losses": 44,
-    "ties": 2,
-    "percentage": 0.4155844155844156
+    "wins": 33,
+    "losses": 51,
+    "ties": 4,
+    "percentage": 0.3977272727272727
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -485,10 +487,10 @@
     "Caleb Wilson"
    ],
    "record": {
-    "wins": 33,
-    "losses": 39,
-    "ties": 5,
-    "percentage": 0.461038961038961
+    "wins": 38,
+    "losses": 43,
+    "ties": 7,
+    "percentage": 0.4715909090909091
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -514,6 +516,7 @@
  ],
  "status": {
   "O": [
+   "Jaren Jackson Jr.",
    "Paolo Banchero",
    "Cameron Boozer",
    "Franz Wagner",
@@ -528,6 +531,7 @@
    "Payton Pritchard",
    "Paul George",
    "Isaiah Hartenstein",
+   "Chet Holmgren",
    "Jalen Johnson",
    "LaMelo Ball",
    "Damian Lillard",
@@ -573,11 +577,11 @@
    "Yanic Konan Niederhauser"
   ],
   "DTD": [
-   "Draymond Green",
    "Jalen Brunson",
    "Kyrie Irving",
    "Kyshawn George",
    "Dominick Barlow",
+   "Draymond Green",
    "Kyle Kuzma",
    "Terrence Shannon Jr.",
    "Pelle Larsson",

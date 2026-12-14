@@ -1,194 +1,226 @@
 {
- "asOf": "2026-12-14T13:45+09:00",
+ "asOf": "2026-12-14T19:45+09:00",
  "me": {
   "abbr": "GTD",
   "name": "Garak Twindragons",
   "me": true,
-  "rec": "29-48-0",
-  "pct": 0.37662337662337664,
-  "ec": 0.38716585666366565,
-  "W": 92.873,
-  "L": 144.9833,
-  "T": 4.1437,
-  "p4": 0.0001,
-  "champ": 0.0001,
-  "avgRank": 9.3976,
-  "p4v2": 0.0001,
-  "Wv2": 92.9042,
-  "projRank": 10,
-  "curRank": 9,
-  "planW": 114.05375,
-  "planRank": 6
+  "rec": "32-56-0",
+  "pct": 0.36363636363636365,
+  "ec": 0.40371040840244715,
+  "W": 96.7242,
+  "L": 141.7315,
+  "T": 3.5443,
+  "p4": 0.0003,
+  "champ": 0,
+  "avgRank": 9.0743,
+  "p4v2": 0.0002,
+  "Wv2": 96.6826,
+  "projRank": 9,
+  "curRank": 10,
+  "planW": 108.040375,
+  "planRank": 7
  },
  "week": {
   "v1": {
-   "opp": "SONG",
-   "oppName": "Kfinco_ThePianist",
-   "record": "3-8-0",
-   "win": 0.051027777561487984,
-   "lose": 0.9122234435401319,
+   "opp": "GGAM",
+   "oppName": "Garibong CHaRdaddy",
+   "record": "0-0-11",
+   "win": 0.06497591053200602,
+   "lose": 0.9131019510090852,
    "cats": {
-    "FG": 9,
-    "FT": 29,
-    "TPM": 13,
-    "REB": 91,
-    "AST": 21,
-    "STL": 18,
-    "BLK": 0,
-    "TO": 100,
-    "DD": 31,
-    "PTS": 1,
-    "TW": 75
+    "FG": 28,
+    "FT": 40,
+    "TPM": 4,
+    "REB": 69,
+    "AST": 2,
+    "STL": 12,
+    "BLK": 33,
+    "TO": 90,
+    "DD": 59,
+    "PTS": 0,
+    "TW": 33
    }
   },
   "v2": {
-   "opp": "SONG",
-   "oppName": "Kfinco_ThePianist",
-   "record": "3-8-0",
-   "win": 0.05127316965304487,
-   "lose": 0.9118496050620891,
+   "opp": "GGAM",
+   "oppName": "Garibong CHaRdaddy",
+   "record": "0-0-11",
+   "win": 0.061186399795856036,
+   "lose": 0.9178191633850847,
    "cats": {
-    "FG": 8,
-    "FT": 30,
-    "TPM": 14,
-    "REB": 91,
-    "AST": 21,
-    "STL": 19,
-    "BLK": 0,
-    "TO": 100,
-    "DD": 30,
-    "PTS": 1,
-    "TW": 75
+    "FG": 27,
+    "FT": 40,
+    "TPM": 4,
+    "REB": 68,
+    "AST": 2,
+    "STL": 13,
+    "BLK": 32,
+    "TO": 90,
+    "DD": 57,
+    "PTS": 0,
+    "TW": 33
    }
   },
-  "remDays": 1,
+  "remDays": 7,
   "base": {
-   "e": 3.880806197448512,
-   "win": 0.051027777561487984,
-   "tie": 0.03674877889838024,
+   "e": 3.703542687470803,
+   "win": 0.06497591053200602,
+   "tie": 0.02192213845890891,
    "per": {
-    "FG": 0.0866337431194879,
-    "FT": 0.2938052374640432,
-    "TPM": 0.13242131076499292,
-    "REB": 0.9117297074116102,
-    "AST": 0.20989645323650297,
-    "STL": 0.18404044287120386,
-    "BLK": 0.0006356889021711942,
-    "TO": 0.9976562768812491,
-    "DD": 0.30736094469462455,
-    "PTS": 0.0053780639522245655,
-    "TW": 0.751248328150401
+    "FG": 0.28329395276463804,
+    "FT": 0.4001704589483568,
+    "TPM": 0.04167321442503158,
+    "REB": 0.6856064004732589,
+    "AST": 0.0208299138459348,
+    "STL": 0.123236510614532,
+    "BLK": 0.3292233826966171,
+    "TO": 0.9037946108768478,
+    "DD": 0.5886769263248222,
+    "PTS": 0.0006474299756352719,
+    "TW": 0.32638988652512857
    }
   },
-  "nowMove": null,
+  "nowMove": {
+   "moves": [
+    {
+     "drop": "RJ Barrett",
+     "add": "Paul Reed",
+     "team": "DET",
+     "g": 4,
+     "gDrop": 4
+    },
+    {
+     "drop": "Jonathan Kuminga",
+     "add": "Matisse Thybulle",
+     "team": "LAL",
+     "g": 4,
+     "gDrop": 3
+    }
+   ],
+   "e": 4.559690674177077,
+   "win": 0.21242214065007947,
+   "per": {
+    "FG": 0.3420942553223847,
+    "FT": 0.6113418857521791,
+    "TPM": 0.03372580029218569,
+    "REB": 0.7754549621448125,
+    "AST": 0.01017841144324938,
+    "STL": 0.37158047956149665,
+    "BLK": 0.5430996451191313,
+    "TO": 0.8980151336315749,
+    "DD": 0.5858966333754527,
+    "PTS": 0.0002562091841166736,
+    "TW": 0.3880472583504935
+   }
+  },
   "alts": [
    {
     "moves": [
      {
-      "drop": "Tobias Harris",
-      "add": "Alex Caruso",
-      "team": "OKC",
-      "g": 1,
-      "gDrop": 1
+      "drop": "RJ Barrett",
+      "add": "Paul Reed",
+      "team": "DET",
+      "g": 4,
+      "gDrop": 4
      }
     ],
-    "e": 4.209110028680355,
-    "win": 0.09883952768747087,
+    "e": 4.191584314673659,
+    "win": 0.13201154682968289,
     "per": {
-     "FG": 0.09797850304924238,
-     "FT": 0.357085030264023,
-     "TPM": 0.18174006436484508,
-     "REB": 0.9237339187767365,
-     "AST": 0.3268194468963415,
-     "STL": 0.23871874912410584,
-     "BLK": 0.0005306458779560375,
-     "TO": 0.9973345255023789,
-     "DD": 0.30736094469462455,
-     "PTS": 0.01059388593243804,
-     "TW": 0.7672143141976637
+     "FG": 0.33737708537126876,
+     "FT": 0.5093789503630313,
+     "TPM": 0.02709654679398088,
+     "REB": 0.7971386762804304,
+     "AST": 0.013615853068750128,
+     "STL": 0.19976463086343432,
+     "BLK": 0.46108806439245853,
+     "TO": 0.9020209769651422,
+     "DD": 0.5937187929799425,
+     "PTS": 0.0003894965968312958,
+     "TW": 0.3499952409983884
     }
    },
    {
     "moves": [
      {
       "drop": "RJ Barrett",
-      "add": "Alex Caruso",
-      "team": "OKC",
-      "g": 1,
-      "gDrop": 1
+      "add": "Goga Bitadze",
+      "team": "ORL",
+      "g": 4,
+      "gDrop": 4
      }
     ],
-    "e": 4.1830956764111065,
-    "win": 0.09257019935617129,
+    "e": 4.219881954890198,
+    "win": 0.12964247332249149,
     "per": {
-     "FG": 0.08448977013603365,
-     "FT": 0.3739458120601309,
-     "TPM": 0.1776962982351657,
-     "REB": 0.9228090491875854,
-     "AST": 0.2563701880022688,
-     "STL": 0.2880540182275364,
-     "BLK": 0.0014300378171987482,
-     "TO": 0.9956510613313881,
-     "DD": 0.29534120277742326,
-     "PTS": 0.0049778721741775556,
-     "TW": 0.7823303664621977
+     "FG": 0.32395102210522314,
+     "FT": 0.47257590081828366,
+     "TPM": 0.021518465230274564,
+     "REB": 0.8326714081840016,
+     "AST": 0.009153868517538744,
+     "STL": 0.13456349515989102,
+     "BLK": 0.6112654838450691,
+     "TO": 0.9119083321464359,
+     "DD": 0.5636553241614565,
+     "PTS": 0.0001733623213574509,
+     "TW": 0.3384452924006659
     }
    },
    {
     "moves": [
      {
-      "drop": "Tobias Harris",
-      "add": "Jamal Shead",
-      "team": "TOR",
-      "g": 1,
-      "gDrop": 1
+      "drop": "RJ Barrett",
+      "add": "Wendell Carter Jr.",
+      "team": "ORL",
+      "g": 4,
+      "gDrop": 4
      }
     ],
-    "e": 4.169684729210999,
-    "win": 0.09158347644655987,
+    "e": 4.187101876630319,
+    "win": 0.12646661642056722,
     "per": {
-     "FG": 0.08620899234003893,
-     "FT": 0.341614399855197,
-     "TPM": 0.13985989937189275,
-     "REB": 0.8992635432954428,
-     "AST": 0.4332261786778349,
-     "STL": 0.19475225414728925,
-     "BLK": 0.00020495998790509562,
-     "TO": 0.997502146704139,
-     "DD": 0.3232372732425641,
-     "PTS": 0.007938035486793726,
-     "TW": 0.7458770461019012
+     "FG": 0.3307190418685371,
+     "FT": 0.5023329130139722,
+     "TPM": 0.03449075434786175,
+     "REB": 0.8456810082019257,
+     "AST": 0.01025516864361714,
+     "STL": 0.1614477831776039,
+     "BLK": 0.44371561561248823,
+     "TO": 0.9043131674407967,
+     "DD": 0.6152701151411757,
+     "PTS": 0.00043101678167473123,
+     "TW": 0.3384452924006659
     }
    }
   ]
  },
  "plans": {
   "rec": {
-   "p4": 0.134875,
-   "champ": 0.001375,
-   "used": 31,
-   "W": 114.05375,
-   "L": 124.165125
+   "p4": 0.02025,
+   "champ": 0.00075,
+   "used": 28,
+   "W": 108.040375,
+   "L": 130.532
   },
   "c2": {
-   "p4": 0.10925,
-   "champ": 0.001875,
-   "used": 29,
-   "W": 113.253,
-   "L": 125.022875
+   "p4": 0.020625,
+   "champ": 0.00025,
+   "used": 27,
+   "W": 107.767125,
+   "L": 130.870875
   },
   "free": {
-   "p4": 0.16775,
-   "champ": 0.00225,
+   "p4": 0.04025,
+   "champ": 0.0015,
    "used": 31,
-   "W": 115.1175,
-   "L": 123.161375
+   "W": 109.78925,
+   "L": 128.842875
   }
  },
  "base": {
-  "W": 82.546,
-  "L": 155.4495,
-  "T": 4.0045,
+  "W": 89.583125,
+  "L": 148.91625,
+  "T": 3.500625,
   "p4": 0,
   "champ": 0,
   "p1": 0,
@@ -197,85 +229,15 @@
    0,
    0,
    0,
-   0,
    0.000125,
-   0.001125,
-   0.007875,
-   0.08275,
-   0.908125
+   0.00175,
+   0.0105,
+   0.04675,
+   0.214625,
+   0.72625
   ]
  },
  "next": [
-  {
-   "week": 9,
-   "start": "2026-12-14",
-   "opp": "GGAM",
-   "oppName": "Garibong CHaRdaddy",
-   "moves": [
-    {
-     "drop": "RJ Barrett",
-     "add": "Julian Champagnie",
-     "g": 4,
-     "gDrop": 4,
-     "gain": 0.5021247681099927
-    },
-    {
-     "drop": "Andrew Nembhard",
-     "add": "Wendell Carter Jr.",
-     "g": 4,
-     "gDrop": 3,
-     "gain": 0.4912368194028547
-    }
-   ],
-   "nMoves": 2,
-   "before": 3.6862435712006754,
-   "after": 4.679605158713523,
-   "perBefore": {
-    "FG": 0.31740313064792786,
-    "FT": 0.241335888425388,
-    "TPM": 0.1541112889649061,
-    "REB": 0.4251653558697406,
-    "AST": 0.04341583957051637,
-    "STL": 0.16001374941042623,
-    "BLK": 0.46323248925695554,
-    "TO": 0.8736663031446945,
-    "DD": 0.5086830148313011,
-    "PTS": 0.0012446651107091977,
-    "TW": 0.49797184596810934
-   },
-   "winBefore": 0.07620107588900789,
-   "winAfter": 0.24280895928011142,
-   "per": {
-    "FG": 0.3936419795059549,
-    "FT": 0.3082564298076524,
-    "TPM": 0.2700505142720626,
-    "REB": 0.801239616625598,
-    "AST": 0.007602545111840997,
-    "STL": 0.24175469732312743,
-    "BLK": 0.6635115622546872,
-    "TO": 0.9026160594686894,
-    "DD": 0.5087984278302349,
-    "PTS": 0.0025145213049708737,
-    "TW": 0.5796188052087029
-   },
-   "roster": [
-    "Ivica Zubac",
-    "Wendell Carter Jr.",
-    "Paul George",
-    "Joel Embiid",
-    "Isaiah Hartenstein",
-    "Matas Buzelis",
-    "Jonathan Kuminga",
-    "Josh Hart",
-    "Julian Champagnie",
-    "Isaiah Joe",
-    "Bones Hyland",
-    "Tobias Harris",
-    "Tari Eason"
-   ],
-   "joint": true,
-   "forced": null
-  },
   {
    "week": 10,
    "start": "2026-12-21",
@@ -283,72 +245,142 @@
    "oppName": "PaloAlto Wenoja",
    "moves": [
     {
-     "drop": "Tari Eason",
-     "add": "Kelly Oubre Jr.",
-     "g": 4,
-     "gDrop": 2,
-     "gain": 0.5142351414806647
-    },
-    {
-     "drop": "Tobias Harris",
+     "drop": "RJ Barrett",
      "add": "Alex Caruso",
      "g": 4,
-     "gDrop": 4,
-     "gain": 0.3935162742864762
+     "gDrop": 3,
+     "gain": 0.5145528462282063
     },
     {
-     "drop": "Jonathan Kuminga",
-     "add": "Toumani Camara",
+     "drop": "Tari Eason",
+     "add": "Ajay Mitchell",
      "g": 4,
-     "gDrop": 4,
-     "gain": 0.18221410324318743
+     "gDrop": 2,
+     "gain": 0.47273854933960724
     }
    ],
-   "nMoves": 3,
-   "before": 4.193049908007792,
-   "after": 5.28301542701812,
+   "nMoves": 2,
+   "before": 3.2269996039136424,
+   "after": 4.214290999481456,
    "perBefore": {
-    "FG": 0.17183071155904728,
-    "FT": 0.34003928139795114,
-    "TPM": 0.44501564425602097,
-    "REB": 0.6136451349923298,
-    "AST": 0.06311234851701242,
-    "STL": 0.37198763221835773,
-    "BLK": 0.22993235226245107,
-    "TO": 0.7554223448891773,
-    "DD": 0.564028467096762,
-    "PTS": 0.015511111103421626,
-    "TW": 0.6225248797152606
+    "FG": 0.09199715631173411,
+    "FT": 0.4727816355813717,
+    "TPM": 0.14497938771819335,
+    "REB": 0.30042925827158223,
+    "AST": 0.18958754560832936,
+    "STL": 0.24803942828774878,
+    "BLK": 0.0676269111964829,
+    "TO": 0.7188983634136008,
+    "DD": 0.5863620217744573,
+    "PTS": 0.007642349562051121,
+    "TW": 0.39865554618809135
    },
-   "winBefore": 0.15620486585656945,
-   "winAfter": 0.4140265090034244,
+   "winBefore": 0.03816695389793663,
+   "winAfter": 0.1691294425094276,
    "per": {
-    "FG": 0.18687491049928673,
-    "FT": 0.44993041276824836,
-    "TPM": 0.7606548097270212,
-    "REB": 0.719931515835293,
-    "AST": 0.12512348394294243,
-    "STL": 0.5982914127087409,
-    "BLK": 0.37810607872708923,
-    "TO": 0.7084822382822417,
-    "DD": 0.5349524928523448,
-    "PTS": 0.11612682837595734,
-    "TW": 0.7045412432989544
+    "FG": 0.0953582845285692,
+    "FT": 0.5999788603549658,
+    "TPM": 0.2741920410823988,
+    "REB": 0.4351536495128082,
+    "AST": 0.4586430361443302,
+    "STL": 0.5124940050059728,
+    "BLK": 0.109220373043035,
+    "TO": 0.5366548087784583,
+    "DD": 0.5575969706701813,
+    "PTS": 0.05062226273544779,
+    "TW": 0.5843767076252881
    },
    "roster": [
+    "Kawhi Leonard",
     "Ivica Zubac",
-    "Wendell Carter Jr.",
+    "Andrew Nembhard",
     "Paul George",
     "Joel Embiid",
     "Isaiah Hartenstein",
     "Matas Buzelis",
-    "Toumani Camara",
+    "Jonathan Kuminga",
     "Josh Hart",
-    "Julian Champagnie",
-    "Isaiah Joe",
-    "Bones Hyland",
     "Alex Caruso",
-    "Kelly Oubre Jr."
+    "Bones Hyland",
+    "Ajay Mitchell",
+    "Chet Holmgren"
+   ],
+   "joint": true,
+   "forced": null
+  },
+  {
+   "week": 11,
+   "start": "2026-12-28",
+   "opp": "SMS",
+   "oppName": "Samseong Homeless",
+   "moves": [
+    {
+     "drop": "Andrew Nembhard",
+     "add": "Sam Hauser",
+     "g": 4,
+     "gDrop": 3,
+     "gain": 0.4798990583095115
+    },
+    {
+     "drop": "Jonathan Kuminga",
+     "add": "Julian Champagnie",
+     "g": 4,
+     "gDrop": 4,
+     "gain": 0.19738336152082958
+    },
+    {
+     "drop": "Matas Buzelis",
+     "add": "Matisse Thybulle",
+     "g": 4,
+     "gDrop": 3,
+     "gain": 0.15510848475126515
+    }
+   ],
+   "nMoves": 3,
+   "before": 4.241405116235358,
+   "after": 5.073796020816964,
+   "perBefore": {
+    "FG": 0.07243811485993912,
+    "FT": 0.8313722545658132,
+    "TPM": 0.6703827084330752,
+    "REB": 0.20858123631327452,
+    "AST": 0.06129040427464966,
+    "STL": 0.5263036187281491,
+    "BLK": 0.39400327685260095,
+    "TO": 0.6820018910084779,
+    "DD": 0.13536499983900835,
+    "PTS": 0.15650468207530877,
+    "TW": 0.5031619292850609
+   },
+   "winBefore": 0.15510287117307364,
+   "winAfter": 0.3340146090199208,
+   "per": {
+    "FG": 0.0773685855172827,
+    "FT": 0.881060708315012,
+    "TPM": 0.8701234612247463,
+    "REB": 0.25980905600330206,
+    "AST": 0.011985859333370819,
+    "STL": 0.7434783255185771,
+    "BLK": 0.441267961221264,
+    "TO": 0.8845318581758539,
+    "DD": 0.11105413427378558,
+    "PTS": 0.12136661152303108,
+    "TW": 0.6717494597107381
+   },
+   "roster": [
+    "Kawhi Leonard",
+    "Ivica Zubac",
+    "Sam Hauser",
+    "Paul George",
+    "Joel Embiid",
+    "Isaiah Hartenstein",
+    "Matisse Thybulle",
+    "Julian Champagnie",
+    "Josh Hart",
+    "Alex Caruso",
+    "Bones Hyland",
+    "Ajay Mitchell",
+    "Chet Holmgren"
    ],
    "joint": true,
    "forced": null
@@ -359,53 +391,53 @@
    "abbr": "KOO",
    "name": "Seoul Dreamers",
    "me": false,
-   "rec": "52-25-0",
-   "pct": 0.6753246753246753,
-   "ec": 0.5961124318656306,
-   "W": 144.0324,
-   "L": 94.3587,
-   "T": 3.6089,
-   "p4": 0.9747,
-   "champ": 0.3262,
-   "avgRank": 1.8276,
-   "p4v2": 0.9748,
-   "Wv2": 143.969,
+   "rec": "54-34-0",
+   "pct": 0.6136363636363636,
+   "ec": 0.5968482362514282,
+   "W": 143.7707,
+   "L": 95.0799,
+   "T": 3.1494,
+   "p4": 0.9755,
+   "champ": 0.3512,
+   "avgRank": 1.8146,
+   "p4v2": 0.9751,
+   "Wv2": 143.7312,
    "projRank": 1,
-   "curRank": 1
-  },
-  {
-   "abbr": "SONG",
-   "name": "Kfinco_ThePianist",
-   "me": false,
-   "rec": "45-29-3",
-   "pct": 0.6038961038961039,
-   "ec": 0.577690384176742,
-   "W": 138.1063,
-   "L": 97.1614,
-   "T": 6.7323,
-   "p4": 0.9366,
-   "champ": 0.2953,
-   "avgRank": 2.3529,
-   "p4v2": 0.9348,
-   "Wv2": 138.0059,
-   "projRank": 2,
    "curRank": 3
   },
   {
    "abbr": "SMS",
    "name": "Samseong Homeless",
    "me": false,
-   "rec": "48-28-1",
-   "pct": 0.6298701298701299,
-   "ec": 0.5478027209896228,
-   "W": 137.1473,
-   "L": 100.4085,
-   "T": 4.4442,
-   "p4": 0.9347,
-   "champ": 0.2352,
-   "avgRank": 2.5991,
-   "p4v2": 0.9336,
-   "Wv2": 137.0847,
+   "rec": "56-31-1",
+   "pct": 0.6420454545454546,
+   "ec": 0.5514549145332056,
+   "W": 137.9456,
+   "L": 99.8171,
+   "T": 4.2373,
+   "p4": 0.9314,
+   "champ": 0.257,
+   "avgRank": 2.4727,
+   "p4v2": 0.9313,
+   "Wv2": 137.8795,
+   "projRank": 2,
+   "curRank": 1
+  },
+  {
+   "abbr": "SONG",
+   "name": "Kfinco_ThePianist",
+   "me": false,
+   "rec": "53-32-3",
+   "pct": 0.6193181818181818,
+   "ec": 0.5581404087739392,
+   "W": 135.8079,
+   "L": 99.9777,
+   "T": 6.2144,
+   "p4": 0.8987,
+   "champ": 0.2291,
+   "avgRank": 2.6544,
+   "p4v2": 0.898,
+   "Wv2": 135.7729,
    "projRank": 3,
    "curRank": 2
   },
@@ -413,17 +445,17 @@
    "abbr": "IYH",
    "name": "Jongno Karina",
    "me": false,
-   "rec": "37-40-0",
-   "pct": 0.4805194805194805,
-   "ec": 0.5488687547546677,
-   "W": 123.9499,
-   "L": 114.0597,
-   "T": 3.9904,
-   "p4": 0.5036,
-   "champ": 0.0598,
-   "avgRank": 4.6162,
-   "p4v2": 0.5006,
-   "Wv2": 123.8762,
+   "rec": "46-42-0",
+   "pct": 0.5227272727272727,
+   "ec": 0.5493345324944997,
+   "W": 125.4407,
+   "L": 113.0505,
+   "T": 3.5088,
+   "p4": 0.5228,
+   "champ": 0.0814,
+   "avgRank": 4.4162,
+   "p4v2": 0.5189,
+   "Wv2": 125.4044,
    "projRank": 4,
    "curRank": 5
   },
@@ -431,17 +463,17 @@
    "abbr": "GGAM",
    "name": "Garibong CHaRdaddy",
    "me": false,
-   "rec": "43-32-2",
-   "pct": 0.5714285714285714,
-   "ec": 0.4763221413028707,
-   "W": 122.37,
-   "L": 113.4816,
-   "T": 6.1484,
-   "p4": 0.4663,
-   "champ": 0.0554,
-   "avgRank": 4.726,
-   "p4v2": 0.4729,
-   "Wv2": 122.4753,
+   "rec": "50-34-4",
+   "pct": 0.5909090909090909,
+   "ec": 0.4856716479863566,
+   "W": 124.1441,
+   "L": 110.2104,
+   "T": 7.6455,
+   "p4": 0.572,
+   "champ": 0.0672,
+   "avgRank": 4.327,
+   "p4v2": 0.5763,
+   "Wv2": 124.2426,
    "projRank": 5,
    "curRank": 4
   },
@@ -449,17 +481,17 @@
    "abbr": "JYP",
    "name": "PaloAlto Wenoja",
    "me": false,
-   "rec": "31-44-2",
-   "pct": 0.4155844155844156,
-   "ec": 0.5030728322305454,
-   "W": 111.7754,
-   "L": 124.442,
-   "T": 5.7826,
-   "p4": 0.0818,
-   "champ": 0.012,
-   "avgRank": 6.5325,
-   "p4v2": 0.0799,
-   "Wv2": 111.7131,
+   "rec": "33-51-4",
+   "pct": 0.3977272727272727,
+   "ec": 0.4961503669984916,
+   "W": 108.5764,
+   "L": 126.0354,
+   "T": 7.3882,
+   "p4": 0.0358,
+   "champ": 0.0056,
+   "avgRank": 6.9158,
+   "p4v2": 0.0355,
+   "Wv2": 108.5815,
    "projRank": 6,
    "curRank": 8
   },
@@ -467,17 +499,17 @@
    "abbr": "KWNG",
    "name": "Saving PakPaks",
    "me": false,
-   "rec": "33-39-5",
-   "pct": 0.461038961038961,
-   "ec": 0.4878633371845915,
-   "W": 108.4935,
-   "L": 124.4577,
-   "T": 9.0488,
-   "p4": 0.0696,
-   "champ": 0.0109,
-   "avgRank": 6.7789,
-   "p4v2": 0.0696,
-   "Wv2": 108.5914,
+   "rec": "38-43-7",
+   "pct": 0.4715909090909091,
+   "ec": 0.48404090303119934,
+   "W": 106.5886,
+   "L": 124.8579,
+   "T": 10.5535,
+   "p4": 0.0443,
+   "champ": 0.0055,
+   "avgRank": 6.9264,
+   "p4v2": 0.045,
+   "Wv2": 106.6596,
    "projRank": 7,
    "curRank": 6
   },
@@ -485,63 +517,63 @@
    "abbr": "TBG",
    "name": "Team Bbang Guns",
    "me": false,
-   "rec": "31-42-4",
-   "pct": 0.42857142857142855,
-   "ec": 0.4565108783097633,
-   "W": 105.5549,
-   "L": 128.5735,
-   "T": 7.8716,
-   "p4": 0.0306,
-   "champ": 0.0049,
-   "avgRank": 7.3608,
-   "p4v2": 0.0315,
-   "Wv2": 105.7096,
+   "rec": "34-50-4",
+   "pct": 0.4090909090909091,
+   "ec": 0.458636754226788,
+   "W": 104.9339,
+   "L": 129.5919,
+   "T": 7.4742,
+   "p4": 0.0175,
+   "champ": 0.0029,
+   "avgRank": 7.4707,
+   "p4v2": 0.0181,
+   "Wv2": 105.0247,
    "projRank": 8,
    "curRank": 7
-  },
-  {
-   "abbr": "Doo",
-   "name": "Helio honeymoons",
-   "me": false,
-   "rec": "27-49-1",
-   "pct": 0.35714285714285715,
-   "ec": 0.4185906625219018,
-   "W": 97.3014,
-   "L": 139.6777,
-   "T": 5.0209,
-   "p4": 0.002,
-   "champ": 0.0002,
-   "avgRank": 8.8084,
-   "p4v2": 0.0022,
-   "Wv2": 97.2831,
-   "projRank": 9,
-   "curRank": 10
   },
   {
    "abbr": "GTD",
    "name": "Garak Twindragons",
    "me": true,
-   "rec": "29-48-0",
-   "pct": 0.37662337662337664,
-   "ec": 0.38716585666366565,
-   "W": 92.873,
-   "L": 144.9833,
-   "T": 4.1437,
-   "p4": 0.0001,
+   "rec": "32-56-0",
+   "pct": 0.36363636363636365,
+   "ec": 0.40371040840244715,
+   "W": 96.7242,
+   "L": 141.7315,
+   "T": 3.5443,
+   "p4": 0.0003,
+   "champ": 0,
+   "avgRank": 9.0743,
+   "p4v2": 0.0002,
+   "Wv2": 96.6826,
+   "projRank": 9,
+   "curRank": 10,
+   "planW": 108.040375,
+   "planRank": 7
+  },
+  {
+   "abbr": "Doo",
+   "name": "Helio honeymoons",
+   "me": false,
+   "rec": "31-54-3",
+   "pct": 0.3693181818181818,
+   "ec": 0.41601182730164743,
+   "W": 95.905,
+   "L": 139.4848,
+   "T": 6.6102,
+   "p4": 0.0017,
    "champ": 0.0001,
-   "avgRank": 9.3976,
-   "p4v2": 0.0001,
-   "Wv2": 92.9042,
+   "avgRank": 8.9279,
+   "p4v2": 0.0016,
+   "Wv2": 95.9006,
    "projRank": 10,
-   "curRank": 9,
-   "planW": 114.05375,
-   "planRank": 6
+   "curRank": 9
   }
  ],
  "acq": 37,
  "projection": {
   "actualOnly": true,
-  "nActual": 277,
+  "nActual": 278,
   "noActual": [
    "Kristaps Porzingis",
    "Jimmy Butler III",
@@ -574,130 +606,126 @@
  "lineup": {
   "week": 9,
   "opp": "GGAM",
-  "rosterMode": "plan",
+  "rosterMode": "current",
   "lev": {
-   "FG": 7.714528129309571,
-   "FT": 4.592120430272612,
-   "TPM": 0.01728045381793623,
-   "REB": 0.009039955581104113,
-   "AST": 0.0007922323154769253,
-   "STL": 0.024163361604956482,
-   "BLK": 0.04792154521196178,
-   "TO": 0.010937125931072916,
-   "DD": 0.08431831971367112,
-   "PTS": 8.095649460924519e-05,
-   "TW": 0.05169666396173059
+   "FG": 7.016906407758427,
+   "FT": 5.386596176269469,
+   "TPM": 0.004752605771930551,
+   "REB": 0.011203772480946221,
+   "AST": 0.0018670536234225263,
+   "STL": 0.015112812117819343,
+   "BLK": 0.052812015811915525,
+   "TO": 0.010569757902431696,
+   "DD": 0.08529750432421,
+   "PTS": 2.5711517029559748e-05,
+   "TW": 0.04866187403711703
   },
   "rank": [
    {
-    "name": "Joel Embiid",
-    "score": 0.2357281924607088
+    "name": "Chet Holmgren",
+    "score": 0.3607659055999586
    },
    {
     "name": "Ivica Zubac",
-    "score": 0.21122192521248281
+    "score": 0.2667714876196973
+   },
+   {
+    "name": "Joel Embiid",
+    "score": 0.2488797796109478
    },
    {
     "name": "Isaiah Hartenstein",
-    "score": 0.19837052844362107
+    "score": 0.21709571616572085
    },
    {
-    "name": "Wendell Carter Jr.",
-    "score": 0.1855901064484074
-   },
-   {
-    "name": "Julian Champagnie",
-    "score": 0.18240034613042
-   },
-   {
-    "name": "Isaiah Joe",
-    "score": 0.18054996107200058
-   },
-   {
-    "name": "Paul George",
-    "score": 0.16927792845470024
-   },
-   {
-    "name": "Tari Eason",
-    "score": 0.16825991977529392
-   },
-   {
-    "name": "Bones Hyland",
-    "score": 0.16750143665854847
+    "name": "Kawhi Leonard",
+    "score": 0.19916648531156295
    },
    {
     "name": "Matas Buzelis",
-    "score": 0.15213186874541673
+    "score": 0.15887118686523072
+   },
+   {
+    "name": "Tari Eason",
+    "score": 0.15770823542206228
+   },
+   {
+    "name": "Paul George",
+    "score": 0.13200653121904699
    },
    {
     "name": "Josh Hart",
-    "score": 0.1378426252591625
+    "score": 0.12960771793027287
+   },
+   {
+    "name": "Bones Hyland",
+    "score": 0.11550478410384082
    },
    {
     "name": "Jonathan Kuminga",
-    "score": 0.12444473332997849
+    "score": 0.10763852515997302
    },
    {
-    "name": "Tobias Harris",
-    "score": 0.11188098510105392
+    "name": "Andrew Nembhard",
+    "score": 0.08495387934552773
+   },
+   {
+    "name": "RJ Barrett",
+    "score": 0.06480610959165478
    }
   ],
   "rankCur": [
    {
-    "name": "Joel Embiid",
-    "score": 0.2357281924607088
-   },
-   {
-    "name": "Kawhi Leonard",
-    "score": 0.22785978349218064
+    "name": "Chet Holmgren",
+    "score": 0.3607659055999586
    },
    {
     "name": "Ivica Zubac",
-    "score": 0.21122192521248281
+    "score": 0.2667714876196973
+   },
+   {
+    "name": "Joel Embiid",
+    "score": 0.2488797796109478
    },
    {
     "name": "Isaiah Hartenstein",
-    "score": 0.19837052844362107
+    "score": 0.21709571616572085
    },
    {
-    "name": "Isaiah Joe",
-    "score": 0.18054996107200058
-   },
-   {
-    "name": "Paul George",
-    "score": 0.16927792845470024
-   },
-   {
-    "name": "Tari Eason",
-    "score": 0.16825991977529392
-   },
-   {
-    "name": "Bones Hyland",
-    "score": 0.16750143665854847
+    "name": "Kawhi Leonard",
+    "score": 0.19916648531156295
    },
    {
     "name": "Matas Buzelis",
-    "score": 0.15213186874541673
+    "score": 0.15887118686523072
+   },
+   {
+    "name": "Tari Eason",
+    "score": 0.15770823542206228
+   },
+   {
+    "name": "Paul George",
+    "score": 0.13200653121904699
    },
    {
     "name": "Josh Hart",
-    "score": 0.1378426252591625
+    "score": 0.12960771793027287
+   },
+   {
+    "name": "Bones Hyland",
+    "score": 0.11550478410384082
    },
    {
     "name": "Jonathan Kuminga",
-    "score": 0.12444473332997849
-   },
-   {
-    "name": "Tobias Harris",
-    "score": 0.11188098510105392
+    "score": 0.10763852515997302
    },
    {
     "name": "Andrew Nembhard",
-    "score": 0.09212099076202192
+    "score": 0.08495387934552773
    },
    {
     "name": "RJ Barrett",
-    "score": 0.07250578861725733
+    "score": 0.06480610959165478
    }
   ],
   "days": [
@@ -712,8 +740,89 @@
      },
      {
       "slot": "SG",
+      "name": "RJ Barrett",
+      "team": "TOR"
+     },
+     {
+      "slot": "SF",
       "name": "Josh Hart",
       "team": "NYK"
+     },
+     {
+      "slot": "PF",
+      "name": "Jonathan Kuminga",
+      "team": "MIN"
+     },
+     {
+      "slot": "C",
+      "name": "Joel Embiid",
+      "team": "PHI"
+     },
+     {
+      "slot": "F",
+      "name": "Paul George",
+      "team": "BOS"
+     },
+     {
+      "slot": "UTIL",
+      "name": "Tari Eason",
+      "team": "HOU"
+     },
+     {
+      "slot": "UTIL",
+      "name": "Matas Buzelis",
+      "team": "CHI"
+     },
+     {
+      "slot": "UTIL",
+      "name": "Kawhi Leonard",
+      "team": "TOR"
+     }
+    ],
+    "bench": [],
+    "out": [],
+    "idle": [
+     "Ivica Zubac",
+     "Andrew Nembhard",
+     "Isaiah Hartenstein",
+     "Chet Holmgren"
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "n": 0,
+    "start": [],
+    "bench": [],
+    "out": [],
+    "idle": [
+     "Kawhi Leonard",
+     "Ivica Zubac",
+     "Andrew Nembhard",
+     "Paul George",
+     "Joel Embiid",
+     "Isaiah Hartenstein",
+     "Matas Buzelis",
+     "Jonathan Kuminga",
+     "Josh Hart",
+     "RJ Barrett",
+     "Bones Hyland",
+     "Tari Eason",
+     "Chet Holmgren"
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "n": 11,
+    "start": [
+     {
+      "slot": "PG",
+      "name": "Andrew Nembhard",
+      "team": "IND"
+     },
+     {
+      "slot": "SG",
+      "name": "Bones Hyland",
+      "team": "MIN"
      },
      {
       "slot": "SF",
@@ -722,98 +831,8 @@
      },
      {
       "slot": "PF",
-      "name": "Matas Buzelis",
-      "team": "CHI"
-     },
-     {
-      "slot": "C",
-      "name": "Joel Embiid",
-      "team": "PHI"
-     },
-     {
-      "slot": "G",
-      "name": "Isaiah Joe",
-      "team": "DET"
-     },
-     {
-      "slot": "F",
-      "name": "Tari Eason",
-      "team": "HOU"
-     },
-     {
-      "slot": "UTIL",
       "name": "Paul George",
       "team": "BOS"
-     },
-     {
-      "slot": "UTIL",
-      "name": "Wendell Carter Jr.",
-      "team": "ORL"
-     }
-    ],
-    "bench": [],
-    "out": [],
-    "idle": [
-     "Ivica Zubac",
-     "Isaiah Hartenstein",
-     "Julian Champagnie",
-     "Tobias Harris"
-    ]
-   },
-   {
-    "date": "2026-12-15",
-    "n": 2,
-    "start": [
-     {
-      "slot": "SF",
-      "name": "Tobias Harris",
-      "team": "SAS"
-     },
-     {
-      "slot": "PF",
-      "name": "Julian Champagnie",
-      "team": "SAS"
-     }
-    ],
-    "bench": [],
-    "out": [],
-    "idle": [
-     "Ivica Zubac",
-     "Wendell Carter Jr.",
-     "Paul George",
-     "Joel Embiid",
-     "Isaiah Hartenstein",
-     "Matas Buzelis",
-     "Jonathan Kuminga",
-     "Josh Hart",
-     "Isaiah Joe",
-     "Bones Hyland",
-     "Tari Eason"
-    ]
-   },
-   {
-    "date": "2026-12-16",
-    "n": 12,
-    "start": [
-     {
-      "slot": "PG",
-      "name": "Bones Hyland",
-      "team": "MIN"
-     },
-     {
-      "slot": "SG",
-      "name": "Josh Hart",
-      "team": "NYK"
-     },
-     {
-      "slot": "SF",
-      "name": "Matas Buzelis",
-      "team": "CHI"
-     },
-     {
-      "slot": "PF",
-      "name": "Tari Eason",
-      "team": "HOU"
      },
      {
       "slot": "C",
@@ -822,23 +841,23 @@
      },
      {
       "slot": "G",
-      "name": "Isaiah Joe",
-      "team": "DET"
+      "name": "Josh Hart",
+      "team": "NYK"
      },
      {
       "slot": "F",
-      "name": "Paul George",
-      "team": "BOS"
+      "name": "Tari Eason",
+      "team": "HOU"
      },
      {
       "slot": "UTIL",
-      "name": "Julian Champagnie",
-      "team": "SAS"
+      "name": "Matas Buzelis",
+      "team": "CHI"
      },
      {
       "slot": "UTIL",
-      "name": "Wendell Carter Jr.",
-      "team": "ORL"
+      "name": "Kawhi Leonard",
+      "team": "TOR"
      },
      {
       "slot": "UTIL",
@@ -848,53 +867,55 @@
     ],
     "bench": [
      {
-      "name": "Jonathan Kuminga",
-      "team": "MIN"
-     },
-     {
-      "name": "Tobias Harris",
-      "team": "SAS"
+      "name": "RJ Barrett",
+      "team": "TOR"
      }
     ],
-    "out": [],
+    "out": [
+     "Chet Holmgren"
+    ],
     "idle": [
      "Joel Embiid"
     ]
    },
    {
     "date": "2026-12-17",
-    "n": 2,
+    "n": 3,
     "start": [
      {
-      "slot": "C",
-      "name": "Ivica Zubac",
+      "slot": "PG",
+      "name": "Andrew Nembhard",
       "team": "IND"
      },
      {
-      "slot": "UTIL",
+      "slot": "C",
       "name": "Joel Embiid",
       "team": "PHI"
+     },
+     {
+      "slot": "UTIL",
+      "name": "Ivica Zubac",
+      "team": "IND"
      }
     ],
     "bench": [],
     "out": [],
     "idle": [
-     "Wendell Carter Jr.",
+     "Kawhi Leonard",
      "Paul George",
      "Isaiah Hartenstein",
      "Matas Buzelis",
      "Jonathan Kuminga",
      "Josh Hart",
-     "Julian Champagnie",
-     "Isaiah Joe",
+     "RJ Barrett",
      "Bones Hyland",
-     "Tobias Harris",
-     "Tari Eason"
+     "Tari Eason",
+     "Chet Holmgren"
     ]
    },
    {
     "date": "2026-12-18",
-    "n": 11,
+    "n": 9,
     "start": [
      {
       "slot": "PG",
@@ -903,91 +924,80 @@
      },
      {
       "slot": "SG",
+      "name": "RJ Barrett",
+      "team": "TOR"
+     },
+     {
+      "slot": "SF",
       "name": "Josh Hart",
       "team": "NYK"
      },
      {
-      "slot": "SF",
+      "slot": "PF",
       "name": "Jonathan Kuminga",
       "team": "MIN"
      },
      {
-      "slot": "PF",
-      "name": "Matas Buzelis",
-      "team": "CHI"
-     },
-     {
       "slot": "C",
-      "name": "Wendell Carter Jr.",
-      "team": "ORL"
-     },
-     {
-      "slot": "G",
-      "name": "Isaiah Joe",
-      "team": "DET"
+      "name": "Isaiah Hartenstein",
+      "team": "OKC"
      },
      {
       "slot": "F",
-      "name": "Tari Eason",
-      "team": "HOU"
-     },
-     {
-      "slot": "UTIL",
       "name": "Paul George",
       "team": "BOS"
      },
      {
       "slot": "UTIL",
-      "name": "Julian Champagnie",
-      "team": "SAS"
+      "name": "Tari Eason",
+      "team": "HOU"
      },
      {
       "slot": "UTIL",
-      "name": "Isaiah Hartenstein",
-      "team": "OKC"
-     }
-    ],
-    "bench": [
+      "name": "Matas Buzelis",
+      "team": "CHI"
+     },
      {
-      "name": "Tobias Harris",
-      "team": "SAS"
+      "slot": "UTIL",
+      "name": "Kawhi Leonard",
+      "team": "TOR"
      }
     ],
-    "out": [],
+    "bench": [],
+    "out": [
+     "Chet Holmgren"
+    ],
     "idle": [
      "Ivica Zubac",
+     "Andrew Nembhard",
      "Joel Embiid"
     ]
    },
    {
     "date": "2026-12-19",
-    "n": 2,
+    "n": 1,
     "start": [
      {
       "slot": "SF",
       "name": "Matas Buzelis",
       "team": "CHI"
-     },
-     {
-      "slot": "C",
-      "name": "Wendell Carter Jr.",
-      "team": "ORL"
      }
     ],
     "bench": [],
     "out": [],
     "idle": [
+     "Kawhi Leonard",
      "Ivica Zubac",
+     "Andrew Nembhard",
      "Paul George",
      "Joel Embiid",
      "Isaiah Hartenstein",
      "Jonathan Kuminga",
      "Josh Hart",
-     "Julian Champagnie",
-     "Isaiah Joe",
+     "RJ Barrett",
      "Bones Hyland",
-     "Tobias Harris",
-     "Tari Eason"
+     "Tari Eason",
+     "Chet Holmgren"
     ]
    },
    {
@@ -995,14 +1005,19 @@
     "n": 7,
     "start": [
      {
+      "slot": "PG",
+      "name": "Andrew Nembhard",
+      "team": "IND"
+     },
+     {
       "slot": "SG",
-      "name": "Isaiah Joe",
-      "team": "DET"
+      "name": "RJ Barrett",
+      "team": "TOR"
      },
      {
       "slot": "SF",
-      "name": "Tobias Harris",
-      "team": "SAS"
+      "name": "Paul George",
+      "team": "BOS"
      },
      {
       "slot": "PF",
@@ -1011,29 +1026,25 @@
      },
      {
       "slot": "C",
-      "name": "Ivica Zubac",
-      "team": "IND"
+      "name": "Isaiah Hartenstein",
+      "team": "OKC"
      },
      {
       "slot": "F",
-      "name": "Paul George",
-      "team": "BOS"
+      "name": "Kawhi Leonard",
+      "team": "TOR"
      },
      {
       "slot": "UTIL",
-      "name": "Julian Champagnie",
-      "team": "SAS"
-     },
-     {
-      "slot": "UTIL",
-      "name": "Isaiah Hartenstein",
-      "team": "OKC"
+      "name": "Ivica Zubac",
+      "team": "IND"
      }
     ],
     "bench": [],
-    "out": [],
+    "out": [
+     "Chet Holmgren"
+    ],
     "idle": [
-     "Wendell Carter Jr.",
      "Joel Embiid",
      "Matas Buzelis",
      "Jonathan Kuminga",
