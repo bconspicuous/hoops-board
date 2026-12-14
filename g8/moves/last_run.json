@@ -1,7 +1,7 @@
 {
- "planId": "20261214T0446",
+ "planId": "20261214T1046",
  "mode": "dry",
- "at": "2026-12-13T23:46-05:00",
+ "at": "2026-12-14T05:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,7 +11,7 @@
    ],
    "ok": true,
    "add": {
-    "name": "Devin Vassell",
+    "name": "Daniel Gafford",
     "status": "FREEAGENT"
    },
    "drop": "RJ Barrett",
@@ -25,16 +25,30 @@
    ],
    "ok": true,
    "add": {
-    "name": "Dejounte Murray",
-    "status": "WAIVERS"
+    "name": "Day'Ron Sharpe",
+    "status": "FREEAGENT"
    },
-   "drop": "AJ Dybantsa",
+   "drop": "OG Anunoby",
+   "ir": null
+  },
+  {
+   "n": 3,
+   "kind": "add/drop",
+   "checks": [
+    "✓ checks passed"
+   ],
+   "ok": true,
+   "add": {
+    "name": "Kevin Porter Jr.",
+    "status": "FREEAGENT"
+   },
+   "drop": "Jeremiah Fears",
    "ir": null
   }
  ],
  "ok": true,
- "scoringPeriodId": 55,
- "matchupPeriod": 8,
- "addsUsed": 5,
+ "scoringPeriodId": 56,
+ "matchupPeriod": 9,
+ "addsUsed": 0,
  "rosterMatchesPlan": true
 }
