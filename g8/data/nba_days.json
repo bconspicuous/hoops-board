@@ -1,56 +1,6 @@
 {
- "asOfET": "2026-12-13T23:44-05:00",
+ "asOfET": "2026-12-14T05:44-05:00",
  "days": {
-  "2026-12-12": [
-   {
-    "id": "401910090",
-    "start": "2026-12-12T22:00Z",
-    "name": "MIL @ MEM",
-    "state": "post"
-   },
-   {
-    "id": "401910091",
-    "start": "2026-12-13T00:00Z",
-    "name": "CHA @ WSH",
-    "state": "post"
-   },
-   {
-    "id": "401910092",
-    "start": "2026-12-13T00:30Z",
-    "name": "ORL @ PHI",
-    "state": "post"
-   },
-   {
-    "id": "401910093",
-    "start": "2026-12-13T01:00Z",
-    "name": "GS @ CLE",
-    "state": "post"
-   },
-   {
-    "id": "401910094",
-    "start": "2026-12-13T01:30Z",
-    "name": "NY @ MIA",
-    "state": "post"
-   },
-   {
-    "id": "401910095",
-    "start": "2026-12-13T02:00Z",
-    "name": "MIN @ PHX",
-    "state": "post"
-   },
-   {
-    "id": "401910096",
-    "start": "2026-12-13T02:30Z",
-    "name": "DEN @ UTAH",
-    "state": "post"
-   },
-   {
-    "id": "401910097",
-    "start": "2026-12-13T03:00Z",
-    "name": "ATL @ POR",
-    "state": "post"
-   }
-  ],
   "2026-12-13": [
    {
     "id": "401910098",
@@ -87,6 +37,74 @@
     "start": "2026-12-14T02:00Z",
     "name": "NO @ SAC",
     "state": "post"
+   }
+  ],
+  "2026-12-14": [
+   {
+    "id": "401910104",
+    "start": "2026-12-15T00:00Z",
+    "name": "TOR @ CHA",
+    "state": "pre"
+   },
+   {
+    "id": "401910105",
+    "start": "2026-12-15T00:00Z",
+    "name": "BKN @ DET",
+    "state": "pre"
+   },
+   {
+    "id": "401910106",
+    "start": "2026-12-15T00:00Z",
+    "name": "PHI @ ORL",
+    "state": "pre"
+   },
+   {
+    "id": "401910107",
+    "start": "2026-12-15T00:30Z",
+    "name": "WSH @ BOS",
+    "state": "pre"
+   },
+   {
+    "id": "401910108",
+    "start": "2026-12-15T01:00Z",
+    "name": "MIA @ CHI",
+    "state": "pre"
+   },
+   {
+    "id": "401910109",
+    "start": "2026-12-15T01:00Z",
+    "name": "MIL @ DAL",
+    "state": "pre"
+   },
+   {
+    "id": "401910110",
+    "start": "2026-12-15T01:00Z",
+    "name": "GS @ MEM",
+    "state": "pre"
+   },
+   {
+    "id": "401910111",
+    "start": "2026-12-15T01:30Z",
+    "name": "NY @ HOU",
+    "state": "pre"
+   },
+   {
+    "id": "401910112",
+    "start": "2026-12-15T02:00Z",
+    "name": "ATL @ PHX",
+    "state": "pre"
+   },
+   {
+    "id": "401910113",
+    "start": "2026-12-15T02:00Z",
+    "name": "MIN @ UTAH",
+    "state": "pre"
+   },
+   {
+    "id": "401910114",
+    "start": "2026-12-15T03:00Z",
+    "name": "NO @ LAL",
+    "state": "pre"
    }
   ]
  },

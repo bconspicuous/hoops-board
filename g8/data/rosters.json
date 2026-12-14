@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T13:44+09:00",
+ "asOf": "2026-12-14T19:44+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -28,10 +28,10 @@
     "Damian Lillard"
    ],
    "record": {
-    "wins": 37,
-    "losses": 37,
+    "wins": 41,
+    "losses": 44,
     "ties": 3,
-    "percentage": 0.5
+    "percentage": 0.48295454545454547
    },
    "acqByPeriod": {
     "1": 4,
@@ -69,10 +69,10 @@
     "Lauri Markkanen"
    ],
    "record": {
-    "wins": 35,
-    "losses": 39,
+    "wins": 40,
+    "losses": 45,
     "ties": 3,
-    "percentage": 0.474025974025974
+    "percentage": 0.4715909090909091
    },
    "acqByPeriod": {
     "1": 4,
@@ -107,10 +107,10 @@
     "Norman Powell"
    ],
    "record": {
-    "wins": 42,
-    "losses": 34,
+    "wins": 48,
+    "losses": 39,
     "ties": 1,
-    "percentage": 0.551948051948052
+    "percentage": 0.5511363636363636
    },
    "acqByPeriod": {
     "1": 6,
@@ -148,10 +148,10 @@
     "Chet Holmgren"
    ],
    "record": {
-    "wins": 43,
-    "losses": 32,
+    "wins": 48,
+    "losses": 38,
     "ties": 2,
-    "percentage": 0.5714285714285714
+    "percentage": 0.5568181818181818
    },
    "acqByPeriod": {
     "2": 2,
@@ -187,10 +187,10 @@
     "Jaylen Brown"
    ],
    "record": {
-    "wins": 41,
-    "losses": 35,
+    "wins": 48,
+    "losses": 39,
     "ties": 1,
-    "percentage": 0.538961038961039
+    "percentage": 0.5511363636363636
    },
    "acqByPeriod": {
     "1": 6,
@@ -229,10 +229,10 @@
     "Jalen Duren"
    ],
    "record": {
-    "wins": 25,
-    "losses": 47,
+    "wins": 30,
+    "losses": 53,
     "ties": 5,
-    "percentage": 0.35714285714285715
+    "percentage": 0.3693181818181818
    },
    "acqByPeriod": {
     "1": 6,
@@ -271,10 +271,10 @@
     "CJ McCollum"
    ],
    "record": {
-    "wins": 31,
-    "losses": 43,
+    "wins": 37,
+    "losses": 48,
     "ties": 3,
-    "percentage": 0.42207792207792205
+    "percentage": 0.4375
    },
    "acqByPeriod": {
     "2": 2,
@@ -304,17 +304,18 @@
     "Davion Mitchell",
     "Keyonte George",
     "Coby White",
-    "Moussa Diabate"
+    "Moussa Diabate",
+    "Bones Hyland"
    ],
    "ir": [
     "LaMelo Ball",
     "Ty Jerome"
    ],
    "record": {
-    "wins": 45,
-    "losses": 32,
+    "wins": 51,
+    "losses": 37,
     "ties": 0,
-    "percentage": 0.5844155844155844
+    "percentage": 0.5795454545454546
    },
    "acqByPeriod": {
     "1": 6,
@@ -325,9 +326,9 @@
     "6": 1,
     "7": 4,
     "8": 5,
-    "9": 1
+    "9": 2
    },
-   "acqTotal": 32
+   "acqTotal": 33
   }
  ],
  "status": {

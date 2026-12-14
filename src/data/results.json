@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T19:44+09:00",
+ "asOf": "2026-12-14T19:44+09:00",
  "source": "ESPN API sync — final category results",
  "weeks": {
   "1": [
@@ -260,6 +260,44 @@
    },
    {
     "away": "Brand_New_Neo_HJ",
+    "home": "Garak Twindragons",
+    "a": [
+     5,
+     6,
+     0
+    ]
+   }
+  ],
+  "8": [
+   {
+    "away": "ChaRDaddy",
+    "home": "Junyoung's Scary Team",
+    "a": [
+     7,
+     4,
+     0
+    ]
+   },
+   {
+    "away": "Kunhyo's Chokeslam",
+    "home": "Songpa Park Kezhang",
+    "a": [
+     5,
+     6,
+     0
+    ]
+   },
+   {
+    "away": "Zero Sugar",
+    "home": "Brand_New_Neo_HJ",
+    "a": [
+     5,
+     6,
+     0
+    ]
+   },
+   {
+    "away": "Gatori Team",
     "home": "Garak Twindragons",
     "a": [
      5,
@@ -1010,6 +1048,112 @@
     "TPM": 72.0,
     "FG": 0.44781145,
     "FT": 0.81764706
+   }
+  },
+  "8": {
+   "ChaRDaddy": {
+    "PTS": 524.0,
+    "BLK": 12.0,
+    "STL": 33.0,
+    "AST": 106.0,
+    "DD": 5.0,
+    "REB": 152.0,
+    "PF": 72.0,
+    "TO": 78.0,
+    "TPM": 46.0,
+    "FG": 0.48979592,
+    "FT": 0.83185841
+   },
+   "Junyoung's Scary Team": {
+    "PTS": 443.0,
+    "BLK": 20.0,
+    "STL": 24.0,
+    "AST": 76.0,
+    "DD": 4.0,
+    "REB": 168.0,
+    "PF": 58.0,
+    "TO": 56.0,
+    "TPM": 40.0,
+    "FG": 0.48589342,
+    "FT": 0.775
+   },
+   "Kunhyo's Chokeslam": {
+    "PTS": 260.0,
+    "BLK": 20.0,
+    "STL": 23.0,
+    "AST": 84.0,
+    "DD": 6.0,
+    "REB": 125.0,
+    "PF": 54.0,
+    "TO": 37.0,
+    "TPM": 22.0,
+    "FG": 0.47029703,
+    "FT": 0.63157895
+   },
+   "Songpa Park Kezhang": {
+    "PTS": 372.0,
+    "BLK": 17.0,
+    "STL": 18.0,
+    "AST": 87.0,
+    "DD": 3.0,
+    "REB": 127.0,
+    "PF": 29.0,
+    "TO": 44.0,
+    "TPM": 43.0,
+    "FG": 0.43197279,
+    "FT": 0.83333333
+   },
+   "Zero Sugar": {
+    "PTS": 546.0,
+    "BLK": 35.0,
+    "STL": 41.0,
+    "AST": 132.0,
+    "DD": 6.0,
+    "REB": 162.0,
+    "PF": 72.0,
+    "TO": 65.0,
+    "TPM": 58.0,
+    "FG": 0.45454545,
+    "FT": 0.79674797
+   },
+   "Brand_New_Neo_HJ": {
+    "PTS": 503.0,
+    "BLK": 12.0,
+    "STL": 31.0,
+    "AST": 161.0,
+    "DD": 10.0,
+    "REB": 191.0,
+    "PF": 71.0,
+    "TO": 84.0,
+    "TPM": 41.0,
+    "FG": 0.48311688,
+    "FT": 0.8411215
+   },
+   "Gatori Team": {
+    "PTS": 345.0,
+    "BLK": 10.0,
+    "STL": 20.0,
+    "AST": 95.0,
+    "DD": 4.0,
+    "REB": 123.0,
+    "PF": 42.0,
+    "TO": 37.0,
+    "TPM": 47.0,
+    "FG": 0.50622407,
+    "FT": 0.80597015
+   },
+   "Garak Twindragons": {
+    "PTS": 466.0,
+    "BLK": 22.0,
+    "STL": 26.0,
+    "AST": 91.0,
+    "DD": 7.0,
+    "REB": 170.0,
+    "PF": 55.0,
+    "TO": 54.0,
+    "TPM": 45.0,
+    "FG": 0.44414169,
+    "FT": 0.88785047
    }
   }
  }
