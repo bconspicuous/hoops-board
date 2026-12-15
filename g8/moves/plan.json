@@ -10,10 +10,10 @@
   "John Collins"
  ],
  "base": {
-  "wk": 6.2,
-  "champ": 0.3872,
-  "p1": 0.5013,
-  "epct": 0.5569
+  "wk": 6.234,
+  "champ": 0.389,
+  "p1": 0.5043,
+  "epct": 0.5574
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -42,7 +42,7 @@
   {
    "kind": "ir-ineligible",
    "player": "RJ Barrett",
-   "status": "DTD",
+   "status": "정상",
    "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
   }
  ],
@@ -55,10 +55,10 @@
    "addOwner": "FA",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "weekGain": 0.229,
-   "titleGain": 0.0797,
-   "p1Gain": 0.1158,
-   "epctGain": 0.0083,
+   "weekGain": 0.236,
+   "titleGain": 0.0761,
+   "p1Gain": 0.1057,
+   "epctGain": 0.0085,
    "addTeam": "POR",
    "addPos": "C",
    "dropValue": -5.07,
@@ -82,10 +82,10 @@
    "addOwner": "FA",
    "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.325,
-   "titleGain": 0.0598,
-   "p1Gain": 0.1006,
-   "epctGain": 0.0064,
+   "weekGain": 0.341,
+   "titleGain": 0.065,
+   "p1Gain": 0.1223,
+   "epctGain": 0.0075,
    "addTeam": "DAL",
    "addPos": "C",
    "dropValue": -3.44,
@@ -109,10 +109,10 @@
    "addOwner": "FA",
    "drop": "John Collins",
    "ir": null,
-   "weekGain": 0.208,
-   "titleGain": 0.0298,
-   "p1Gain": 0.0018,
-   "epctGain": 0.0035,
+   "weekGain": 0.214,
+   "titleGain": 0.0304,
+   "p1Gain": 0.0145,
+   "epctGain": 0.0037,
    "addTeam": "SAS",
    "addPos": "SG,SF",
    "dropValue": -4.5,
@@ -133,10 +133,10 @@
    "kind": "activate",
    "ir": "Kyrie Irving",
    "drop": "Norman Powell",
-   "weekGain": 0.053,
-   "titleGain": 0.0164,
-   "p1Gain": 0.032,
-   "epctGain": 0.0018,
+   "weekGain": 0.061,
+   "titleGain": 0.0196,
+   "p1Gain": 0.0503,
+   "epctGain": 0.0023,
    "dropValue": -3.44,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
@@ -156,19 +156,19 @@
    "kind": "activate",
    "ir": "RJ Barrett",
    "drop": "Norman Powell",
-   "weekGain": 0.04,
-   "titleGain": 0.006,
-   "p1Gain": -0.0029,
-   "epctGain": 0,
+   "weekGain": 0.081,
+   "titleGain": 0.0077,
+   "p1Gain": 0.0018,
+   "epctGain": 0.0002,
    "dropValue": -3.44,
    "status": "proposed",
-   "note": "IR 복귀(상태 DTD)",
+   "note": "IR 복귀(상태 정상)",
    "addHealth": null,
    "irHealth": {
-    "status": "DTD",
-    "injury": "Hamstring",
-    "returnDate": "2026-12-16",
-    "report": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
     "g": 16,
     "min": 33.1
    },
@@ -180,46 +180,40 @@
    "add": "Robert Williams III",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "wk": 0.229,
-   "title": 0.0797
+   "wk": 0.236,
+   "title": 0.0761
   },
   {
    "add": "Daniel Gafford",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.325,
-   "title": 0.0598
+   "wk": 0.341,
+   "title": 0.065
   },
   {
    "add": "Devin Vassell",
    "drop": "John Collins",
    "ir": null,
-   "wk": 0.208,
-   "title": 0.0298
+   "wk": 0.214,
+   "title": 0.0304
   },
   {
    "add": "Christian Braun",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.087,
-   "title": 0.0063
+   "wk": 0.101,
+   "title": 0.0052
   },
   {
-   "add": "Dejounte Murray",
+   "add": "Kevin Porter Jr.",
    "drop": "Jabari Smith Jr.",
    "ir": null,
-   "wk": 0.138,
-   "title": -0.0302
+   "wk": 0.148,
+   "title": -0.0214
   }
  ],
- "createdAt": "2026-12-15T10:46:24.529Z",
- "id": "20261215T1046",
+ "createdAt": "2026-12-15T21:45:47.668Z",
+ "id": "20261215T2145",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jaren Jackson Jr.|John Collins|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Kyrie Irving|RJ Barrett",
- "newItems": [
-  1,
-  2,
-  3,
-  4,
-  5
- ]
+ "newItems": []
 }
