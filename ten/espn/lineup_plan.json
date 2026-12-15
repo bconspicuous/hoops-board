@@ -2,7 +2,7 @@
  "date": "2026-12-15",
  "scoringPeriodId": 57,
  "hash": "1a6e9ac969",
- "createdKST": "2026-12-15T19:48+09:00",
+ "createdKST": "2026-12-16T06:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -111,7 +111,7 @@
    "name": "RJ Barrett",
    "pro": "TOR",
    "game": false,
-   "inj": "DAY_TO_DAY",
+   "inj": "ACTIVE",
    "out": false
   },
   {
