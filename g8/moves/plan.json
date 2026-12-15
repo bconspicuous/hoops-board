@@ -4,16 +4,16 @@
  "acqLeft": 5,
  "dropCandidates": [
   "AJ Dybantsa",
+  "Norman Powell",
   "OG Anunoby",
-  "RJ Barrett",
   "Jabari Smith Jr.",
   "John Collins"
  ],
  "base": {
-  "wk": 6.792,
-  "champ": 0.4537,
-  "p1": 0.5661,
-  "epct": 0.5619
+  "wk": 6.684,
+  "champ": 0.4601,
+  "p1": 0.5451,
+  "epct": 0.5625
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -27,15 +27,21 @@
  ],
  "droppable": [
   "AJ Dybantsa",
+  "Norman Powell",
   "OG Anunoby",
-  "RJ Barrett",
   "Jabari Smith Jr.",
   "John Collins"
  ],
  "flags": [
   {
    "kind": "ir-ineligible",
-   "player": "Norman Powell",
+   "player": "RJ Barrett",
+   "status": "DTD",
+   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
+  },
+  {
+   "kind": "ir-ineligible",
+   "player": "Jaren Jackson Jr.",
    "status": "정상",
    "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
   }
@@ -44,18 +50,45 @@
   {
    "n": 1,
    "kind": "add/drop",
+   "add": "Alex Sarr",
+   "addEspnId": 5160992,
+   "addOwner": "FA",
+   "drop": "Norman Powell",
+   "ir": null,
+   "weekGain": 0.407,
+   "titleGain": 0.0529,
+   "p1Gain": 0.108,
+   "epctGain": 0.0053,
+   "addTeam": "WAS",
+   "addPos": "PF,C",
+   "dropValue": -3.44,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 25,
+    "min": 26.5
+   },
+   "firstProposedAt": "2026-12-15T04:46:23.517Z"
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
    "add": "Robert Williams III",
    "addEspnId": 4066211,
    "addOwner": "FA",
-   "drop": "RJ Barrett",
+   "drop": "John Collins",
    "ir": null,
-   "weekGain": 0.377,
-   "titleGain": 0.0755,
-   "p1Gain": 0.1225,
-   "epctGain": 0.0079,
+   "weekGain": 0.288,
+   "titleGain": 0.0565,
+   "p1Gain": 0.117,
+   "epctGain": 0.0058,
    "addTeam": "POR",
    "addPos": "C",
-   "dropValue": -6.3,
+   "dropValue": -4.51,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -66,50 +99,23 @@
     "g": 19,
     "min": 16.5
    },
-   "firstProposedAt": "2026-12-14T21:46:16.966Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
-   "add": "Alex Sarr",
-   "addEspnId": 5160992,
-   "addOwner": "FA",
-   "drop": "OG Anunoby",
-   "ir": null,
-   "weekGain": 0.285,
-   "titleGain": 0.0398,
-   "p1Gain": 0.0386,
-   "epctGain": 0.0038,
-   "addTeam": "WAS",
-   "addPos": "PF,C",
-   "dropValue": -1.57,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 24,
-    "min": 26.3
-   },
-   "firstProposedAt": "2026-12-14T21:46:16.966Z"
+   "firstProposedAt": "2026-12-15T04:46:23.517Z"
   },
   {
    "n": 3,
    "kind": "add/drop",
-   "add": "Matisse Thybulle",
-   "addEspnId": 3907498,
+   "add": "Josh Hart",
+   "addEspnId": 3062679,
    "addOwner": "FA",
-   "drop": "John Collins",
+   "drop": "AJ Dybantsa",
    "ir": null,
-   "weekGain": 0.109,
-   "titleGain": 0.0275,
-   "p1Gain": -0.0112,
-   "epctGain": 0.0007,
-   "addTeam": "LAL",
-   "addPos": "SF",
-   "dropValue": -4.14,
+   "weekGain": -0.008,
+   "titleGain": 0.0221,
+   "p1Gain": 0.0547,
+   "epctGain": 0.0036,
+   "addTeam": "NYK",
+   "addPos": "SG,SF",
+   "dropValue": -3.18,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -117,21 +123,44 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 24,
-    "min": 24
+    "g": 21,
+    "min": 31.1
    },
-   "firstProposedAt": "2026-12-14T21:46:16.966Z"
+   "firstProposedAt": "2026-12-15T04:46:23.517Z"
   },
   {
    "n": 4,
    "kind": "activate",
-   "ir": "Norman Powell",
-   "drop": "RJ Barrett",
-   "weekGain": -0.058,
-   "titleGain": 0.0103,
-   "p1Gain": 0.0232,
-   "epctGain": 0.0024,
-   "dropValue": -6.3,
+   "ir": "RJ Barrett",
+   "drop": "Norman Powell",
+   "weekGain": 0.085,
+   "titleGain": -0.0052,
+   "p1Gain": -0.0101,
+   "epctGain": -0.0017,
+   "dropValue": -3.44,
+   "status": "proposed",
+   "note": "IR 복귀(상태 DTD)",
+   "addHealth": null,
+   "irHealth": {
+    "status": "DTD",
+    "injury": "Hamstring",
+    "returnDate": "2026-12-16",
+    "report": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
+    "g": 16,
+    "min": 33.1
+   },
+   "firstProposedAt": "2026-12-15T04:46:23.517Z"
+  },
+  {
+   "n": 5,
+   "kind": "activate",
+   "ir": "Jaren Jackson Jr.",
+   "drop": "Norman Powell",
+   "weekGain": 0.196,
+   "titleGain": -0.0135,
+   "p1Gain": 0.0139,
+   "epctGain": -0.0006,
+   "dropValue": -3.44,
    "status": "proposed",
    "note": "IR 복귀(상태 정상)",
    "addHealth": null,
@@ -140,56 +169,57 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 14,
-    "min": 29.3
+    "g": 5,
+    "min": 24.2
    },
-   "firstProposedAt": "2026-12-14T21:46:16.966Z"
+   "firstProposedAt": "2026-12-15T04:46:23.517Z"
   }
  ],
  "screened": [
   {
-   "add": "Robert Williams III",
-   "drop": "RJ Barrett",
-   "ir": null,
-   "wk": 0.377,
-   "title": 0.0755
-  },
-  {
    "add": "Alex Sarr",
-   "drop": "OG Anunoby",
+   "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.285,
-   "title": 0.0398
+   "wk": 0.407,
+   "title": 0.0529
   },
   {
-   "add": "Matisse Thybulle",
+   "add": "Robert Williams III",
    "drop": "John Collins",
    "ir": null,
-   "wk": 0.109,
-   "title": 0.0275
+   "wk": 0.288,
+   "title": 0.0565
+  },
+  {
+   "add": "Josh Hart",
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "wk": -0.008,
+   "title": 0.0221
   },
   {
    "add": "Kevin Porter Jr.",
-   "drop": "AJ Dybantsa",
+   "drop": "OG Anunoby",
    "ir": null,
-   "wk": 0.01,
-   "title": -0.0023
+   "wk": 0.136,
+   "title": -0.0074
   },
   {
-   "add": "P.J. Washington",
+   "add": "Tre Jones",
    "drop": "Jabari Smith Jr.",
    "ir": null,
-   "wk": 0.045,
-   "title": -0.0131
+   "wk": 0.032,
+   "title": -0.0162
   }
  ],
- "createdAt": "2026-12-14T21:46:16.966Z",
- "id": "20261214T2146",
- "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|John Collins|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|OG Anunoby|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Jaren Jackson Jr.|Norman Powell",
+ "createdAt": "2026-12-15T04:46:23.517Z",
+ "id": "20261215T0446",
+ "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|John Collins|Karl-Anthony Towns|Kyrie Irving|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Jaren Jackson Jr.|RJ Barrett",
  "newItems": [
   1,
   2,
   3,
-  4
+  4,
+  5
  ]
 }
