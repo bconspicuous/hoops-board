@@ -2,7 +2,7 @@
  "date": "2026-12-14",
  "scoringPeriodId": 56,
  "hash": "fae91cdc32",
- "createdKST": "2026-12-15T06:47+09:00",
+ "createdKST": "2026-12-15T13:47+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -21,8 +21,8 @@
    "name": "RJ Barrett",
    "pro": "TOR",
    "game": true,
-   "inj": "OUT",
-   "out": true
+   "inj": "DAY_TO_DAY",
+   "out": false
   },
   {
    "slot": "SF",
@@ -48,7 +48,7 @@
    "name": "Joel Embiid",
    "pro": "PHI",
    "game": true,
-   "inj": "DAY_TO_DAY",
+   "inj": "ACTIVE",
    "out": false
   },
   {
@@ -128,6 +128,6 @@
   "Chet Holmgren"
  ],
  "irReturn": [],
- "playing": 8,
+ "playing": 9,
  "status": "planned"
 }
