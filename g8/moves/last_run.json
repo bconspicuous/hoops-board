@@ -1,7 +1,7 @@
 {
- "planId": "20261214T2146",
+ "planId": "20261215T0446",
  "mode": "dry",
- "at": "2026-12-14T16:47-05:00",
+ "at": "2026-12-14T23:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,10 +11,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Robert Williams III",
+    "name": "Alex Sarr",
     "status": "FREEAGENT"
    },
-   "drop": "RJ Barrett",
+   "drop": "Norman Powell",
    "ir": null
   },
   {
@@ -25,10 +25,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Alex Sarr",
+    "name": "Robert Williams III",
     "status": "FREEAGENT"
    },
-   "drop": "OG Anunoby",
+   "drop": "John Collins",
    "ir": null
   },
   {
@@ -39,10 +39,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Matisse Thybulle",
+    "name": "Josh Hart",
     "status": "FREEAGENT"
    },
-   "drop": "John Collins",
+   "drop": "AJ Dybantsa",
    "ir": null
   },
   {
@@ -53,8 +53,19 @@
    ],
    "ok": true,
    "add": null,
-   "drop": "RJ Barrett",
-   "ir": "Norman Powell"
+   "drop": "Norman Powell",
+   "ir": "RJ Barrett"
+  },
+  {
+   "n": 5,
+   "kind": "activate",
+   "checks": [
+    "✓ checks passed"
+   ],
+   "ok": true,
+   "add": null,
+   "drop": "Norman Powell",
+   "ir": "Jaren Jackson Jr."
   }
  ],
  "ok": true,
@@ -63,6 +74,7 @@
  "addsUsed": 2,
  "rosterMatchesPlan": true,
  "irNotOut": [
-  "Norman Powell (ACTIVE)"
+  "RJ Barrett (DAY_TO_DAY)",
+  "Jaren Jackson Jr. (ACTIVE)"
  ]
 }
