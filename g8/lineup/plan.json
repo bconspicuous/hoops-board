@@ -1,54 +1,43 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "week": 9,
  "opp": "Kunhyo's Chokeslam",
  "status": "nochange-starters",
- "playing": 10,
+ "playing": 1,
  "starters": [
-  "Karl-Anthony Towns",
-  "Anthony Davis",
-  "Austin Reaves",
-  "Kyrie Irving",
-  "Michael Porter Jr.",
-  "AJ Dybantsa",
-  "Tyler Herro",
-  "OG Anunoby",
-  "Jabari Smith Jr.",
-  "John Collins"
+  "James Harden"
  ],
  "bench": [],
- "dtd": [
-  "Kyrie Irving"
- ],
+ "dtd": [],
  "expected": {
-  "best": 6.788,
-  "current": 6.788,
+  "best": 6.201,
+  "current": 6.201,
   "gain": 0,
   "pcBest": {
-   "FG": 0.278,
-   "FT": 0.982,
+   "FG": 0.056,
+   "FT": 0.998,
    "TPM": 1,
-   "REB": 0.734,
-   "AST": 0.894,
-   "STL": 0.613,
-   "BLK": 0.235,
-   "TO": 0.08,
-   "DD": 0.646,
+   "REB": 0.91,
+   "AST": 0.833,
+   "STL": 0.448,
+   "BLK": 0.108,
+   "TO": 0.018,
+   "DD": 0.784,
    "PTS": 1,
-   "PF": 0.328
+   "PF": 0.044
   },
   "pcCurrent": {
-   "FG": 0.278,
-   "FT": 0.982,
+   "FG": 0.056,
+   "FT": 0.998,
    "TPM": 1,
-   "REB": 0.734,
-   "AST": 0.894,
-   "STL": 0.613,
-   "BLK": 0.235,
-   "TO": 0.08,
-   "DD": 0.646,
+   "REB": 0.91,
+   "AST": 0.833,
+   "STL": 0.448,
+   "BLK": 0.108,
+   "TO": 0.018,
+   "DD": 0.784,
    "PTS": 1,
-   "PF": 0.328
+   "PF": 0.044
   }
  },
  "alternatives": [],
@@ -56,7 +45,17 @@
  "sameStarters": true,
  "moves": [
   {
-   "name": "AJ Dybantsa",
+   "name": "Austin Reaves",
+   "from": "UTIL",
+   "to": "SG"
+  },
+  {
+   "name": "Tyler Herro",
+   "from": "SG",
+   "to": "UTIL"
+  },
+  {
+   "name": "OG Anunoby",
    "from": "UTIL",
    "to": "F"
   },
@@ -68,7 +67,7 @@
  ],
  "slots": [
   {
-   "name": "Tyler Herro",
+   "name": "James Harden",
    "slot": "PG"
   },
   {
@@ -76,7 +75,7 @@
    "slot": "SG"
   },
   {
-   "name": "OG Anunoby",
+   "name": "Michael Porter Jr.",
    "slot": "SF"
   },
   {
@@ -84,23 +83,19 @@
    "slot": "PF"
   },
   {
-   "name": "John Collins",
+   "name": "Karl-Anthony Towns",
    "slot": "C"
   },
   {
-   "name": "Kyrie Irving",
+   "name": "Shai Gilgeous-Alexander",
    "slot": "G"
   },
   {
-   "name": "AJ Dybantsa",
+   "name": "OG Anunoby",
    "slot": "F"
   },
   {
-   "name": "Karl-Anthony Towns",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Michael Porter Jr.",
+   "name": "Tyler Herro",
    "slot": "UTIL"
   },
   {
@@ -108,18 +103,22 @@
    "slot": "UTIL"
   },
   {
-   "name": "Shai Gilgeous-Alexander",
+   "name": "John Collins",
+   "slot": "UTIL"
+  },
+  {
+   "name": "AJ Dybantsa",
    "slot": "BE"
   },
   {
-   "name": "James Harden",
+   "name": "Norman Powell",
    "slot": "BE"
   },
   {
-   "name": "RJ Barrett",
+   "name": "Jaren Jackson Jr.",
    "slot": "BE"
   }
  ],
- "id": "2026-12-14T2146Z",
- "createdAt": "2026-12-14T21:46:23.638Z"
+ "id": "2026-12-15T1046Z",
+ "createdAt": "2026-12-15T10:46:31.830Z"
 }
