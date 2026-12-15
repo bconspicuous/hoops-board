@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-15T13:44+09:00",
+ "asOf": "2026-12-15T19:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -19,9 +19,9 @@
     "Jeremiah Fears",
     "Coby White",
     "Day'Ron Sharpe",
-    "Danny Wolf",
     "Jaren Jackson Jr.",
-    "Anthony Black"
+    "Anthony Black",
+    "Sidy Cissoko"
    ],
    "ir": [
     "Jayson Tatum"
@@ -48,7 +48,7 @@
      "9": 3
     },
     "misc": 0,
-    "moveToActive": 291,
+    "moveToActive": 294,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -71,9 +71,9 @@
     "Moussa Diabate",
     "Miles Bridges",
     "Karl-Anthony Towns",
-    "John Collins",
     "Scoot Henderson",
-    "Mikel Brown Jr."
+    "Mikel Brown Jr.",
+    "DeMar DeRozan"
    ],
    "ir": [
     "Paolo Banchero"
@@ -100,7 +100,7 @@
      "9": 1
     },
     "misc": 0,
-    "moveToActive": 166,
+    "moveToActive": 169,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -125,7 +125,7 @@
     "Cedric Coward",
     "Aday Mara",
     "Daniss Jenkins",
-    "Charles Bassey"
+    "Julian Strawther"
    ],
    "ir": [
     "Cameron Boozer"
@@ -152,7 +152,7 @@
      "9": 2
     },
     "misc": 0,
-    "moveToActive": 250,
+    "moveToActive": 252,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -204,7 +204,7 @@
      "9": 1
     },
     "misc": 0,
-    "moveToActive": 171,
+    "moveToActive": 173,
     "moveToIR": 20,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -253,7 +253,7 @@
      "8": 4
     },
     "misc": 0,
-    "moveToActive": 152,
+    "moveToActive": 155,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -305,7 +305,7 @@
      "9": 1
     },
     "misc": 0,
-    "moveToActive": 180,
+    "moveToActive": 182,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -356,7 +356,7 @@
      "8": 1
     },
     "misc": 0,
-    "moveToActive": 165,
+    "moveToActive": 167,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -408,7 +408,7 @@
      "9": 2
     },
     "misc": 0,
-    "moveToActive": 194,
+    "moveToActive": 197,
     "moveToIR": 14,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -458,7 +458,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 148,
+    "moveToActive": 151,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -508,7 +508,7 @@
      "8": 1
     },
     "misc": 0,
-    "moveToActive": 142,
+    "moveToActive": 144,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -521,7 +521,6 @@
    "Paolo Banchero",
    "Cameron Boozer",
    "Franz Wagner",
-   "Luka Doncic",
    "Jalen Duren",
    "Cade Cunningham",
    "Anthony Edwards",
@@ -549,7 +548,6 @@
    "Dereck Lively II",
    "Donte DiVincenzo",
    "Nolan Traore",
-   "Bronny James",
    "Bradley Beal",
    "Quenton Jackson",
    "GG Jackson",
@@ -571,6 +569,7 @@
    "Jayson Tatum",
    "Fred VanVleet",
    "Kyrie Irving",
+   "Luka Doncic",
    "Tyrese Haliburton",
    "Alperen Sengun",
    "Darryn Peterson",
@@ -589,6 +588,7 @@
    "Mitchell Robinson",
    "Terrence Shannon Jr.",
    "Joan Beringer",
+   "Bronny James",
    "Miles McBride"
   ]
  }
