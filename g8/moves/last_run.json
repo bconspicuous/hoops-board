@@ -1,7 +1,7 @@
 {
- "planId": "20261215T0446",
+ "planId": "20261215T1046",
  "mode": "dry",
- "at": "2026-12-14T23:46-05:00",
+ "at": "2026-12-15T05:47-05:00",
  "items": [
   {
    "n": 1,
@@ -11,10 +11,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Alex Sarr",
+    "name": "Robert Williams III",
     "status": "FREEAGENT"
    },
-   "drop": "Norman Powell",
+   "drop": "Jaren Jackson Jr.",
    "ir": null
   },
   {
@@ -25,10 +25,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Robert Williams III",
+    "name": "Daniel Gafford",
     "status": "FREEAGENT"
    },
-   "drop": "John Collins",
+   "drop": "Norman Powell",
    "ir": null
   },
   {
@@ -39,10 +39,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Josh Hart",
+    "name": "Devin Vassell",
     "status": "FREEAGENT"
    },
-   "drop": "AJ Dybantsa",
+   "drop": "John Collins",
    "ir": null
   },
   {
@@ -54,7 +54,7 @@
    "ok": true,
    "add": null,
    "drop": "Norman Powell",
-   "ir": "RJ Barrett"
+   "ir": "Kyrie Irving"
   },
   {
    "n": 5,
@@ -65,16 +65,16 @@
    "ok": true,
    "add": null,
    "drop": "Norman Powell",
-   "ir": "Jaren Jackson Jr."
+   "ir": "RJ Barrett"
   }
  ],
  "ok": true,
- "scoringPeriodId": 56,
+ "scoringPeriodId": 57,
  "matchupPeriod": 9,
  "addsUsed": 2,
  "rosterMatchesPlan": true,
  "irNotOut": [
-  "RJ Barrett (DAY_TO_DAY)",
-  "Jaren Jackson Jr. (ACTIVE)"
+  "Kyrie Irving (DAY_TO_DAY)",
+  "RJ Barrett (DAY_TO_DAY)"
  ]
 }
