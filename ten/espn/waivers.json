@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16T06:46+09:00",
+ "asOf": "2026-12-16T13:45+09:00",
  "scoringPeriodId": 57,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -28,7 +28,7 @@
    "team": "KOO",
    "name": "Seoul Dreamers",
    "rank": 2,
-   "acq": 15
+   "acq": 16
   },
   {
    "team": "JYP",
@@ -58,7 +58,7 @@
    "team": "Doo",
    "name": "Helio honeymoons",
    "rank": 7,
-   "acq": 34
+   "acq": 35
   },
   {
    "team": "GTD",
@@ -106,6 +106,54 @@
   }
  ],
  "transactions": [
+  {
+   "id": "2aaefdbd-b626-4ff0-b1bb-29f8acb8a5d4",
+   "team": "KOO",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-16 09:24 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Julian Champagnie",
+     "from": "FA",
+     "to": "KOO"
+    },
+    {
+     "type": "DROP",
+     "player": "Reed Sheppard",
+     "from": "KOO",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "8bcff1b7-8d87-4d57-a112-8df133eceb37",
+   "team": "Doo",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-16 09:09 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Ajay Mitchell",
+     "from": "FA",
+     "to": "Doo"
+    },
+    {
+     "type": "DROP",
+     "player": "Darryn Peterson",
+     "from": "Doo",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "0c867ccf-d6d2-489a-a83e-38c546d2d000",
    "team": "SMS",
@@ -960,6 +1008,17 @@
    }
   },
   {
+   "id": 5041955,
+   "name": "Darryn Peterson",
+   "pro": "UTA",
+   "waiverClears": "2026-12-17 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "Doo",
+    "at": "2026-12-16 09:09 KST"
+   }
+  },
+  {
    "id": 3908845,
    "name": "John Collins",
    "pro": "DET",
@@ -968,6 +1027,17 @@
    "droppedBy": {
     "by": "SMS",
     "at": "2026-12-15 13:35 KST"
+   }
+  },
+  {
+   "id": 4711272,
+   "name": "Reed Sheppard",
+   "pro": "HOU",
+   "waiverClears": "2026-12-17 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "KOO",
+    "at": "2026-12-16 09:24 KST"
    }
   },
   {
