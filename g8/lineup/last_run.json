@@ -1,119 +1,104 @@
 {
- "planId": "2026-12-14T1046Z",
+ "planId": "2026-12-16T1046Z",
  "mode": "dry",
- "date": "2026-12-14",
- "at": "2026-12-14T05:47-05:00",
+ "date": "2026-12-16",
+ "at": "2026-12-16T05:47-05:00",
  "moves": [
   {
-   "name": "Shai Gilgeous-Alexander",
-   "from": "PG",
-   "to": "BE"
+   "name": "Karl-Anthony Towns",
+   "from": "C",
+   "to": "UTIL"
+  },
+  {
+   "name": "Anthony Davis",
+   "from": "PF",
+   "to": "C"
   },
   {
    "name": "James Harden",
-   "from": "UTIL",
-   "to": "BE"
-  },
-  {
-   "name": "Austin Reaves",
-   "from": "UTIL",
-   "to": "G"
-  },
-  {
-   "name": "Kyrie Irving",
    "from": "BE",
-   "to": "PG"
+   "to": "SG"
   },
   {
    "name": "Michael Porter Jr.",
    "from": "SF",
-   "to": "UTIL"
+   "to": "PF"
   },
   {
-   "name": "Jeremiah Fears",
-   "from": "G",
-   "to": "UTIL"
-  },
-  {
-   "name": "AJ Dybantsa",
-   "from": "BE",
-   "to": "SF"
-  },
-  {
-   "name": "Tyler Herro",
-   "from": "UTIL",
-   "to": "SG"
+   "name": "Norman Powell",
+   "from": "SG",
+   "to": "BE"
   },
   {
    "name": "OG Anunoby",
-   "from": "BE",
-   "to": "UTIL"
+   "from": "UTIL",
+   "to": "BE"
   },
   {
    "name": "RJ Barrett",
-   "from": "SG",
-   "to": "BE"
+   "from": "BE",
+   "to": "SF"
   }
  ],
  "skipped": [],
  "ok": true,
- "scoringPeriodId": 56,
+ "scoringPeriodId": 58,
  "finalLineup": [
   [
    "PG",
-   "Kyrie Irving"
-  ],
-  [
-   "SG",
    "Tyler Herro"
   ],
   [
+   "SG",
+   "James Harden"
+  ],
+  [
    "SF",
-   "AJ Dybantsa"
+   "RJ Barrett"
   ],
   [
    "PF",
-   "Jabari Smith Jr."
-  ],
-  [
-   "C",
-   "Karl-Anthony Towns"
-  ],
-  [
-   "G",
-   "Austin Reaves"
-  ],
-  [
-   "F",
-   "Anthony Davis"
-  ],
-  [
-   "UTIL",
    "Michael Porter Jr."
   ],
   [
-   "UTIL",
-   "Jeremiah Fears"
+   "C",
+   "Anthony Davis"
+  ],
+  [
+   "G",
+   "Shai Gilgeous-Alexander"
+  ],
+  [
+   "F",
+   "Jabari Smith Jr."
   ],
   [
    "UTIL",
+   "Karl-Anthony Towns"
+  ],
+  [
+   "UTIL",
+   "Austin Reaves"
+  ],
+  [
+   "UTIL",
+   "AJ Dybantsa"
+  ],
+  [
+   "BE",
+   "Norman Powell"
+  ],
+  [
+   "BE",
    "OG Anunoby"
   ],
   [
    "BE",
-   "Shai Gilgeous-Alexander"
-  ],
-  [
-   "BE",
-   "James Harden"
-  ],
-  [
-   "BE",
-   "RJ Barrett"
+   "Jaren Jackson Jr."
   ],
   [
    "IR",
-   "Norman Powell"
+   "Kyrie Irving"
   ]
  ],
  "note": "dry run — nothing written"
