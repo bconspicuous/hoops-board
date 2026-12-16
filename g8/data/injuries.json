@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16T13:44+09:00",
+ "asOf": "2026-12-16T17:50+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -497,15 +497,15 @@
    "player": "Yanic Konan Niederhauser",
    "team": "LAC",
    "status": "Out",
-   "date": "2026-12-15T21:59Z",
+   "date": "2026-12-15T22:05Z",
    "type": "out",
    "returnDate": "2026-12-18",
    "detail": "Soreness",
    "side": "Right",
    "injury": "Toe",
    "fantasyStatus": "OUT",
-   "short": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
-   "long": "Niederhauser will now miss his fifth consecutive game due to right toe soreness. Brook Lopez will continue handling the majority of minutes at center, while Isaiah Jackson should keep earning additional opportunities off the bench."
+   "short": "Niederhauser (toe) has been ruled out for Wednesday's game against the Hornets.",
+   "long": "Niederhauser will miss his seventh consecutive outing due to right toe injury management. He's been practicing in the G League, though he's still not ready to return to NBA action. Brook Lopez and Isaiah Jackson will continue handling minutes at the five."
   },
   {
    "player": "Bradley Beal",
@@ -1043,7 +1043,7 @@
    "player": "Luke Kennard",
    "team": "PHX",
    "status": "Out",
-   "date": "2026-12-16T04:01Z",
+   "date": "2026-12-16T08:01Z",
    "type": "out",
    "returnDate": "2026-12-16",
    "detail": null,

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16T13:44+09:00",
+ "asOf": "2026-12-16T17:50+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -299,6 +299,7 @@
    "espnId": 8,
    "me": false,
    "players": [
+    "Jayson Tatum",
     "Cooper Flagg",
     "Kevin Durant",
     "Ivica Zubac",
@@ -310,11 +311,9 @@
     "Keyonte George",
     "Coby White",
     "Moussa Diabate",
-    "Bones Hyland",
-    "Toumani Camara"
+    "Bones Hyland"
    ],
    "ir": [
-    "Jayson Tatum",
     "LaMelo Ball"
    ],
    "record": {
