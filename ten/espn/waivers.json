@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-16T13:45+09:00",
- "scoringPeriodId": 57,
+ "asOf": "2026-12-16T17:51+09:00",
+ "scoringPeriodId": 58,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -79,32 +79,7 @@
    "acq": 13
   }
  ],
- "myPending": [
-  {
-   "id": "7b7e446e-4f19-4ca0-9404-19c40ba2679e",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "PENDING",
-   "proposed": "2026-12-08 22:02 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Caleb Wilson",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Jaylen Wells",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  }
- ],
+ "myPending": [],
  "transactions": [
   {
    "id": "2aaefdbd-b626-4ff0-b1bb-29f8acb8a5d4",
@@ -903,110 +878,9 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "9d4524e7-7a6d-4fb8-a08b-6bc9371ef46a",
-   "team": "IYH",
-   "mine": false,
-   "type": "ROSTER",
-   "status": "EXECUTED",
-   "proposed": "2026-12-09 11:32 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "DROP",
-     "player": "Kingston Flemings",
-     "from": "IYH",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "7b7e446e-4f19-4ca0-9404-19c40ba2679e",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "PENDING",
-   "proposed": "2026-12-08 22:02 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Caleb Wilson",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Jaylen Wells",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "62d15062-af95-4f69-8627-db468f987845",
-   "team": "SONG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-08 21:44 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Ajay Mitchell",
-     "from": "FA",
-     "to": "SONG"
-    },
-    {
-     "type": "DROP",
-     "player": "Caleb Wilson",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "b91477fd-44bc-4518-a893-b3b729473401",
-   "team": "KOO",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-08 18:34 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Jordan Walsh",
-     "from": "FA",
-     "to": "KOO"
-    },
-    {
-     "type": "DROP",
-     "player": "Draymond Green",
-     "from": "KOO",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
-  {
-   "id": 4066259,
-   "name": "De'Aaron Fox",
-   "pro": "SAS",
-   "waiverClears": "2026-12-16 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "GGAM",
-    "at": "2026-12-15 07:17 KST"
-   }
-  },
   {
    "id": 5041955,
    "name": "Darryn Peterson",
@@ -1019,17 +893,6 @@
    }
   },
   {
-   "id": 3908845,
-   "name": "John Collins",
-   "pro": "DET",
-   "waiverClears": "2026-12-16 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "SMS",
-    "at": "2026-12-15 13:35 KST"
-   }
-  },
-  {
    "id": 4711272,
    "name": "Reed Sheppard",
    "pro": "HOU",
@@ -1038,28 +901,6 @@
    "droppedBy": {
     "by": "KOO",
     "at": "2026-12-16 09:24 KST"
-   }
-  },
-  {
-   "id": 4065732,
-   "name": "De'Andre Hunter",
-   "pro": "SAC",
-   "waiverClears": "2026-12-16 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "Doo",
-    "at": "2026-12-14 17:09 KST"
-   }
-  },
-  {
-   "id": 5107173,
-   "name": "Danny Wolf",
-   "pro": "BKN",
-   "waiverClears": "2026-12-16 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "IYH",
-    "at": "2026-12-15 10:47 KST"
    }
   }
  ],
