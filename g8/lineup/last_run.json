@@ -1,18 +1,13 @@
 {
- "planId": "2026-12-16T1046Z",
+ "planId": "2026-12-16T2146Z",
  "mode": "dry",
  "date": "2026-12-16",
- "at": "2026-12-16T16:47-05:00",
+ "at": "2026-12-16T16:49-05:00",
  "moves": [
-  {
-   "name": "Karl-Anthony Towns",
-   "from": "C",
-   "to": "UTIL"
-  },
   {
    "name": "Anthony Davis",
    "from": "PF",
-   "to": "C"
+   "to": "UTIL"
   },
   {
    "name": "James Harden",
@@ -20,9 +15,14 @@
    "to": "SG"
   },
   {
+   "name": "Austin Reaves",
+   "from": "UTIL",
+   "to": "PG"
+  },
+  {
    "name": "Michael Porter Jr.",
    "from": "SF",
-   "to": "PF"
+   "to": "UTIL"
   },
   {
    "name": "Norman Powell",
@@ -30,9 +30,14 @@
    "to": "BE"
   },
   {
+   "name": "Tyler Herro",
+   "from": "PG",
+   "to": "BE"
+  },
+  {
    "name": "OG Anunoby",
    "from": "UTIL",
-   "to": "BE"
+   "to": "PF"
   },
   {
    "name": "RJ Barrett",
@@ -46,7 +51,7 @@
  "finalLineup": [
   [
    "PG",
-   "Tyler Herro"
+   "Austin Reaves"
   ],
   [
    "SG",
@@ -58,11 +63,11 @@
   ],
   [
    "PF",
-   "Michael Porter Jr."
+   "OG Anunoby"
   ],
   [
    "C",
-   "Anthony Davis"
+   "Karl-Anthony Towns"
   ],
   [
    "G",
@@ -74,11 +79,11 @@
   ],
   [
    "UTIL",
-   "Karl-Anthony Towns"
+   "Anthony Davis"
   ],
   [
    "UTIL",
-   "Austin Reaves"
+   "Michael Porter Jr."
   ],
   [
    "UTIL",
@@ -90,7 +95,7 @@
   ],
   [
    "BE",
-   "OG Anunoby"
+   "Tyler Herro"
   ],
   [
    "BE",
