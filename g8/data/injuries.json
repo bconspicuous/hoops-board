@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T06:24+09:00",
+ "asOf": "2026-12-17T06:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -245,15 +245,15 @@
    "player": "Isaiah Joe",
    "team": "DET",
    "status": "Day-To-Day",
-   "date": "2026-12-16T18:05Z",
+   "date": "2026-12-16T21:21Z",
    "type": "day-to-day",
    "returnDate": "2026-12-16",
    "detail": null,
    "side": null,
    "injury": "Illness",
    "fantasyStatus": "GTD",
-   "short": "Joe (illness) is probable for Wednesday's game against the Suns.",
-   "long": "Joe is popping up on the injury report late, but he's expected to remain available. The sharpshooter is essentially a must-roster fantasy asset at the moment, averaging 14.3 points, 5.0 assists, 3.5 rebounds and 2.3 steals in 32.7 minutes per game over his last six appearances."
+   "short": "Joe (illness) is questionable for Wednesday's game versus Phoenix.",
+   "long": "Joe is now carrying a questionable tag due to an illness, his availability is less certain heading into Wednesday's contest after previously being deemed probable. If he can't go, Detroit would be without a guard who has recently handled a sizable role and likely task Kevin Huerter with a larger chunk of the backcourt playing time."
   },
   {
    "player": "Paul Reed",
@@ -328,16 +328,16 @@
   {
    "player": "Stephen Curry",
    "team": "GS",
-   "status": "Day-To-Day",
-   "date": "2026-12-16T15:07Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-16",
+   "status": "Out",
+   "date": "2026-12-16T21:34Z",
+   "type": "out",
+   "returnDate": "2026-12-18",
    "detail": "Inflammation",
    "side": "Right",
    "injury": "Elbow",
-   "fantasyStatus": "GTD",
-   "short": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
-   "long": "Curry is dealing with soreness and inflammation in his right elbow and was a late addition to the injury report Wednesday morning. If the superstar point guard is unable to give it a go, Brandon Williams and De'Anthony Melton would be candidates for increased playing time, while Will Richard could rejoin the rotation."
+   "fantasyStatus": "OUT",
+   "short": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
+   "long": "Curry is sidelined after being downgraded to questionable earlier Wednesday, so Golden State will be without its lead guard for this matchup with Indiana. His absence removes a major offensive source from the lineup and should lead to added backcourt minutes especially for De'Anthony Melton, who stands out as an obvious choice to make his 10th start of the 2026-27 campaign."
   },
   {
    "player": "Draymond Green",
@@ -1043,7 +1043,7 @@
    "player": "Luke Kennard",
    "team": "PHX",
    "status": "Out",
-   "date": "2026-12-16T21:01Z",
+   "date": "2026-12-16T21:33Z",
    "type": "out",
    "returnDate": "2026-12-16",
    "detail": null,
