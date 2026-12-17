@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T06:45+09:00",
+ "asOf": "2026-12-17T13:46+09:00",
  "scoringPeriodId": 58,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -22,7 +22,7 @@
    "team": "TBG",
    "name": "Team Bbang Guns",
    "rank": 1,
-   "acq": 24
+   "acq": 26
   },
   {
    "team": "KOO",
@@ -58,7 +58,7 @@
    "team": "Doo",
    "name": "Helio honeymoons",
    "rank": 7,
-   "acq": 35
+   "acq": 37
   },
   {
    "team": "GTD",
@@ -81,6 +81,120 @@
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "ea13e687-45a4-460d-8151-5c8c3b904380",
+   "team": "Doo",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-17 11:08 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4396909",
+     "from": "FA",
+     "to": "Doo"
+    },
+    {
+     "type": "DROP",
+     "player": "Jared McCain",
+     "from": "Doo",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "d518d6fa-fa79-4293-9e5f-33c1e3bde44b",
+   "team": "TBG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-17 10:19 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "3133603",
+     "from": "FA",
+     "to": "TBG"
+    },
+    {
+     "type": "DROP",
+     "player": "Allen Graves",
+     "from": "TBG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "fa22574c-ea74-48be-a80a-200887f4db4d",
+   "team": "TBG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-17 10:18 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4397014",
+     "from": "FA",
+     "to": "TBG"
+    },
+    {
+     "type": "DROP",
+     "player": "Payton Pritchard",
+     "from": "TBG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "661a82bc-10c5-4718-a631-fb94f9aba429",
+   "team": "Doo",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-17 09:42 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4431736",
+     "from": "FA",
+     "to": "Doo"
+    },
+    {
+     "type": "DROP",
+     "player": "Cameron Johnson",
+     "from": "Doo",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "150bdc35-5f11-4e92-9c8f-8bb3f75784cd",
+   "team": "IYH",
+   "mine": false,
+   "type": "ROSTER",
+   "status": "EXECUTED",
+   "proposed": "2026-12-17 08:52 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "DROP",
+     "player": "Sidy Cissoko",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "2aaefdbd-b626-4ff0-b1bb-29f8acb8a5d4",
    "team": "KOO",
@@ -212,7 +326,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "Toumani Camara",
+     "player": "4431736",
      "from": "FA",
      "to": "SMS"
     },
@@ -434,7 +548,7 @@
     },
     {
      "type": "DROP",
-     "player": "Toumani Camara",
+     "player": "4431736",
      "from": "KOO",
      "to": "FA"
     }
@@ -632,7 +746,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "Toumani Camara",
+     "player": "4431736",
      "from": "FA",
      "to": "KOO"
     },
@@ -893,6 +1007,17 @@
    }
   },
   {
+   "id": 4066354,
+   "name": "Payton Pritchard",
+   "pro": "BOS",
+   "waiverClears": "2026-12-18 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "TBG",
+    "at": "2026-12-17 10:18 KST"
+   }
+  },
+  {
    "id": 4711272,
    "name": "Reed Sheppard",
    "pro": "HOU",
@@ -901,6 +1026,50 @@
    "droppedBy": {
     "by": "KOO",
     "at": "2026-12-16 09:24 KST"
+   }
+  },
+  {
+   "id": 4683778,
+   "name": "Jared McCain",
+   "pro": "OKC",
+   "waiverClears": "2026-12-18 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "Doo",
+    "at": "2026-12-17 11:08 KST"
+   }
+  },
+  {
+   "id": 3138196,
+   "name": "Cameron Johnson",
+   "pro": "DEN",
+   "waiverClears": "2026-12-18 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "Doo",
+    "at": "2026-12-17 09:42 KST"
+   }
+  },
+  {
+   "id": 5081727,
+   "name": "Sidy Cissoko",
+   "pro": "POR",
+   "waiverClears": "2026-12-18 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "IYH",
+    "at": "2026-12-17 08:52 KST"
+   }
+  },
+  {
+   "id": 5149115,
+   "name": "Allen Graves",
+   "pro": "TOR",
+   "waiverClears": "2026-12-18 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "TBG",
+    "at": "2026-12-17 10:19 KST"
    }
   }
  ],
