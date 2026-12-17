@@ -10,10 +10,10 @@
   "Jaren Jackson Jr."
  ],
  "base": {
-  "wk": 5.754,
-  "champ": 0.3521,
-  "p1": 0.3437,
-  "epct": 0.5515
+  "wk": 5.787,
+  "champ": 0.3651,
+  "p1": 0.2127,
+  "epct": 0.5467
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -44,45 +44,18 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Daniel Gafford",
-   "addEspnId": 4278049,
-   "addOwner": "FA",
-   "drop": "Norman Powell",
-   "ir": null,
-   "weekGain": 0.316,
-   "titleGain": 0.0678,
-   "p1Gain": 0.1092,
-   "epctGain": 0.0075,
-   "addTeam": "DAL",
-   "addPos": "C",
-   "dropValue": -3.4,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 25,
-    "min": 24
-   },
-   "firstProposedAt": "2026-12-16T04:45:58.182Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
    "add": "Fred VanVleet",
    "addEspnId": 2991230,
    "addOwner": "FA",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "weekGain": 0.219,
-   "titleGain": 0.036,
-   "p1Gain": 0.1123,
-   "epctGain": 0.0085,
+   "weekGain": 0.23,
+   "titleGain": 0.0408,
+   "p1Gain": 0.0905,
+   "epctGain": 0.0088,
    "addTeam": "HOU",
    "addPos": "PG,SG",
-   "dropValue": -5.06,
+   "dropValue": -5.07,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -96,20 +69,20 @@
    "firstProposedAt": "2026-12-17T04:45:53.847Z"
   },
   {
-   "n": 3,
+   "n": 2,
    "kind": "add/drop",
-   "add": "Kevin Porter Jr.",
-   "addEspnId": 4397140,
+   "add": "Tre Jones",
+   "addEspnId": 4395626,
    "addOwner": "FA",
-   "drop": "RJ Barrett",
+   "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.171,
-   "titleGain": 0.031,
-   "p1Gain": 0.062,
-   "epctGain": 0.0057,
-   "addTeam": "MIL",
-   "addPos": "PG,SG",
-   "dropValue": -6.51,
+   "weekGain": 0.17,
+   "titleGain": 0.0244,
+   "p1Gain": 0.0457,
+   "epctGain": 0.0043,
+   "addTeam": "CHI",
+   "addPos": "PG",
+   "dropValue": -3.41,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -117,21 +90,48 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 6,
-    "min": 18
+    "g": 26,
+    "min": 20.3
    },
-   "firstProposedAt": "2026-12-17T04:45:53.847Z"
+   "firstProposedAt": "2026-12-17T10:46:07.204Z"
+  },
+  {
+   "n": 3,
+   "kind": "add/drop",
+   "add": "Collin Gillespie",
+   "addEspnId": 4278585,
+   "addOwner": "FA",
+   "drop": "RJ Barrett",
+   "ir": null,
+   "weekGain": 0.072,
+   "titleGain": 0.031,
+   "p1Gain": 0.0781,
+   "epctGain": 0.0059,
+   "addTeam": "PHO",
+   "addPos": "PG",
+   "dropValue": -6.52,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "O",
+    "injury": "Ankle",
+    "returnDate": "2026-12-18",
+    "report": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
+    "g": 25,
+    "min": 25.7
+   },
+   "firstProposedAt": "2026-12-17T10:46:07.204Z"
   },
   {
    "n": 4,
    "kind": "activate",
    "ir": "Kyrie Irving",
-   "drop": "Norman Powell",
-   "weekGain": 0.129,
-   "titleGain": 0.0196,
-   "p1Gain": 0.0361,
-   "epctGain": 0.005,
-   "dropValue": -3.4,
+   "drop": "Jaren Jackson Jr.",
+   "weekGain": 0.12,
+   "titleGain": 0.037,
+   "p1Gain": 0.0565,
+   "epctGain": 0.006,
+   "dropValue": -5.07,
    "status": "proposed",
    "note": "IR 복귀(상태 정상)",
    "addHealth": null,
@@ -143,51 +143,52 @@
     "g": 20,
     "min": 30.8
    },
-   "firstProposedAt": "2026-12-16T04:45:58.182Z"
+   "firstProposedAt": "2026-12-17T10:46:07.204Z"
   }
  ],
  "screened": [
   {
-   "add": "Daniel Gafford",
-   "drop": "Norman Powell",
-   "ir": null,
-   "wk": 0.316,
-   "title": 0.0678
-  },
-  {
    "add": "Fred VanVleet",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "wk": 0.219,
-   "title": 0.036
-  },
-  {
-   "add": "Kevin Porter Jr.",
-   "drop": "RJ Barrett",
-   "ir": null,
-   "wk": 0.171,
-   "title": 0.031
+   "wk": 0.23,
+   "title": 0.0408
   },
   {
    "add": "Tre Jones",
-   "drop": "AJ Dybantsa",
+   "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.079,
-   "title": 0.0105
+   "wk": 0.17,
+   "title": 0.0244
   },
   {
-   "add": "Dejounte Murray",
+   "add": "Collin Gillespie",
+   "drop": "RJ Barrett",
+   "ir": null,
+   "wk": 0.072,
+   "title": 0.031
+  },
+  {
+   "add": "T.J. McConnell",
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "wk": 0.106,
+   "title": -0.0054
+  },
+  {
+   "add": "Devin Vassell",
    "drop": "Jabari Smith Jr.",
    "ir": null,
-   "wk": 0.128,
-   "title": -0.0358
+   "wk": 0.058,
+   "title": -0.0068
   }
  ],
- "createdAt": "2026-12-17T04:45:53.847Z",
- "id": "20261217T0445",
+ "createdAt": "2026-12-17T10:46:07.204Z",
+ "id": "20261217T1046",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Kyrie Irving",
  "newItems": [
   2,
-  3
+  3,
+  4
  ]
 }
