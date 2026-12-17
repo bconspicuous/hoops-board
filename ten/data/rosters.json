@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T15:42+09:00",
+ "asOf": "2026-12-17T19:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -46,7 +46,7 @@
      "9": 3
     },
     "misc": 0,
-    "moveToActive": 305,
+    "moveToActive": 307,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -98,7 +98,7 @@
      "9": 1
     },
     "misc": 0,
-    "moveToActive": 172,
+    "moveToActive": 175,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -150,7 +150,7 @@
      "9": 2
     },
     "misc": 0,
-    "moveToActive": 262,
+    "moveToActive": 263,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -202,7 +202,7 @@
      "9": 1
     },
     "misc": 0,
-    "moveToActive": 176,
+    "moveToActive": 178,
     "moveToIR": 20,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -252,7 +252,7 @@
      "9": 1
     },
     "misc": 0,
-    "moveToActive": 160,
+    "moveToActive": 162,
     "moveToIR": 8,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -275,9 +275,9 @@
     "Jusuf Nurkic",
     "Mikal Bridges",
     "Lauri Markkanen",
-    "Jared McCain",
-    "Cameron Johnson",
-    "Ajay Mitchell"
+    "Ajay Mitchell",
+    "Toumani Camara",
+    "Aaron Nesmith"
    ],
    "ir": [
     "Cade Cunningham"
@@ -304,7 +304,7 @@
      "9": 4
     },
     "misc": 0,
-    "moveToActive": 186,
+    "moveToActive": 188,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -321,7 +321,6 @@
     "Jaylen Brown",
     "Dyson Daniels",
     "Immanuel Quickley",
-    "Payton Pritchard",
     "Onyeka Okongwu",
     "Kevin Durant",
     "James Harden",
@@ -329,7 +328,8 @@
     "Christian Braun",
     "Rui Hachimura",
     "Ryan Rollins",
-    "Allen Graves"
+    "Quentin Grimes",
+    "Kelly Oubre Jr."
    ],
    "ir": [
     "Anthony Edwards"
@@ -356,7 +356,7 @@
      "9": 2
     },
     "misc": 0,
-    "moveToActive": 170,
+    "moveToActive": 174,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -408,7 +408,7 @@
      "9": 2
     },
     "misc": 0,
-    "moveToActive": 198,
+    "moveToActive": 200,
     "moveToIR": 14,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -458,7 +458,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 153,
+    "moveToActive": 156,
     "moveToIR": 5,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -508,7 +508,7 @@
      "8": 1
     },
     "misc": 0,
-    "moveToActive": 147,
+    "moveToActive": 150,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -525,7 +525,6 @@
    "Cade Cunningham",
    "Anthony Edwards",
    "Jaylen Brown",
-   "Payton Pritchard",
    "Kawhi Leonard",
    "Paul George",
    "Isaiah Hartenstein",
@@ -566,8 +565,8 @@
    "Nolan Traore",
    "Bronny James",
    "Joan Beringer",
-   "Jamison Battle",
    "Bradley Beal",
+   "Jamison Battle",
    "Quenton Jackson",
    "GG Jackson",
    "Kasparas Jakucionis",

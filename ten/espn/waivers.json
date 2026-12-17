@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-17T15:43+09:00",
- "scoringPeriodId": 58,
+ "asOf": "2026-12-17T19:45+09:00",
+ "scoringPeriodId": 59,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -92,7 +92,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4396909",
+     "player": "Aaron Nesmith",
      "from": "FA",
      "to": "Doo"
     },
@@ -116,7 +116,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "3133603",
+     "player": "Kelly Oubre Jr.",
      "from": "FA",
      "to": "TBG"
     },
@@ -140,7 +140,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4397014",
+     "player": "Quentin Grimes",
      "from": "FA",
      "to": "TBG"
     },
@@ -164,7 +164,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4431736",
+     "player": "Toumani Camara",
      "from": "FA",
      "to": "Doo"
     },
@@ -326,7 +326,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4431736",
+     "player": "Toumani Camara",
      "from": "FA",
      "to": "SMS"
     },
@@ -548,7 +548,7 @@
     },
     {
      "type": "DROP",
-     "player": "4431736",
+     "player": "Toumani Camara",
      "from": "KOO",
      "to": "FA"
     }
@@ -746,7 +746,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4431736",
+     "player": "Toumani Camara",
      "from": "FA",
      "to": "KOO"
     },
@@ -896,116 +896,9 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "e836e534-8eee-4653-aa8a-4d18bfdfc459",
-   "team": "Doo",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-10 10:52 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Lauri Markkanen",
-     "from": "FA",
-     "to": "Doo"
-    },
-    {
-     "type": "DROP",
-     "player": "Bones Hyland",
-     "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "e0fd3a27-1028-4b35-8c7d-8da0ac8da838",
-   "team": "GTD",
-   "mine": true,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-10 08:11 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Wendell Carter Jr.",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Jaylen Wells",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "570a582e-0a76-4127-8df2-9b1ba19cdca0",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "CANCELED",
-   "proposed": "2026-12-10 08:11 KST",
-   "processed": "2026-12-10 17:00 KST",
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Caleb Wilson",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Jaylen Wells",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "a0a4356b-a5e9-4726-a093-1e28acbb8b61",
-   "team": "Doo",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-09 19:30 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "De'Andre Hunter",
-     "from": "FA",
-     "to": "Doo"
-    },
-    {
-     "type": "DROP",
-     "player": "Keldon Johnson",
-     "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
-  {
-   "id": 5041955,
-   "name": "Darryn Peterson",
-   "pro": "UTA",
-   "waiverClears": "2026-12-17 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "Doo",
-    "at": "2026-12-16 09:09 KST"
-   }
-  },
   {
    "id": 4066354,
    "name": "Payton Pritchard",
@@ -1015,17 +908,6 @@
    "droppedBy": {
     "by": "TBG",
     "at": "2026-12-17 10:18 KST"
-   }
-  },
-  {
-   "id": 4711272,
-   "name": "Reed Sheppard",
-   "pro": "HOU",
-   "waiverClears": "2026-12-17 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "KOO",
-    "at": "2026-12-16 09:24 KST"
    }
   },
   {
