@@ -10,10 +10,10 @@
   "Jaren Jackson Jr."
  ],
  "base": {
-  "wk": 5.787,
-  "champ": 0.3651,
-  "p1": 0.2127,
-  "epct": 0.5467
+  "wk": 5.775,
+  "champ": 0.3639,
+  "p1": 0.1915,
+  "epct": 0.547
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -32,14 +32,7 @@
   "Jabari Smith Jr.",
   "Jaren Jackson Jr."
  ],
- "flags": [
-  {
-   "kind": "ir-ineligible",
-   "player": "Kyrie Irving",
-   "status": "정상",
-   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
-  }
- ],
+ "flags": [],
  "items": [
   {
    "n": 1,
@@ -50,8 +43,8 @@
    "drop": "Jaren Jackson Jr.",
    "ir": null,
    "weekGain": 0.23,
-   "titleGain": 0.0408,
-   "p1Gain": 0.0905,
+   "titleGain": 0.043,
+   "p1Gain": 0.0861,
    "epctGain": 0.0088,
    "addTeam": "HOU",
    "addPos": "PG,SG",
@@ -76,9 +69,9 @@
    "addOwner": "FA",
    "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.17,
-   "titleGain": 0.0244,
-   "p1Gain": 0.0457,
+   "weekGain": 0.171,
+   "titleGain": 0.0254,
+   "p1Gain": 0.0407,
    "epctGain": 0.0043,
    "addTeam": "CHI",
    "addPos": "PG",
@@ -98,52 +91,29 @@
   {
    "n": 3,
    "kind": "add/drop",
-   "add": "Collin Gillespie",
-   "addEspnId": 4278585,
+   "add": "Devin Vassell",
+   "addEspnId": 4395630,
    "addOwner": "FA",
    "drop": "RJ Barrett",
    "ir": null,
-   "weekGain": 0.072,
-   "titleGain": 0.031,
-   "p1Gain": 0.0781,
-   "epctGain": 0.0059,
-   "addTeam": "PHO",
-   "addPos": "PG",
+   "weekGain": 0.056,
+   "titleGain": 0.0287,
+   "p1Gain": 0.0799,
+   "epctGain": 0.0068,
+   "addTeam": "SAS",
+   "addPos": "SG,SF",
    "dropValue": -6.52,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
-    "status": "O",
-    "injury": "Ankle",
-    "returnDate": "2026-12-18",
-    "report": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-    "g": 25,
-    "min": 25.7
-   },
-   "firstProposedAt": "2026-12-17T10:46:07.204Z"
-  },
-  {
-   "n": 4,
-   "kind": "activate",
-   "ir": "Kyrie Irving",
-   "drop": "Jaren Jackson Jr.",
-   "weekGain": 0.12,
-   "titleGain": 0.037,
-   "p1Gain": 0.0565,
-   "epctGain": 0.006,
-   "dropValue": -5.07,
-   "status": "proposed",
-   "note": "IR 복귀(상태 정상)",
-   "addHealth": null,
-   "irHealth": {
     "status": "정상",
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 20,
-    "min": 30.8
+    "g": 26,
+    "min": 31.4
    },
-   "firstProposedAt": "2026-12-17T10:46:07.204Z"
+   "firstProposedAt": "2026-12-17T21:46:07.576Z"
   }
  ],
  "screened": [
@@ -152,43 +122,41 @@
    "drop": "Jaren Jackson Jr.",
    "ir": null,
    "wk": 0.23,
-   "title": 0.0408
+   "title": 0.043
   },
   {
    "add": "Tre Jones",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.17,
-   "title": 0.0244
+   "wk": 0.171,
+   "title": 0.0254
   },
   {
-   "add": "Collin Gillespie",
+   "add": "Devin Vassell",
    "drop": "RJ Barrett",
    "ir": null,
-   "wk": 0.072,
-   "title": 0.031
+   "wk": 0.056,
+   "title": 0.0287
   },
   {
    "add": "T.J. McConnell",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.106,
-   "title": -0.0054
+   "wk": 0.11,
+   "title": -0.0047
   },
   {
-   "add": "Devin Vassell",
+   "add": "Kevin Porter Jr.",
    "drop": "Jabari Smith Jr.",
    "ir": null,
-   "wk": 0.058,
-   "title": -0.0068
+   "wk": 0.054,
+   "title": -0.0174
   }
  ],
- "createdAt": "2026-12-17T10:46:07.204Z",
- "id": "20261217T1046",
+ "createdAt": "2026-12-17T21:46:07.576Z",
+ "id": "20261217T2146",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Kyrie Irving",
  "newItems": [
-  2,
-  3,
-  4
+  3
  ]
 }
