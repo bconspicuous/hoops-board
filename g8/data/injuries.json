@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T19:45+09:00",
+ "asOf": "2026-12-17T22:48+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -184,6 +184,20 @@
    "fantasyStatus": "OUT",
    "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
    "long": "Tomlin has yet to make his season debut while recovering from a lower-back stress reaction. He should be considered week-to-week until the Cavaliers provide an official update on his progress."
+  },
+  {
+   "player": "Kyrie Irving",
+   "team": "DAL",
+   "status": "Day-To-Day",
+   "date": "2026-12-17T11:54Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-17",
+   "detail": "Soreness",
+   "side": "Left",
+   "injury": "Knee",
+   "fantasyStatus": "GTD",
+   "short": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",
+   "long": "Irving returned from a one-game absence due to a fractured left thumb but was forced to exit Wednesday's contest with left knee soreness. The veteran guard has struggled offensively of late, shooting 3-for-25 from beyond the arc over his last four appearances. He's averaging 19.4 points and 5.0 assists through 20 games this season, though his immediate fantasy outlook hinges on the severity of this latest injury and whether he'll be forced to miss additional time, especially considering he's also dealing with a left thumb fracture despite trying to play through it with a splint."
   },
   {
    "player": "P.J. Washington",
@@ -1085,7 +1099,7 @@
    "player": "Luke Kennard",
    "team": "PHX",
    "status": "Out",
-   "date": "2026-12-17T10:01Z",
+   "date": "2026-12-17T13:01Z",
    "type": "out",
    "returnDate": "2026-12-18",
    "detail": "Sprain",
