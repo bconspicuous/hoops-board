@@ -1,7 +1,7 @@
 {
- "planId": "20261217T1046",
+ "planId": "20261217T2146",
  "mode": "dry",
- "at": "2026-12-17T05:47-05:00",
+ "at": "2026-12-17T16:46-05:00",
  "items": [
   {
    "n": 1,
@@ -39,30 +39,16 @@
    ],
    "ok": true,
    "add": {
-    "name": "Collin Gillespie",
+    "name": "Devin Vassell",
     "status": "FREEAGENT"
    },
    "drop": "RJ Barrett",
    "ir": null
-  },
-  {
-   "n": 4,
-   "kind": "activate",
-   "checks": [
-    "✓ checks passed"
-   ],
-   "ok": true,
-   "add": null,
-   "drop": "Jaren Jackson Jr.",
-   "ir": "Kyrie Irving"
   }
  ],
  "ok": true,
  "scoringPeriodId": 59,
  "matchupPeriod": 9,
  "addsUsed": 2,
- "rosterMatchesPlan": true,
- "irNotOut": [
-  "Kyrie Irving (ACTIVE)"
- ]
+ "rosterMatchesPlan": true
 }
