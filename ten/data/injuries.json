@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T13:44+09:00",
+ "asOf": "2026-12-17T15:42+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -875,15 +875,15 @@
    "player": "Alex Caruso",
    "team": "OKC",
    "status": "Day-To-Day",
-   "date": "2026-12-17T01:57Z",
+   "date": "2026-12-17T05:33Z",
    "type": "day-to-day",
    "returnDate": "2026-12-16",
    "detail": null,
    "side": "Left",
    "injury": "Ankle",
    "fantasyStatus": "GTD",
-   "short": "Caruso exited to the locker room in the third quarter of Wednesday's game against the Kings due to an apparent left ankle injury, Justin Martinez of The Oklahoman reports.",
-   "long": "Caruso appeared to step on an opposing player's foot before rolling his ankle. The veteran wing can be considered questionable to return until more information comes to light."
+   "short": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
+   "long": "Caruso rolled his ankle after stepping on an opposing player's foot, and he's now been diagnosed with a sprained left ankle. He totaled four points, three rebounds, one assist and one steal across eight minutes prior to his exit. Oklahoma City will provide an update on the severity of Caruso's injury once it is available, though he should be considered questionable for Friday's road tilt against the Hornets."
   },
   {
    "player": "Isaiah Hartenstein",
@@ -1085,7 +1085,7 @@
    "player": "Luke Kennard",
    "team": "PHX",
    "status": "Out",
-   "date": "2026-12-17T04:01Z",
+   "date": "2026-12-17T06:01Z",
    "type": "out",
    "returnDate": "2026-12-18",
    "detail": "Sprain",
