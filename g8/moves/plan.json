@@ -10,10 +10,10 @@
   "Jaren Jackson Jr."
  ],
  "base": {
-  "wk": 5.819,
-  "champ": 0.3506,
-  "p1": 0.3541,
-  "epct": 0.5522
+  "wk": 5.754,
+  "champ": 0.3521,
+  "p1": 0.3437,
+  "epct": 0.5515
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -21,8 +21,8 @@
   "Karl-Anthony Towns",
   "James Harden",
   "Austin Reaves",
-  "Tyler Herro",
   "Michael Porter Jr.",
+  "Tyler Herro",
   "OG Anunoby"
  ],
  "droppable": [
@@ -50,12 +50,12 @@
    "drop": "Norman Powell",
    "ir": null,
    "weekGain": 0.316,
-   "titleGain": 0.0777,
-   "p1Gain": 0.126,
-   "epctGain": 0.0079,
+   "titleGain": 0.0678,
+   "p1Gain": 0.1092,
+   "epctGain": 0.0075,
    "addTeam": "DAL",
    "addPos": "C",
-   "dropValue": -3.45,
+   "dropValue": -3.4,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -63,8 +63,8 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 24,
-    "min": 23.8
+    "g": 25,
+    "min": 24
    },
    "firstProposedAt": "2026-12-16T04:45:58.182Z"
   },
@@ -74,15 +74,15 @@
    "add": "Fred VanVleet",
    "addEspnId": 2991230,
    "addOwner": "FA",
-   "drop": "RJ Barrett",
+   "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "weekGain": 0.197,
-   "titleGain": 0.0448,
-   "p1Gain": 0.0682,
-   "epctGain": 0.0063,
+   "weekGain": 0.219,
+   "titleGain": 0.036,
+   "p1Gain": 0.1123,
+   "epctGain": 0.0085,
    "addTeam": "HOU",
    "addPos": "PG,SG",
-   "dropValue": -6.3,
+   "dropValue": -5.06,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -90,10 +90,10 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 21,
-    "min": 29.9
+    "g": 22,
+    "min": 29.6
    },
-   "firstProposedAt": "2026-12-16T21:45:57.904Z"
+   "firstProposedAt": "2026-12-17T04:45:53.847Z"
   },
   {
    "n": 3,
@@ -101,15 +101,15 @@
    "add": "Kevin Porter Jr.",
    "addEspnId": 4397140,
    "addOwner": "FA",
-   "drop": "Jaren Jackson Jr.",
+   "drop": "RJ Barrett",
    "ir": null,
-   "weekGain": 0.178,
-   "titleGain": 0.022,
-   "p1Gain": 0.057,
-   "epctGain": 0.004,
+   "weekGain": 0.171,
+   "titleGain": 0.031,
+   "p1Gain": 0.062,
+   "epctGain": 0.0057,
    "addTeam": "MIL",
    "addPos": "PG,SG",
-   "dropValue": -5.08,
+   "dropValue": -6.51,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -117,21 +117,21 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 5,
-    "min": 17.4
+    "g": 6,
+    "min": 18
    },
-   "firstProposedAt": "2026-12-16T21:45:57.904Z"
+   "firstProposedAt": "2026-12-17T04:45:53.847Z"
   },
   {
    "n": 4,
    "kind": "activate",
    "ir": "Kyrie Irving",
    "drop": "Norman Powell",
-   "weekGain": 0.122,
-   "titleGain": 0.0373,
-   "p1Gain": 0.0757,
-   "epctGain": 0.0058,
-   "dropValue": -3.45,
+   "weekGain": 0.129,
+   "titleGain": 0.0196,
+   "p1Gain": 0.0361,
+   "epctGain": 0.005,
+   "dropValue": -3.4,
    "status": "proposed",
    "note": "IR 복귀(상태 정상)",
    "addHealth": null,
@@ -140,8 +140,8 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 19,
-    "min": 31.3
+    "g": 20,
+    "min": 30.8
    },
    "firstProposedAt": "2026-12-16T04:45:58.182Z"
   }
@@ -152,39 +152,39 @@
    "drop": "Norman Powell",
    "ir": null,
    "wk": 0.316,
-   "title": 0.0777
+   "title": 0.0678
   },
   {
    "add": "Fred VanVleet",
-   "drop": "RJ Barrett",
+   "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "wk": 0.197,
-   "title": 0.0448
+   "wk": 0.219,
+   "title": 0.036
   },
   {
    "add": "Kevin Porter Jr.",
-   "drop": "Jaren Jackson Jr.",
+   "drop": "RJ Barrett",
    "ir": null,
-   "wk": 0.178,
-   "title": 0.022
+   "wk": 0.171,
+   "title": 0.031
   },
   {
-   "add": "Jalen Suggs",
+   "add": "Tre Jones",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.073,
-   "title": -0.0045
+   "wk": 0.079,
+   "title": 0.0105
   },
   {
    "add": "Dejounte Murray",
    "drop": "Jabari Smith Jr.",
    "ir": null,
-   "wk": 0.145,
-   "title": -0.025
+   "wk": 0.128,
+   "title": -0.0358
   }
  ],
- "createdAt": "2026-12-16T21:45:57.904Z",
- "id": "20261216T2145",
+ "createdAt": "2026-12-17T04:45:53.847Z",
+ "id": "20261217T0445",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|RJ Barrett|Shai Gilgeous-Alexander|Tyler Herro#Kyrie Irving",
  "newItems": [
   2,
