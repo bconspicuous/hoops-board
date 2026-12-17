@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T13:44+09:00",
+ "asOf": "2026-12-17T19:45+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -152,6 +152,7 @@
    "active": [
     "Jayson Tatum",
     "Cooper Flagg",
+    "LaMelo Ball",
     "Kevin Durant",
     "Ivica Zubac",
     "Donovan Clingan",
@@ -161,12 +162,9 @@
     "Davion Mitchell",
     "Keyonte George",
     "Coby White",
-    "Moussa Diabate",
-    "Bones Hyland"
+    "Moussa Diabate"
    ],
-   "ir": [
-    "LaMelo Ball"
-   ]
+   "ir": []
   }
  },
  "status": {
@@ -190,7 +188,6 @@
   "Payton Pritchard": "O",
   "Paul George": "O",
   "CJ McCollum": "O",
-  "Bones Hyland": "O",
   "Ty Jerome": "O",
   "Darryn Peterson": "O",
   "Kon Knueppel": "O",
@@ -202,6 +199,7 @@
   "Kristaps Porzingis": "O",
   "Jimmy Butler III": "O",
   "P.J. Washington": "O",
+  "Bones Hyland": "O",
   "Isaiah Joe": "O",
   "Collin Murray-Boyles": "O",
   "Kyle Kuzma": "O",
@@ -217,8 +215,8 @@
   "Nolan Traore": "O",
   "Bronny James": "O",
   "Joan Beringer": "O",
-  "Jamison Battle": "O",
   "Bradley Beal": "O",
+  "Jamison Battle": "O",
   "Quenton Jackson": "O",
   "GG Jackson": "O",
   "Kasparas Jakucionis": "O",

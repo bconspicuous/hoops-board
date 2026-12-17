@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T15:39+09:00",
+ "asOf": "2026-12-17T19:45+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -301,6 +301,7 @@
    "players": [
     "Jayson Tatum",
     "Cooper Flagg",
+    "LaMelo Ball",
     "Kevin Durant",
     "Ivica Zubac",
     "Donovan Clingan",
@@ -310,12 +311,9 @@
     "Davion Mitchell",
     "Keyonte George",
     "Coby White",
-    "Moussa Diabate",
-    "Bones Hyland"
+    "Moussa Diabate"
    ],
-   "ir": [
-    "LaMelo Ball"
-   ],
+   "ir": [],
    "record": {
     "wins": 51,
     "losses": 37,
@@ -358,7 +356,6 @@
    "Payton Pritchard",
    "Paul George",
    "CJ McCollum",
-   "Bones Hyland",
    "Ty Jerome",
    "Darryn Peterson",
    "Kon Knueppel",
@@ -386,8 +383,8 @@
    "Nolan Traore",
    "Bronny James",
    "Joan Beringer",
-   "Jamison Battle",
    "Bradley Beal",
+   "Jamison Battle",
    "Quenton Jackson",
    "GG Jackson",
    "Kasparas Jakucionis",
