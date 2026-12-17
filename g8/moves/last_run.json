@@ -1,5 +1,5 @@
 {
- "planId": "20261216T2145",
+ "planId": "20261217T0445",
  "mode": "dry",
  "at": "2026-12-16T23:46-05:00",
  "items": [
@@ -28,7 +28,7 @@
     "name": "Fred VanVleet",
     "status": "FREEAGENT"
    },
-   "drop": "RJ Barrett",
+   "drop": "Jaren Jackson Jr.",
    "ir": null
   },
   {
@@ -42,7 +42,7 @@
     "name": "Kevin Porter Jr.",
     "status": "FREEAGENT"
    },
-   "drop": "Jaren Jackson Jr.",
+   "drop": "RJ Barrett",
    "ir": null
   },
   {
