@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18T06:44+09:00",
+ "asOf": "2026-12-18T07:35+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -216,7 +216,7 @@
    "me": false,
    "players": [
     "Luka Doncic",
-    "Tyrese Haliburton",
+    "Derrick White",
     "Walker Kessler",
     "Donovan Clingan",
     "Nickeil Alexander-Walker",
@@ -227,10 +227,10 @@
     "Donovan Mitchell",
     "Jalen Suggs",
     "Dejounte Murray",
-    "Julian Champagnie"
+    "Braden Smith"
    ],
    "ir": [
-    "Derrick White"
+    "Tyrese Haliburton"
    ],
    "record": {
     "wins": 54,
@@ -240,8 +240,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 16,
-    "drops": 15,
+    "acquisitions": 17,
+    "drops": 16,
     "matchupAcquisitionTotals": {
      "1": 1,
      "2": 4,
@@ -249,11 +249,11 @@
      "4": 1,
      "7": 3,
      "8": 4,
-     "9": 1
+     "9": 2
     },
     "misc": 0,
-    "moveToActive": 162,
-    "moveToIR": 8,
+    "moveToActive": 164,
+    "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
     "trades": 2
@@ -519,6 +519,7 @@
  "status": {
   "O": [
    "Scottie Barnes",
+   "Coby White",
    "Paolo Banchero",
    "Kyrie Irving",
    "Cameron Boozer",
@@ -541,12 +542,14 @@
    "Payton Pritchard",
    "CJ McCollum",
    "Jrue Holiday",
+   "Aaron Gordon",
    "Jalen Williams",
    "Myles Turner",
    "Kristaps Porzingis",
    "Jimmy Butler III",
    "Paul Reed",
    "Kris Dunn",
+   "Alex Caruso",
    "Collin Murray-Boyles",
    "Kyle Kuzma",
    "Derrick Jones Jr.",
@@ -577,24 +580,19 @@
    "Karlo Matkovic"
   ],
   "DTD": [
-   "Derrick White",
-   "Paul George",
-   "Isaiah Hartenstein",
    "Bones Hyland",
    "Stephen Curry",
    "Collin Gillespie",
    "Jaime Jaquez Jr.",
    "Tobias Harris",
-   "Aaron Gordon",
    "Isaiah Joe",
    "Draymond Green",
-   "Alex Caruso",
    "T.J. McConnell",
    "De'Anthony Melton",
+   "Baylor Scheierman",
    "Bronny James",
    "Jamison Battle",
    "Luke Kornet",
-   "Labaron Philon Jr.",
    "Nate Ament",
    "Cameron Carr",
    "Steven Adams"
