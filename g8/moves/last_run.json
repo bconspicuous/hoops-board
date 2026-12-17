@@ -1,7 +1,7 @@
 {
  "planId": "20261217T0445",
  "mode": "dry",
- "at": "2026-12-16T23:46-05:00",
+ "at": "2026-12-17T05:46-05:00",
  "items": [
   {
    "n": 1,
@@ -58,7 +58,7 @@
   }
  ],
  "ok": true,
- "scoringPeriodId": 58,
+ "scoringPeriodId": 59,
  "matchupPeriod": 9,
  "addsUsed": 2,
  "rosterMatchesPlan": true,
