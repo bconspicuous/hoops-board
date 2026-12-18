@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18T07:30+09:00",
+ "asOf": "2026-12-18T13:44+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -99,9 +99,9 @@
     "Norman Powell",
     "Tyler Herro",
     "OG Anunoby",
-    "RJ Barrett",
     "Jabari Smith Jr.",
-    "Jaren Jackson Jr."
+    "Jaren Jackson Jr.",
+    "Kingston Flemings"
    ],
    "ir": [
     "Kyrie Irving"
@@ -121,9 +121,9 @@
     "6": 6,
     "7": 6,
     "8": 5,
-    "9": 2
+    "9": 4
    },
-   "acqTotal": 52
+   "acqTotal": 54
   },
   {
    "name": "Zero Sugar",
@@ -310,7 +310,8 @@
     "Yaxel Lendeborg",
     "Davion Mitchell",
     "Keyonte George",
-    "Moussa Diabate"
+    "Moussa Diabate",
+    "Toumani Camara"
    ],
    "ir": [
     "Coby White"
@@ -330,9 +331,9 @@
     "6": 1,
     "7": 4,
     "8": 5,
-    "9": 4
+    "9": 5
    },
-   "acqTotal": 35
+   "acqTotal": 36
   }
  ],
  "status": {
@@ -340,21 +341,17 @@
    "Paolo Banchero",
    "Damian Lillard",
    "Jrue Holiday",
-   "Rui Hachimura",
    "De'Aaron Fox",
    "Myles Turner",
    "Paul Reed",
-   "Kyrie Irving",
    "Scottie Barnes",
    "Chet Holmgren",
    "Franz Wagner",
-   "Jaylen Brown",
    "Anthony Edwards",
    "Cade Cunningham",
    "Kawhi Leonard",
    "Cameron Boozer",
    "Jalen Johnson",
-   "Tyrese Haliburton",
    "Caleb Wilson",
    "Payton Pritchard",
    "CJ McCollum",
@@ -362,16 +359,17 @@
    "Ty Jerome",
    "Kon Knueppel",
    "Darryn Peterson",
+   "Jaime Jaquez Jr.",
    "Aaron Gordon",
    "Jalen Williams",
+   "Collin Gillespie",
    "Kristaps Porzingis",
+   "Keegan Murray",
    "Jimmy Butler III",
    "P.J. Washington",
-   "Kris Dunn",
    "Alex Caruso",
    "Collin Murray-Boyles",
    "Kyle Kuzma",
-   "Derrick Jones Jr.",
    "Keldon Johnson",
    "Terrence Shannon Jr.",
    "Shaedon Sharpe",
@@ -381,12 +379,12 @@
    "Dereck Lively II",
    "Donte DiVincenzo",
    "Nolan Traore",
+   "Bronny James",
    "Joan Beringer",
    "Bradley Beal",
    "Quenton Jackson",
    "GG Jackson",
    "Miles McBride",
-   "Dean Wade",
    "Luke Kennard",
    "Ben Simmons",
    "Moritz Wagner",
@@ -394,19 +392,22 @@
    "Javonte Green"
   ],
   "DTD": [
+   "Rui Hachimura",
    "Stephen Curry",
-   "Jaime Jaquez Jr.",
-   "Tobias Harris",
-   "Collin Gillespie",
+   "Kyrie Irving",
+   "Tyler Herro",
+   "Jonathan Kuminga",
+   "Luka Doncic",
+   "Tyrese Haliburton",
+   "Aaron Wiggins",
    "Bones Hyland",
    "Isaiah Joe",
    "Draymond Green",
-   "T.J. McConnell",
+   "Kris Dunn",
+   "Derrick Jones Jr.",
    "De'Anthony Melton",
    "Baylor Scheierman",
-   "Bronny James",
    "Jamison Battle",
-   "Luke Kornet",
    "Nate Ament"
   ]
  }

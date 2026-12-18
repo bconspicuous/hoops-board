@@ -30,7 +30,7 @@
   "previousSeasons": [],
   "standingsUpdateDate": 1797495342871,
   "teamsJoined": 8,
-  "transactionScoringPeriod": 59,
+  "transactionScoringPeriod": 60,
   "waiverLastExecutionDate": 1797495342846,
   "waiverProcessStatus": {
    "2026-10-18T07:35:08.893+00:00": 2,
@@ -54,8 +54,8 @@
     "id": "05401910125",
     "lastUpdateInfo": {
      "clientAddress": null,
-     "platform": "lm-processor",
-     "source": "ProGamePoller"
+     "platform": null,
+     "source": null
     },
     "proTeamId": 14,
     "scoringPeriodId": 58,
