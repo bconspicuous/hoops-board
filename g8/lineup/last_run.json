@@ -1,69 +1,69 @@
 {
- "planId": "2026-12-16T2146Z",
+ "planId": "2026-12-18T1047Z",
  "mode": "dry",
- "date": "2026-12-16",
- "at": "2026-12-16T16:49-05:00",
+ "date": "2026-12-18",
+ "at": "2026-12-18T05:49-05:00",
  "moves": [
   {
-   "name": "Anthony Davis",
-   "from": "PF",
-   "to": "UTIL"
+   "name": "Shai Gilgeous-Alexander",
+   "from": "PG",
+   "to": "G"
   },
   {
    "name": "James Harden",
-   "from": "BE",
-   "to": "SG"
-  },
-  {
-   "name": "Austin Reaves",
-   "from": "UTIL",
-   "to": "PG"
-  },
-  {
-   "name": "Michael Porter Jr.",
-   "from": "SF",
+   "from": "SG",
    "to": "UTIL"
   },
   {
-   "name": "Norman Powell",
-   "from": "SG",
+   "name": "Austin Reaves",
+   "from": "G",
+   "to": "SG"
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "from": "UTIL",
    "to": "BE"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "from": "BE",
+   "to": "F"
   },
   {
    "name": "Tyler Herro",
-   "from": "PG",
-   "to": "BE"
-  },
-  {
-   "name": "OG Anunoby",
-   "from": "UTIL",
-   "to": "PF"
-  },
-  {
-   "name": "RJ Barrett",
    "from": "BE",
-   "to": "SF"
+   "to": "PG"
+  },
+  {
+   "name": "Jabari Smith Jr.",
+   "from": "F",
+   "to": "UTIL"
+  },
+  {
+   "name": "Jaren Jackson Jr.",
+   "from": "UTIL",
+   "to": "BE"
   }
  ],
  "skipped": [],
  "ok": true,
- "scoringPeriodId": 58,
+ "scoringPeriodId": 60,
  "finalLineup": [
   [
    "PG",
-   "Austin Reaves"
+   "Tyler Herro"
   ],
   [
    "SG",
-   "James Harden"
+   "Austin Reaves"
   ],
   [
    "SF",
-   "RJ Barrett"
+   "OG Anunoby"
   ],
   [
    "PF",
-   "OG Anunoby"
+   "Anthony Davis"
   ],
   [
    "C",
@@ -75,27 +75,27 @@
   ],
   [
    "F",
+   "AJ Dybantsa"
+  ],
+  [
+   "UTIL",
+   "James Harden"
+  ],
+  [
+   "UTIL",
    "Jabari Smith Jr."
   ],
   [
    "UTIL",
-   "Anthony Davis"
+   "Anthony Black"
   ],
   [
-   "UTIL",
+   "BE",
    "Michael Porter Jr."
-  ],
-  [
-   "UTIL",
-   "AJ Dybantsa"
   ],
   [
    "BE",
    "Norman Powell"
-  ],
-  [
-   "BE",
-   "Tyler Herro"
   ],
   [
    "BE",
