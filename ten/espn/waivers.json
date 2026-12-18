@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18T07:37+09:00",
+ "asOf": "2026-12-18T13:46+09:00",
  "scoringPeriodId": 59,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -40,7 +40,7 @@
    "team": "IYH",
    "name": "Jongno Karina",
    "rank": 4,
-   "acq": 36
+   "acq": 37
   },
   {
    "team": "GGAM",
@@ -81,6 +81,24 @@
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "5074f4d9-a0d0-4e4a-aa08-66b00eb2d4e4",
+   "team": "IYH",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-18 08:59 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Caleb Martin",
+     "from": "FA",
+     "to": "IYH"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "340419fb-33d8-4ca0-8ead-83cc8d42347f",
    "team": "KOO",
