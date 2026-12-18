@@ -10,15 +10,15 @@
   "Anthony Davis",
   "James Harden",
   "Austin Reaves",
+  "Michael Porter Jr.",
   "AJ Dybantsa",
   "Tyler Herro",
-  "OG Anunoby",
   "Jabari Smith Jr.",
   "Anthony Black"
  ],
  "bench": [
-  "Michael Porter Jr.",
   "Norman Powell",
+  "OG Anunoby",
   "Jaren Jackson Jr."
  ],
  "dtd": [
@@ -26,44 +26,44 @@
   "Anthony Black"
  ],
  "expected": {
-  "best": 5.575,
-  "current": 5.519,
-  "gain": 0.055,
+  "best": 5.588,
+  "current": 5.513,
+  "gain": 0.075,
   "pcBest": {
-   "FG": 0.013,
+   "FG": 0.019,
    "FT": 1,
    "TPM": 1,
-   "REB": 0.921,
-   "AST": 0.542,
-   "STL": 0.014,
-   "BLK": 0.001,
-   "TO": 0.101,
-   "DD": 0.957,
+   "REB": 0.882,
+   "AST": 0.452,
+   "STL": 0.007,
+   "BLK": 0,
+   "TO": 0.163,
+   "DD": 0.958,
    "PTS": 1,
-   "PF": 0.026
+   "PF": 0.107
   },
   "pcCurrent": {
-   "FG": 0.014,
+   "FG": 0.02,
    "FT": 1,
    "TPM": 1,
-   "REB": 0.923,
-   "AST": 0.486,
-   "STL": 0.017,
+   "REB": 0.881,
+   "AST": 0.4,
+   "STL": 0.01,
    "BLK": 0.001,
-   "TO": 0.102,
+   "TO": 0.168,
    "DD": 0.957,
    "PTS": 1,
-   "PF": 0.02
+   "PF": 0.076
   }
  },
  "alternatives": [
   {
    "bench": [
+    "Michael Porter Jr.",
     "Norman Powell",
-    "OG Anunoby",
     "Jaren Jackson Jr."
    ],
-   "W": 5.573
+   "W": 5.583
   },
   {
    "bench": [
@@ -71,7 +71,7 @@
     "Jabari Smith Jr.",
     "Jaren Jackson Jr."
    ],
-   "W": 5.562
+   "W": 5.568
   },
   {
    "bench": [
@@ -79,7 +79,7 @@
     "OG Anunoby",
     "Jaren Jackson Jr."
    ],
-   "W": 5.561
+   "W": 5.568
   }
  ],
  "currentBench": [
@@ -95,6 +95,16 @@
    "to": "G"
   },
   {
+   "name": "Karl-Anthony Towns",
+   "from": "C",
+   "to": "UTIL"
+  },
+  {
+   "name": "Anthony Davis",
+   "from": "PF",
+   "to": "C"
+  },
+  {
    "name": "James Harden",
    "from": "SG",
    "to": "UTIL"
@@ -107,7 +117,7 @@
   {
    "name": "Michael Porter Jr.",
    "from": "UTIL",
-   "to": "BE"
+   "to": "SF"
   },
   {
    "name": "AJ Dybantsa",
@@ -120,9 +130,14 @@
    "to": "PG"
   },
   {
+   "name": "OG Anunoby",
+   "from": "SF",
+   "to": "BE"
+  },
+  {
    "name": "Jabari Smith Jr.",
    "from": "F",
-   "to": "UTIL"
+   "to": "PF"
   },
   {
    "name": "Jaren Jackson Jr.",
@@ -140,15 +155,15 @@
    "slot": "SG"
   },
   {
-   "name": "OG Anunoby",
+   "name": "Michael Porter Jr.",
    "slot": "SF"
   },
   {
-   "name": "Anthony Davis",
+   "name": "Jabari Smith Jr.",
    "slot": "PF"
   },
   {
-   "name": "Karl-Anthony Towns",
+   "name": "Anthony Davis",
    "slot": "C"
   },
   {
@@ -160,11 +175,11 @@
    "slot": "F"
   },
   {
-   "name": "James Harden",
+   "name": "Karl-Anthony Towns",
    "slot": "UTIL"
   },
   {
-   "name": "Jabari Smith Jr.",
+   "name": "James Harden",
    "slot": "UTIL"
   },
   {
@@ -172,11 +187,11 @@
    "slot": "UTIL"
   },
   {
-   "name": "Michael Porter Jr.",
+   "name": "Norman Powell",
    "slot": "BE"
   },
   {
-   "name": "Norman Powell",
+   "name": "OG Anunoby",
    "slot": "BE"
   },
   {
@@ -184,6 +199,6 @@
    "slot": "BE"
   }
  ],
- "id": "2026-12-18T1047Z",
- "createdAt": "2026-12-18T10:47:08.464Z"
+ "id": "2026-12-18T2146Z",
+ "createdAt": "2026-12-18T21:46:01.095Z"
 }
