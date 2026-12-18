@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "scoringPeriodId": 59,
  "hash": "8269ae6ec8",
- "createdKST": "2026-12-18T06:47+09:00",
+ "createdKST": "2026-12-18T13:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -39,7 +39,7 @@
    "name": "Paul George",
    "pro": "BOS",
    "game": false,
-   "inj": "DAY_TO_DAY",
+   "inj": "ACTIVE",
    "out": false
   },
   {
@@ -84,7 +84,7 @@
    "name": "Isaiah Hartenstein",
    "pro": "OKC",
    "game": false,
-   "inj": "DAY_TO_DAY",
+   "inj": "ACTIVE",
    "out": false
   },
   {
@@ -93,7 +93,7 @@
    "name": "Jonathan Kuminga",
    "pro": "MIN",
    "game": false,
-   "inj": "ACTIVE",
+   "inj": "DAY_TO_DAY",
    "out": false
   },
   {
