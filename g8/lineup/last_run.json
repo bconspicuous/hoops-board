@@ -1,13 +1,23 @@
 {
- "planId": "2026-12-18T1047Z",
+ "planId": "2026-12-18T2146Z",
  "mode": "dry",
  "date": "2026-12-18",
- "at": "2026-12-18T05:49-05:00",
+ "at": "2026-12-18T16:47-05:00",
  "moves": [
   {
    "name": "Shai Gilgeous-Alexander",
    "from": "PG",
    "to": "G"
+  },
+  {
+   "name": "Karl-Anthony Towns",
+   "from": "C",
+   "to": "UTIL"
+  },
+  {
+   "name": "Anthony Davis",
+   "from": "PF",
+   "to": "C"
   },
   {
    "name": "James Harden",
@@ -22,7 +32,7 @@
   {
    "name": "Michael Porter Jr.",
    "from": "UTIL",
-   "to": "BE"
+   "to": "SF"
   },
   {
    "name": "AJ Dybantsa",
@@ -35,9 +45,14 @@
    "to": "PG"
   },
   {
+   "name": "OG Anunoby",
+   "from": "SF",
+   "to": "BE"
+  },
+  {
    "name": "Jabari Smith Jr.",
    "from": "F",
-   "to": "UTIL"
+   "to": "PF"
   },
   {
    "name": "Jaren Jackson Jr.",
@@ -59,15 +74,15 @@
   ],
   [
    "SF",
-   "OG Anunoby"
+   "Michael Porter Jr."
   ],
   [
    "PF",
-   "Anthony Davis"
+   "Jabari Smith Jr."
   ],
   [
    "C",
-   "Karl-Anthony Towns"
+   "Anthony Davis"
   ],
   [
    "G",
@@ -79,11 +94,11 @@
   ],
   [
    "UTIL",
-   "James Harden"
+   "Karl-Anthony Towns"
   ],
   [
    "UTIL",
-   "Jabari Smith Jr."
+   "James Harden"
   ],
   [
    "UTIL",
@@ -91,11 +106,11 @@
   ],
   [
    "BE",
-   "Michael Porter Jr."
+   "Norman Powell"
   ],
   [
    "BE",
-   "Norman Powell"
+   "OG Anunoby"
   ],
   [
    "BE",
