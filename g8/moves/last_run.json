@@ -1,15 +1,16 @@
 {
  "planId": "20261218T2145",
  "mode": "dry",
- "at": "2026-12-18T16:46-05:00",
+ "at": "2026-12-18T23:46-05:00",
  "items": [
   {
    "n": 1,
    "kind": "add/drop",
    "checks": [
-    "✓ checks passed"
+    "✗ our ESPN roster changed since the plan was made — re-plan",
+    "✗ not executable"
    ],
-   "ok": true,
+   "ok": false,
    "add": {
     "name": "Fred VanVleet",
     "status": "FREEAGENT"
@@ -21,48 +22,21 @@
    "n": 2,
    "kind": "add/drop",
    "checks": [
-    "✓ checks passed"
+    "✗ our ESPN roster changed since the plan was made — re-plan",
+    "✗ not executable"
    ],
-   "ok": true,
+   "ok": false,
    "add": {
     "name": "Tre Jones",
     "status": "FREEAGENT"
    },
    "drop": "Norman Powell",
    "ir": null
-  },
-  {
-   "n": 3,
-   "kind": "add/drop",
-   "checks": [
-    "✓ checks passed"
-   ],
-   "ok": true,
-   "add": {
-    "name": "Isaiah Hartenstein",
-    "status": "FREEAGENT"
-   },
-   "drop": "Jabari Smith Jr.",
-   "ir": null
-  },
-  {
-   "n": 4,
-   "kind": "activate",
-   "checks": [
-    "✓ checks passed"
-   ],
-   "ok": true,
-   "add": null,
-   "drop": "Jaren Jackson Jr.",
-   "ir": "Kyrie Irving"
   }
  ],
- "ok": true,
+ "ok": false,
  "scoringPeriodId": 60,
  "matchupPeriod": 9,
- "addsUsed": 4,
- "rosterMatchesPlan": true,
- "irNotOut": [
-  "Kyrie Irving (DAY_TO_DAY)"
- ]
+ "addsUsed": 5,
+ "rosterMatchesPlan": false
 }
