@@ -2,7 +2,7 @@
  "date": "2026-12-19",
  "scoringPeriodId": 61,
  "hash": "d88d0f39dd",
- "createdKST": "2026-12-19T19:47+09:00",
+ "createdKST": "2026-12-20T06:51+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -18,8 +18,8 @@
   {
    "slot": "SG",
    "cur": "SG",
-   "name": "Andrew Nembhard",
-   "pro": "IND",
+   "name": "Payton Pritchard",
+   "pro": "BOS",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -99,8 +99,8 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Josh Hart",
-   "pro": "NYK",
+   "name": "Andrew Nembhard",
+   "pro": "IND",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -117,8 +117,8 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Payton Pritchard",
-   "pro": "BOS",
+   "name": "Collin Murray-Boyles",
+   "pro": "TOR",
    "game": false,
    "inj": "ACTIVE",
    "out": false
