@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T07:29+09:00",
+ "asOf": "2026-12-19T13:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -125,7 +125,7 @@
     "Cedric Coward",
     "Aday Mara",
     "Daniss Jenkins",
-    "Julian Strawther"
+    "Jalen Green"
    ],
    "ir": [
     "Cameron Boozer"
@@ -138,8 +138,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 39,
-    "drops": 38,
+    "acquisitions": 41,
+    "drops": 40,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 5,
@@ -149,10 +149,10 @@
      "6": 5,
      "7": 4,
      "8": 4,
-     "9": 2
+     "9": 4
     },
     "misc": 0,
-    "moveToActive": 274,
+    "moveToActive": 276,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -229,7 +229,7 @@
     "Donovan Mitchell",
     "Jalen Suggs",
     "Dejounte Murray",
-    "Braden Smith"
+    "Alex Sarr"
    ],
    "ir": [
     "Tyrese Haliburton"
@@ -242,8 +242,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 17,
-    "drops": 16,
+    "acquisitions": 18,
+    "drops": 17,
     "matchupAcquisitionTotals": {
      "1": 1,
      "2": 4,
@@ -251,10 +251,10 @@
      "4": 1,
      "7": 3,
      "8": 4,
-     "9": 2
+     "9": 3
     },
     "misc": 0,
-    "moveToActive": 167,
+    "moveToActive": 170,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -292,8 +292,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 37,
-    "drops": 36,
+    "acquisitions": 39,
+    "drops": 38,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 1,
@@ -303,7 +303,7 @@
      "6": 5,
      "7": 3,
      "8": 7,
-     "9": 4
+     "9": 6
     },
     "misc": 0,
     "moveToActive": 191,
@@ -396,8 +396,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 37,
-    "drops": 36,
+    "acquisitions": 38,
+    "drops": 37,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 6,
@@ -407,11 +407,11 @@
      "6": 4,
      "7": 3,
      "8": 7,
-     "9": 2
+     "9": 3
     },
     "misc": 0,
     "moveToActive": 203,
-    "moveToIR": 14,
+    "moveToIR": 16,
     "paid": 0.0,
     "teamCharges": 0.0,
     "trades": 5
@@ -523,8 +523,12 @@
    "Scottie Barnes",
    "Coby White",
    "Paolo Banchero",
+   "Anthony Davis",
+   "Kyrie Irving",
+   "Davion Mitchell",
    "Cameron Boozer",
    "Franz Wagner",
+   "Wendell Carter Jr.",
    "Tyrese Haliburton",
    "Cade Cunningham",
    "Anthony Edwards",
@@ -533,14 +537,15 @@
    "Jalen Johnson",
    "Damian Lillard",
    "Aaron Wiggins",
+   "Tyler Herro",
    "P.J. Washington",
    "Collin Gillespie",
    "Caleb Wilson",
+   "Kawhi Leonard",
    "Ty Jerome",
    "De'Aaron Fox",
    "Kon Knueppel",
    "Darryn Peterson",
-   "Payton Pritchard",
    "CJ McCollum",
    "Jaime Jaquez Jr.",
    "Jrue Holiday",
@@ -551,24 +556,28 @@
    "Kristaps Porzingis",
    "Keegan Murray",
    "Jimmy Butler III",
+   "Egor Demin",
    "Paul Reed",
    "Draymond Green",
    "Alex Caruso",
-   "De'Anthony Melton",
    "Keldon Johnson",
+   "De'Anthony Melton",
    "Terrence Shannon Jr.",
    "Shaedon Sharpe",
    "Cason Wallace",
    "Bennedict Mathurin",
    "Mark Williams",
    "Dereck Lively II",
+   "Landry Shamet",
    "Donte DiVincenzo",
+   "Baylor Scheierman",
    "Nolan Traore",
    "Bronny James",
+   "Trevon Brazile",
    "Joan Beringer",
    "Bradley Beal",
-   "Jamison Battle",
    "Quenton Jackson",
+   "Jamison Battle",
    "GG Jackson",
    "Miles McBride",
    "Luke Kennard",
@@ -584,20 +593,20 @@
    "Jayden Quaintance"
   ],
   "DTD": [
-   "Kyrie Irving",
-   "Davion Mitchell",
-   "Wendell Carter Jr.",
-   "Luka Doncic",
+   "Jakob Poeltl",
+   "Brandon Ingram",
+   "Jalen Duren",
+   "Brandon Miller",
+   "Dillon Brooks",
+   "Ajay Mitchell",
    "Rui Hachimura",
-   "Stephen Curry",
-   "Tyler Herro",
-   "Alex Sarr",
-   "Isaiah Joe",
-   "Egor Demin",
+   "Ajay Mitchell",
+   "Neemias Queta",
    "Kris Dunn",
    "Derrick Jones Jr.",
-   "Baylor Scheierman",
-   "Steven Adams"
+   "Matisse Thybulle",
+   "Isaiah Jackson",
+   "Jaylin Williams"
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T07:30+09:00",
+ "asOf": "2026-12-19T13:45+09:00",
  "scoringPeriodId": 60,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -28,7 +28,7 @@
    "team": "KOO",
    "name": "Seoul Dreamers",
    "rank": 2,
-   "acq": 17
+   "acq": 18
   },
   {
    "team": "JYP",
@@ -58,19 +58,19 @@
    "team": "Doo",
    "name": "Helio honeymoons",
    "rank": 7,
-   "acq": 37
+   "acq": 39
   },
   {
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 8,
-   "acq": 37
+   "acq": 38
   },
   {
    "team": "SONG",
    "name": "Kfinco_ThePianist",
    "rank": 9,
-   "acq": 39
+   "acq": 41
   },
   {
    "team": "KWNG",
@@ -81,6 +81,162 @@
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "b7a49f2a-01ce-4195-814b-579d4355ca79",
+   "team": "SONG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-19 11:37 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "3135045",
+     "from": "FA",
+     "to": "SONG"
+    },
+    {
+     "type": "DROP",
+     "player": "Aday Mara",
+     "from": "SONG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "c09c1d5f-7948-4dad-bd99-bb02c1c3052b",
+   "team": "Doo",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-19 10:20 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4683778",
+     "from": "FA",
+     "to": "Doo"
+    },
+    {
+     "type": "DROP",
+     "player": "Ajay Mitchell",
+     "from": "Doo",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "1cc91799-6fd9-4389-92cc-22f6d3f0cc2e",
+   "team": "Doo",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-19 10:17 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4348700",
+     "from": "FA",
+     "to": "Doo"
+    },
+    {
+     "type": "DROP",
+     "player": "Jusuf Nurkic",
+     "from": "Doo",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "9f97d123-ab7e-48b7-a3ff-758f09aa865f",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-19 09:03 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4066354",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Kawhi Leonard",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "255e85b8-4ed8-4840-a145-1ae788be0977",
+   "team": "KOO",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-19 08:43 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Alex Sarr",
+     "from": "FA",
+     "to": "KOO"
+    },
+    {
+     "type": "DROP",
+     "player": "Braden Smith",
+     "from": "KOO",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "eadab070-65ce-43db-b68d-6d53e1d399a6",
+   "team": "SONG",
+   "mine": false,
+   "type": "ROSTER",
+   "status": "EXECUTED",
+   "proposed": "2026-12-19 08:25 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "DROP",
+     "player": "Julian Strawther",
+     "from": "SONG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "5d1e52e8-1923-4c91-9c10-f08cabdf3cd4",
+   "team": "SONG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-19 08:25 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Jalen Green",
+     "from": "FA",
+     "to": "SONG"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "5074f4d9-a0d0-4e4a-aa08-66b00eb2d4e4",
    "team": "IYH",
@@ -140,7 +296,7 @@
     },
     {
      "type": "DROP",
-     "player": "Jared McCain",
+     "player": "4683778",
      "from": "Doo",
      "to": "FA"
     }
@@ -188,7 +344,7 @@
     },
     {
      "type": "DROP",
-     "player": "Payton Pritchard",
+     "player": "4066354",
      "from": "TBG",
      "to": "FA"
     }
@@ -698,7 +854,7 @@
     },
     {
      "type": "DROP",
-     "player": "Grayson Allen",
+     "player": "3135045",
      "from": "GTD",
      "to": "FA"
     }
@@ -740,7 +896,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "Jared McCain",
+     "player": "4683778",
      "from": "FA",
      "to": "Doo"
     },
@@ -780,6 +936,28 @@
  ],
  "onWaivers": [
   {
+   "id": 6450,
+   "name": "Kawhi Leonard",
+   "pro": "TOR",
+   "waiverClears": "2026-12-20 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-12-19 09:03 KST"
+   }
+  },
+  {
+   "id": 4900671,
+   "name": "Ajay Mitchell",
+   "pro": "OKC",
+   "waiverClears": "2026-12-20 17:00 KST",
+   "inj": "DAY_TO_DAY",
+   "droppedBy": {
+    "by": "Doo",
+    "at": "2026-12-19 10:20 KST"
+   }
+  },
+  {
    "id": 4592479,
    "name": "Julian Champagnie",
    "pro": "SAS",
@@ -788,6 +966,50 @@
    "droppedBy": {
     "by": "KOO",
     "at": "2026-12-18 07:06 KST"
+   }
+  },
+  {
+   "id": 5174983,
+   "name": "Aday Mara",
+   "pro": "OKC",
+   "waiverClears": "2026-12-20 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2026-12-19 11:37 KST"
+   }
+  },
+  {
+   "id": 3102530,
+   "name": "Jusuf Nurkic",
+   "pro": "UTA",
+   "waiverClears": "2026-12-20 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "Doo",
+    "at": "2026-12-19 10:17 KST"
+   }
+  },
+  {
+   "id": 4432181,
+   "name": "Julian Strawther",
+   "pro": "DEN",
+   "waiverClears": "2026-12-20 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2026-12-19 08:25 KST"
+   }
+  },
+  {
+   "id": 5105854,
+   "name": "Braden Smith",
+   "pro": "IND",
+   "waiverClears": "2026-12-20 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "KOO",
+    "at": "2026-12-19 08:43 KST"
    }
   }
  ],
