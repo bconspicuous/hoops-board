@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T21:49+09:00",
+ "asOf": "2026-12-20T02:22+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -378,12 +378,12 @@
     "Isaiah Hartenstein",
     "Matas Buzelis",
     "Jonathan Kuminga",
-    "Josh Hart",
     "RJ Barrett",
     "Bones Hyland",
     "Tari Eason",
     "Kingston Flemings",
-    "Payton Pritchard"
+    "Payton Pritchard",
+    "Collin Murray-Boyles"
    ],
    "ir": [
     "Chet Holmgren"
@@ -396,8 +396,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 38,
-    "drops": 37,
+    "acquisitions": 39,
+    "drops": 38,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 6,
@@ -407,10 +407,10 @@
      "6": 4,
      "7": 3,
      "8": 7,
-     "9": 3
+     "9": 4
     },
     "misc": 0,
-    "moveToActive": 206,
+    "moveToActive": 207,
     "moveToIR": 16,
     "paid": 0.0,
     "teamCharges": 0.0,

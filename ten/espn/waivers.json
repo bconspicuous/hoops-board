@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T21:50+09:00",
+ "asOf": "2026-12-20T02:23+09:00",
  "scoringPeriodId": 61,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -64,7 +64,7 @@
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 8,
-   "acq": 38
+   "acq": 39
   },
   {
    "team": "SONG",
@@ -81,6 +81,30 @@
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "c2d89006-9031-4aea-aa22-c3c321984483",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-19 23:43 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Collin Murray-Boyles",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Josh Hart",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "c7bf42e6-ebee-493e-b2bb-c3e557abc0a9",
    "team": "KOO",
@@ -947,6 +971,17 @@
    }
   },
   {
+   "id": 3062679,
+   "name": "Josh Hart",
+   "pro": "NYK",
+   "waiverClears": "2026-12-21 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-12-19 23:43 KST"
+   }
+  },
+  {
    "id": 4900671,
    "name": "Ajay Mitchell",
    "pro": "OKC",
@@ -1007,6 +1042,7 @@
   "gameId",
   "id",
   "members",
+  "pendingTransactions",
   "scoringPeriodId",
   "seasonId",
   "segmentId",
