@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20T06:42+09:00",
+ "asOf": "2026-12-20T06:45+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -128,20 +128,6 @@
    "fantasyStatus": "OUT",
    "short": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
    "long": "Traore had a productive start to his second year in the NBA, though he's now set to miss an extended period after sustaining a hamstring injury in Friday's loss to Orlando. With the 20-year-old point guard sidelined, Egor Demin, Mikel Brown and Keon Ellis are candidates for increased playing time."
-  },
-  {
-   "player": "Brandon Miller",
-   "team": "CHA",
-   "status": "Day-To-Day",
-   "date": "2026-12-19T18:26Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-19",
-   "detail": null,
-   "side": null,
-   "injury": "Head",
-   "fantasyStatus": "GTD",
-   "short": "Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers.",
-   "long": "Miller exited and didn't return to Friday's 121-109 win over the Thunder. However, he appears to have avoided a serious injury and is expected to play Saturday against Portland. If Miller suffers a setback and can't get on the floor, Grant Williams would be considered a favorite to replace him in the starting lineup."
   },
   {
    "player": "Kon Knueppel",
