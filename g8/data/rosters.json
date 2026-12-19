@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T07:27+09:00",
+ "asOf": "2026-12-19T13:44+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -91,7 +91,6 @@
    "players": [
     "Shai Gilgeous-Alexander",
     "Karl-Anthony Towns",
-    "Anthony Davis",
     "James Harden",
     "Austin Reaves",
     "Michael Porter Jr.",
@@ -104,6 +103,7 @@
     "Anthony Black"
    ],
    "ir": [
+    "Anthony Davis",
     "Kyrie Irving"
    ],
    "record": {
@@ -121,9 +121,9 @@
     "6": 6,
     "7": 6,
     "8": 5,
-    "9": 4
+    "9": 5
    },
-   "acqTotal": 54
+   "acqTotal": 55
   },
   {
    "name": "Zero Sugar",
@@ -172,6 +172,7 @@
    "espnId": 5,
    "me": false,
    "players": [
+    "Luka Doncic",
     "Donovan Mitchell",
     "Alperen Sengun",
     "Devin Booker",
@@ -183,11 +184,9 @@
     "Jakob Poeltl",
     "Miles Bridges",
     "Daniss Jenkins",
-    "Quentin Grimes",
-    "Christian Braun"
+    "Quentin Grimes"
    ],
    "ir": [
-    "Luka Doncic",
     "Jaylen Brown"
    ],
    "record": {
@@ -308,12 +307,13 @@
     "Brandon Ingram",
     "Jaden McDaniels",
     "Yaxel Lendeborg",
-    "Davion Mitchell",
     "Keyonte George",
     "Moussa Diabate",
-    "Toumani Camara"
+    "Toumani Camara",
+    "Jared McCain"
    ],
    "ir": [
+    "Davion Mitchell",
     "Coby White"
    ],
    "record": {
@@ -331,19 +331,23 @@
     "6": 1,
     "7": 4,
     "8": 5,
-    "9": 5
+    "9": 6
    },
-   "acqTotal": 36
+   "acqTotal": 37
   }
  ],
  "status": {
   "O": [
    "Paolo Banchero",
    "Damian Lillard",
+   "Wendell Carter Jr.",
    "Jrue Holiday",
    "De'Aaron Fox",
    "Myles Turner",
    "Paul Reed",
+   "Anthony Davis",
+   "Kyrie Irving",
+   "Tyler Herro",
    "Scottie Barnes",
    "Chet Holmgren",
    "Franz Wagner",
@@ -353,8 +357,8 @@
    "Jalen Johnson",
    "Tyrese Haliburton",
    "Caleb Wilson",
-   "Payton Pritchard",
    "CJ McCollum",
+   "Davion Mitchell",
    "Coby White",
    "Kawhi Leonard",
    "Ty Jerome",
@@ -370,23 +374,27 @@
    "Jimmy Butler III",
    "Aaron Wiggins",
    "P.J. Washington",
+   "Egor Demin",
    "Draymond Green",
    "Alex Caruso",
-   "De'Anthony Melton",
    "Keldon Johnson",
+   "De'Anthony Melton",
    "Terrence Shannon Jr.",
    "Shaedon Sharpe",
    "Cason Wallace",
    "Bennedict Mathurin",
    "Mark Williams",
    "Dereck Lively II",
+   "Landry Shamet",
    "Donte DiVincenzo",
+   "Baylor Scheierman",
    "Nolan Traore",
    "Bronny James",
+   "Trevon Brazile",
    "Joan Beringer",
    "Bradley Beal",
-   "Jamison Battle",
    "Quenton Jackson",
+   "Jamison Battle",
    "GG Jackson",
    "Miles McBride",
    "Luke Kennard",
@@ -396,19 +404,19 @@
    "Javonte Green"
   ],
   "DTD": [
-   "Wendell Carter Jr.",
    "Rui Hachimura",
-   "Stephen Curry",
-   "Kyrie Irving",
-   "Tyler Herro",
-   "Luka Doncic",
-   "Davion Mitchell",
-   "Alex Sarr",
-   "Isaiah Joe",
-   "Egor Demin",
+   "Ajay Mitchell",
+   "Jakob Poeltl",
+   "Jalen Duren",
+   "Dillon Brooks",
+   "Brandon Miller",
+   "Brandon Ingram",
+   "Neemias Queta",
    "Kris Dunn",
    "Derrick Jones Jr.",
-   "Baylor Scheierman"
+   "Matisse Thybulle",
+   "Isaiah Jackson",
+   "Jaylin Williams"
   ]
  }
 }
