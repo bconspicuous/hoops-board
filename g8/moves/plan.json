@@ -10,10 +10,10 @@
   "Kingston Flemings"
  ],
  "base": {
-  "wk": 5.552,
-  "champ": 0.3619,
-  "p1": 0.2492,
-  "epct": 0.549
+  "wk": 5.555,
+  "champ": 0.3854,
+  "p1": 0.3366,
+  "epct": 0.5515
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -50,9 +50,9 @@
    "drop": "Jaren Jackson Jr.",
    "ir": null,
    "weekGain": 0.15,
-   "titleGain": 0.057,
-   "p1Gain": 0.0991,
-   "epctGain": 0.0067,
+   "titleGain": 0.0523,
+   "p1Gain": 0.1277,
+   "epctGain": 0.0068,
    "addTeam": "HOU",
    "addPos": "PG,SG",
    "dropValue": -5.02,
@@ -71,17 +71,17 @@
   {
    "n": 2,
    "kind": "add/drop",
-   "add": "Tre Jones",
-   "addEspnId": 4395626,
+   "add": "Dejounte Murray",
+   "addEspnId": 3907497,
    "addOwner": "FA",
    "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.095,
-   "titleGain": 0.0244,
-   "p1Gain": 0.0321,
-   "epctGain": 0.0032,
-   "addTeam": "CHI",
-   "addPos": "PG",
+   "weekGain": 0.09,
+   "titleGain": 0.0141,
+   "p1Gain": 0.0245,
+   "epctGain": 0.0018,
+   "addTeam": "NOR",
+   "addPos": "PG,SG",
    "dropValue": -3.46,
    "status": "proposed",
    "conflicts": [],
@@ -90,20 +90,20 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 27,
-    "min": 20.3
+    "g": 14,
+    "min": 27.9
    },
-   "firstProposedAt": "2026-12-19T10:46:21.847Z"
+   "firstProposedAt": "2026-12-19T21:46:17.119Z"
   },
   {
    "n": 3,
    "kind": "activate",
    "ir": "Tyler Herro",
    "drop": "Jaren Jackson Jr.",
-   "weekGain": 0.068,
-   "titleGain": 0.054,
-   "p1Gain": 0.1011,
-   "epctGain": 0.0082,
+   "weekGain": 0.067,
+   "titleGain": 0.05,
+   "p1Gain": 0.1291,
+   "epctGain": 0.008,
    "dropValue": -5.02,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
@@ -125,43 +125,41 @@
    "drop": "Jaren Jackson Jr.",
    "ir": null,
    "wk": 0.15,
-   "title": 0.057
-  },
-  {
-   "add": "Tre Jones",
-   "drop": "Norman Powell",
-   "ir": null,
-   "wk": 0.095,
-   "title": 0.0244
-  },
-  {
-   "add": "Jalen Suggs",
-   "drop": "Anthony Black",
-   "ir": null,
-   "wk": 0.036,
-   "title": 0.0167
+   "title": 0.0523
   },
   {
    "add": "Dejounte Murray",
-   "drop": "AJ Dybantsa",
+   "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.057,
-   "title": 0.0002
+   "wk": 0.09,
+   "title": 0.0141
   },
   {
-   "add": "T.J. McConnell",
+   "add": "Tre Jones",
    "drop": "Kingston Flemings",
    "ir": null,
-   "wk": -0.079,
+   "wk": -0.073,
+   "title": 0.0191
+  },
+  {
+   "add": "Kevin Porter Jr.",
+   "drop": "Anthony Black",
+   "ir": null,
+   "wk": 0.033,
    "title": 0.0047
+  },
+  {
+   "add": "Jalen Suggs",
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "wk": 0.044,
+   "title": 0.0034
   }
  ],
- "createdAt": "2026-12-19T10:46:21.847Z",
- "id": "20261219T1046",
+ "createdAt": "2026-12-19T21:46:17.119Z",
+ "id": "20261219T2146",
  "rosterSig": "AJ Dybantsa|Anthony Black|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Kingston Flemings|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander#Kyrie Irving|Tyler Herro",
  "newItems": [
-  1,
-  2,
-  3
+  2
  ]
 }
