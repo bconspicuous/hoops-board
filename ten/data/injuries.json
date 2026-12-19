@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T14:47+09:00",
+ "asOf": "2026-12-19T19:45+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -1253,7 +1253,7 @@
    "player": "Luke Kennard",
    "team": "PHX",
    "status": "Out",
-   "date": "2026-12-19T05:13Z",
+   "date": "2026-12-19T10:01Z",
    "type": "out",
    "returnDate": "2026-12-20",
    "detail": "Sprain",

@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-19T14:48+09:00",
- "scoringPeriodId": 60,
+ "asOf": "2026-12-19T19:45+09:00",
+ "scoringPeriodId": 61,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -92,7 +92,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "3135045",
+     "player": "Grayson Allen",
      "from": "FA",
      "to": "SONG"
     },
@@ -116,7 +116,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4683778",
+     "player": "Jared McCain",
      "from": "FA",
      "to": "Doo"
     },
@@ -140,7 +140,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4348700",
+     "player": "Goga Bitadze",
      "from": "FA",
      "to": "Doo"
     },
@@ -164,7 +164,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4066354",
+     "player": "Payton Pritchard",
      "from": "FA",
      "to": "GTD"
     },
@@ -296,7 +296,7 @@
     },
     {
      "type": "DROP",
-     "player": "4683778",
+     "player": "Jared McCain",
      "from": "Doo",
      "to": "FA"
     }
@@ -344,7 +344,7 @@
     },
     {
      "type": "DROP",
-     "player": "4066354",
+     "player": "Payton Pritchard",
      "from": "TBG",
      "to": "FA"
     }
@@ -854,7 +854,7 @@
     },
     {
      "type": "DROP",
-     "player": "3135045",
+     "player": "Grayson Allen",
      "from": "GTD",
      "to": "FA"
     }
@@ -896,7 +896,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4683778",
+     "player": "Jared McCain",
      "from": "FA",
      "to": "Doo"
     },
@@ -904,30 +904,6 @@
      "type": "DROP",
      "player": "Anthony Black",
      "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "4474b99a-6413-4966-92b5-97ed3be3e833",
-   "team": "GTD",
-   "mine": true,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-11 21:27 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Bones Hyland",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Julian Champagnie",
-     "from": "GTD",
      "to": "FA"
     }
    ],
@@ -955,17 +931,6 @@
    "droppedBy": {
     "by": "Doo",
     "at": "2026-12-19 10:20 KST"
-   }
-  },
-  {
-   "id": 4592479,
-   "name": "Julian Champagnie",
-   "pro": "SAS",
-   "waiverClears": "2026-12-19 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "KOO",
-    "at": "2026-12-18 07:06 KST"
    }
   },
   {
