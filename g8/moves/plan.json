@@ -6,21 +6,22 @@
   "AJ Dybantsa",
   "Norman Powell",
   "Jaren Jackson Jr.",
-  "Anthony Black"
+  "Anthony Black",
+  "Kingston Flemings"
  ],
  "base": {
-  "wk": 5.486,
-  "champ": 0.2062,
-  "p1": 0.187,
-  "epct": 0.5408
+  "wk": 5.552,
+  "champ": 0.3619,
+  "p1": 0.2492,
+  "epct": 0.549
  },
  "protect": [
   "Shai Gilgeous-Alexander",
+  "Anthony Davis",
   "Karl-Anthony Towns",
   "James Harden",
   "Austin Reaves",
   "Michael Porter Jr.",
-  "Tyler Herro",
   "OG Anunoby",
   "Jabari Smith Jr."
  ],
@@ -28,9 +29,17 @@
   "AJ Dybantsa",
   "Norman Powell",
   "Jaren Jackson Jr.",
-  "Anthony Black"
+  "Anthony Black",
+  "Kingston Flemings"
  ],
- "flags": [],
+ "flags": [
+  {
+   "kind": "ir-ineligible",
+   "player": "Tyler Herro",
+   "status": "DTD",
+   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
+  }
+ ],
  "items": [
   {
    "n": 1,
@@ -40,10 +49,10 @@
    "addOwner": "FA",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "weekGain": 0.231,
-   "titleGain": 0.0355,
-   "p1Gain": 0.0506,
-   "epctGain": 0.0061,
+   "weekGain": 0.15,
+   "titleGain": 0.057,
+   "p1Gain": 0.0991,
+   "epctGain": 0.0067,
    "addTeam": "HOU",
    "addPos": "PG,SG",
    "dropValue": -5.02,
@@ -57,23 +66,23 @@
     "g": 23,
     "min": 29.5
    },
-   "firstProposedAt": "2026-12-19T04:45:58.199Z"
+   "firstProposedAt": "2026-12-19T10:46:21.847Z"
   },
   {
    "n": 2,
    "kind": "add/drop",
-   "add": "Isaiah Hartenstein",
-   "addEspnId": 4222252,
+   "add": "Tre Jones",
+   "addEspnId": 4395626,
    "addOwner": "FA",
-   "drop": "AJ Dybantsa",
+   "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.117,
-   "titleGain": 0.0231,
-   "p1Gain": 0.0309,
-   "epctGain": 0.0058,
-   "addTeam": "OKC",
-   "addPos": "C",
-   "dropValue": -3.34,
+   "weekGain": 0.095,
+   "titleGain": 0.0244,
+   "p1Gain": 0.0321,
+   "epctGain": 0.0032,
+   "addTeam": "CHI",
+   "addPos": "PG",
+   "dropValue": -3.46,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -81,10 +90,33 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 25,
-    "min": 26.7
+    "g": 27,
+    "min": 20.3
    },
-   "firstProposedAt": "2026-12-19T04:45:58.199Z"
+   "firstProposedAt": "2026-12-19T10:46:21.847Z"
+  },
+  {
+   "n": 3,
+   "kind": "activate",
+   "ir": "Tyler Herro",
+   "drop": "Jaren Jackson Jr.",
+   "weekGain": 0.068,
+   "titleGain": 0.054,
+   "p1Gain": 0.1011,
+   "epctGain": 0.0082,
+   "dropValue": -5.02,
+   "status": "proposed",
+   "note": "IR 복귀(상태 DTD)",
+   "addHealth": null,
+   "irHealth": {
+    "status": "DTD",
+    "injury": "Foot",
+    "returnDate": "2026-12-20",
+    "report": "Herro (foot) has been ruled out for Friday's game against the Suns.",
+    "g": 26,
+    "min": 31.6
+   },
+   "firstProposedAt": "2026-12-19T10:46:21.847Z"
   }
  ],
  "screened": [
@@ -92,36 +124,44 @@
    "add": "Fred VanVleet",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "wk": 0.231,
-   "title": 0.0355
-  },
-  {
-   "add": "Isaiah Hartenstein",
-   "drop": "AJ Dybantsa",
-   "ir": null,
-   "wk": 0.117,
-   "title": 0.0231
+   "wk": 0.15,
+   "title": 0.057
   },
   {
    "add": "Tre Jones",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.172,
-   "title": 0.0158
+   "wk": 0.095,
+   "title": 0.0244
+  },
+  {
+   "add": "Jalen Suggs",
+   "drop": "Anthony Black",
+   "ir": null,
+   "wk": 0.036,
+   "title": 0.0167
   },
   {
    "add": "Dejounte Murray",
-   "drop": "Anthony Black",
+   "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.083,
-   "title": 0.0039
+   "wk": 0.057,
+   "title": 0.0002
+  },
+  {
+   "add": "T.J. McConnell",
+   "drop": "Kingston Flemings",
+   "ir": null,
+   "wk": -0.079,
+   "title": 0.0047
   }
  ],
- "createdAt": "2026-12-19T04:45:58.199Z",
- "id": "20261219T0445",
- "rosterSig": "AJ Dybantsa|Anthony Black|Austin Reaves|Jabari Smith Jr.|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Anthony Davis|Kyrie Irving",
+ "createdAt": "2026-12-19T10:46:21.847Z",
+ "id": "20261219T1046",
+ "rosterSig": "AJ Dybantsa|Anthony Black|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Kingston Flemings|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander#Kyrie Irving|Tyler Herro",
  "newItems": [
   1,
-  2
+  2,
+  3
  ]
 }

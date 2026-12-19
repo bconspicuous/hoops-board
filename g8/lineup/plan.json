@@ -1,181 +1,96 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "week": 9,
  "opp": "Kunhyo's Chokeslam",
- "status": "pending",
- "playing": 13,
+ "status": "nochange-starters",
+ "playing": 4,
  "starters": [
-  "Shai Gilgeous-Alexander",
-  "Karl-Anthony Towns",
-  "Anthony Davis",
-  "James Harden",
   "Austin Reaves",
-  "Michael Porter Jr.",
-  "AJ Dybantsa",
-  "Tyler Herro",
-  "Jabari Smith Jr.",
-  "Anthony Black"
- ],
- "bench": [
   "Norman Powell",
-  "OG Anunoby",
-  "Jaren Jackson Jr."
+  "Anthony Black",
+  "Kingston Flemings"
  ],
+ "bench": [],
  "dtd": [
-  "Tyler Herro",
   "Anthony Black"
  ],
  "expected": {
-  "best": 5.588,
-  "current": 5.513,
-  "gain": 0.075,
+  "best": 5.558,
+  "current": 5.558,
+  "gain": 0,
   "pcBest": {
-   "FG": 0.019,
+   "FG": 0,
    "FT": 1,
    "TPM": 1,
-   "REB": 0.882,
-   "AST": 0.452,
-   "STL": 0.007,
-   "BLK": 0,
-   "TO": 0.163,
-   "DD": 0.958,
+   "REB": 0.995,
+   "AST": 0.558,
+   "STL": 0.001,
+   "BLK": 0.003,
+   "TO": 0.084,
+   "DD": 0.918,
    "PTS": 1,
-   "PF": 0.107
+   "PF": 0
   },
   "pcCurrent": {
-   "FG": 0.02,
+   "FG": 0,
    "FT": 1,
    "TPM": 1,
-   "REB": 0.881,
-   "AST": 0.4,
-   "STL": 0.01,
-   "BLK": 0.001,
-   "TO": 0.168,
-   "DD": 0.957,
+   "REB": 0.995,
+   "AST": 0.558,
+   "STL": 0.001,
+   "BLK": 0.003,
+   "TO": 0.084,
+   "DD": 0.918,
    "PTS": 1,
-   "PF": 0.076
+   "PF": 0
   }
  },
- "alternatives": [
-  {
-   "bench": [
-    "Michael Porter Jr.",
-    "Norman Powell",
-    "Jaren Jackson Jr."
-   ],
-   "W": 5.583
-  },
-  {
-   "bench": [
-    "Norman Powell",
-    "Jabari Smith Jr.",
-    "Jaren Jackson Jr."
-   ],
-   "W": 5.568
-  },
-  {
-   "bench": [
-    "Michael Porter Jr.",
-    "OG Anunoby",
-    "Jaren Jackson Jr."
-   ],
-   "W": 5.568
-  }
- ],
- "currentBench": [
-  "AJ Dybantsa",
-  "Norman Powell",
-  "Tyler Herro"
- ],
- "sameStarters": false,
+ "alternatives": [],
+ "currentBench": [],
+ "sameStarters": true,
  "moves": [
   {
-   "name": "Shai Gilgeous-Alexander",
-   "from": "PG",
-   "to": "G"
-  },
-  {
-   "name": "Karl-Anthony Towns",
-   "from": "C",
-   "to": "UTIL"
-  },
-  {
    "name": "Anthony Davis",
-   "from": "PF",
-   "to": "C"
-  },
-  {
-   "name": "James Harden",
-   "from": "SG",
-   "to": "UTIL"
-  },
-  {
-   "name": "Austin Reaves",
-   "from": "G",
-   "to": "SG"
-  },
-  {
-   "name": "Michael Porter Jr.",
    "from": "UTIL",
-   "to": "SF"
-  },
-  {
-   "name": "AJ Dybantsa",
-   "from": "BE",
-   "to": "F"
-  },
-  {
-   "name": "Tyler Herro",
-   "from": "BE",
-   "to": "PG"
-  },
-  {
-   "name": "OG Anunoby",
-   "from": "SF",
-   "to": "BE"
-  },
-  {
-   "name": "Jabari Smith Jr.",
-   "from": "F",
    "to": "PF"
   },
   {
-   "name": "Jaren Jackson Jr.",
-   "from": "UTIL",
-   "to": "BE"
+   "name": "Jabari Smith Jr.",
+   "from": "PF",
+   "to": "UTIL"
   }
  ],
  "slots": [
   {
-   "name": "Tyler Herro",
+   "name": "Kingston Flemings",
    "slot": "PG"
   },
   {
-   "name": "Austin Reaves",
+   "name": "Anthony Black",
    "slot": "SG"
   },
   {
-   "name": "Michael Porter Jr.",
+   "name": "Norman Powell",
    "slot": "SF"
   },
   {
-   "name": "Jabari Smith Jr.",
+   "name": "Anthony Davis",
    "slot": "PF"
   },
   {
-   "name": "Anthony Davis",
+   "name": "Karl-Anthony Towns",
    "slot": "C"
   },
   {
-   "name": "Shai Gilgeous-Alexander",
+   "name": "Austin Reaves",
    "slot": "G"
   },
   {
-   "name": "AJ Dybantsa",
+   "name": "Michael Porter Jr.",
    "slot": "F"
   },
   {
-   "name": "Karl-Anthony Towns",
+   "name": "Shai Gilgeous-Alexander",
    "slot": "UTIL"
   },
   {
@@ -183,11 +98,11 @@
    "slot": "UTIL"
   },
   {
-   "name": "Anthony Black",
+   "name": "Jabari Smith Jr.",
    "slot": "UTIL"
   },
   {
-   "name": "Norman Powell",
+   "name": "AJ Dybantsa",
    "slot": "BE"
   },
   {
@@ -199,6 +114,6 @@
    "slot": "BE"
   }
  ],
- "id": "2026-12-18T2146Z",
- "createdAt": "2026-12-18T21:46:01.095Z"
+ "id": "2026-12-19T1046Z",
+ "createdAt": "2026-12-19T10:46:29.585Z"
 }
