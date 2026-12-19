@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T19:45+09:00",
+ "asOf": "2026-12-19T21:50+09:00",
  "scoringPeriodId": 61,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -28,7 +28,7 @@
    "team": "KOO",
    "name": "Seoul Dreamers",
    "rank": 2,
-   "acq": 18
+   "acq": 19
   },
   {
    "team": "JYP",
@@ -81,6 +81,30 @@
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "c7bf42e6-ebee-493e-b2bb-c3e557abc0a9",
+   "team": "KOO",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-19 21:22 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Santi Aldama",
+     "from": "FA",
+     "to": "KOO"
+    },
+    {
+     "type": "DROP",
+     "player": "Alex Sarr",
+     "from": "KOO",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "b7a49f2a-01ce-4195-814b-579d4355ca79",
    "team": "SONG",
