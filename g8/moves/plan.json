@@ -10,10 +10,10 @@
   "Kingston Flemings"
  ],
  "base": {
-  "wk": 5.555,
-  "champ": 0.3854,
-  "p1": 0.3366,
-  "epct": 0.5515
+  "wk": 5.503,
+  "champ": 0.3674,
+  "p1": 0.284,
+  "epct": 0.5488
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -36,7 +36,7 @@
   {
    "kind": "ir-ineligible",
    "player": "Tyler Herro",
-   "status": "DTD",
+   "status": "정상",
    "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
   }
  ],
@@ -49,13 +49,13 @@
    "addOwner": "FA",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "weekGain": 0.15,
-   "titleGain": 0.0523,
-   "p1Gain": 0.1277,
-   "epctGain": 0.0068,
+   "weekGain": 0.16,
+   "titleGain": 0.0578,
+   "p1Gain": 0.0791,
+   "epctGain": 0.0051,
    "addTeam": "HOU",
    "addPos": "PG,SG",
-   "dropValue": -5.02,
+   "dropValue": -5.03,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -71,18 +71,18 @@
   {
    "n": 2,
    "kind": "add/drop",
-   "add": "Dejounte Murray",
-   "addEspnId": 3907497,
+   "add": "Isaiah Hartenstein",
+   "addEspnId": 4222252,
    "addOwner": "FA",
-   "drop": "Norman Powell",
+   "drop": "Kingston Flemings",
    "ir": null,
-   "weekGain": 0.09,
-   "titleGain": 0.0141,
-   "p1Gain": 0.0245,
-   "epctGain": 0.0018,
-   "addTeam": "NOR",
-   "addPos": "PG,SG",
-   "dropValue": -3.46,
+   "weekGain": -0.066,
+   "titleGain": 0.0751,
+   "p1Gain": 0.1175,
+   "epctGain": 0.0085,
+   "addTeam": "OKC",
+   "addPos": "C",
+   "dropValue": -6.43,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -90,29 +90,29 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 14,
-    "min": 27.9
+    "g": 25,
+    "min": 26.7
    },
-   "firstProposedAt": "2026-12-19T21:46:17.119Z"
+   "firstProposedAt": "2026-12-20T04:45:56.590Z"
   },
   {
    "n": 3,
    "kind": "activate",
    "ir": "Tyler Herro",
    "drop": "Jaren Jackson Jr.",
-   "weekGain": 0.067,
-   "titleGain": 0.05,
-   "p1Gain": 0.1291,
-   "epctGain": 0.008,
-   "dropValue": -5.02,
+   "weekGain": 0.084,
+   "titleGain": 0.0409,
+   "p1Gain": 0.0743,
+   "epctGain": 0.0063,
+   "dropValue": -5.03,
    "status": "proposed",
-   "note": "IR 복귀(상태 DTD)",
+   "note": "IR 복귀(상태 정상)",
    "addHealth": null,
    "irHealth": {
-    "status": "DTD",
-    "injury": "Foot",
-    "returnDate": "2026-12-20",
-    "report": "Herro (foot) has been ruled out for Friday's game against the Suns.",
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
     "g": 26,
     "min": 31.6
    },
@@ -124,40 +124,40 @@
    "add": "Fred VanVleet",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "wk": 0.15,
-   "title": 0.0523
+   "wk": 0.16,
+   "title": 0.0578
   },
   {
-   "add": "Dejounte Murray",
-   "drop": "Norman Powell",
+   "add": "Isaiah Hartenstein",
+   "drop": "Kingston Flemings",
    "ir": null,
-   "wk": 0.09,
-   "title": 0.0141
+   "wk": -0.066,
+   "title": 0.0751
   },
   {
    "add": "Tre Jones",
-   "drop": "Kingston Flemings",
+   "drop": "Norman Powell",
    "ir": null,
-   "wk": -0.073,
-   "title": 0.0191
+   "wk": 0.102,
+   "title": 0.0254
   },
   {
-   "add": "Kevin Porter Jr.",
+   "add": "T.J. McConnell",
    "drop": "Anthony Black",
    "ir": null,
-   "wk": 0.033,
-   "title": 0.0047
+   "wk": 0.03,
+   "title": -0.0027
   },
   {
-   "add": "Jalen Suggs",
+   "add": "Dejounte Murray",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.044,
-   "title": 0.0034
+   "wk": 0.051,
+   "title": -0.0083
   }
  ],
- "createdAt": "2026-12-19T21:46:17.119Z",
- "id": "20261219T2146",
+ "createdAt": "2026-12-20T04:45:56.590Z",
+ "id": "20261220T0445",
  "rosterSig": "AJ Dybantsa|Anthony Black|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Kingston Flemings|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander#Kyrie Irving|Tyler Herro",
  "newItems": [
   2
