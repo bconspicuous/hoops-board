@@ -1,7 +1,7 @@
 {
- "planId": "20261219T2146",
+ "planId": "20261220T0445",
  "mode": "dry",
- "at": "2026-12-19T16:46-05:00",
+ "at": "2026-12-19T23:46-05:00",
  "items": [
   {
    "n": 1,
@@ -25,10 +25,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Dejounte Murray",
+    "name": "Isaiah Hartenstein",
     "status": "FREEAGENT"
    },
-   "drop": "Norman Powell",
+   "drop": "Kingston Flemings",
    "ir": null
   },
   {
@@ -49,6 +49,6 @@
  "addsUsed": 5,
  "rosterMatchesPlan": true,
  "irNotOut": [
-  "Tyler Herro (DAY_TO_DAY)"
+  "Tyler Herro (ACTIVE)"
  ]
 }
