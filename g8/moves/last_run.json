@@ -1,7 +1,7 @@
 {
- "planId": "20261220T0445",
+ "planId": "20261220T1045",
  "mode": "dry",
- "at": "2026-12-19T23:46-05:00",
+ "at": "2026-12-20T05:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,10 +11,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Fred VanVleet",
+    "name": "Isaiah Hartenstein",
     "status": "FREEAGENT"
    },
-   "drop": "Jaren Jackson Jr.",
+   "drop": "Anthony Black",
    "ir": null
   },
   {
@@ -25,10 +25,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Isaiah Hartenstein",
+    "name": "Fred VanVleet",
     "status": "FREEAGENT"
    },
-   "drop": "Kingston Flemings",
+   "drop": "Norman Powell",
    "ir": null
   },
   {
@@ -39,12 +39,12 @@
    ],
    "ok": true,
    "add": null,
-   "drop": "Jaren Jackson Jr.",
+   "drop": "Norman Powell",
    "ir": "Tyler Herro"
   }
  ],
  "ok": true,
- "scoringPeriodId": 61,
+ "scoringPeriodId": 62,
  "matchupPeriod": 9,
  "addsUsed": 5,
  "rosterMatchesPlan": true,
