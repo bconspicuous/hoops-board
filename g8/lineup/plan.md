@@ -1,20 +1,20 @@
-# 라인업 제안 2026-12-19 (미국 동부) · 9주차 vs Kunhyo's Chokeslam · 상태: nochange-starters · 기준: 프로젝션 오차 보정(실제 기록 반영)
-출전 4명 · 기대 카테고리 승 5.56 (현재 ESPN 라인업 5.56, +0.00)
-벤치(출전 선수 중): 없음 · DTD: Norman Powell, Anthony Black
-변경: Anthony Davis UTIL→PF, Jabari Smith Jr. PF→UTIL
+# 라인업 제안 2026-12-20 (미국 동부) · 9주차 vs Kunhyo's Chokeslam · 상태: nochange · 기준: 프로젝션 오차 보정(실제 기록 반영)
+출전 8명 · 기대 카테고리 승 5.54 (현재 ESPN 라인업 5.54, +0.00)
+벤치(출전 선수 중): 없음 · DTD: Anthony Davis
+변경: 없음
 
 | 슬롯 | 선수 |
 |---|---|
-| PG | Kingston Flemings |
-| SG | Anthony Black |
-| SF | Norman Powell |
-| PF | Anthony Davis |
-| C | Karl-Anthony Towns |
-| G | Austin Reaves |
-| F | Michael Porter Jr. |
-| UTIL | Shai Gilgeous-Alexander |
-| UTIL | James Harden |
-| UTIL | Jabari Smith Jr. |
-| BE | AJ Dybantsa |
+| PG | Shai Gilgeous-Alexander |
+| SG | Kingston Flemings |
+| SF | Michael Porter Jr. |
+| PF | Jabari Smith Jr. |
+| C | Jaren Jackson Jr. |
+| G | James Harden |
+| F | AJ Dybantsa |
+| UTIL | Karl-Anthony Towns |
+| UTIL | Anthony Davis |
+| UTIL | Austin Reaves |
+| BE | Norman Powell |
 | BE | OG Anunoby |
-| BE | Jaren Jackson Jr. |
+| BE | Anthony Black |

@@ -1,34 +1,37 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "week": 9,
  "opp": "Kunhyo's Chokeslam",
- "status": "nochange-starters",
- "playing": 4,
+ "status": "nochange",
+ "playing": 8,
  "starters": [
-  "Austin Reaves",
-  "Norman Powell",
-  "Anthony Black",
+  "Shai Gilgeous-Alexander",
+  "Anthony Davis",
+  "James Harden",
+  "Michael Porter Jr.",
+  "AJ Dybantsa",
+  "Jabari Smith Jr.",
+  "Jaren Jackson Jr.",
   "Kingston Flemings"
  ],
  "bench": [],
  "dtd": [
-  "Norman Powell",
-  "Anthony Black"
+  "Anthony Davis"
  ],
  "expected": {
-  "best": 5.561,
-  "current": 5.561,
+  "best": 5.543,
+  "current": 5.543,
   "gain": 0,
   "pcBest": {
    "FG": 0,
    "FT": 1,
    "TPM": 1,
-   "REB": 0.995,
-   "AST": 0.553,
+   "REB": 0.983,
+   "AST": 0.637,
    "STL": 0,
-   "BLK": 0.003,
-   "TO": 0.089,
-   "DD": 0.92,
+   "BLK": 0,
+   "TO": 0.119,
+   "DD": 0.804,
    "PTS": 1,
    "PF": 0
   },
@@ -36,12 +39,12 @@
    "FG": 0,
    "FT": 1,
    "TPM": 1,
-   "REB": 0.995,
-   "AST": 0.553,
+   "REB": 0.983,
+   "AST": 0.637,
    "STL": 0,
-   "BLK": 0.003,
-   "TO": 0.089,
-   "DD": 0.92,
+   "BLK": 0,
+   "TO": 0.119,
+   "DD": 0.804,
    "PTS": 1,
    "PF": 0
   }
@@ -49,61 +52,50 @@
  "alternatives": [],
  "currentBench": [],
  "sameStarters": true,
- "moves": [
-  {
-   "name": "Anthony Davis",
-   "from": "UTIL",
-   "to": "PF"
-  },
-  {
-   "name": "Jabari Smith Jr.",
-   "from": "PF",
-   "to": "UTIL"
-  }
- ],
+ "moves": [],
  "slots": [
   {
-   "name": "Kingston Flemings",
+   "name": "Shai Gilgeous-Alexander",
    "slot": "PG"
   },
   {
-   "name": "Anthony Black",
+   "name": "Kingston Flemings",
    "slot": "SG"
   },
   {
-   "name": "Norman Powell",
+   "name": "Michael Porter Jr.",
    "slot": "SF"
   },
   {
-   "name": "Anthony Davis",
+   "name": "Jabari Smith Jr.",
    "slot": "PF"
   },
   {
-   "name": "Karl-Anthony Towns",
+   "name": "Jaren Jackson Jr.",
    "slot": "C"
   },
   {
-   "name": "Austin Reaves",
+   "name": "James Harden",
    "slot": "G"
   },
   {
-   "name": "Michael Porter Jr.",
+   "name": "AJ Dybantsa",
    "slot": "F"
   },
   {
-   "name": "Shai Gilgeous-Alexander",
+   "name": "Karl-Anthony Towns",
    "slot": "UTIL"
   },
   {
-   "name": "James Harden",
+   "name": "Anthony Davis",
    "slot": "UTIL"
   },
   {
-   "name": "Jabari Smith Jr.",
+   "name": "Austin Reaves",
    "slot": "UTIL"
   },
   {
-   "name": "AJ Dybantsa",
+   "name": "Norman Powell",
    "slot": "BE"
   },
   {
@@ -111,10 +103,10 @@
    "slot": "BE"
   },
   {
-   "name": "Jaren Jackson Jr.",
+   "name": "Anthony Black",
    "slot": "BE"
   }
  ],
- "id": "2026-12-19T2146Z",
- "createdAt": "2026-12-19T21:46:21.976Z"
+ "id": "2026-12-20T1045Z",
+ "createdAt": "2026-12-20T10:45:53.073Z"
 }

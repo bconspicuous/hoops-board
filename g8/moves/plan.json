@@ -10,10 +10,10 @@
   "Kingston Flemings"
  ],
  "base": {
-  "wk": 5.503,
-  "champ": 0.3674,
-  "p1": 0.284,
-  "epct": 0.5488
+  "wk": 5.537,
+  "champ": 0.3694,
+  "p1": 0.2623,
+  "epct": 0.5526
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -44,45 +44,18 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Fred VanVleet",
-   "addEspnId": 2991230,
-   "addOwner": "FA",
-   "drop": "Jaren Jackson Jr.",
-   "ir": null,
-   "weekGain": 0.16,
-   "titleGain": 0.0578,
-   "p1Gain": 0.0791,
-   "epctGain": 0.0051,
-   "addTeam": "HOU",
-   "addPos": "PG,SG",
-   "dropValue": -5.03,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 23,
-    "min": 29.5
-   },
-   "firstProposedAt": "2026-12-19T10:46:21.847Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
    "add": "Isaiah Hartenstein",
    "addEspnId": 4222252,
    "addOwner": "FA",
-   "drop": "Kingston Flemings",
+   "drop": "Anthony Black",
    "ir": null,
-   "weekGain": -0.066,
-   "titleGain": 0.0751,
-   "p1Gain": 0.1175,
-   "epctGain": 0.0085,
+   "weekGain": 0.108,
+   "titleGain": 0.0511,
+   "p1Gain": 0.0605,
+   "epctGain": 0.0058,
    "addTeam": "OKC",
    "addPos": "C",
-   "dropValue": -6.43,
+   "dropValue": -4.28,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -93,18 +66,45 @@
     "g": 25,
     "min": 26.7
    },
-   "firstProposedAt": "2026-12-20T04:45:56.590Z"
+   "firstProposedAt": "2026-12-20T10:45:48.517Z"
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "add": "Fred VanVleet",
+   "addEspnId": 2991230,
+   "addOwner": "FA",
+   "drop": "Norman Powell",
+   "ir": null,
+   "weekGain": 0.153,
+   "titleGain": 0.0423,
+   "p1Gain": 0.036,
+   "epctGain": 0.006,
+   "addTeam": "HOU",
+   "addPos": "PG,SG",
+   "dropValue": -3.47,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 23,
+    "min": 29.5
+   },
+   "firstProposedAt": "2026-12-20T10:45:48.517Z"
   },
   {
    "n": 3,
    "kind": "activate",
    "ir": "Tyler Herro",
-   "drop": "Jaren Jackson Jr.",
-   "weekGain": 0.084,
-   "titleGain": 0.0409,
-   "p1Gain": 0.0743,
-   "epctGain": 0.0063,
-   "dropValue": -5.03,
+   "drop": "Norman Powell",
+   "weekGain": 0.099,
+   "titleGain": 0.0338,
+   "p1Gain": 0.0694,
+   "epctGain": 0.0066,
+   "dropValue": -3.47,
    "status": "proposed",
    "note": "IR 복귀(상태 정상)",
    "addHealth": null,
@@ -116,50 +116,52 @@
     "g": 26,
     "min": 31.6
    },
-   "firstProposedAt": "2026-12-19T10:46:21.847Z"
+   "firstProposedAt": "2026-12-20T10:45:48.517Z"
   }
  ],
  "screened": [
   {
-   "add": "Fred VanVleet",
-   "drop": "Jaren Jackson Jr.",
-   "ir": null,
-   "wk": 0.16,
-   "title": 0.0578
-  },
-  {
    "add": "Isaiah Hartenstein",
-   "drop": "Kingston Flemings",
-   "ir": null,
-   "wk": -0.066,
-   "title": 0.0751
-  },
-  {
-   "add": "Tre Jones",
-   "drop": "Norman Powell",
-   "ir": null,
-   "wk": 0.102,
-   "title": 0.0254
-  },
-  {
-   "add": "T.J. McConnell",
    "drop": "Anthony Black",
    "ir": null,
-   "wk": 0.03,
-   "title": -0.0027
+   "wk": 0.108,
+   "title": 0.0511
+  },
+  {
+   "add": "Fred VanVleet",
+   "drop": "Norman Powell",
+   "ir": null,
+   "wk": 0.153,
+   "title": 0.0423
+  },
+  {
+   "add": "Day'Ron Sharpe",
+   "drop": "Jaren Jackson Jr.",
+   "ir": null,
+   "wk": 0.09,
+   "title": 0.0479
+  },
+  {
+   "add": "Ryan Rollins",
+   "drop": "Kingston Flemings",
+   "ir": null,
+   "wk": 0.011,
+   "title": -0.0022
   },
   {
    "add": "Dejounte Murray",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.051,
-   "title": -0.0083
+   "wk": 0.043,
+   "title": -0.0138
   }
  ],
- "createdAt": "2026-12-20T04:45:56.590Z",
- "id": "20261220T0445",
+ "createdAt": "2026-12-20T10:45:48.517Z",
+ "id": "20261220T1045",
  "rosterSig": "AJ Dybantsa|Anthony Black|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Kingston Flemings|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander#Kyrie Irving|Tyler Herro",
  "newItems": [
-  2
+  1,
+  2,
+  3
  ]
 }
