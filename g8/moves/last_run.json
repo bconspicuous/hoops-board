@@ -1,24 +1,10 @@
 {
- "planId": "20261220T1045",
+ "planId": "20261220T2145",
  "mode": "dry",
- "at": "2026-12-20T05:46-05:00",
+ "at": "2026-12-20T16:46-05:00",
  "items": [
   {
    "n": 1,
-   "kind": "add/drop",
-   "checks": [
-    "✓ checks passed"
-   ],
-   "ok": true,
-   "add": {
-    "name": "Isaiah Hartenstein",
-    "status": "FREEAGENT"
-   },
-   "drop": "Anthony Black",
-   "ir": null
-  },
-  {
-   "n": 2,
    "kind": "add/drop",
    "checks": [
     "✓ checks passed"
@@ -32,6 +18,20 @@
    "ir": null
   },
   {
+   "n": 2,
+   "kind": "add/drop",
+   "checks": [
+    "✓ checks passed"
+   ],
+   "ok": true,
+   "add": {
+    "name": "Isaiah Hartenstein",
+    "status": "FREEAGENT"
+   },
+   "drop": "Jabari Smith Jr.",
+   "ir": null
+  },
+  {
    "n": 3,
    "kind": "activate",
    "checks": [
@@ -40,7 +40,7 @@
    "ok": true,
    "add": null,
    "drop": "Norman Powell",
-   "ir": "Tyler Herro"
+   "ir": "Kyrie Irving"
   }
  ],
  "ok": true,
@@ -49,6 +49,6 @@
  "addsUsed": 5,
  "rosterMatchesPlan": true,
  "irNotOut": [
-  "Tyler Herro (ACTIVE)"
+  "Kyrie Irving (DAY_TO_DAY)"
  ]
 }
