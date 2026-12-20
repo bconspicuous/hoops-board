@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20T21:56+09:00",
+ "asOf": "2026-12-21T06:45+09:00",
  "scoringPeriodId": 62,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -28,7 +28,7 @@
    "team": "KOO",
    "name": "Seoul Dreamers",
    "rank": 2,
-   "acq": 19
+   "acq": 20
   },
   {
    "team": "JYP",
@@ -40,7 +40,7 @@
    "team": "IYH",
    "name": "Jongno Karina",
    "rank": 4,
-   "acq": 37
+   "acq": 38
   },
   {
    "team": "GGAM",
@@ -58,7 +58,7 @@
    "team": "Doo",
    "name": "Helio honeymoons",
    "rank": 7,
-   "acq": 39
+   "acq": 40
   },
   {
    "team": "GTD",
@@ -81,6 +81,78 @@
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "c0773de8-0c0c-4927-a2c0-ecf364062c8a",
+   "team": "Doo",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-20 22:41 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Alex Sarr",
+     "from": "FA",
+     "to": "Doo"
+    },
+    {
+     "type": "DROP",
+     "player": "Goga Bitadze",
+     "from": "Doo",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "59b50b58-bf54-4e6f-be5f-cd9cf3e175a1",
+   "team": "KOO",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-20 22:36 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Jusuf Nurkic",
+     "from": "FA",
+     "to": "KOO"
+    },
+    {
+     "type": "DROP",
+     "player": "Santi Aldama",
+     "from": "KOO",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "095dc206-3031-4fe9-a798-e42fce2cf7ab",
+   "team": "IYH",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-20 22:28 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Klay Thompson",
+     "from": "FA",
+     "to": "IYH"
+    },
+    {
+     "type": "DROP",
+     "player": "Caleb Martin",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "c9a8d9cb-3e83-4eb6-af93-9c5cb00d66a1",
    "team": "SONG",
@@ -917,6 +989,39 @@
    "droppedBy": {
     "by": "SONG",
     "at": "2026-12-20 17:29 KST"
+   }
+  },
+  {
+   "id": 4593125,
+   "name": "Santi Aldama",
+   "pro": "DAL",
+   "waiverClears": "2026-12-22 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "KOO",
+    "at": "2026-12-20 22:36 KST"
+   }
+  },
+  {
+   "id": 4348700,
+   "name": "Goga Bitadze",
+   "pro": "ORL",
+   "waiverClears": "2026-12-22 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "Doo",
+    "at": "2026-12-20 22:41 KST"
+   }
+  },
+  {
+   "id": 3138160,
+   "name": "Caleb Martin",
+   "pro": "DAL",
+   "waiverClears": "2026-12-22 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "IYH",
+    "at": "2026-12-20 22:28 KST"
    }
   }
  ],
