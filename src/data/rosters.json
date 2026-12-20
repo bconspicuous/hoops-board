@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20T13:45+09:00",
+ "asOf": "2026-12-20T19:44+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -88,7 +88,6 @@
   },
   "ChaRDaddy": {
    "active": [
-    "Luka Doncic",
     "Donovan Mitchell",
     "Alperen Sengun",
     "Devin Booker",
@@ -103,6 +102,7 @@
     "Quentin Grimes"
    ],
    "ir": [
+    "Luka Doncic",
     "Jaylen Brown"
    ]
   },
@@ -119,8 +119,8 @@
     "Kel'el Ware",
     "Andrew Nembhard",
     "John Collins",
-    "Jalen Smith",
-    "Dillon Brooks"
+    "Dillon Brooks",
+    "RJ Barrett"
    ],
    "ir": [
     "Anthony Edwards",
@@ -159,13 +159,12 @@
     "Brandon Ingram",
     "Jaden McDaniels",
     "Yaxel Lendeborg",
+    "Davion Mitchell",
     "Keyonte George",
     "Moussa Diabate",
-    "Toumani Camara",
     "Jared McCain"
    ],
    "ir": [
-    "Davion Mitchell",
     "Coby White"
    ]
   }
@@ -185,7 +184,6 @@
   "Anthony Edwards": "O",
   "Cade Cunningham": "O",
   "Cameron Boozer": "O",
-  "Jalen Smith": "O",
   "Jalen Johnson": "O",
   "Tyrese Haliburton": "O",
   "Caleb Wilson": "O",
@@ -194,6 +192,7 @@
   "Ty Jerome": "O",
   "Kon Knueppel": "O",
   "Darryn Peterson": "O",
+  "Jalen Smith": "O",
   "Jaime Jaquez Jr.": "O",
   "Tobias Harris": "O",
   "Aaron Gordon": "O",
@@ -209,10 +208,10 @@
   "Shaedon Sharpe": "O",
   "Terrence Shannon Jr.": "O",
   "Cason Wallace": "O",
-  "Goga Bitadze": "O",
   "Matisse Thybulle": "O",
   "Bennedict Mathurin": "O",
   "Mark Williams": "O",
+  "Goga Bitadze": "O",
   "Dereck Lively II": "O",
   "Donte DiVincenzo": "O",
   "Nolan Traore": "O",
