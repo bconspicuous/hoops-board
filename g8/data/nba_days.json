@@ -1,5 +1,5 @@
 {
- "asOfET": "2026-12-19T16:45-05:00",
+ "asOfET": "2026-12-19T23:45-05:00",
  "days": {
   "2026-12-18": [
    {
@@ -80,25 +80,25 @@
     "id": "401910145",
     "start": "2026-12-19T23:00Z",
     "name": "POR @ CHA",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910146",
     "start": "2026-12-20T00:00Z",
     "name": "ORL @ ATL",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910147",
     "start": "2026-12-20T01:00Z",
     "name": "CHI @ DAL",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910148",
     "start": "2026-12-20T02:00Z",
     "name": "LAL @ DEN",
-    "state": "pre"
+    "state": "post"
    }
   ]
  },
