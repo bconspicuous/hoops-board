@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21T13:44+09:00",
+ "asOf": "2026-12-21T19:45+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -56,12 +56,13 @@
     "Norman Powell",
     "Tyler Herro",
     "OG Anunoby",
-    "Jabari Smith Jr.",
     "Jaren Jackson Jr.",
-    "Kingston Flemings"
+    "Jalen Suggs",
+    "Collin Murray-Boyles"
    ],
    "ir": [
-    "Kyrie Irving"
+    "Kyrie Irving",
+    "Jabari Smith Jr."
    ]
   },
   "Zero Sugar": {
@@ -78,7 +79,7 @@
     "Matas Buzelis",
     "Kyshawn George",
     "Rudy Gobert",
-    "Ajay Mitchell"
+    "Isaiah Hartenstein"
    ],
    "ir": [
     "Chet Holmgren",
@@ -87,22 +88,22 @@
   },
   "ChaRDaddy": {
    "active": [
+    "Luka Doncic",
     "Donovan Mitchell",
     "Alperen Sengun",
     "Devin Booker",
     "Pascal Siakam",
     "Deni Avdija",
+    "Jaylen Brown",
     "Julius Randle",
     "Ja Morant",
     "Zach LaVine",
-    "Jakob Poeltl",
     "Miles Bridges",
     "Daniss Jenkins",
-    "Quentin Grimes"
+    "Day'Ron Sharpe"
    ],
    "ir": [
-    "Luka Doncic",
-    "Jaylen Brown"
+    "Jakob Poeltl"
    ]
   },
   "Kunhyo's Chokeslam": {
@@ -178,7 +179,6 @@
   "Jalen Brunson": "O",
   "Chet Holmgren": "O",
   "Franz Wagner": "O",
-  "Ajay Mitchell": "O",
   "Jakob Poeltl": "O",
   "Anthony Edwards": "O",
   "Cade Cunningham": "O",
@@ -190,13 +190,14 @@
   "Joel Embiid": "O",
   "Caleb Wilson": "O",
   "CJ McCollum": "O",
-  "Ty Jerome": "O",
   "Kawhi Leonard": "O",
+  "Ty Jerome": "O",
   "Kon Knueppel": "O",
   "Darryn Peterson": "O",
   "Jaime Jaquez Jr.": "O",
   "Jalen Smith": "O",
   "Andrew Wiggins": "O",
+  "Ajay Mitchell": "O",
   "Aaron Gordon": "O",
   "Jalen Williams": "O",
   "Collin Gillespie": "O",
@@ -224,8 +225,8 @@
   "Trevon Brazile": "O",
   "Bradley Beal": "O",
   "Jaylin Williams": "O",
-  "Quenton Jackson": "O",
   "Tre Johnson": "O",
+  "Quenton Jackson": "O",
   "GG Jackson": "O",
   "Miles McBride": "O",
   "Ben Simmons": "O",
@@ -309,13 +310,13 @@
   "Justin Champagnie": "2027-02-25"
  },
  "acqRate": {
-  "Junyoung's Scary Team": 2.38,
-  "Gatori Team": 2.5,
-  "Garak Twindragons": 6.25,
-  "Zero Sugar": 1.75,
-  "ChaRDaddy": 5.62,
-  "Kunhyo's Chokeslam": 3.62,
-  "Songpa Park Kezhang": 2.25,
-  "Brand_New_Neo_HJ": 3.88
+  "Junyoung's Scary Team": 2.11,
+  "Gatori Team": 2.22,
+  "Garak Twindragons": 6.11,
+  "Zero Sugar": 1.67,
+  "ChaRDaddy": 5.22,
+  "Kunhyo's Chokeslam": 4.0,
+  "Songpa Park Kezhang": 2.0,
+  "Brand_New_Neo_HJ": 4.11
  }
 }

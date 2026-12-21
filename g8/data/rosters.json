@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21T15:22+09:00",
+ "asOf": "2026-12-21T19:45+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -28,10 +28,10 @@
     "Damian Lillard"
    ],
    "record": {
-    "wins": 41,
-    "losses": 44,
+    "wins": 46,
+    "losses": 50,
     "ties": 3,
-    "percentage": 0.48295454545454547
+    "percentage": 0.4797979797979798
    },
    "acqByPeriod": {
     "1": 4,
@@ -69,10 +69,10 @@
     "Lauri Markkanen"
    ],
    "record": {
-    "wins": 40,
-    "losses": 45,
+    "wins": 43,
+    "losses": 53,
     "ties": 3,
-    "percentage": 0.4715909090909091
+    "percentage": 0.4494949494949495
    },
    "acqByPeriod": {
     "1": 4,
@@ -99,18 +99,19 @@
     "Norman Powell",
     "Tyler Herro",
     "OG Anunoby",
-    "Jabari Smith Jr.",
     "Jaren Jackson Jr.",
-    "Kingston Flemings"
+    "Jalen Suggs",
+    "Collin Murray-Boyles"
    ],
    "ir": [
-    "Kyrie Irving"
+    "Kyrie Irving",
+    "Jabari Smith Jr."
    ],
    "record": {
-    "wins": 48,
-    "losses": 39,
-    "ties": 1,
-    "percentage": 0.5511363636363636
+    "wins": 53,
+    "losses": 44,
+    "ties": 2,
+    "percentage": 0.5454545454545454
    },
    "acqByPeriod": {
     "1": 6,
@@ -144,17 +145,17 @@
     "Matas Buzelis",
     "Kyshawn George",
     "Rudy Gobert",
-    "Ajay Mitchell"
+    "Isaiah Hartenstein"
    ],
    "ir": [
     "Chet Holmgren",
     "Franz Wagner"
    ],
    "record": {
-    "wins": 48,
-    "losses": 38,
+    "wins": 56,
+    "losses": 41,
     "ties": 2,
-    "percentage": 0.5568181818181818
+    "percentage": 0.5757575757575758
    },
    "acqByPeriod": {
     "2": 2,
@@ -163,9 +164,10 @@
     "5": 3,
     "7": 2,
     "8": 2,
-    "9": 1
+    "9": 1,
+    "10": 1
    },
-   "acqTotal": 15
+   "acqTotal": 16
   },
   {
    "name": "ChaRDaddy",
@@ -173,28 +175,28 @@
    "espnId": 5,
    "me": false,
    "players": [
+    "Luka Doncic",
     "Donovan Mitchell",
     "Alperen Sengun",
     "Devin Booker",
     "Pascal Siakam",
     "Deni Avdija",
+    "Jaylen Brown",
     "Julius Randle",
     "Ja Morant",
     "Zach LaVine",
-    "Jakob Poeltl",
     "Miles Bridges",
     "Daniss Jenkins",
-    "Quentin Grimes"
+    "Day'Ron Sharpe"
    ],
    "ir": [
-    "Luka Doncic",
-    "Jaylen Brown"
+    "Jakob Poeltl"
    ],
    "record": {
-    "wins": 48,
-    "losses": 39,
+    "wins": 52,
+    "losses": 46,
     "ties": 1,
-    "percentage": 0.5511363636363636
+    "percentage": 0.5303030303030303
    },
    "acqByPeriod": {
     "1": 6,
@@ -205,9 +207,10 @@
     "6": 6,
     "7": 5,
     "8": 1,
-    "9": 2
+    "9": 2,
+    "10": 1
    },
-   "acqTotal": 47
+   "acqTotal": 48
   },
   {
    "name": "Kunhyo's Chokeslam",
@@ -234,10 +237,10 @@
     "Cade Cunningham"
    ],
    "record": {
-    "wins": 30,
-    "losses": 53,
-    "ties": 5,
-    "percentage": 0.3693181818181818
+    "wins": 35,
+    "losses": 58,
+    "ties": 6,
+    "percentage": 0.3838383838383838
    },
    "acqByPeriod": {
     "1": 6,
@@ -277,10 +280,10 @@
     "Caleb Wilson"
    ],
    "record": {
-    "wins": 37,
-    "losses": 48,
+    "wins": 43,
+    "losses": 53,
     "ties": 3,
-    "percentage": 0.4375
+    "percentage": 0.4494949494949495
    },
    "acqByPeriod": {
     "2": 2,
@@ -317,10 +320,10 @@
     "Coby White"
    ],
    "record": {
-    "wins": 51,
-    "losses": 37,
+    "wins": 58,
+    "losses": 41,
     "ties": 0,
-    "percentage": 0.5795454545454546
+    "percentage": 0.5858585858585859
    },
    "acqByPeriod": {
     "1": 6,
@@ -347,7 +350,6 @@
    "Jalen Brunson",
    "Chet Holmgren",
    "Franz Wagner",
-   "Ajay Mitchell",
    "Jakob Poeltl",
    "Anthony Edwards",
    "Cade Cunningham",
@@ -359,13 +361,14 @@
    "Joel Embiid",
    "Caleb Wilson",
    "CJ McCollum",
-   "Ty Jerome",
    "Kawhi Leonard",
+   "Ty Jerome",
    "Kon Knueppel",
    "Darryn Peterson",
    "Jaime Jaquez Jr.",
    "Jalen Smith",
    "Andrew Wiggins",
+   "Ajay Mitchell",
    "Aaron Gordon",
    "Jalen Williams",
    "Collin Gillespie",
@@ -393,8 +396,8 @@
    "Trevon Brazile",
    "Bradley Beal",
    "Jaylin Williams",
-   "Quenton Jackson",
    "Tre Johnson",
+   "Quenton Jackson",
    "GG Jackson",
    "Miles McBride",
    "Ben Simmons",
