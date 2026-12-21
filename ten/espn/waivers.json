@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-21T15:30+09:00",
- "scoringPeriodId": 62,
+ "asOf": "2026-12-21T19:46+09:00",
+ "scoringPeriodId": 63,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -116,7 +116,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "3908845",
+     "player": "John Collins",
      "from": "FA",
      "to": "KWNG"
     },
@@ -140,7 +140,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4065732",
+     "player": "De'Andre Hunter",
      "from": "FA",
      "to": "KWNG"
     },
@@ -722,7 +722,7 @@
     },
     {
      "type": "DROP",
-     "player": "3908845",
+     "player": "John Collins",
      "from": "SMS",
      "to": "FA"
     }
@@ -872,146 +872,8 @@
     },
     {
      "type": "DROP",
-     "player": "4065732",
+     "player": "De'Andre Hunter",
      "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "fbc62a31-1d25-49e9-bee0-e065798933e3",
-   "team": "SONG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-14 15:21 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Charles Bassey",
-     "from": "FA",
-     "to": "SONG"
-    },
-    {
-     "type": "DROP",
-     "player": "Ajay Mitchell",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "414e7187-0da6-41c8-8ed2-cea5a5feb909",
-   "team": "IYH",
-   "mine": false,
-   "type": "ROSTER",
-   "status": "EXECUTED",
-   "proposed": "2026-12-14 15:17 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "DROP",
-     "player": "Draymond Green",
-     "from": "IYH",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "d7f86a01-70b0-41d7-af04-3f70d509a5b8",
-   "team": "GTD",
-   "mine": true,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-14 11:30 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Chet Holmgren",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Isaiah Joe",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "961cfd5f-217b-40ed-afcd-df1d1abc5b36",
-   "team": "GTD",
-   "mine": true,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-14 11:28 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Kingston Flemings",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Tobias Harris",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "a1018522-e1cc-4cca-996e-523b31913c59",
-   "team": "IYH",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-14 09:53 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Jaren Jackson Jr.",
-     "from": "FA",
-     "to": "IYH"
-    },
-    {
-     "type": "DROP",
-     "player": "Ace Bailey",
-     "from": "IYH",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "1e4f5971-f400-4f79-98a3-6bccd39e57d3",
-   "team": "KOO",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-13 22:05 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Reed Sheppard",
-     "from": "FA",
-     "to": "KOO"
-    },
-    {
-     "type": "DROP",
-     "player": "Toumani Camara",
-     "from": "KOO",
      "to": "FA"
     }
    ],
@@ -1019,28 +881,6 @@
   }
  ],
  "onWaivers": [
-  {
-   "id": 3062679,
-   "name": "Josh Hart",
-   "pro": "NYK",
-   "waiverClears": "2026-12-21 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "GTD",
-    "at": "2026-12-19 23:43 KST"
-   }
-  },
-  {
-   "id": 3978,
-   "name": "DeMar DeRozan",
-   "pro": "DEN",
-   "waiverClears": "2026-12-21 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "SMS",
-    "at": "2026-12-20 13:11 KST"
-   }
-  },
   {
    "id": 4278078,
    "name": "P.J. Washington",
@@ -1053,17 +893,6 @@
    }
   },
   {
-   "id": 4066648,
-   "name": "Rui Hachimura",
-   "pro": "DEN",
-   "waiverClears": "2026-12-21 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "TBG",
-    "at": "2026-12-20 15:10 KST"
-   }
-  },
-  {
    "id": 4397183,
    "name": "Aaron Wiggins",
    "pro": "ATL",
@@ -1072,17 +901,6 @@
    "droppedBy": {
     "by": "KWNG",
     "at": "2026-12-21 12:39 KST"
-   }
-  },
-  {
-   "id": 3135045,
-   "name": "Grayson Allen",
-   "pro": "CHA",
-   "waiverClears": "2026-12-21 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "SONG",
-    "at": "2026-12-20 17:29 KST"
    }
   },
   {

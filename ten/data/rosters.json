@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21T15:29+09:00",
+ "asOf": "2026-12-21T19:45+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -27,10 +27,10 @@
     "Scottie Barnes"
    ],
    "record": {
-    "wins": 46,
-    "losses": 42,
+    "wins": 54,
+    "losses": 45,
     "ties": 0,
-    "percentage": 0.5227272727272727
+    "percentage": 0.5454545454545454
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -48,7 +48,7 @@
      "9": 5
     },
     "misc": 0,
-    "moveToActive": 325,
+    "moveToActive": 328,
     "moveToIR": 10,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -79,10 +79,10 @@
     "Paolo Banchero"
    ],
    "record": {
-    "wins": 56,
-    "losses": 31,
+    "wins": 63,
+    "losses": 35,
     "ties": 1,
-    "percentage": 0.6420454545454546
+    "percentage": 0.6414141414141414
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -100,7 +100,7 @@
      "9": 2
     },
     "misc": 0,
-    "moveToActive": 183,
+    "moveToActive": 186,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -131,10 +131,10 @@
     "Kyrie Irving"
    ],
    "record": {
-    "wins": 53,
-    "losses": 32,
+    "wins": 58,
+    "losses": 38,
     "ties": 3,
-    "percentage": 0.6193181818181818
+    "percentage": 0.601010101010101
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -152,7 +152,7 @@
      "9": 5
     },
     "misc": 0,
-    "moveToActive": 288,
+    "moveToActive": 291,
     "moveToIR": 8,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -183,10 +183,10 @@
     "Franz Wagner"
    ],
    "record": {
-    "wins": 50,
-    "losses": 34,
+    "wins": 56,
+    "losses": 39,
     "ties": 4,
-    "percentage": 0.5909090909090909
+    "percentage": 0.5858585858585859
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -204,7 +204,7 @@
      "9": 1
     },
     "misc": 0,
-    "moveToActive": 187,
+    "moveToActive": 189,
     "moveToIR": 20,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -235,10 +235,10 @@
     "Tyrese Haliburton"
    ],
    "record": {
-    "wins": 54,
-    "losses": 34,
+    "wins": 60,
+    "losses": 39,
     "ties": 0,
-    "percentage": 0.6136363636363636
+    "percentage": 0.6060606060606061
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -254,7 +254,7 @@
      "9": 5
     },
     "misc": 0,
-    "moveToActive": 177,
+    "moveToActive": 181,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -285,10 +285,10 @@
     "Cade Cunningham"
    ],
    "record": {
-    "wins": 31,
-    "losses": 54,
+    "wins": 35,
+    "losses": 61,
     "ties": 3,
-    "percentage": 0.3693181818181818
+    "percentage": 0.3686868686868687
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -306,7 +306,7 @@
      "9": 7
     },
     "misc": 0,
-    "moveToActive": 198,
+    "moveToActive": 201,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -337,10 +337,10 @@
     "Anthony Edwards"
    ],
    "record": {
-    "wins": 34,
-    "losses": 50,
+    "wins": 41,
+    "losses": 54,
     "ties": 4,
-    "percentage": 0.4090909090909091
+    "percentage": 0.43434343434343436
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -358,7 +358,7 @@
      "9": 3
     },
     "misc": 0,
-    "moveToActive": 183,
+    "moveToActive": 189,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -389,10 +389,10 @@
     "Chet Holmgren"
    ],
    "record": {
-    "wins": 32,
-    "losses": 56,
+    "wins": 37,
+    "losses": 62,
     "ties": 0,
-    "percentage": 0.36363636363636365
+    "percentage": 0.37373737373737376
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -441,10 +441,10 @@
     "Damian Lillard"
    ],
    "record": {
-    "wins": 33,
-    "losses": 51,
+    "wins": 37,
+    "losses": 58,
     "ties": 4,
-    "percentage": 0.3977272727272727
+    "percentage": 0.3939393939393939
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -481,20 +481,20 @@
     "Derik Queen",
     "Zach LaVine",
     "Ayo Dosunmu",
-    "Aaron Wiggins",
     "Tyler Herro",
     "Dylan Harper",
-    "P.J. Washington",
-    "Collin Gillespie"
+    "Collin Gillespie",
+    "De'Andre Hunter",
+    "John Collins"
    ],
    "ir": [
     "Caleb Wilson"
    ],
    "record": {
-    "wins": 38,
-    "losses": 43,
+    "wins": 41,
+    "losses": 51,
     "ties": 7,
-    "percentage": 0.4715909090909091
+    "percentage": 0.4494949494949495
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
@@ -511,7 +511,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 159,
+    "moveToActive": 162,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -537,13 +537,11 @@
    "Chet Holmgren",
    "Jalen Johnson",
    "Damian Lillard",
-   "Aaron Wiggins",
    "Tyler Herro",
-   "P.J. Washington",
    "Collin Gillespie",
    "Caleb Wilson",
-   "Ty Jerome",
    "Kawhi Leonard",
+   "Ty Jerome",
    "De'Aaron Fox",
    "Kon Knueppel",
    "Darryn Peterson",
@@ -578,8 +576,8 @@
    "Trevon Brazile",
    "Bradley Beal",
    "Jaylin Williams",
-   "Quenton Jackson",
    "Tre Johnson",
+   "Quenton Jackson",
    "GG Jackson",
    "Miles McBride",
    "Ben Simmons",
@@ -589,7 +587,8 @@
    "Sergio de Larrea",
    "Vit Krejci",
    "Moses Moody",
-   "Karlo Matkovic"
+   "Karlo Matkovic",
+   "Yanic Konan Niederhauser"
   ],
   "DTD": [
    "Kyrie Irving",
