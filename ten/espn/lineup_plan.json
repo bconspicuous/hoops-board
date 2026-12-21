@@ -1,8 +1,8 @@
 {
  "date": "2026-12-21",
  "scoringPeriodId": 63,
- "hash": "265bb78752",
- "createdKST": "2026-12-21T19:47+09:00",
+ "hash": "088dda4125",
+ "createdKST": "2026-12-22T06:48+09:00",
  "mode": "plan",
  "moves": [
   {
@@ -38,11 +38,11 @@
    "toSlot": "PF"
   },
   {
-   "playerId": 4592492,
-   "name": "Bones Hyland",
-   "from": 12,
+   "playerId": 4395625,
+   "name": "RJ Barrett",
+   "from": 1,
    "to": 5,
-   "fromSlot": "BE",
+   "fromSlot": "SG",
    "toSlot": "G"
   },
   {
@@ -57,9 +57,9 @@
    "playerId": 5149077,
    "name": "Kingston Flemings",
    "from": 0,
-   "to": 12,
+   "to": 1,
    "fromSlot": "PG",
-   "toSlot": "BE"
+   "toSlot": "SG"
   },
   {
    "playerId": 4066354,
@@ -90,9 +90,9 @@
   },
   {
    "slot": "SG",
-   "cur": "SG",
-   "name": "RJ Barrett",
-   "pro": "TOR",
+   "cur": "PG",
+   "name": "Kingston Flemings",
+   "pro": "ATL",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -126,11 +126,11 @@
   },
   {
    "slot": "G",
-   "cur": "BE",
-   "name": "Bones Hyland",
-   "pro": "MIN",
-   "game": true,
-   "inj": "DAY_TO_DAY",
+   "cur": "SG",
+   "name": "RJ Barrett",
+   "pro": "TOR",
+   "game": false,
+   "inj": "ACTIVE",
    "out": false
   },
   {
@@ -171,12 +171,12 @@
   },
   {
    "slot": "BE",
-   "cur": "PG",
-   "name": "Kingston Flemings",
-   "pro": "ATL",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
+   "cur": "BE",
+   "name": "Bones Hyland",
+   "pro": "MIN",
+   "game": true,
+   "inj": "OUT",
+   "out": true
   },
   {
    "slot": "BE",
@@ -201,6 +201,6 @@
   "Chet Holmgren"
  ],
  "irReturn": [],
- "playing": 5,
+ "playing": 4,
  "status": "planned"
 }
