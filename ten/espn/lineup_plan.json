@@ -2,7 +2,7 @@
  "date": "2026-12-20",
  "scoringPeriodId": 62,
  "hash": "38ddf08253",
- "createdKST": "2026-12-21T06:47+09:00",
+ "createdKST": "2026-12-21T13:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -93,8 +93,8 @@
    "name": "Joel Embiid",
    "pro": "PHI",
    "game": false,
-   "inj": "DAY_TO_DAY",
-   "out": false
+   "inj": "OUT",
+   "out": true
   },
   {
    "slot": "BE",
@@ -120,7 +120,7 @@
    "name": "Bones Hyland",
    "pro": "MIN",
    "game": false,
-   "inj": "ACTIVE",
+   "inj": "DAY_TO_DAY",
    "out": false
   }
  ],
