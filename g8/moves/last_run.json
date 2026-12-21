@@ -1,7 +1,7 @@
 {
- "planId": "20261220T2145",
+ "planId": "20261221T0445",
  "mode": "dry",
- "at": "2026-12-20T16:46-05:00",
+ "at": "2026-12-20T23:46-05:00",
  "items": [
   {
    "n": 1,
@@ -19,7 +19,7 @@
   },
   {
    "n": 2,
-   "kind": "add/drop",
+   "kind": "ir+add",
    "checks": [
     "✓ checks passed"
    ],
@@ -28,8 +28,8 @@
     "name": "Isaiah Hartenstein",
     "status": "FREEAGENT"
    },
-   "drop": "Jabari Smith Jr.",
-   "ir": null
+   "drop": null,
+   "ir": "Tyler Herro"
   },
   {
    "n": 3,
