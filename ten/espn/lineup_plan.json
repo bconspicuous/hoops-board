@@ -1,16 +1,89 @@
 {
- "date": "2026-12-20",
- "scoringPeriodId": 62,
- "hash": "38ddf08253",
+ "date": "2026-12-21",
+ "scoringPeriodId": 63,
+ "hash": "265bb78752",
  "createdKST": "2026-12-21T13:48+09:00",
  "mode": "plan",
- "moves": [],
+ "moves": [
+  {
+   "playerId": 4395712,
+   "name": "Andrew Nembhard",
+   "from": 11,
+   "to": 0,
+   "fromSlot": "UTIL",
+   "toSlot": "PG"
+  },
+  {
+   "playerId": 4251,
+   "name": "Paul George",
+   "from": 6,
+   "to": 11,
+   "fromSlot": "F",
+   "toSlot": "UTIL"
+  },
+  {
+   "playerId": 4711294,
+   "name": "Matas Buzelis",
+   "from": 12,
+   "to": 2,
+   "fromSlot": "BE",
+   "toSlot": "SF"
+  },
+  {
+   "playerId": 4433247,
+   "name": "Jonathan Kuminga",
+   "from": 12,
+   "to": 3,
+   "fromSlot": "BE",
+   "toSlot": "PF"
+  },
+  {
+   "playerId": 4592492,
+   "name": "Bones Hyland",
+   "from": 12,
+   "to": 5,
+   "fromSlot": "BE",
+   "toSlot": "G"
+  },
+  {
+   "playerId": 4433192,
+   "name": "Tari Eason",
+   "from": 2,
+   "to": 6,
+   "fromSlot": "SF",
+   "toSlot": "F"
+  },
+  {
+   "playerId": 5149077,
+   "name": "Kingston Flemings",
+   "from": 0,
+   "to": 12,
+   "fromSlot": "PG",
+   "toSlot": "BE"
+  },
+  {
+   "playerId": 4066354,
+   "name": "Payton Pritchard",
+   "from": 5,
+   "to": 12,
+   "fromSlot": "G",
+   "toSlot": "BE"
+  },
+  {
+   "playerId": 5093267,
+   "name": "Collin Murray-Boyles",
+   "from": 3,
+   "to": 12,
+   "fromSlot": "PF",
+   "toSlot": "BE"
+  }
+ ],
  "lineup": [
   {
    "slot": "PG",
-   "cur": "PG",
-   "name": "Kingston Flemings",
-   "pro": "ATL",
+   "cur": "UTIL",
+   "name": "Andrew Nembhard",
+   "pro": "IND",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -20,24 +93,24 @@
    "cur": "SG",
    "name": "RJ Barrett",
    "pro": "TOR",
-   "game": true,
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "SF",
-   "cur": "SF",
-   "name": "Tari Eason",
-   "pro": "HOU",
+   "cur": "BE",
+   "name": "Matas Buzelis",
+   "pro": "CHI",
    "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "PF",
-   "cur": "PF",
-   "name": "Collin Murray-Boyles",
-   "pro": "TOR",
+   "cur": "BE",
+   "name": "Jonathan Kuminga",
+   "pro": "MIN",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -47,25 +120,25 @@
    "cur": "C",
    "name": "Isaiah Hartenstein",
    "pro": "OKC",
-   "game": true,
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "G",
-   "cur": "G",
-   "name": "Payton Pritchard",
-   "pro": "BOS",
+   "cur": "BE",
+   "name": "Bones Hyland",
+   "pro": "MIN",
    "game": true,
-   "inj": "ACTIVE",
+   "inj": "DAY_TO_DAY",
    "out": false
   },
   {
    "slot": "F",
-   "cur": "F",
-   "name": "Paul George",
-   "pro": "BOS",
-   "game": true,
+   "cur": "SF",
+   "name": "Tari Eason",
+   "pro": "HOU",
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
@@ -80,10 +153,10 @@
   },
   {
    "slot": "UTIL",
-   "cur": "UTIL",
-   "name": "Andrew Nembhard",
-   "pro": "IND",
-   "game": true,
+   "cur": "F",
+   "name": "Paul George",
+   "pro": "BOS",
+   "game": false,
    "inj": "ACTIVE",
    "out": false
   },
@@ -92,35 +165,35 @@
    "cur": "UTIL",
    "name": "Joel Embiid",
    "pro": "PHI",
-   "game": false,
+   "game": true,
    "inj": "OUT",
    "out": true
   },
   {
    "slot": "BE",
-   "cur": "BE",
-   "name": "Matas Buzelis",
-   "pro": "CHI",
+   "cur": "PG",
+   "name": "Kingston Flemings",
+   "pro": "ATL",
    "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "BE",
-   "cur": "BE",
-   "name": "Jonathan Kuminga",
-   "pro": "MIN",
+   "cur": "G",
+   "name": "Payton Pritchard",
+   "pro": "BOS",
    "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "BE",
-   "cur": "BE",
-   "name": "Bones Hyland",
-   "pro": "MIN",
+   "cur": "PF",
+   "name": "Collin Murray-Boyles",
+   "pro": "TOR",
    "game": false,
-   "inj": "DAY_TO_DAY",
+   "inj": "ACTIVE",
    "out": false
   }
  ],
@@ -128,6 +201,6 @@
   "Chet Holmgren"
  ],
  "irReturn": [],
- "playing": 9,
+ "playing": 5,
  "status": "planned"
 }
