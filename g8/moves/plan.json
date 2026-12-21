@@ -10,10 +10,10 @@
   "Collin Murray-Boyles"
  ],
  "base": {
-  "wk": 7.047,
-  "champ": 0.3386,
-  "p1": 0.1977,
-  "epct": 0.5503
+  "wk": 6.789,
+  "champ": 0.3349,
+  "p1": 0.1846,
+  "epct": 0.5491
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -35,12 +35,6 @@
  "flags": [
   {
    "kind": "ir-ineligible",
-   "player": "Kyrie Irving",
-   "status": "DTD",
-   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
-  },
-  {
-   "kind": "ir-ineligible",
    "player": "Jabari Smith Jr.",
    "status": "DTD",
    "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
@@ -50,45 +44,18 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Alex Sarr",
-   "addEspnId": 5160992,
-   "addOwner": "FA",
-   "drop": "Jaren Jackson Jr.",
-   "ir": null,
-   "weekGain": 0.195,
-   "titleGain": 0.0474,
-   "p1Gain": 0.0594,
-   "epctGain": 0.0066,
-   "addTeam": "WAS",
-   "addPos": "PF,C",
-   "dropValue": -5.15,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 28,
-    "min": 26.4
-   },
-   "firstProposedAt": "2026-12-21T10:45:59.979Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
    "add": "Josh Hart",
    "addEspnId": 3062679,
    "addOwner": "FA",
-   "drop": "Norman Powell",
+   "drop": "Collin Murray-Boyles",
    "ir": null,
-   "weekGain": 0.314,
-   "titleGain": 0.0142,
-   "p1Gain": 0.0337,
-   "epctGain": 0.0026,
+   "weekGain": 0.361,
+   "titleGain": 0.0113,
+   "p1Gain": 0.0413,
+   "epctGain": 0.0029,
    "addTeam": "NYK",
    "addPos": "SG,SF",
-   "dropValue": -3.46,
+   "dropValue": -4.86,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -99,23 +66,23 @@
     "g": 23,
     "min": 31.3
    },
-   "firstProposedAt": "2026-12-21T10:45:59.979Z"
+   "firstProposedAt": "2026-12-21T21:46:35.549Z"
   },
   {
-   "n": 3,
+   "n": 2,
    "kind": "add/drop",
-   "add": "Zach Edey",
-   "addEspnId": 4600663,
+   "add": "Alex Sarr",
+   "addEspnId": 5160992,
    "addOwner": "FA",
-   "drop": "Collin Murray-Boyles",
+   "drop": "AJ Dybantsa",
    "ir": null,
-   "weekGain": 0.177,
-   "titleGain": 0.0209,
-   "p1Gain": 0.0208,
-   "epctGain": 0.0016,
-   "addTeam": "MEM",
-   "addPos": "C",
-   "dropValue": -4.86,
+   "weekGain": 0.094,
+   "titleGain": 0.0323,
+   "p1Gain": 0.0368,
+   "epctGain": 0.0041,
+   "addTeam": "WAS",
+   "addPos": "PF,C",
+   "dropValue": -3.35,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -123,44 +90,48 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 24,
-    "min": 20.8
+    "g": 28,
+    "min": 26.4
    },
-   "firstProposedAt": "2026-12-21T10:45:59.979Z"
+   "firstProposedAt": "2026-12-21T21:46:35.549Z"
+  },
+  {
+   "n": 3,
+   "kind": "add/drop",
+   "add": "Christian Braun",
+   "addEspnId": 4431767,
+   "addOwner": "FA",
+   "drop": "Jaren Jackson Jr.",
+   "ir": null,
+   "weekGain": 0.22,
+   "titleGain": 0.0033,
+   "p1Gain": 0.0108,
+   "epctGain": 0.0017,
+   "addTeam": "DEN",
+   "addPos": "SG,SF",
+   "dropValue": -5.14,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 25,
+    "min": 33
+   },
+   "firstProposedAt": "2026-12-21T21:46:35.549Z"
   },
   {
    "n": 4,
    "kind": "activate",
-   "ir": "Kyrie Irving",
-   "drop": "Norman Powell",
-   "weekGain": 0.065,
-   "titleGain": 0.0167,
-   "p1Gain": 0.0295,
-   "epctGain": 0.0034,
-   "dropValue": -3.46,
-   "status": "proposed",
-   "note": "IR 복귀(상태 DTD)",
-   "addHealth": null,
-   "irHealth": {
-    "status": "DTD",
-    "injury": "Knee",
-    "returnDate": "2026-12-22",
-    "report": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
-    "g": 20,
-    "min": 30.8
-   },
-   "firstProposedAt": "2026-12-21T10:45:59.979Z"
-  },
-  {
-   "n": 5,
-   "kind": "activate",
    "ir": "Jabari Smith Jr.",
    "drop": "Jaren Jackson Jr.",
-   "weekGain": -0.079,
-   "titleGain": 0.0414,
-   "p1Gain": 0.0695,
-   "epctGain": 0.0064,
-   "dropValue": -5.15,
+   "weekGain": -0.07,
+   "titleGain": 0.0461,
+   "p1Gain": 0.0649,
+   "epctGain": 0.0061,
+   "dropValue": -5.14,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
    "addHealth": null,
@@ -177,49 +148,47 @@
  ],
  "screened": [
   {
-   "add": "Alex Sarr",
-   "drop": "Jaren Jackson Jr.",
-   "ir": null,
-   "wk": 0.195,
-   "title": 0.0474
-  },
-  {
    "add": "Josh Hart",
-   "drop": "Norman Powell",
-   "ir": null,
-   "wk": 0.314,
-   "title": 0.0142
-  },
-  {
-   "add": "Zach Edey",
    "drop": "Collin Murray-Boyles",
    "ir": null,
-   "wk": 0.177,
-   "title": 0.0209
+   "wk": 0.361,
+   "title": 0.0113
   },
   {
-   "add": "Devin Vassell",
+   "add": "Alex Sarr",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.097,
-   "title": 0.0103
+   "wk": 0.094,
+   "title": 0.0323
   },
   {
    "add": "Christian Braun",
+   "drop": "Jaren Jackson Jr.",
+   "ir": null,
+   "wk": 0.22,
+   "title": 0.0033
+  },
+  {
+   "add": "Cameron Johnson",
+   "drop": "Norman Powell",
+   "ir": null,
+   "wk": 0.193,
+   "title": -0.0051
+  },
+  {
+   "add": "Isaiah Joe",
    "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.038,
-   "title": 0.0023
+   "wk": 0.032,
+   "title": -0.0096
   }
  ],
- "createdAt": "2026-12-21T10:45:59.979Z",
- "id": "20261221T1045",
+ "createdAt": "2026-12-21T21:46:35.549Z",
+ "id": "20261221T2146",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Jabari Smith Jr.|Kyrie Irving",
  "newItems": [
   1,
   2,
-  3,
-  4,
-  5
+  3
  ]
 }
