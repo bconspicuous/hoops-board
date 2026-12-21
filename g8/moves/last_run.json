@@ -1,7 +1,7 @@
 {
- "planId": "20261221T0445",
+ "planId": "20261221T1045",
  "mode": "dry",
- "at": "2026-12-20T23:46-05:00",
+ "at": "2026-12-21T05:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,28 +11,42 @@
    ],
    "ok": true,
    "add": {
-    "name": "Fred VanVleet",
+    "name": "Alex Sarr",
+    "status": "FREEAGENT"
+   },
+   "drop": "Jaren Jackson Jr.",
+   "ir": null
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "checks": [
+    "✓ checks passed"
+   ],
+   "ok": true,
+   "add": {
+    "name": "Josh Hart",
     "status": "FREEAGENT"
    },
    "drop": "Norman Powell",
    "ir": null
   },
   {
-   "n": 2,
-   "kind": "ir+add",
+   "n": 3,
+   "kind": "add/drop",
    "checks": [
     "✓ checks passed"
    ],
    "ok": true,
    "add": {
-    "name": "Isaiah Hartenstein",
+    "name": "Zach Edey",
     "status": "FREEAGENT"
    },
-   "drop": null,
-   "ir": "Tyler Herro"
+   "drop": "Collin Murray-Boyles",
+   "ir": null
   },
   {
-   "n": 3,
+   "n": 4,
    "kind": "activate",
    "checks": [
     "✓ checks passed"
@@ -41,14 +55,26 @@
    "add": null,
    "drop": "Norman Powell",
    "ir": "Kyrie Irving"
+  },
+  {
+   "n": 5,
+   "kind": "activate",
+   "checks": [
+    "✓ checks passed"
+   ],
+   "ok": true,
+   "add": null,
+   "drop": "Jaren Jackson Jr.",
+   "ir": "Jabari Smith Jr."
   }
  ],
  "ok": true,
- "scoringPeriodId": 62,
- "matchupPeriod": 9,
- "addsUsed": 5,
+ "scoringPeriodId": 63,
+ "matchupPeriod": 10,
+ "addsUsed": 2,
  "rosterMatchesPlan": true,
  "irNotOut": [
-  "Kyrie Irving (DAY_TO_DAY)"
+  "Kyrie Irving (DAY_TO_DAY)",
+  "Jabari Smith Jr. (DAY_TO_DAY)"
  ]
 }
