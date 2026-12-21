@@ -1,3 +1,4 @@
 {"rule": "IR 선수가 DTD여도 영입 가능(감독 판단 2026-11-03)", "evidence": [
  {"at": "2026-11-17~19", "obs": "IR에 Reaves·Irving(둘 다 DTD, 11/17 07:19 동기화) 상태에서 주간 영입 1→3회 진행(감독 수동)", "confidence": "가능성 높음 — 영입 시점의 IR 상태는 직접 확인 못함"},
- {"at": "2026-11-20", "obs": "Edey IR(DTD) + Buzelis 영입이 같은 동기화 구간에 반영", "confidence": "가능성 높음 — 순서 미확인"}]}
+ {"at": "2026-11-20", "obs": "Edey IR(DTD) + Buzelis 영입이 같은 동기화 구간에 반영", "confidence": "가능성 높음 — 순서 미확인"},
+ {"at": "2026-12-21 15:22~19:45 KST", "obs": "IR에 Irving(DTD) 상태에서 Suggs·Murray-Boyles 영입 2건 반영(감독 수동, 주간 영입 2/7), 같은 구간에 Jabari Smith Jr.가 IR로 이동(두 동기화 모두 DTD)", "confidence": "가능성 높음 — 영입·이동 순간의 ESPN 상태와 순서는 미확인"}]}
