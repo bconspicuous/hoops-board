@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21T06:59+09:00",
+ "asOf": "2026-12-21T13:45+09:00",
  "scoringPeriodId": 62,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -70,7 +70,7 @@
    "team": "KWNG",
    "name": "Saving PakPaks",
    "rank": 9,
-   "acq": 13
+   "acq": 15
   },
   {
    "team": "SONG",
@@ -81,6 +81,54 @@
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "3478ad1e-d6b9-45b6-974a-bf2a437297ec",
+   "team": "KWNG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-21 12:40 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "3908845",
+     "from": "FA",
+     "to": "KWNG"
+    },
+    {
+     "type": "DROP",
+     "player": "P.J. Washington",
+     "from": "KWNG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "93851456-fbee-48a4-aaa0-a8f2f4c4295a",
+   "team": "KWNG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-21 12:39 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4065732",
+     "from": "FA",
+     "to": "KWNG"
+    },
+    {
+     "type": "DROP",
+     "player": "Aaron Wiggins",
+     "from": "KWNG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "c0773de8-0c0c-4927-a2c0-ecf364062c8a",
    "team": "Doo",
@@ -650,7 +698,7 @@
     },
     {
      "type": "DROP",
-     "player": "John Collins",
+     "player": "3908845",
      "from": "SMS",
      "to": "FA"
     }
@@ -800,7 +848,7 @@
     },
     {
      "type": "DROP",
-     "player": "De'Andre Hunter",
+     "player": "4065732",
      "from": "Doo",
      "to": "FA"
     }
@@ -970,6 +1018,17 @@
    }
   },
   {
+   "id": 4278078,
+   "name": "P.J. Washington",
+   "pro": "DAL",
+   "waiverClears": "2026-12-22 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "KWNG",
+    "at": "2026-12-21 12:40 KST"
+   }
+  },
+  {
    "id": 4066648,
    "name": "Rui Hachimura",
    "pro": "DEN",
@@ -978,6 +1037,17 @@
    "droppedBy": {
     "by": "TBG",
     "at": "2026-12-20 15:10 KST"
+   }
+  },
+  {
+   "id": 4397183,
+   "name": "Aaron Wiggins",
+   "pro": "ATL",
+   "waiverClears": "2026-12-22 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "KWNG",
+    "at": "2026-12-21 12:39 KST"
    }
   },
   {
