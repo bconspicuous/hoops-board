@@ -1,104 +1,74 @@
 {
- "date": "2026-12-20",
- "week": 9,
- "opp": "Kunhyo's Chokeslam",
- "status": "nochange-starters",
- "playing": 9,
+ "date": "2026-12-21",
+ "week": 10,
+ "opp": "Songpa Park Kezhang",
+ "status": "nochange",
+ "playing": 7,
  "starters": [
-  "Shai Gilgeous-Alexander",
-  "Anthony Davis",
+  "Karl-Anthony Towns",
   "James Harden",
+  "Austin Reaves",
   "Michael Porter Jr.",
-  "AJ Dybantsa",
-  "Tyler Herro",
-  "Jabari Smith Jr.",
-  "Jaren Jackson Jr.",
-  "Kingston Flemings"
+  "Norman Powell",
+  "OG Anunoby",
+  "Jalen Suggs"
  ],
  "bench": [],
- "dtd": [
-  "Jabari Smith Jr."
- ],
+ "dtd": [],
  "expected": {
-  "best": 5.82,
-  "current": 5.82,
+  "best": 7.054,
+  "current": 7.054,
   "gain": 0,
   "pcBest": {
-   "FG": 0,
-   "FT": 1,
-   "TPM": 1,
-   "REB": 1,
-   "AST": 0.891,
-   "STL": 0,
-   "BLK": 0.001,
-   "TO": 0.012,
-   "DD": 0.916,
-   "PTS": 1,
-   "PF": 0
+   "FG": 0.534,
+   "FT": 0.686,
+   "TPM": 0.846,
+   "REB": 0.935,
+   "AST": 0.609,
+   "STL": 0.816,
+   "BLK": 0.872,
+   "TO": 0.046,
+   "DD": 0.712,
+   "PTS": 0.985,
+   "PF": 0.012
   },
   "pcCurrent": {
-   "FG": 0,
-   "FT": 1,
-   "TPM": 1,
-   "REB": 1,
-   "AST": 0.891,
-   "STL": 0,
-   "BLK": 0.001,
-   "TO": 0.012,
-   "DD": 0.916,
-   "PTS": 1,
-   "PF": 0
+   "FG": 0.534,
+   "FT": 0.686,
+   "TPM": 0.846,
+   "REB": 0.935,
+   "AST": 0.609,
+   "STL": 0.816,
+   "BLK": 0.872,
+   "TO": 0.046,
+   "DD": 0.712,
+   "PTS": 0.985,
+   "PF": 0.012
   }
  },
  "alternatives": [],
  "currentBench": [],
  "sameStarters": true,
- "moves": [
-  {
-   "name": "Anthony Davis",
-   "from": "UTIL",
-   "to": "PF"
-  },
-  {
-   "name": "Michael Porter Jr.",
-   "from": "SF",
-   "to": "UTIL"
-  },
-  {
-   "name": "AJ Dybantsa",
-   "from": "F",
-   "to": "SF"
-  },
-  {
-   "name": "Jabari Smith Jr.",
-   "from": "PF",
-   "to": "C"
-  },
-  {
-   "name": "Jaren Jackson Jr.",
-   "from": "C",
-   "to": "F"
-  }
- ],
+ "moves": [],
  "slots": [
   {
    "name": "Shai Gilgeous-Alexander",
    "slot": "PG"
   },
   {
-   "name": "Kingston Flemings",
+   "name": "Jalen Suggs",
    "slot": "SG"
   },
   {
-   "name": "AJ Dybantsa",
+   "name": "Michael Porter Jr.",
    "slot": "SF"
   },
   {
-   "name": "Anthony Davis",
+   "name": "OG Anunoby",
    "slot": "PF"
   },
   {
-   "name": "Jabari Smith Jr.",
+   "name": "Karl-Anthony Towns",
    "slot": "C"
   },
   {
@@ -106,15 +76,11 @@
    "slot": "G"
   },
   {
-   "name": "Jaren Jackson Jr.",
+   "name": "Norman Powell",
    "slot": "F"
   },
   {
-   "name": "Karl-Anthony Towns",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Michael Porter Jr.",
+   "name": "Austin Reaves",
    "slot": "UTIL"
   },
   {
@@ -122,18 +88,22 @@
    "slot": "UTIL"
   },
   {
-   "name": "Austin Reaves",
+   "name": "Jaren Jackson Jr.",
+   "slot": "UTIL"
+  },
+  {
+   "name": "Anthony Davis",
    "slot": "BE"
   },
   {
-   "name": "Norman Powell",
+   "name": "AJ Dybantsa",
    "slot": "BE"
   },
   {
-   "name": "OG Anunoby",
+   "name": "Collin Murray-Boyles",
    "slot": "BE"
   }
  ],
- "id": "2026-12-20T2145Z",
- "createdAt": "2026-12-20T21:45:52.791Z"
+ "id": "2026-12-21T1046Z",
+ "createdAt": "2026-12-21T10:46:04.650Z"
 }

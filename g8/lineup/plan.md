@@ -1,20 +1,20 @@
-# 라인업 제안 2026-12-20 (미국 동부) · 9주차 vs Kunhyo's Chokeslam · 상태: nochange-starters · 기준: 프로젝션 오차 보정(실제 기록 반영)
-출전 9명 · 기대 카테고리 승 5.82 (현재 ESPN 라인업 5.82, +0.00)
-벤치(출전 선수 중): 없음 · DTD: Jabari Smith Jr.
-변경: Anthony Davis UTIL→PF, Michael Porter Jr. SF→UTIL, AJ Dybantsa F→SF, Jabari Smith Jr. PF→C, Jaren Jackson Jr. C→F
+# 라인업 제안 2026-12-21 (미국 동부) · 10주차 vs Songpa Park Kezhang · 상태: nochange · 기준: 프로젝션 오차 보정(실제 기록 반영)
+출전 7명 · 기대 카테고리 승 7.05 (현재 ESPN 라인업 7.05, +0.00)
+벤치(출전 선수 중): 없음
+변경: 없음
 
 | 슬롯 | 선수 |
 |---|---|
 | PG | Shai Gilgeous-Alexander |
-| SG | Kingston Flemings |
-| SF | AJ Dybantsa |
-| PF | Anthony Davis |
-| C | Jabari Smith Jr. |
+| SG | Jalen Suggs |
+| SF | Michael Porter Jr. |
+| PF | OG Anunoby |
+| C | Karl-Anthony Towns |
 | G | James Harden |
-| F | Jaren Jackson Jr. |
-| UTIL | Karl-Anthony Towns |
-| UTIL | Michael Porter Jr. |
+| F | Norman Powell |
+| UTIL | Austin Reaves |
 | UTIL | Tyler Herro |
-| BE | Austin Reaves |
-| BE | Norman Powell |
-| BE | OG Anunoby |
+| UTIL | Jaren Jackson Jr. |
+| BE | Anthony Davis |
+| BE | AJ Dybantsa |
+| BE | Collin Murray-Boyles |
