@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21T13:45+09:00",
+ "asOf": "2026-12-21T15:30+09:00",
  "scoringPeriodId": 62,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -81,6 +81,30 @@
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "06c23d4d-1bf8-497e-8849-e0ccef22c3c9",
+   "team": "IYH",
+   "mine": false,
+   "type": "WAIVER",
+   "status": "CANCELED",
+   "proposed": "2026-12-21 14:22 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Josh Hart",
+     "from": "FA",
+     "to": "IYH"
+    },
+    {
+     "type": "DROP",
+     "player": "Klay Thompson",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "3478ad1e-d6b9-45b6-974a-bf2a437297ec",
    "team": "KWNG",
