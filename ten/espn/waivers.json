@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22T01:21+09:00",
+ "asOf": "2026-12-22T06:45+09:00",
  "scoringPeriodId": 63,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -76,11 +76,47 @@
    "team": "SONG",
    "name": "Kfinco_ThePianist",
    "rank": 10,
-   "acq": 42
+   "acq": 43
   }
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "aa297a40-fbc9-4831-a0d1-d91cea155632",
+   "team": "SONG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-22 06:06 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Tobias Harris",
+     "from": "FA",
+     "to": "SONG"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "3cf0bf44-3352-4949-9cc7-02d3372bca25",
+   "team": "SONG",
+   "mine": false,
+   "type": "ROSTER",
+   "status": "EXECUTED",
+   "proposed": "2026-12-22 06:05 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "DROP",
+     "player": "Kyrie Irving",
+     "from": "SONG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "ed07ae4b-6454-495e-94d4-a1b6a2cdd8e2",
    "team": "KOO",
@@ -906,6 +942,17 @@
  ],
  "onWaivers": [
   {
+   "id": 6442,
+   "name": "Kyrie Irving",
+   "pro": "DAL",
+   "waiverClears": "2026-12-23 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2026-12-22 06:05 KST"
+   }
+  },
+  {
    "id": 4278078,
    "name": "P.J. Washington",
    "pro": "DAL",
@@ -939,17 +986,6 @@
    }
   },
   {
-   "id": 4348700,
-   "name": "Goga Bitadze",
-   "pro": "ORL",
-   "waiverClears": "2026-12-22 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "Doo",
-    "at": "2026-12-20 22:41 KST"
-   }
-  },
-  {
    "id": 3138160,
    "name": "Caleb Martin",
    "pro": "DAL",
@@ -958,6 +994,17 @@
    "droppedBy": {
     "by": "IYH",
     "at": "2026-12-20 22:28 KST"
+   }
+  },
+  {
+   "id": 4348700,
+   "name": "Goga Bitadze",
+   "pro": "ORL",
+   "waiverClears": "2026-12-22 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "Doo",
+    "at": "2026-12-20 22:41 KST"
    }
   }
  ],
