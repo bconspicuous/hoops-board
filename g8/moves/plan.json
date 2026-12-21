@@ -10,10 +10,10 @@
   "Kingston Flemings"
  ],
  "base": {
-  "wk": 5.818,
-  "champ": 0.4171,
-  "p1": 0.3269,
-  "epct": 0.5599
+  "wk": 5.757,
+  "champ": 0.4396,
+  "p1": 0.38,
+  "epct": 0.562
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -49,13 +49,13 @@
    "addOwner": "FA",
    "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.067,
-   "titleGain": 0.0466,
-   "p1Gain": 0.0832,
-   "epctGain": 0.005,
+   "weekGain": 0.096,
+   "titleGain": 0.0623,
+   "p1Gain": 0.1049,
+   "epctGain": 0.0062,
    "addTeam": "HOU",
    "addPos": "PG,SG",
-   "dropValue": -3.47,
+   "dropValue": -3.46,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -64,25 +64,25 @@
     "returnDate": null,
     "report": null,
     "g": 24,
-    "min": 29
+    "min": 29.7
    },
    "firstProposedAt": "2026-12-20T21:45:48.436Z"
   },
   {
    "n": 2,
-   "kind": "add/drop",
+   "kind": "ir+add",
    "add": "Isaiah Hartenstein",
    "addEspnId": 4222252,
    "addOwner": "FA",
-   "drop": "Jabari Smith Jr.",
-   "ir": null,
-   "weekGain": 0.035,
-   "titleGain": 0.0255,
-   "p1Gain": 0.0343,
-   "epctGain": 0.0016,
+   "drop": null,
+   "ir": "Tyler Herro",
+   "weekGain": 0.074,
+   "titleGain": 0.0529,
+   "p1Gain": 0.0632,
+   "epctGain": 0.0034,
    "addTeam": "OKC",
    "addPos": "C",
-   "dropValue": -2,
+   "dropValue": null,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -90,10 +90,18 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 25,
-    "min": 26.7
+    "g": 26,
+    "min": 26.8
    },
-   "firstProposedAt": "2026-12-20T21:45:48.436Z"
+   "irHealth": {
+    "status": "O",
+    "injury": "Back",
+    "returnDate": "2026-12-21",
+    "report": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+    "g": 26,
+    "min": 31.6
+   },
+   "firstProposedAt": "2026-12-21T04:45:57.485Z"
   },
   {
    "n": 3,
@@ -101,10 +109,10 @@
    "ir": "Kyrie Irving",
    "drop": "Norman Powell",
    "weekGain": 0,
-   "titleGain": 0.0131,
-   "p1Gain": 0.0291,
-   "epctGain": 0.0029,
-   "dropValue": -3.47,
+   "titleGain": 0.0353,
+   "p1Gain": 0.0569,
+   "epctGain": 0.0043,
+   "dropValue": -3.46,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
    "addHealth": null,
@@ -124,44 +132,49 @@
    "add": "Fred VanVleet",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.067,
-   "title": 0.0466
+   "wk": 0.096,
+   "title": 0.0623
   },
   {
    "add": "Isaiah Hartenstein",
-   "drop": "Jabari Smith Jr.",
-   "ir": null,
-   "wk": 0.035,
-   "title": 0.0255
-  },
-  {
-   "add": "Dejounte Murray",
-   "drop": "Jaren Jackson Jr.",
-   "ir": null,
-   "wk": 0.04,
-   "title": 0.0078
-  },
-  {
-   "add": "Kevin Porter Jr.",
-   "drop": "Kingston Flemings",
-   "ir": null,
-   "wk": 0.008,
-   "title": -0.0031
+   "drop": null,
+   "ir": "Tyler Herro",
+   "wk": 0.074,
+   "title": 0.0529
   },
   {
    "add": "Ryan Rollins",
-   "drop": "AJ Dybantsa",
+   "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "wk": 0.019,
-   "title": -0.0102
+   "wk": 0.052,
+   "title": 0.0175
+  },
+  {
+   "add": "Devin Vassell",
+   "drop": null,
+   "ir": "Tyler Herro",
+   "wk": 0.054,
+   "title": 0.0164
+  },
+  {
+   "add": "Dejounte Murray",
+   "drop": null,
+   "ir": "Tyler Herro",
+   "wk": 0.08,
+   "title": 0.0015
+  },
+  {
+   "add": "Kevin Porter Jr.",
+   "drop": null,
+   "ir": "Tyler Herro",
+   "wk": 0.07,
+   "title": -0.0023
   }
  ],
- "createdAt": "2026-12-20T21:45:48.436Z",
- "id": "20261220T2145",
+ "createdAt": "2026-12-21T04:45:57.485Z",
+ "id": "20261221T0445",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Jabari Smith Jr.|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Kingston Flemings|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Kyrie Irving",
  "newItems": [
-  1,
-  2,
-  3
+  2
  ]
 }
