@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22T10:02+09:00",
+ "asOf": "2026-12-22T13:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -382,32 +382,60 @@
    "long": "Prince last appeared in a game for Detroit on Nov. 14 and is now set to miss an extended period as he recovers from knee surgery. However, the veteran forward's absence shouldn't significantly impact Detroit's rotation."
   },
   {
-   "player": "Draymond Green",
+   "player": "Gary Payton II",
    "team": "GS",
    "status": "Day-To-Day",
-   "date": "2026-12-21T15:26Z",
+   "date": "2026-12-22T01:28Z",
    "type": "day-to-day",
    "returnDate": "2026-12-22",
-   "detail": null,
-   "side": null,
-   "injury": "Abdomen",
+   "detail": "Sprain",
+   "side": "Left",
+   "injury": "Ankle",
    "fantasyStatus": "GTD",
-   "short": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
-   "long": "Green will miss a second consecutive contest due to an abdominal injury, and the veteran big man's next chance to play will come Tuesday against Dallas. Charles Bassey will likely continue to start in Green's stead, while Al Horford could see an uptick in minutes off the bench."
+   "short": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain.",
+   "long": "Payton is a new addition to the injury report, and his absence could further thin the backcourt. Moses Moody (knee) is out while Stephen Curry (elbow) and De'Anthony Melton (knee) are questionable. If Payton doesn't suit up Tuesday, look for Brandon Williams and LJ Cryer to get more minutes. Payton is averaging 5.3 points and 2.4 rebounds per game this season."
   },
   {
    "player": "De'Anthony Melton",
    "team": "GS",
    "status": "Out",
-   "date": "2026-12-21T00:20Z",
+   "date": "2026-12-22T01:25Z",
    "type": "out",
    "returnDate": "2026-12-22",
    "detail": "Soreness",
    "side": "Left",
    "injury": "Knee",
    "fantasyStatus": "GTD",
-   "short": "Melton (knee) is listed as out for Sunday's game versus Milwaukee.",
-   "long": "Melton will miss a third consecutive game due to left knee soreness. Without him, Gary Payton and Brandon Williams are expected to receive more minutes in the backcourt."
+   "short": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
+   "long": "Melton has missed the Warriors' last three games due to left knee soreness, and the questionable tag casts doubt on his availability for Tuesday. If he can't play, Brandon Williams should be in line for more minutes, as Gary Payton (ankle) is also questionable."
+  },
+  {
+   "player": "Al Horford",
+   "team": "GS",
+   "status": "Day-To-Day",
+   "date": "2026-12-22T01:23Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-22",
+   "detail": null,
+   "side": null,
+   "injury": "Back",
+   "fantasyStatus": "GTD",
+   "short": "Horford (back) is questionable for Tuesday's game against the Mavericks.",
+   "long": "The Warriors may opt to hold Horford out of the first leg of this upcoming back-to-back set. If he sits, that will open up minutes for Charles Bassey, Graham Ike and Georges Niang."
+  },
+  {
+   "player": "Draymond Green",
+   "team": "GS",
+   "status": "Day-To-Day",
+   "date": "2026-12-22T01:23Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-22",
+   "detail": null,
+   "side": null,
+   "injury": "Abdomen",
+   "fantasyStatus": "GTD",
+   "short": "Green (abdomen) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
+   "long": "Green has missed the Warriors' last two games due to an abdominal injury, and the questionable tag suggests a decision on the veteran's availability will be made closer to Tuesday's tipoff. Charles Bassey could be in line for an expanded role if Green doesn't suit up Tuesday."
   },
   {
    "player": "Moses Moody",
@@ -480,32 +508,18 @@
    "long": "Smith tweaked his right ankle in the second quarter after stepping on the foot of Alperen Sengun. The Rockets don't play again until Wednesday in Philadelphia, though he should still at least be considered questionable for that contest. In the meantime, Tari Eason is in line for more minutes."
   },
   {
-   "player": "Johnny Furphy",
-   "team": "IND",
-   "status": "Day-To-Day",
-   "date": "2026-12-21T21:11Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-21",
-   "detail": null,
-   "side": "Left",
-   "injury": "Knee",
-   "fantasyStatus": "GTD",
-   "short": "Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers.",
-   "long": "Furphy made his season debut for the parent club in Sunday's win over the Clippers, grabbing three rebounds across seven minutes. Even if he's cleared to play in the second leg of this back-to-back set, the 22-year-old swingman wouldn't be guaranteed to see a sizable workload."
-  },
-  {
    "player": "T.J. McConnell",
    "team": "IND",
-   "status": "Day-To-Day",
-   "date": "2026-12-21T21:06Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-21",
+   "status": "Out",
+   "date": "2026-12-22T02:18Z",
+   "type": "out",
+   "returnDate": "2026-12-23",
    "detail": null,
    "side": "Left",
    "injury": "Hamstring",
-   "fantasyStatus": "GTD",
-   "short": "McConnell (hamstring) is questionable for Monday's game against the Lakers.",
-   "long": "The Pacers will be without Tyrese Haliburton (hamstring) and Braden Smith (illness), so McConnell's availability will be key to their backcourt rotation. The veteran backup has yet to play more than 19 minutes in a game this season, but he's coming off a 13-point, six-assist performance against the Clippers on Sunday, which was arguably his best outing of the campaign."
+   "fantasyStatus": "OUT",
+   "short": "McConnell (hamstring) is out for Monday's meeting with the Lakers.",
+   "long": "With McConnell joining Tyrese Haliburton (hamstring), Ben Sheppard (knee), Quenton Jackson (foot) and Braden Smith (illness) on the inactive list, Andrew Nembhard and Blake Wesley will be the only available point guards for the Pacers on Monday. For now, McConnell should be considered questionable for Wednesday's game in Phoenix."
   },
   {
    "player": "Braden Smith",
@@ -634,18 +648,18 @@
    "long": "Thiero will miss a second consecutive contest due to a left orbital contusion. The forward's next opportunity to suit up will come against the Nuggets on Wednesday."
   },
   {
-   "player": "Matisse Thybulle",
-   "team": "LAL",
-   "status": "Day-To-Day",
-   "date": "2026-12-21T01:20Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-21",
-   "detail": "Bruise",
-   "side": "Right",
-   "injury": "Knee",
-   "fantasyStatus": "GTD",
-   "short": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-   "long": "Thybulle could miss a second straight game due to a right knee contusion. Ziaire Williams and Sandro Mamukelashvili could see extra minutes if Thybulle is unavailable."
+   "player": "Jaylen Wells",
+   "team": "MEM",
+   "status": "Out",
+   "date": "2026-12-22T04:05Z",
+   "type": "out",
+   "returnDate": "2026-12-23",
+   "detail": null,
+   "side": "Not Specified",
+   "injury": "Neck",
+   "fantasyStatus": "OUT",
+   "short": "Wells (neck) did not return to Monday's 102-90 win over the Pelicans, finishing with seven points (3-4 FG, 1-2 3Pt), two rebounds and one turnover in 11 minutes.",
+   "long": "The Grizzlies did not provide an update on Wells after the game, so for now, Wells should be considered highly questionable for Wednesday's meeting with the Raptors. If he needs to miss time, his minutes will likely be divvied up amongst Jerami Grant, Scotty Pippen and Kris Murray."
   },
   {
    "player": "Karim Lopez",
@@ -1234,6 +1248,34 @@
    "fantasyStatus": "OUT",
    "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "long": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks."
+  },
+  {
+   "player": "Robert Williams III",
+   "team": "POR",
+   "status": "Day-To-Day",
+   "date": "2026-12-22T02:29Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-21",
+   "detail": null,
+   "side": "Left",
+   "injury": "Knee",
+   "fantasyStatus": "GTD",
+   "short": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn.",
+   "long": "Williams will not return to the contest due to a left knee injury. Portland should provide an update once it becomes available."
+  },
+  {
+   "player": "Ja Morant",
+   "team": "POR",
+   "status": "Out",
+   "date": "2026-12-22T02:27Z",
+   "type": "out",
+   "returnDate": "2026-12-23",
+   "detail": "Bruise",
+   "side": null,
+   "injury": "Nose",
+   "fantasyStatus": "OUT",
+   "short": "Morant (nose) won't return to Monday's game versus the Nets.",
+   "long": "Morant will end his evening with 11 points (5-10 FG, 1-2 3Pt), one rebound, five assists and one turnover across 17 minutes. Scoot Henderson will see an uptick in minutes sans Morant, while Deni Avdija will be tasked with the heavy lifting on offense. For now, Morant should be considered questionable for Wednesday's game in Boston."
   },
   {
    "player": "Damian Lillard",
