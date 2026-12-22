@@ -10,10 +10,10 @@
   "Ryan Rollins"
  ],
  "base": {
-  "wk": 7.14,
-  "champ": 0.3212,
-  "p1": 0.18,
-  "epct": 0.5446
+  "wk": 7.058,
+  "champ": 0.316,
+  "p1": 0.1601,
+  "epct": 0.544
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -42,13 +42,13 @@
    "addOwner": "FA",
    "drop": "Ryan Rollins",
    "ir": null,
-   "weekGain": 0.275,
-   "titleGain": 0.0493,
-   "p1Gain": 0.0514,
+   "weekGain": 0.28,
+   "titleGain": 0.0481,
+   "p1Gain": 0.0509,
    "epctGain": 0.0055,
    "addTeam": "WAS",
    "addPos": "PF,C",
-   "dropValue": -3.93,
+   "dropValue": -3.92,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -69,13 +69,13 @@
    "addOwner": "FA",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "weekGain": 0.148,
-   "titleGain": 0.0298,
-   "p1Gain": 0.0149,
-   "epctGain": 0.0038,
+   "weekGain": 0.14,
+   "titleGain": 0.0313,
+   "p1Gain": 0.027,
+   "epctGain": 0.004,
    "addTeam": "DAL",
    "addPos": "C",
-   "dropValue": -5.14,
+   "dropValue": -5.13,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -96,9 +96,9 @@
    "addOwner": "FA",
    "drop": "Jalen Suggs",
    "ir": null,
-   "weekGain": 0.098,
-   "titleGain": 0.021,
-   "p1Gain": 0.0302,
+   "weekGain": 0.099,
+   "titleGain": 0.0255,
+   "p1Gain": 0.0291,
    "epctGain": 0.0038,
    "addTeam": "NYK",
    "addPos": "SG,SF",
@@ -121,44 +121,40 @@
    "add": "Alex Sarr",
    "drop": "Ryan Rollins",
    "ir": null,
-   "wk": 0.275,
-   "title": 0.0493
+   "wk": 0.28,
+   "title": 0.0481
   },
   {
    "add": "Daniel Gafford",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "wk": 0.148,
-   "title": 0.0298
+   "wk": 0.14,
+   "title": 0.0313
   },
   {
    "add": "Josh Hart",
    "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.098,
-   "title": 0.021
-  },
-  {
-   "add": "Ace Bailey",
-   "drop": "Collin Murray-Boyles",
-   "ir": null,
-   "wk": 0.04,
-   "title": 0.0065
+   "wk": 0.099,
+   "title": 0.0255
   },
   {
    "add": "Isaiah Joe",
+   "drop": "Collin Murray-Boyles",
+   "ir": null,
+   "wk": 0.063,
+   "title": 0.0139
+  },
+  {
+   "add": "Ace Bailey",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": -0.058,
-   "title": -0.0019
+   "wk": -0.061,
+   "title": 0.0085
   }
  ],
- "createdAt": "2026-12-22T10:46:30.368Z",
- "id": "20261222T1046",
+ "createdAt": "2026-12-22T21:47:27.864Z",
+ "id": "20261222T2147",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Ryan Rollins|Shai Gilgeous-Alexander#Kyrie Irving|Tyler Herro",
- "newItems": [
-  1,
-  2,
-  3
- ]
+ "newItems": []
 }
