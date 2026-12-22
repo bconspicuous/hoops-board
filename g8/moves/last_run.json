@@ -1,57 +1,54 @@
 {
- "planId": "20261221T2146",
+ "planId": "20261222T0446",
  "mode": "dry",
- "at": "2026-12-21T23:46-05:00",
+ "at": "2026-12-21T23:47-05:00",
  "items": [
   {
    "n": 1,
    "kind": "add/drop",
    "checks": [
-    "✗ our ESPN roster changed since the plan was made — re-plan",
-    "✗ not executable"
+    "✓ checks passed"
    ],
-   "ok": false,
+   "ok": true,
    "add": {
     "name": "Josh Hart",
     "status": "FREEAGENT"
    },
-   "drop": "Collin Murray-Boyles",
+   "drop": "Jaren Jackson Jr.",
    "ir": null
   },
   {
    "n": 2,
    "kind": "add/drop",
    "checks": [
-    "✗ our ESPN roster changed since the plan was made — re-plan",
-    "✗ not executable"
+    "✓ checks passed"
    ],
-   "ok": false,
+   "ok": true,
    "add": {
-    "name": "Alex Sarr",
+    "name": "Zach Edey",
     "status": "FREEAGENT"
    },
-   "drop": "AJ Dybantsa",
+   "drop": "Collin Murray-Boyles",
    "ir": null
   },
   {
    "n": 3,
    "kind": "add/drop",
    "checks": [
-    "✗ our ESPN roster changed since the plan was made — re-plan",
-    "✗ not executable"
+    "✓ checks passed"
    ],
-   "ok": false,
+   "ok": true,
    "add": {
     "name": "Christian Braun",
     "status": "FREEAGENT"
    },
-   "drop": "Jaren Jackson Jr.",
+   "drop": "Ryan Rollins",
    "ir": null
   }
  ],
- "ok": false,
+ "ok": true,
  "scoringPeriodId": 63,
  "matchupPeriod": 10,
  "addsUsed": 3,
- "rosterMatchesPlan": false
+ "rosterMatchesPlan": true
 }
