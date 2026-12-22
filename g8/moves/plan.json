@@ -1,19 +1,19 @@
 {
  "week": 10,
  "opp": "Songpa Park Kezhang",
- "acqLeft": 5,
+ "acqLeft": 4,
  "dropCandidates": [
   "AJ Dybantsa",
-  "Norman Powell",
   "Jaren Jackson Jr.",
   "Jalen Suggs",
-  "Collin Murray-Boyles"
+  "Collin Murray-Boyles",
+  "Ryan Rollins"
  ],
  "base": {
-  "wk": 6.789,
-  "champ": 0.3349,
-  "p1": 0.1846,
-  "epct": 0.5491
+  "wk": 7.078,
+  "champ": 0.3296,
+  "p1": 0.1795,
+  "epct": 0.546
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -22,24 +22,17 @@
   "James Harden",
   "Austin Reaves",
   "Michael Porter Jr.",
-  "Tyler Herro",
-  "OG Anunoby"
+  "OG Anunoby",
+  "Norman Powell"
  ],
  "droppable": [
   "AJ Dybantsa",
-  "Norman Powell",
   "Jaren Jackson Jr.",
   "Jalen Suggs",
-  "Collin Murray-Boyles"
+  "Collin Murray-Boyles",
+  "Ryan Rollins"
  ],
- "flags": [
-  {
-   "kind": "ir-ineligible",
-   "player": "Jabari Smith Jr.",
-   "status": "DTD",
-   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
-  }
- ],
+ "flags": [],
  "items": [
   {
    "n": 1,
@@ -47,14 +40,41 @@
    "add": "Josh Hart",
    "addEspnId": 3062679,
    "addOwner": "FA",
-   "drop": "Collin Murray-Boyles",
+   "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "weekGain": 0.361,
-   "titleGain": 0.0113,
-   "p1Gain": 0.0413,
-   "epctGain": 0.0029,
+   "weekGain": 0.28,
+   "titleGain": 0.0364,
+   "p1Gain": 0.0469,
+   "epctGain": 0.0058,
    "addTeam": "NYK",
    "addPos": "SG,SF",
+   "dropValue": -5.14,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 24,
+    "min": 31.5
+   },
+   "firstProposedAt": "2026-12-22T04:46:06.250Z"
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "add": "Zach Edey",
+   "addEspnId": 4600663,
+   "addOwner": "FA",
+   "drop": "Collin Murray-Boyles",
+   "ir": null,
+   "weekGain": 0.188,
+   "titleGain": 0.0184,
+   "p1Gain": 0.0018,
+   "epctGain": 0.0024,
+   "addTeam": "MEM",
+   "addPos": "C",
    "dropValue": -4.86,
    "status": "proposed",
    "conflicts": [],
@@ -63,37 +83,10 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 23,
-    "min": 31.3
+    "g": 25,
+    "min": 20.6
    },
-   "firstProposedAt": "2026-12-21T21:46:35.549Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
-   "add": "Alex Sarr",
-   "addEspnId": 5160992,
-   "addOwner": "FA",
-   "drop": "AJ Dybantsa",
-   "ir": null,
-   "weekGain": 0.094,
-   "titleGain": 0.0323,
-   "p1Gain": 0.0368,
-   "epctGain": 0.0041,
-   "addTeam": "WAS",
-   "addPos": "PF,C",
-   "dropValue": -3.35,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 28,
-    "min": 26.4
-   },
-   "firstProposedAt": "2026-12-21T21:46:35.549Z"
+   "firstProposedAt": "2026-12-22T04:46:06.250Z"
   },
   {
    "n": 3,
@@ -101,15 +94,15 @@
    "add": "Christian Braun",
    "addEspnId": 4431767,
    "addOwner": "FA",
-   "drop": "Jaren Jackson Jr.",
+   "drop": "Ryan Rollins",
    "ir": null,
-   "weekGain": 0.22,
-   "titleGain": 0.0033,
-   "p1Gain": 0.0108,
-   "epctGain": 0.0017,
+   "weekGain": 0.103,
+   "titleGain": 0.0135,
+   "p1Gain": 0.0201,
+   "epctGain": 0.0028,
    "addTeam": "DEN",
    "addPos": "SG,SF",
-   "dropValue": -5.14,
+   "dropValue": -3.93,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -117,75 +110,52 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 25,
-    "min": 33
+    "g": 26,
+    "min": 32.2
    },
-   "firstProposedAt": "2026-12-21T21:46:35.549Z"
-  },
-  {
-   "n": 4,
-   "kind": "activate",
-   "ir": "Jabari Smith Jr.",
-   "drop": "Jaren Jackson Jr.",
-   "weekGain": -0.07,
-   "titleGain": 0.0461,
-   "p1Gain": 0.0649,
-   "epctGain": 0.0061,
-   "dropValue": -5.14,
-   "status": "proposed",
-   "note": "IR 복귀(상태 DTD)",
-   "addHealth": null,
-   "irHealth": {
-    "status": "DTD",
-    "injury": "Ankle",
-    "returnDate": "2026-12-23",
-    "report": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
-    "g": 29,
-    "min": 31.6
-   },
-   "firstProposedAt": "2026-12-21T10:45:59.979Z"
+   "firstProposedAt": "2026-12-22T04:46:06.250Z"
   }
  ],
  "screened": [
   {
    "add": "Josh Hart",
-   "drop": "Collin Murray-Boyles",
+   "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "wk": 0.361,
-   "title": 0.0113
+   "wk": 0.28,
+   "title": 0.0364
   },
   {
-   "add": "Alex Sarr",
-   "drop": "AJ Dybantsa",
+   "add": "Zach Edey",
+   "drop": "Collin Murray-Boyles",
    "ir": null,
-   "wk": 0.094,
-   "title": 0.0323
+   "wk": 0.188,
+   "title": 0.0184
   },
   {
    "add": "Christian Braun",
-   "drop": "Jaren Jackson Jr.",
+   "drop": "Ryan Rollins",
    "ir": null,
-   "wk": 0.22,
-   "title": 0.0033
+   "wk": 0.103,
+   "title": 0.0135
   },
   {
    "add": "Cameron Johnson",
-   "drop": "Norman Powell",
+   "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.193,
-   "title": -0.0051
+   "wk": 0.033,
+   "title": 0.0047
   },
   {
-   "add": "Isaiah Joe",
+   "add": "Dejounte Murray",
    "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.032,
-   "title": -0.0096
+   "wk": -0.029,
+   "title": 0.0063
   }
  ],
- "createdAt": "2026-12-21T21:46:35.549Z",
- "id": "20261221T2146",
- "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Jabari Smith Jr.|Kyrie Irving",
+ "createdAt": "2026-12-22T04:46:06.250Z",
+ "id": "20261222T0446",
+ "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Ryan Rollins|Shai Gilgeous-Alexander#Kyrie Irving|Tyler Herro",
  "newItems": [
   1,
   2,
