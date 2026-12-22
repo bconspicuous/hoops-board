@@ -1,87 +1,14 @@
 {
  "date": "2026-12-21",
  "scoringPeriodId": 63,
- "hash": "088dda4125",
- "createdKST": "2026-12-22T06:48+09:00",
+ "hash": "f2e140908d",
+ "createdKST": "2026-12-22T13:47+09:00",
  "mode": "plan",
- "moves": [
-  {
-   "playerId": 4395712,
-   "name": "Andrew Nembhard",
-   "from": 11,
-   "to": 0,
-   "fromSlot": "UTIL",
-   "toSlot": "PG"
-  },
-  {
-   "playerId": 4251,
-   "name": "Paul George",
-   "from": 6,
-   "to": 11,
-   "fromSlot": "F",
-   "toSlot": "UTIL"
-  },
-  {
-   "playerId": 4711294,
-   "name": "Matas Buzelis",
-   "from": 12,
-   "to": 2,
-   "fromSlot": "BE",
-   "toSlot": "SF"
-  },
-  {
-   "playerId": 4433247,
-   "name": "Jonathan Kuminga",
-   "from": 12,
-   "to": 3,
-   "fromSlot": "BE",
-   "toSlot": "PF"
-  },
-  {
-   "playerId": 4395625,
-   "name": "RJ Barrett",
-   "from": 1,
-   "to": 5,
-   "fromSlot": "SG",
-   "toSlot": "G"
-  },
-  {
-   "playerId": 4433192,
-   "name": "Tari Eason",
-   "from": 2,
-   "to": 6,
-   "fromSlot": "SF",
-   "toSlot": "F"
-  },
-  {
-   "playerId": 5149077,
-   "name": "Kingston Flemings",
-   "from": 0,
-   "to": 1,
-   "fromSlot": "PG",
-   "toSlot": "SG"
-  },
-  {
-   "playerId": 4066354,
-   "name": "Payton Pritchard",
-   "from": 5,
-   "to": 12,
-   "fromSlot": "G",
-   "toSlot": "BE"
-  },
-  {
-   "playerId": 5093267,
-   "name": "Collin Murray-Boyles",
-   "from": 3,
-   "to": 12,
-   "fromSlot": "PF",
-   "toSlot": "BE"
-  }
- ],
+ "moves": [],
  "lineup": [
   {
    "slot": "PG",
-   "cur": "UTIL",
+   "cur": "PG",
    "name": "Andrew Nembhard",
    "pro": "IND",
    "game": true,
@@ -90,16 +17,16 @@
   },
   {
    "slot": "SG",
-   "cur": "PG",
-   "name": "Kingston Flemings",
-   "pro": "ATL",
+   "cur": "SG",
+   "name": "Payton Pritchard",
+   "pro": "BOS",
    "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "SF",
-   "cur": "BE",
+   "cur": "SF",
    "name": "Matas Buzelis",
    "pro": "CHI",
    "game": true,
@@ -108,7 +35,7 @@
   },
   {
    "slot": "PF",
-   "cur": "BE",
+   "cur": "PF",
    "name": "Jonathan Kuminga",
    "pro": "MIN",
    "game": true,
@@ -118,24 +45,24 @@
   {
    "slot": "C",
    "cur": "C",
-   "name": "Isaiah Hartenstein",
-   "pro": "OKC",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
+   "name": "Joel Embiid",
+   "pro": "PHI",
+   "game": true,
+   "inj": "OUT",
+   "out": true
   },
   {
    "slot": "G",
-   "cur": "SG",
-   "name": "RJ Barrett",
-   "pro": "TOR",
+   "cur": "G",
+   "name": "Kingston Flemings",
+   "pro": "ATL",
    "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "F",
-   "cur": "SF",
+   "cur": "F",
    "name": "Tari Eason",
    "pro": "HOU",
    "game": false,
@@ -153,7 +80,7 @@
   },
   {
    "slot": "UTIL",
-   "cur": "F",
+   "cur": "UTIL",
    "name": "Paul George",
    "pro": "BOS",
    "game": false,
@@ -163,35 +90,35 @@
   {
    "slot": "UTIL",
    "cur": "UTIL",
-   "name": "Joel Embiid",
-   "pro": "PHI",
-   "game": true,
-   "inj": "OUT",
-   "out": true
-  },
-  {
-   "slot": "BE",
-   "cur": "BE",
-   "name": "Bones Hyland",
-   "pro": "MIN",
-   "game": true,
-   "inj": "OUT",
-   "out": true
-  },
-  {
-   "slot": "BE",
-   "cur": "G",
-   "name": "Payton Pritchard",
-   "pro": "BOS",
+   "name": "Isaiah Hartenstein",
+   "pro": "OKC",
    "game": false,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "BE",
-   "cur": "PF",
+   "cur": "BE",
+   "name": "RJ Barrett",
+   "pro": "TOR",
+   "game": false,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
    "name": "Collin Murray-Boyles",
    "pro": "TOR",
+   "game": false,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
+   "name": "Ace Bailey",
+   "pro": "UTA",
    "game": false,
    "inj": "ACTIVE",
    "out": false
