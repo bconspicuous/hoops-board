@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-22T13:45+09:00",
- "scoringPeriodId": 63,
+ "asOf": "2026-12-22T19:46+09:00",
+ "scoringPeriodId": 64,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -52,7 +52,7 @@
    "team": "SMS",
    "name": "Samseong Homeless",
    "rank": 6,
-   "acq": 30
+   "acq": 31
   },
   {
    "team": "Doo",
@@ -130,6 +130,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "ccff0da5-7222-4c94-af4b-08ee5bcad14e",
+   "team": "SMS",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-22 17:23 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Ja'Kobe Walter",
+     "from": "FA",
+     "to": "SMS"
+    },
+    {
+     "type": "DROP",
+     "player": "Julian Champagnie",
+     "from": "SMS",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "35b3148a-4caa-475f-ad13-a662829f924c",
    "team": "GTD",
@@ -945,180 +969,6 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "0c867ccf-d6d2-489a-a83e-38c546d2d000",
-   "team": "SMS",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-15 13:35 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "DeMar DeRozan",
-     "from": "FA",
-     "to": "SMS"
-    },
-    {
-     "type": "DROP",
-     "player": "John Collins",
-     "from": "SMS",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "d17a7f41-2bdc-49fb-b777-a7f5ea9122e1",
-   "team": "SONG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-15 12:40 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Julian Strawther",
-     "from": "FA",
-     "to": "SONG"
-    },
-    {
-     "type": "DROP",
-     "player": "Charles Bassey",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "6d0c492e-6db0-4dd6-a406-f4844e198ac1",
-   "team": "IYH",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-15 10:47 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Sidy Cissoko",
-     "from": "FA",
-     "to": "IYH"
-    },
-    {
-     "type": "DROP",
-     "player": "Danny Wolf",
-     "from": "IYH",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "e760f2db-17db-4493-94af-2e5a6f40f8d0",
-   "team": "SMS",
-   "mine": false,
-   "type": "WAIVER",
-   "status": "CANCELED",
-   "proposed": "2026-12-15 10:05 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Toumani Camara",
-     "from": "FA",
-     "to": "SMS"
-    },
-    {
-     "type": "DROP",
-     "player": "Mikel Brown Jr.",
-     "from": "SMS",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "6fc65e44-3015-414f-8ff0-325467524ebe",
-   "team": "GGAM",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-15 07:19 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Wendell Carter Jr.",
-     "from": "FA",
-     "to": "GGAM"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "58cc3650-6a73-4547-8b89-e25ca6fd5d79",
-   "team": "GGAM",
-   "mine": false,
-   "type": "ROSTER",
-   "status": "EXECUTED",
-   "proposed": "2026-12-15 07:17 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "DROP",
-     "player": "De'Aaron Fox",
-     "from": "GGAM",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "99e35d23-d6d2-48ac-9387-340d9728cf46",
-   "team": "IYH",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-14 18:08 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Anthony Black",
-     "from": "FA",
-     "to": "IYH"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "01f6cb9f-0a7b-430b-a7fc-0127f8202ce8",
-   "team": "Doo",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-14 17:09 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Cameron Johnson",
-     "from": "FA",
-     "to": "Doo"
-    },
-    {
-     "type": "DROP",
-     "player": "De'Andre Hunter",
-     "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
@@ -1145,14 +995,14 @@
    }
   },
   {
-   "id": 4278078,
-   "name": "P.J. Washington",
-   "pro": "DAL",
-   "waiverClears": "2026-12-22 17:00 KST",
-   "inj": "OUT",
+   "id": 4592479,
+   "name": "Julian Champagnie",
+   "pro": "SAS",
+   "waiverClears": "2026-12-24 17:00 KST",
+   "inj": "ACTIVE",
    "droppedBy": {
-    "by": "KWNG",
-    "at": "2026-12-21 12:40 KST"
+    "by": "SMS",
+    "at": "2026-12-22 17:23 KST"
    }
   },
   {
@@ -1164,50 +1014,6 @@
    "droppedBy": {
     "by": "GTD",
     "at": "2026-12-22 07:13 KST"
-   }
-  },
-  {
-   "id": 4397183,
-   "name": "Aaron Wiggins",
-   "pro": "ATL",
-   "waiverClears": "2026-12-22 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "KWNG",
-    "at": "2026-12-21 12:39 KST"
-   }
-  },
-  {
-   "id": 4593125,
-   "name": "Santi Aldama",
-   "pro": "DAL",
-   "waiverClears": "2026-12-22 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "KOO",
-    "at": "2026-12-20 22:36 KST"
-   }
-  },
-  {
-   "id": 3138160,
-   "name": "Caleb Martin",
-   "pro": "DAL",
-   "waiverClears": "2026-12-22 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "IYH",
-    "at": "2026-12-20 22:28 KST"
-   }
-  },
-  {
-   "id": 4348700,
-   "name": "Goga Bitadze",
-   "pro": "ORL",
-   "waiverClears": "2026-12-22 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "Doo",
-    "at": "2026-12-20 22:41 KST"
    }
   }
  ],

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22T13:44+09:00",
+ "asOf": "2026-12-22T19:45+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -48,7 +48,7 @@
      "9": 5
     },
     "misc": 0,
-    "moveToActive": 328,
+    "moveToActive": 329,
     "moveToIR": 10,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -73,7 +73,7 @@
     "Karl-Anthony Towns",
     "Scoot Henderson",
     "Mikel Brown Jr.",
-    "Julian Champagnie"
+    "Ja'Kobe Walter"
    ],
    "ir": [
     "Paolo Banchero"
@@ -86,8 +86,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 30,
-    "drops": 29,
+    "acquisitions": 31,
+    "drops": 30,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 3,
@@ -97,10 +97,11 @@
      "6": 3,
      "7": 3,
      "8": 3,
-     "9": 2
+     "9": 2,
+     "10": 1
     },
     "misc": 0,
-    "moveToActive": 186,
+    "moveToActive": 189,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -153,7 +154,7 @@
      "10": 1
     },
     "misc": 0,
-    "moveToActive": 292,
+    "moveToActive": 296,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -206,7 +207,7 @@
      "10": 1
     },
     "misc": 0,
-    "moveToActive": 190,
+    "moveToActive": 193,
     "moveToIR": 20,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -257,7 +258,7 @@
      "10": 1
     },
     "misc": 0,
-    "moveToActive": 182,
+    "moveToActive": 185,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -309,7 +310,7 @@
      "9": 7
     },
     "misc": 0,
-    "moveToActive": 201,
+    "moveToActive": 203,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -361,7 +362,7 @@
      "9": 3
     },
     "misc": 0,
-    "moveToActive": 189,
+    "moveToActive": 192,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -414,7 +415,7 @@
      "10": 1
     },
     "misc": 0,
-    "moveToActive": 214,
+    "moveToActive": 216,
     "moveToIR": 16,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -464,7 +465,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 166,
+    "moveToActive": 169,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -515,7 +516,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 162,
+    "moveToActive": 164,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -572,7 +573,6 @@
    "T.J. McConnell",
    "Keldon Johnson",
    "De'Anthony Melton",
-   "Jaylen Wells",
    "Shaedon Sharpe",
    "Cason Wallace",
    "Bennedict Mathurin",
@@ -587,8 +587,8 @@
    "Bradley Beal",
    "Quenton Jackson",
    "GG Jackson",
-   "Goga Bitadze",
    "Miles McBride",
+   "Goga Bitadze",
    "Ben Simmons",
    "Justin Champagnie",
    "Jordan Clarkson",
@@ -603,6 +603,7 @@
    "Naji Marshall",
    "Neemias Queta",
    "Draymond Green",
+   "Jaylen Wells",
    "Robert Williams III",
    "Jaylin Williams",
    "Tre Johnson",
