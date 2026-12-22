@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22T06:45+09:00",
+ "asOf": "2026-12-22T10:04+09:00",
  "scoringPeriodId": 63,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -46,7 +46,7 @@
    "team": "GGAM",
    "name": "Garibong CHaRdaddy",
    "rank": 5,
-   "acq": 31
+   "acq": 32
   },
   {
    "team": "SMS",
@@ -64,7 +64,7 @@
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 8,
-   "acq": 39
+   "acq": 40
   },
   {
    "team": "KWNG",
@@ -79,8 +79,189 @@
    "acq": 43
   }
  ],
- "myPending": [],
+ "myPending": [
+  {
+   "id": "35b3148a-4caa-475f-ad13-a662829f924c",
+   "team": "GTD",
+   "mine": true,
+   "type": "WAIVER",
+   "status": "PENDING",
+   "proposed": "2026-12-22 07:14 KST",
+   "processed": "2026-12-23 17:00 KST",
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Kyrie Irving",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Kingston Flemings",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "982a63fe-600a-4a32-b263-48f0fed24d08",
+   "team": "GTD",
+   "mine": true,
+   "type": "WAIVER",
+   "status": "PENDING",
+   "proposed": "2026-12-22 07:11 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Kyrie Irving",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Bones Hyland",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  }
+ ],
  "transactions": [
+  {
+   "id": "35b3148a-4caa-475f-ad13-a662829f924c",
+   "team": "GTD",
+   "mine": true,
+   "type": "WAIVER",
+   "status": "PENDING",
+   "proposed": "2026-12-22 07:14 KST",
+   "processed": "2026-12-23 17:00 KST",
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Kyrie Irving",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Kingston Flemings",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "ce7f96bd-1d2c-4a12-89d5-130dbe6388f1",
+   "team": "GTD",
+   "mine": true,
+   "type": "WAIVER",
+   "status": "CANCELED",
+   "proposed": "2026-12-22 07:13 KST",
+   "processed": "2026-12-23 17:00 KST",
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Kyrie Irving",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Bones Hyland",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "7e6a7109-80f3-4876-8fc7-f03978aebbb7",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-22 07:13 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Ace Bailey",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Bones Hyland",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "982a63fe-600a-4a32-b263-48f0fed24d08",
+   "team": "GTD",
+   "mine": true,
+   "type": "WAIVER",
+   "status": "PENDING",
+   "proposed": "2026-12-22 07:11 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Kyrie Irving",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Bones Hyland",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "2a0edf85-43d8-46f9-8c87-fcead35ff951",
+   "team": "GGAM",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-22 06:58 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Grayson Allen",
+     "from": "FA",
+     "to": "GGAM"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "26ba8095-0fa0-4284-addc-c799002ccbed",
+   "team": "GGAM",
+   "mine": false,
+   "type": "ROSTER",
+   "status": "EXECUTED",
+   "proposed": "2026-12-22 06:57 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "DROP",
+     "player": "Jalen Smith",
+     "from": "GGAM",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "aa297a40-fbc9-4831-a0d1-d91cea155632",
    "team": "SONG",
@@ -953,6 +1134,17 @@
    }
   },
   {
+   "id": 4397189,
+   "name": "Jalen Smith",
+   "pro": "CHI",
+   "waiverClears": "2026-12-23 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "GGAM",
+    "at": "2026-12-22 06:57 KST"
+   }
+  },
+  {
    "id": 4278078,
    "name": "P.J. Washington",
    "pro": "DAL",
@@ -961,6 +1153,17 @@
    "droppedBy": {
     "by": "KWNG",
     "at": "2026-12-21 12:40 KST"
+   }
+  },
+  {
+   "id": 4592492,
+   "name": "Bones Hyland",
+   "pro": "MIN",
+   "waiverClears": "2026-12-23 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2026-12-22 07:13 KST"
    }
   },
   {
@@ -1013,6 +1216,7 @@
   "gameId",
   "id",
   "members",
+  "pendingTransactions",
   "scoringPeriodId",
   "seasonId",
   "segmentId",
