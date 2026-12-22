@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22T06:44+09:00",
+ "asOf": "2026-12-22T10:01+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -97,15 +97,15 @@
     "Michael Porter Jr.",
     "AJ Dybantsa",
     "Norman Powell",
-    "Tyler Herro",
     "OG Anunoby",
     "Jaren Jackson Jr.",
     "Jalen Suggs",
-    "Collin Murray-Boyles"
+    "Collin Murray-Boyles",
+    "Ryan Rollins"
    ],
    "ir": [
     "Kyrie Irving",
-    "Jabari Smith Jr."
+    "Tyler Herro"
    ],
    "record": {
     "wins": 53,
@@ -123,9 +123,9 @@
     "7": 6,
     "8": 5,
     "9": 5,
-    "10": 2
+    "10": 3
    },
-   "acqTotal": 57
+   "acqTotal": 58
   },
   {
    "name": "Zero Sugar",
@@ -187,10 +187,11 @@
     "Zach LaVine",
     "Miles Bridges",
     "Daniss Jenkins",
-    "Day'Ron Sharpe"
+    "Derik Queen"
    ],
    "ir": [
-    "Jakob Poeltl"
+    "Jakob Poeltl",
+    "Day'Ron Sharpe"
    ],
    "record": {
     "wins": 52,
@@ -208,9 +209,9 @@
     "7": 5,
     "8": 1,
     "9": 2,
-    "10": 1
+    "10": 2
    },
-   "acqTotal": 48
+   "acqTotal": 49
   },
   {
    "name": "Kunhyo's Chokeslam",
@@ -354,8 +355,8 @@
    "Day'Ron Sharpe",
    "Anthony Edwards",
    "Cade Cunningham",
+   "Jalen Duren",
    "Darius Garland",
-   "Cameron Boozer",
    "Dillon Brooks",
    "Jalen Johnson",
    "Tyrese Haliburton",
@@ -370,6 +371,7 @@
    "Jaime Jaquez Jr.",
    "Jalen Smith",
    "Jalen Williams",
+   "Peyton Watson",
    "Ajay Mitchell",
    "Collin Gillespie",
    "Kristaps Porzingis",
@@ -379,12 +381,12 @@
    "Mikel Brown Jr.",
    "Bones Hyland",
    "Aaron Wiggins",
+   "Alex Caruso",
    "Kyle Kuzma",
    "Keldon Johnson",
    "De'Anthony Melton",
    "Shaedon Sharpe",
    "Cason Wallace",
-   "Terrence Shannon Jr.",
    "Bennedict Mathurin",
    "Mark Williams",
    "Dereck Lively II",
@@ -395,30 +397,21 @@
    "Joan Beringer",
    "Trevon Brazile",
    "Bradley Beal",
-   "Goga Bitadze",
    "Quenton Jackson",
+   "Goga Bitadze",
    "GG Jackson",
    "Miles McBride",
    "Ben Simmons",
    "Justin Champagnie"
   ],
   "DTD": [
-   "Jrue Holiday",
-   "Michael Porter Jr.",
-   "Jabari Smith Jr.",
    "Jakob Poeltl",
-   "Jalen Duren",
-   "Andrew Wiggins",
-   "Peyton Watson",
-   "Nic Claxton",
-   "Egor Demin",
+   "Jabari Smith Jr.",
    "Neemias Queta",
    "Draymond Green",
-   "Alex Caruso",
    "T.J. McConnell",
+   "Naji Marshall",
    "Matisse Thybulle",
-   "Isaiah Stewart",
-   "Dominick Barlow",
    "Jaylin Williams",
    "Tre Johnson"
   ]
