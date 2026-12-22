@@ -10,10 +10,10 @@
   "Ryan Rollins"
  ],
  "base": {
-  "wk": 7.078,
-  "champ": 0.3296,
-  "p1": 0.1795,
-  "epct": 0.546
+  "wk": 7.14,
+  "champ": 0.3212,
+  "p1": 0.18,
+  "epct": 0.5446
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -37,18 +37,72 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Josh Hart",
-   "addEspnId": 3062679,
+   "add": "Alex Sarr",
+   "addEspnId": 5160992,
+   "addOwner": "FA",
+   "drop": "Ryan Rollins",
+   "ir": null,
+   "weekGain": 0.275,
+   "titleGain": 0.0493,
+   "p1Gain": 0.0514,
+   "epctGain": 0.0055,
+   "addTeam": "WAS",
+   "addPos": "PF,C",
+   "dropValue": -3.93,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 28,
+    "min": 26.4
+   },
+   "firstProposedAt": "2026-12-22T10:46:30.368Z"
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "add": "Daniel Gafford",
+   "addEspnId": 4278049,
    "addOwner": "FA",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "weekGain": 0.28,
-   "titleGain": 0.0364,
-   "p1Gain": 0.0469,
-   "epctGain": 0.0058,
+   "weekGain": 0.148,
+   "titleGain": 0.0298,
+   "p1Gain": 0.0149,
+   "epctGain": 0.0038,
+   "addTeam": "DAL",
+   "addPos": "C",
+   "dropValue": -5.14,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 27,
+    "min": 24
+   },
+   "firstProposedAt": "2026-12-22T10:46:30.368Z"
+  },
+  {
+   "n": 3,
+   "kind": "add/drop",
+   "add": "Josh Hart",
+   "addEspnId": 3062679,
+   "addOwner": "FA",
+   "drop": "Jalen Suggs",
+   "ir": null,
+   "weekGain": 0.098,
+   "titleGain": 0.021,
+   "p1Gain": 0.0302,
+   "epctGain": 0.0038,
    "addTeam": "NYK",
    "addPos": "SG,SF",
-   "dropValue": -5.14,
+   "dropValue": -3.77,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -59,102 +113,48 @@
     "g": 24,
     "min": 31.5
    },
-   "firstProposedAt": "2026-12-22T04:46:06.250Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
-   "add": "Zach Edey",
-   "addEspnId": 4600663,
-   "addOwner": "FA",
-   "drop": "Collin Murray-Boyles",
-   "ir": null,
-   "weekGain": 0.188,
-   "titleGain": 0.0184,
-   "p1Gain": 0.0018,
-   "epctGain": 0.0024,
-   "addTeam": "MEM",
-   "addPos": "C",
-   "dropValue": -4.86,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 25,
-    "min": 20.6
-   },
-   "firstProposedAt": "2026-12-22T04:46:06.250Z"
-  },
-  {
-   "n": 3,
-   "kind": "add/drop",
-   "add": "Christian Braun",
-   "addEspnId": 4431767,
-   "addOwner": "FA",
-   "drop": "Ryan Rollins",
-   "ir": null,
-   "weekGain": 0.103,
-   "titleGain": 0.0135,
-   "p1Gain": 0.0201,
-   "epctGain": 0.0028,
-   "addTeam": "DEN",
-   "addPos": "SG,SF",
-   "dropValue": -3.93,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 26,
-    "min": 32.2
-   },
-   "firstProposedAt": "2026-12-22T04:46:06.250Z"
+   "firstProposedAt": "2026-12-22T10:46:30.368Z"
   }
  ],
  "screened": [
   {
-   "add": "Josh Hart",
-   "drop": "Jaren Jackson Jr.",
-   "ir": null,
-   "wk": 0.28,
-   "title": 0.0364
-  },
-  {
-   "add": "Zach Edey",
-   "drop": "Collin Murray-Boyles",
-   "ir": null,
-   "wk": 0.188,
-   "title": 0.0184
-  },
-  {
-   "add": "Christian Braun",
+   "add": "Alex Sarr",
    "drop": "Ryan Rollins",
    "ir": null,
-   "wk": 0.103,
-   "title": 0.0135
+   "wk": 0.275,
+   "title": 0.0493
   },
   {
-   "add": "Cameron Johnson",
-   "drop": "AJ Dybantsa",
+   "add": "Daniel Gafford",
+   "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "wk": 0.033,
-   "title": 0.0047
+   "wk": 0.148,
+   "title": 0.0298
   },
   {
-   "add": "Dejounte Murray",
+   "add": "Josh Hart",
    "drop": "Jalen Suggs",
    "ir": null,
-   "wk": -0.029,
-   "title": 0.0063
+   "wk": 0.098,
+   "title": 0.021
+  },
+  {
+   "add": "Ace Bailey",
+   "drop": "Collin Murray-Boyles",
+   "ir": null,
+   "wk": 0.04,
+   "title": 0.0065
+  },
+  {
+   "add": "Isaiah Joe",
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "wk": -0.058,
+   "title": -0.0019
   }
  ],
- "createdAt": "2026-12-22T04:46:06.250Z",
- "id": "20261222T0446",
+ "createdAt": "2026-12-22T10:46:30.368Z",
+ "id": "20261222T1046",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Ryan Rollins|Shai Gilgeous-Alexander#Kyrie Irving|Tyler Herro",
  "newItems": [
   1,
