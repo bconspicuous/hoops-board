@@ -1,10 +1,27 @@
 {
  "date": "2026-12-23",
  "scoringPeriodId": 65,
- "hash": "884de5cfd6",
- "createdKST": "2026-12-23T19:51+09:00",
+ "hash": "29f5c11279",
+ "createdKST": "2026-12-24T06:48+09:00",
  "mode": "plan",
- "moves": [],
+ "moves": [
+  {
+   "playerId": 4433247,
+   "name": "Jonathan Kuminga",
+   "from": 2,
+   "to": 12,
+   "fromSlot": "SF",
+   "toSlot": "BE"
+  },
+  {
+   "playerId": 4433192,
+   "name": "Tari Eason",
+   "from": 12,
+   "to": 2,
+   "fromSlot": "BE",
+   "toSlot": "SF"
+  }
+ ],
  "lineup": [
   {
    "slot": "PG",
@@ -26,7 +43,7 @@
   },
   {
    "slot": "SF",
-   "cur": "SF",
+   "cur": "BE",
    "name": "Tari Eason",
    "pro": "HOU",
    "game": true,
@@ -107,7 +124,7 @@
   },
   {
    "slot": "BE",
-   "cur": "BE",
+   "cur": "SF",
    "name": "Jonathan Kuminga",
    "pro": "MIN",
    "game": true,
