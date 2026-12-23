@@ -10,45 +10,47 @@
   "James Harden",
   "Austin Reaves",
   "Michael Porter Jr.",
-  "AJ Dybantsa",
   "Norman Powell",
   "OG Anunoby",
+  "Jaren Jackson Jr.",
   "Jalen Suggs",
   "Ryan Rollins"
  ],
  "bench": [
   "Anthony Davis",
-  "Jaren Jackson Jr.",
+  "AJ Dybantsa",
   "Collin Murray-Boyles"
  ],
- "dtd": [],
+ "dtd": [
+  "Anthony Davis"
+ ],
  "expected": {
-  "best": 7.727,
-  "current": 7.681,
-  "gain": 0.046,
+  "best": 7.797,
+  "current": 7.728,
+  "gain": 0.069,
   "pcBest": {
-   "FG": 0.323,
+   "FG": 0.302,
    "FT": 0.933,
-   "TPM": 0.775,
-   "REB": 0.991,
-   "AST": 0.822,
-   "STL": 0.983,
-   "BLK": 0.967,
-   "TO": 0.005,
-   "DD": 0.924,
+   "TPM": 0.843,
+   "REB": 0.985,
+   "AST": 0.858,
+   "STL": 0.987,
+   "BLK": 0.971,
+   "TO": 0.003,
+   "DD": 0.911,
    "PTS": 0.999,
-   "PF": 0.006
+   "PF": 0.003
   },
   "pcCurrent": {
-   "FG": 0.34,
-   "FT": 0.93,
-   "TPM": 0.742,
-   "REB": 0.991,
-   "AST": 0.79,
-   "STL": 0.982,
-   "BLK": 0.971,
-   "TO": 0.006,
-   "DD": 0.925,
+   "FG": 0.325,
+   "FT": 0.927,
+   "TPM": 0.775,
+   "REB": 0.986,
+   "AST": 0.834,
+   "STL": 0.984,
+   "BLK": 0.97,
+   "TO": 0.004,
+   "DD": 0.919,
    "PTS": 0.999,
    "PF": 0.006
   }
@@ -57,18 +59,10 @@
   {
    "bench": [
     "Anthony Davis",
-    "AJ Dybantsa",
-    "Collin Murray-Boyles"
-   ],
-   "W": 7.727
-  },
-  {
-   "bench": [
-    "AJ Dybantsa",
     "Jaren Jackson Jr.",
     "Collin Murray-Boyles"
    ],
-   "W": 7.723
+   "W": 7.796
   },
   {
    "bench": [
@@ -76,11 +70,19 @@
     "AJ Dybantsa",
     "Jaren Jackson Jr."
    ],
-   "W": 7.721
+   "W": 7.793
+  },
+  {
+   "bench": [
+    "AJ Dybantsa",
+    "Jaren Jackson Jr.",
+    "Collin Murray-Boyles"
+   ],
+   "W": 7.787
   }
  ],
  "currentBench": [
-  "Anthony Davis",
+  "OG Anunoby",
   "Jaren Jackson Jr.",
   "Ryan Rollins"
  ],
@@ -92,9 +94,34 @@
    "to": "UTIL"
   },
   {
+   "name": "Anthony Davis",
+   "from": "F",
+   "to": "BE"
+  },
+  {
    "name": "Austin Reaves",
    "from": "G",
    "to": "UTIL"
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "from": "PF",
+   "to": "SF"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "from": "SF",
+   "to": "BE"
+  },
+  {
+   "name": "OG Anunoby",
+   "from": "BE",
+   "to": "F"
+  },
+  {
+   "name": "Jaren Jackson Jr.",
+   "from": "BE",
+   "to": "PF"
   },
   {
    "name": "Jalen Suggs",
@@ -122,11 +149,11 @@
    "slot": "SG"
   },
   {
-   "name": "AJ Dybantsa",
+   "name": "Michael Porter Jr.",
    "slot": "SF"
   },
   {
-   "name": "Michael Porter Jr.",
+   "name": "Jaren Jackson Jr.",
    "slot": "PF"
   },
   {
@@ -158,7 +185,7 @@
    "slot": "BE"
   },
   {
-   "name": "Jaren Jackson Jr.",
+   "name": "AJ Dybantsa",
    "slot": "BE"
   },
   {
@@ -166,6 +193,6 @@
    "slot": "BE"
   }
  ],
- "id": "2026-12-23T1045Z",
- "createdAt": "2026-12-23T10:45:56.933Z"
+ "id": "2026-12-23T2145Z",
+ "createdAt": "2026-12-23T21:45:54.433Z"
 }
