@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23T15:34+09:00",
+ "asOf": "2026-12-23T19:45+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -28,10 +28,10 @@
     "Damian Lillard"
    ],
    "record": {
-    "wins": 46,
+    "wins": 45,
     "losses": 50,
-    "ties": 3,
-    "percentage": 0.4797979797979798
+    "ties": 4,
+    "percentage": 0.47474747474747475
    },
    "acqByPeriod": {
     "1": 4,
@@ -282,9 +282,9 @@
    ],
    "record": {
     "wins": 43,
-    "losses": 53,
-    "ties": 3,
-    "percentage": 0.4494949494949495
+    "losses": 52,
+    "ties": 4,
+    "percentage": 0.45454545454545453
    },
    "acqByPeriod": {
     "2": 2,
@@ -315,9 +315,11 @@
     "Davion Mitchell",
     "Keyonte George",
     "Coby White",
+    "Daniel Gafford"
+   ],
+   "ir": [
     "Moussa Diabate"
    ],
-   "ir": [],
    "record": {
     "wins": 58,
     "losses": 41,
@@ -333,9 +335,10 @@
     "6": 1,
     "7": 4,
     "8": 5,
-    "9": 6
+    "9": 6,
+    "10": 1
    },
-   "acqTotal": 37
+   "acqTotal": 38
   }
  ],
  "status": {
