@@ -1,30 +1,30 @@
 {
- "createdKST": "2026-12-23T19:51+09:00",
+ "createdKST": "2026-12-23T19:52+09:00",
  "mode": "plan",
  "spid": 65,
  "matchupPeriod": 10,
  "add": {
-  "id": 6440,
-  "name": "Tobias Harris",
-  "status": "WAIVERS",
-  "pro": "SAS",
-  "inj": "ACTIVE"
+  "id": 2991350,
+  "name": "Alex Caruso",
+  "status": "FREEAGENT",
+  "pro": "OKC",
+  "inj": "OUT"
  },
- "type": "WAIVER",
+ "type": "FREEAGENT",
  "limits": {
   "season": "41/70",
   "matchup": "2/7"
  },
  "drop": {
-  "id": 6442,
-  "name": "Kyrie Irving",
-  "slot": 12,
-  "inj": "OUT"
+  "id": 4395625,
+  "name": "RJ Barrett",
+  "slot": 5,
+  "inj": "ACTIVE"
  },
- "hash": "7869d8e8f7",
+ "hash": "daf7c9a953",
  "errors": [],
  "warnings": [
-  "Tobias Harris은(는) 웨이버 상태 — 즉시 영입이 아니라 웨이버 신청(ESPN 처리 시각 8시, 순번 우선)",
+  "Alex Caruso 현재 OUT",
   "방출 선수는 24시간 웨이버 — 그 사이 다른 팀이 데려갈 수 있어 되돌릴 수 없음"
  ],
  "status": "planned"
