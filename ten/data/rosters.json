@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23T15:38+09:00",
+ "asOf": "2026-12-23T19:47+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -48,7 +48,7 @@
      "9": 5
     },
     "misc": 0,
-    "moveToActive": 329,
+    "moveToActive": 338,
     "moveToIR": 10,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -73,7 +73,7 @@
     "Karl-Anthony Towns",
     "Scoot Henderson",
     "Mikel Brown Jr.",
-    "Ja'Kobe Walter"
+    "Pelle Larsson"
    ],
    "ir": [
     "Paolo Banchero"
@@ -101,7 +101,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 189,
+    "moveToActive": 192,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -114,6 +114,7 @@
    "espnId": 3,
    "me": false,
    "players": [
+    "Victor Wembanyama",
     "Anthony Davis",
     "Austin Reaves",
     "Michael Porter Jr.",
@@ -125,12 +126,9 @@
     "Cameron Boozer",
     "Daniss Jenkins",
     "Jalen Green",
-    "Aday Mara",
-    "Tobias Harris"
+    "Aday Mara"
    ],
-   "ir": [
-    "Victor Wembanyama"
-   ],
+   "ir": [],
    "record": {
     "wins": 58,
     "losses": 38,
@@ -154,7 +152,7 @@
      "10": 1
     },
     "misc": 0,
-    "moveToActive": 297,
+    "moveToActive": 303,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -207,7 +205,7 @@
      "10": 1
     },
     "misc": 0,
-    "moveToActive": 193,
+    "moveToActive": 194,
     "moveToIR": 20,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -258,7 +256,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 187,
+    "moveToActive": 189,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -310,7 +308,7 @@
      "9": 7
     },
     "misc": 0,
-    "moveToActive": 203,
+    "moveToActive": 206,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -362,7 +360,7 @@
      "9": 3
     },
     "misc": 0,
-    "moveToActive": 192,
+    "moveToActive": 195,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -384,10 +382,10 @@
     "Jonathan Kuminga",
     "RJ Barrett",
     "Tari Eason",
-    "Kingston Flemings",
     "Payton Pritchard",
     "Collin Murray-Boyles",
-    "Ace Bailey"
+    "Ace Bailey",
+    "Kyrie Irving"
    ],
    "ir": [
     "Chet Holmgren"
@@ -400,8 +398,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 40,
-    "drops": 39,
+    "acquisitions": 41,
+    "drops": 40,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 6,
@@ -412,10 +410,10 @@
      "7": 3,
      "8": 7,
      "9": 4,
-     "10": 1
+     "10": 2
     },
     "misc": 0,
-    "moveToActive": 216,
+    "moveToActive": 217,
     "moveToIR": 16,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -465,7 +463,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 169,
+    "moveToActive": 171,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -516,7 +514,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 164,
+    "moveToActive": 165,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -539,6 +537,7 @@
    "Anthony Edwards",
    "Joel Embiid",
    "Chet Holmgren",
+   "Kyrie Irving",
    "Jalen Johnson",
    "Stephen Curry",
    "LeBron James",
@@ -546,7 +545,6 @@
    "Tyler Herro",
    "Collin Gillespie",
    "Caleb Wilson",
-   "Kyrie Irving",
    "Ty Jerome",
    "Kawhi Leonard",
    "De'Aaron Fox",
@@ -590,8 +588,7 @@
    "Justin Champagnie",
    "Jordan Clarkson",
    "Vit Krejci",
-   "Moses Moody",
-   "Karlo Matkovic"
+   "Moses Moody"
   ],
   "DTD": [
    "Day'Ron Sharpe",

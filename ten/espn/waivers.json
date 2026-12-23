@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-23T15:39+09:00",
- "scoringPeriodId": 64,
+ "asOf": "2026-12-23T19:47+09:00",
+ "scoringPeriodId": 65,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -61,22 +61,22 @@
    "acq": 40
   },
   {
-   "team": "GTD",
-   "name": "Garak Twindragons",
-   "rank": 8,
-   "acq": 40
-  },
-  {
    "team": "KWNG",
    "name": "Saving PakPaks",
-   "rank": 9,
+   "rank": 8,
    "acq": 15
   },
   {
    "team": "SONG",
    "name": "Kfinco_ThePianist",
-   "rank": 10,
+   "rank": 9,
    "acq": 43
+  },
+  {
+   "team": "GTD",
+   "name": "Garak Twindragons",
+   "rank": 10,
+   "acq": 41
   }
  ],
  "myPending": [
@@ -87,7 +87,7 @@
    "type": "WAIVER",
    "status": "PENDING",
    "proposed": "2026-12-22 07:14 KST",
-   "processed": "2026-12-23 17:00 KST",
+   "processed": null,
    "items": [
     {
      "type": "ADD",
@@ -131,6 +131,30 @@
  ],
  "transactions": [
   {
+   "id": "3741528f-cb56-4374-9be8-f0d07cea4219",
+   "team": "GTD",
+   "mine": true,
+   "type": "WAIVER",
+   "status": "EXECUTED",
+   "proposed": "2026-12-23 17:03 KST",
+   "processed": "2026-12-23 17:03 KST",
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Kyrie Irving",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Kingston Flemings",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
    "id": "c30bac48-f188-4690-a637-3ea8d83feaaa",
    "team": "SMS",
    "mine": false,
@@ -141,7 +165,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4601025",
+     "player": "Pelle Larsson",
      "from": "FA",
      "to": "SMS"
     },
@@ -227,7 +251,7 @@
    "type": "WAIVER",
    "status": "PENDING",
    "proposed": "2026-12-22 07:14 KST",
-   "processed": "2026-12-23 17:00 KST",
+   "processed": null,
    "items": [
     {
      "type": "ADD",
@@ -987,68 +1011,9 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "2aaefdbd-b626-4ff0-b1bb-29f8acb8a5d4",
-   "team": "KOO",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-16 09:24 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Julian Champagnie",
-     "from": "FA",
-     "to": "KOO"
-    },
-    {
-     "type": "DROP",
-     "player": "Reed Sheppard",
-     "from": "KOO",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "8bcff1b7-8d87-4d57-a112-8df133eceb37",
-   "team": "Doo",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-16 09:09 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Ajay Mitchell",
-     "from": "FA",
-     "to": "Doo"
-    },
-    {
-     "type": "DROP",
-     "player": "Darryn Peterson",
-     "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
-  {
-   "id": 6442,
-   "name": "Kyrie Irving",
-   "pro": "DAL",
-   "waiverClears": "2026-12-23 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "SONG",
-    "at": "2026-12-22 06:05 KST"
-   }
-  },
   {
    "id": 3062679,
    "name": "Josh Hart",
@@ -1072,17 +1037,6 @@
    }
   },
   {
-   "id": 4397189,
-   "name": "Jalen Smith",
-   "pro": "CHI",
-   "waiverClears": "2026-12-23 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "GGAM",
-    "at": "2026-12-22 06:57 KST"
-   }
-  },
-  {
    "id": 4592479,
    "name": "Julian Champagnie",
    "pro": "SAS",
@@ -1094,14 +1048,14 @@
    }
   },
   {
-   "id": 4592492,
-   "name": "Bones Hyland",
-   "pro": "MIN",
-   "waiverClears": "2026-12-23 17:00 KST",
-   "inj": "DAY_TO_DAY",
+   "id": 5149077,
+   "name": "Kingston Flemings",
+   "pro": "ATL",
+   "waiverClears": "2026-12-24 17:00 KST",
+   "inj": "ACTIVE",
    "droppedBy": {
     "by": "GTD",
-    "at": "2026-12-22 07:13 KST"
+    "at": "2026-12-23 17:03 KST"
    }
   }
  ],
