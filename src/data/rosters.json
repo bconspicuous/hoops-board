@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24T06:44+09:00",
+ "asOf": "2026-12-24T08:32+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -176,6 +176,7 @@
   "Zion Williamson": "O",
   "De'Aaron Fox": "O",
   "Myles Turner": "O",
+  "Anthony Davis": "O",
   "Kyrie Irving": "O",
   "Tyler Herro": "O",
   "Scottie Barnes": "O",
@@ -234,27 +235,21 @@
   "Ben Simmons": "O",
   "Goga Bitadze": "O",
   "Justin Champagnie": "O",
+  "Patrick Williams": "O",
   "Stephen Curry": "DTD",
   "Cedric Coward": "DTD",
-  "Anthony Davis": "DTD",
-  "Jalen Brunson": "DTD",
   "Jakob Poeltl": "DTD",
   "Miles Bridges": "DTD",
   "Ivica Zubac": "DTD",
-  "Peyton Watson": "DTD",
   "Neemias Queta": "DTD",
-  "Tari Eason": "DTD",
   "Kelly Oubre Jr.": "DTD",
   "Bones Hyland": "DTD",
   "Charles Bassey": "DTD",
   "T.J. McConnell": "DTD",
   "Naji Marshall": "DTD",
   "Jaylen Wells": "DTD",
-  "Robert Williams III": "DTD",
   "Jamison Battle": "DTD",
-  "Marcus Smart": "DTD",
-  "Nate Ament": "DTD",
-  "Patrick Williams": "DTD"
+  "Nate Ament": "DTD"
  },
  "unsigned": [
   "Chris Paul",
@@ -269,12 +264,13 @@
   "Nolan Traore": "2027-01-27",
   "Moussa Diabate": "2026-12-26",
   "Kon Knueppel": "2026-12-29",
+  "Patrick Williams": "2026-12-26",
   "Caleb Wilson": "2026-12-26",
   "Jalen Smith": "2026-12-26",
   "Jaylon Tyson": "2026-12-31",
   "Kyrie Irving": "2026-12-26",
-  "Dereck Lively II": "2026-12-26",
-  "P.J. Washington": "2026-12-26",
+  "Dereck Lively II": "2026-12-29",
+  "P.J. Washington": "2026-12-29",
   "Trevon Brazile": "2026-12-25",
   "Jalen Duren": "2026-12-26",
   "Cade Cunningham": "2026-12-27",
@@ -324,6 +320,7 @@
   "Scottie Barnes": "2026-12-28",
   "Kawhi Leonard": "2027-02-26",
   "Darryn Peterson": "2026-12-30",
+  "Anthony Davis": "2026-12-26",
   "Justin Champagnie": "2027-02-25"
  },
  "acqRate": {
