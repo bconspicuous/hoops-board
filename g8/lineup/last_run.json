@@ -1,124 +1,98 @@
 {
- "planId": "2026-12-18T2146Z",
+ "planId": "2026-12-23T1045Z",
  "mode": "dry",
- "date": "2026-12-18",
- "at": "2026-12-18T16:47-05:00",
+ "date": "2026-12-23",
+ "at": "2026-12-23T05:47-05:00",
  "moves": [
   {
    "name": "Shai Gilgeous-Alexander",
    "from": "PG",
-   "to": "G"
-  },
-  {
-   "name": "Karl-Anthony Towns",
-   "from": "C",
-   "to": "UTIL"
-  },
-  {
-   "name": "Anthony Davis",
-   "from": "PF",
-   "to": "C"
-  },
-  {
-   "name": "James Harden",
-   "from": "SG",
    "to": "UTIL"
   },
   {
    "name": "Austin Reaves",
    "from": "G",
-   "to": "SG"
+   "to": "UTIL"
   },
   {
-   "name": "Michael Porter Jr.",
+   "name": "Jalen Suggs",
    "from": "UTIL",
-   "to": "SF"
+   "to": "G"
   },
   {
-   "name": "AJ Dybantsa",
-   "from": "BE",
-   "to": "F"
+   "name": "Collin Murray-Boyles",
+   "from": "UTIL",
+   "to": "BE"
   },
   {
-   "name": "Tyler Herro",
+   "name": "Ryan Rollins",
    "from": "BE",
    "to": "PG"
-  },
-  {
-   "name": "OG Anunoby",
-   "from": "SF",
-   "to": "BE"
-  },
-  {
-   "name": "Jabari Smith Jr.",
-   "from": "F",
-   "to": "PF"
-  },
-  {
-   "name": "Jaren Jackson Jr.",
-   "from": "UTIL",
-   "to": "BE"
   }
  ],
  "skipped": [],
  "ok": true,
- "scoringPeriodId": 60,
+ "scoringPeriodId": 65,
  "finalLineup": [
   [
    "PG",
-   "Tyler Herro"
+   "Ryan Rollins"
   ],
   [
    "SG",
-   "Austin Reaves"
-  ],
-  [
-   "SF",
-   "Michael Porter Jr."
-  ],
-  [
-   "PF",
-   "Jabari Smith Jr."
-  ],
-  [
-   "C",
-   "Anthony Davis"
-  ],
-  [
-   "G",
-   "Shai Gilgeous-Alexander"
-  ],
-  [
-   "F",
-   "AJ Dybantsa"
-  ],
-  [
-   "UTIL",
-   "Karl-Anthony Towns"
-  ],
-  [
-   "UTIL",
    "James Harden"
   ],
   [
-   "UTIL",
-   "Anthony Black"
+   "SF",
+   "AJ Dybantsa"
   ],
   [
-   "BE",
+   "PF",
+   "Michael Porter Jr."
+  ],
+  [
+   "C",
+   "Karl-Anthony Towns"
+  ],
+  [
+   "G",
+   "Jalen Suggs"
+  ],
+  [
+   "F",
+   "OG Anunoby"
+  ],
+  [
+   "UTIL",
+   "Shai Gilgeous-Alexander"
+  ],
+  [
+   "UTIL",
+   "Austin Reaves"
+  ],
+  [
+   "UTIL",
    "Norman Powell"
   ],
   [
    "BE",
-   "OG Anunoby"
+   "Anthony Davis"
   ],
   [
    "BE",
    "Jaren Jackson Jr."
   ],
   [
+   "BE",
+   "Collin Murray-Boyles"
+  ],
+  [
    "IR",
    "Kyrie Irving"
+  ],
+  [
+   "IR",
+   "Tyler Herro"
   ]
  ],
  "note": "dry run — nothing written"
