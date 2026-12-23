@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23T08:36+09:00",
+ "asOf": "2026-12-23T13:46+09:00",
  "scoringPeriodId": 64,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -28,7 +28,7 @@
    "team": "KOO",
    "name": "Seoul Dreamers",
    "rank": 2,
-   "acq": 21
+   "acq": 22
   },
   {
    "team": "JYP",
@@ -130,6 +130,48 @@
   }
  ],
  "transactions": [
+  {
+   "id": "5ab4904c-6b37-41b0-9ba0-0e0dbde60c58",
+   "team": "SONG",
+   "mine": false,
+   "type": "ROSTER",
+   "status": "EXECUTED",
+   "proposed": "2026-12-23 09:35 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "DROP",
+     "player": "Tobias Harris",
+     "from": "SONG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "6b16c6e6-724e-4024-be6c-776f4260b574",
+   "team": "KOO",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-23 08:47 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Charles Bassey",
+     "from": "FA",
+     "to": "KOO"
+    },
+    {
+     "type": "DROP",
+     "player": "Josh Hart",
+     "from": "KOO",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "ccff0da5-7222-4c94-af4b-08ee5bcad14e",
    "team": "SMS",
@@ -984,6 +1026,17 @@
    }
   },
   {
+   "id": 3062679,
+   "name": "Josh Hart",
+   "pro": "NYK",
+   "waiverClears": "2026-12-24 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "KOO",
+    "at": "2026-12-23 08:47 KST"
+   }
+  },
+  {
    "id": 4397189,
    "name": "Jalen Smith",
    "pro": "CHI",
@@ -992,6 +1045,17 @@
    "droppedBy": {
     "by": "GGAM",
     "at": "2026-12-22 06:57 KST"
+   }
+  },
+  {
+   "id": 6440,
+   "name": "Tobias Harris",
+   "pro": "SAS",
+   "waiverClears": "2026-12-24 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2026-12-23 09:35 KST"
    }
   },
   {
