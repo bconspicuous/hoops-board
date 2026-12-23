@@ -1,55 +1,120 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "week": 10,
  "opp": "Songpa Park Kezhang",
- "status": "nochange",
- "playing": 4,
+ "status": "pending",
+ "playing": 13,
  "starters": [
   "Shai Gilgeous-Alexander",
-  "Anthony Davis",
+  "Karl-Anthony Towns",
+  "James Harden",
+  "Austin Reaves",
+  "Michael Porter Jr.",
   "AJ Dybantsa",
+  "Norman Powell",
+  "OG Anunoby",
+  "Jalen Suggs",
+  "Ryan Rollins"
+ ],
+ "bench": [
+  "Anthony Davis",
+  "Jaren Jackson Jr.",
   "Collin Murray-Boyles"
  ],
- "bench": [],
  "dtd": [],
  "expected": {
-  "best": 7.065,
-  "current": 7.065,
-  "gain": 0,
+  "best": 7.727,
+  "current": 7.681,
+  "gain": 0.046,
   "pcBest": {
-   "FG": 0.252,
-   "FT": 0.914,
-   "TPM": 0.758,
-   "REB": 0.955,
-   "AST": 0.694,
-   "STL": 0.914,
-   "BLK": 0.745,
-   "TO": 0.008,
-   "DD": 0.823,
-   "PTS": 0.995,
+   "FG": 0.323,
+   "FT": 0.933,
+   "TPM": 0.775,
+   "REB": 0.991,
+   "AST": 0.822,
+   "STL": 0.983,
+   "BLK": 0.967,
+   "TO": 0.005,
+   "DD": 0.924,
+   "PTS": 0.999,
    "PF": 0.006
   },
   "pcCurrent": {
-   "FG": 0.252,
-   "FT": 0.914,
-   "TPM": 0.758,
-   "REB": 0.955,
-   "AST": 0.694,
-   "STL": 0.914,
-   "BLK": 0.745,
-   "TO": 0.008,
-   "DD": 0.823,
-   "PTS": 0.995,
+   "FG": 0.34,
+   "FT": 0.93,
+   "TPM": 0.742,
+   "REB": 0.991,
+   "AST": 0.79,
+   "STL": 0.982,
+   "BLK": 0.971,
+   "TO": 0.006,
+   "DD": 0.925,
+   "PTS": 0.999,
    "PF": 0.006
   }
  },
- "alternatives": [],
- "currentBench": [],
- "sameStarters": true,
- "moves": [],
- "slots": [
+ "alternatives": [
+  {
+   "bench": [
+    "Anthony Davis",
+    "AJ Dybantsa",
+    "Collin Murray-Boyles"
+   ],
+   "W": 7.727
+  },
+  {
+   "bench": [
+    "AJ Dybantsa",
+    "Jaren Jackson Jr.",
+    "Collin Murray-Boyles"
+   ],
+   "W": 7.723
+  },
+  {
+   "bench": [
+    "Anthony Davis",
+    "AJ Dybantsa",
+    "Jaren Jackson Jr."
+   ],
+   "W": 7.721
+  }
+ ],
+ "currentBench": [
+  "Anthony Davis",
+  "Jaren Jackson Jr.",
+  "Ryan Rollins"
+ ],
+ "sameStarters": false,
+ "moves": [
   {
    "name": "Shai Gilgeous-Alexander",
+   "from": "PG",
+   "to": "UTIL"
+  },
+  {
+   "name": "Austin Reaves",
+   "from": "G",
+   "to": "UTIL"
+  },
+  {
+   "name": "Jalen Suggs",
+   "from": "UTIL",
+   "to": "G"
+  },
+  {
+   "name": "Collin Murray-Boyles",
+   "from": "UTIL",
+   "to": "BE"
+  },
+  {
+   "name": "Ryan Rollins",
+   "from": "BE",
+   "to": "PG"
+  }
+ ],
+ "slots": [
+  {
+   "name": "Ryan Rollins",
    "slot": "PG"
   },
   {
@@ -61,35 +126,35 @@
    "slot": "SF"
   },
   {
-   "name": "Collin Murray-Boyles",
+   "name": "Michael Porter Jr.",
    "slot": "PF"
   },
   {
-   "name": "Anthony Davis",
+   "name": "Karl-Anthony Towns",
    "slot": "C"
   },
   {
-   "name": "Austin Reaves",
+   "name": "Jalen Suggs",
    "slot": "G"
   },
   {
-   "name": "Michael Porter Jr.",
+   "name": "OG Anunoby",
    "slot": "F"
   },
   {
-   "name": "Karl-Anthony Towns",
+   "name": "Shai Gilgeous-Alexander",
    "slot": "UTIL"
   },
   {
-   "name": "OG Anunoby",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Ryan Rollins",
+   "name": "Austin Reaves",
    "slot": "UTIL"
   },
   {
    "name": "Norman Powell",
+   "slot": "UTIL"
+  },
+  {
+   "name": "Anthony Davis",
    "slot": "BE"
   },
   {
@@ -97,10 +162,10 @@
    "slot": "BE"
   },
   {
-   "name": "Jalen Suggs",
+   "name": "Collin Murray-Boyles",
    "slot": "BE"
   }
  ],
- "id": "2026-12-22T2147Z",
- "createdAt": "2026-12-22T21:47:45.987Z"
+ "id": "2026-12-23T1045Z",
+ "createdAt": "2026-12-23T10:45:56.933Z"
 }
