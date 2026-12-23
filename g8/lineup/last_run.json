@@ -1,8 +1,8 @@
 {
- "planId": "2026-12-23T1045Z",
+ "planId": "2026-12-23T2145Z",
  "mode": "dry",
  "date": "2026-12-23",
- "at": "2026-12-23T05:47-05:00",
+ "at": "2026-12-23T16:46-05:00",
  "moves": [
   {
    "name": "Shai Gilgeous-Alexander",
@@ -10,9 +10,34 @@
    "to": "UTIL"
   },
   {
+   "name": "Anthony Davis",
+   "from": "F",
+   "to": "BE"
+  },
+  {
    "name": "Austin Reaves",
    "from": "G",
    "to": "UTIL"
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "from": "PF",
+   "to": "SF"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "from": "SF",
+   "to": "BE"
+  },
+  {
+   "name": "OG Anunoby",
+   "from": "BE",
+   "to": "F"
+  },
+  {
+   "name": "Jaren Jackson Jr.",
+   "from": "BE",
+   "to": "PF"
   },
   {
    "name": "Jalen Suggs",
@@ -44,11 +69,11 @@
   ],
   [
    "SF",
-   "AJ Dybantsa"
+   "Michael Porter Jr."
   ],
   [
    "PF",
-   "Michael Porter Jr."
+   "Jaren Jackson Jr."
   ],
   [
    "C",
@@ -80,7 +105,7 @@
   ],
   [
    "BE",
-   "Jaren Jackson Jr."
+   "AJ Dybantsa"
   ],
   [
    "BE",
