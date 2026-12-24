@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24T13:44+09:00",
+ "asOf": "2026-12-24T15:49+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -590,6 +590,20 @@
    "fantasyStatus": "OUT",
    "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "long": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation."
+  },
+  {
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "status": "Day-To-Day",
+   "date": "2026-12-24T05:47Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-23",
+   "detail": "Bruise",
+   "side": "Right",
+   "injury": "Quadriceps",
+   "fantasyStatus": "GTD",
+   "short": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
+   "long": "Doncic never returned after leaving Wednesday's contest, but assuming he won't need imaging, a crisis for the Lakers and Luka managers may have been averted. We'll see if he's able to suit up for the Christmas Day game against former teammate LeBron James and the 76ers."
   },
   {
    "player": "Quinten Post",

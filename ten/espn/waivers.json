@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24T13:45+09:00",
+ "asOf": "2026-12-24T15:51+09:00",
  "scoringPeriodId": 65,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -64,7 +64,7 @@
    "team": "KWNG",
    "name": "Saving PakPaks",
    "rank": 8,
-   "acq": 15
+   "acq": 16
   },
   {
    "team": "SONG",
@@ -130,6 +130,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "e1878c8a-82ba-4a92-98fb-df65d1847515",
+   "team": "KWNG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-24 14:31 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4351852",
+     "from": "FA",
+     "to": "KWNG"
+    },
+    {
+     "type": "DROP",
+     "player": "De'Andre Hunter",
+     "from": "KWNG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "92df12c5-b399-442c-a415-4f953b157f1d",
    "team": "SONG",
@@ -1074,6 +1098,17 @@
    "droppedBy": {
     "by": "GTD",
     "at": "2026-12-23 17:03 KST"
+   }
+  },
+  {
+   "id": 4065732,
+   "name": "De'Andre Hunter",
+   "pro": "SAC",
+   "waiverClears": "2026-12-25 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "KWNG",
+    "at": "2026-12-24 14:31 KST"
    }
   }
  ],
