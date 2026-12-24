@@ -1,7 +1,7 @@
 {
- "planId": "20261223T2145",
+ "planId": "20261224T0445",
  "mode": "dry",
- "at": "2026-12-23T16:46-05:00",
+ "at": "2026-12-23T23:46-05:00",
  "items": [
   {
    "n": 1,
@@ -25,10 +25,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Devin Vassell",
+    "name": "Christian Braun",
     "status": "FREEAGENT"
    },
-   "drop": "Jalen Suggs",
+   "drop": "Jaren Jackson Jr.",
    "ir": null
   },
   {
@@ -39,7 +39,7 @@
    ],
    "ok": true,
    "add": {
-    "name": "Christian Braun",
+    "name": "Cameron Johnson",
     "status": "FREEAGENT"
    },
    "drop": "Ryan Rollins",
