@@ -4,10 +4,10 @@
  "spid": 65,
  "matchupPeriod": 10,
  "add": {
-  "id": 4576060,
-  "name": "Ryan Kalkbrenner",
+  "id": 5105637,
+  "name": "Adem Bona",
   "status": "FREEAGENT",
-  "pro": "CHA",
+  "pro": "PHI",
   "inj": "ACTIVE"
  },
  "type": "FREEAGENT",
@@ -16,12 +16,12 @@
   "matchup": "2/7"
  },
  "drop": {
-  "id": 6442,
-  "name": "Kyrie Irving",
-  "slot": 12,
-  "inj": "OUT"
+  "id": 4711294,
+  "name": "Matas Buzelis",
+  "slot": 6,
+  "inj": "ACTIVE"
  },
- "hash": "e819888177",
+ "hash": "38ded630fd",
  "errors": [],
  "warnings": [
   "방출 선수는 24시간 웨이버 — 그 사이 다른 팀이 데려갈 수 있어 되돌릴 수 없음"
