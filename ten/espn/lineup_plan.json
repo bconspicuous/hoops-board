@@ -1,10 +1,26 @@
 {
  "date": "2026-12-23",
  "scoringPeriodId": 65,
- "hash": "29f5c11279",
- "createdKST": "2026-12-24T06:48+09:00",
+ "hash": "d590d2e3d0",
+ "createdKST": "2026-12-24T13:48+09:00",
  "mode": "plan",
  "moves": [
+  {
+   "playerId": 4017837,
+   "name": "Ivica Zubac",
+   "from": 12,
+   "to": 4,
+   "fromSlot": "BE",
+   "toSlot": "C"
+  },
+  {
+   "playerId": 4222252,
+   "name": "Isaiah Hartenstein",
+   "from": 4,
+   "to": 11,
+   "fromSlot": "C",
+   "toSlot": "UTIL"
+  },
   {
    "playerId": 4433247,
    "name": "Jonathan Kuminga",
@@ -14,11 +30,11 @@
    "toSlot": "BE"
   },
   {
-   "playerId": 4433192,
-   "name": "Tari Eason",
-   "from": 12,
+   "playerId": 4873138,
+   "name": "Ace Bailey",
+   "from": 11,
    "to": 2,
-   "fromSlot": "BE",
+   "fromSlot": "UTIL",
    "toSlot": "SF"
   }
  ],
@@ -43,11 +59,11 @@
   },
   {
    "slot": "SF",
-   "cur": "BE",
-   "name": "Tari Eason",
-   "pro": "HOU",
+   "cur": "UTIL",
+   "name": "Ace Bailey",
+   "pro": "UTA",
    "game": true,
-   "inj": "DAY_TO_DAY",
+   "inj": "ACTIVE",
    "out": false
   },
   {
@@ -61,9 +77,9 @@
   },
   {
    "slot": "C",
-   "cur": "C",
-   "name": "Isaiah Hartenstein",
-   "pro": "OKC",
+   "cur": "BE",
+   "name": "Ivica Zubac",
+   "pro": "IND",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -88,18 +104,9 @@
   },
   {
    "slot": "UTIL",
-   "cur": "UTIL",
-   "name": "Ivica Zubac",
-   "pro": "IND",
-   "game": true,
-   "inj": "DAY_TO_DAY",
-   "out": false
-  },
-  {
-   "slot": "UTIL",
-   "cur": "UTIL",
-   "name": "Collin Murray-Boyles",
-   "pro": "TOR",
+   "cur": "C",
+   "name": "Isaiah Hartenstein",
+   "pro": "OKC",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -107,8 +114,17 @@
   {
    "slot": "UTIL",
    "cur": "UTIL",
-   "name": "Ace Bailey",
-   "pro": "UTA",
+   "name": "Tari Eason",
+   "pro": "HOU",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "UTIL",
+   "cur": "UTIL",
+   "name": "Collin Murray-Boyles",
+   "pro": "TOR",
    "game": true,
    "inj": "ACTIVE",
    "out": false
