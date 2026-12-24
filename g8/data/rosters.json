@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24T08:32+09:00",
+ "asOf": "2026-12-24T13:45+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -336,9 +336,9 @@
     "7": 4,
     "8": 5,
     "9": 6,
-    "10": 1
+    "10": 2
    },
-   "acqTotal": 38
+   "acqTotal": 39
   }
  ],
  "status": {
@@ -355,6 +355,7 @@
    "Chet Holmgren",
    "Franz Wagner",
    "Ja Morant",
+   "Jakob Poeltl",
    "Anthony Edwards",
    "Cade Cunningham",
    "Jalen Duren",
@@ -377,13 +378,13 @@
    "Collin Gillespie",
    "Kristaps Porzingis",
    "Jimmy Butler III",
-   "Ajay Mitchell",
    "Keegan Murray",
+   "Ajay Mitchell",
    "P.J. Washington",
    "Aaron Wiggins",
-   "Draymond Green",
    "Alex Caruso",
    "Keaton Wagler",
+   "Naji Marshall",
    "Keldon Johnson",
    "De'Anthony Melton",
    "Shaedon Sharpe",
@@ -397,6 +398,7 @@
    "Landry Shamet",
    "Nolan Traore",
    "Joan Beringer",
+   "Jamison Battle",
    "Trevon Brazile",
    "Jaylon Tyson",
    "Bradley Beal",
@@ -405,25 +407,14 @@
    "GG Jackson",
    "Miles McBride",
    "Ben Simmons",
-   "Goga Bitadze",
    "Justin Champagnie",
+   "Goga Bitadze",
+   "Nate Ament",
    "Patrick Williams"
   ],
   "DTD": [
-   "Stephen Curry",
-   "Cedric Coward",
-   "Jakob Poeltl",
-   "Miles Bridges",
-   "Ivica Zubac",
-   "Neemias Queta",
-   "Kelly Oubre Jr.",
-   "Bones Hyland",
-   "Charles Bassey",
-   "T.J. McConnell",
-   "Naji Marshall",
-   "Jaylen Wells",
-   "Jamison Battle",
-   "Nate Ament"
+   "Grayson Allen",
+   "Coby White"
   ]
  }
 }
