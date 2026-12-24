@@ -10,10 +10,10 @@
   "Ryan Rollins"
  ],
  "base": {
-  "wk": 7.75,
-  "champ": 0.3196,
-  "p1": 0.2061,
-  "epct": 0.5477
+  "wk": 7.841,
+  "champ": 0.309,
+  "p1": 0.1599,
+  "epct": 0.5454
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -40,15 +40,15 @@
    "add": "Cameron Johnson",
    "addEspnId": 3138196,
    "addOwner": "FA",
-   "drop": "Ryan Rollins",
+   "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.075,
-   "titleGain": 0.0221,
-   "p1Gain": 0.0284,
-   "epctGain": 0.0035,
+   "weekGain": 0.046,
+   "titleGain": 0.0207,
+   "p1Gain": 0.0169,
+   "epctGain": 0.002,
    "addTeam": "DEN",
    "addPos": "SF,PF",
-   "dropValue": -3.96,
+   "dropValue": -3.43,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -59,23 +59,23 @@
     "g": 25,
     "min": 27.5
    },
-   "firstProposedAt": "2026-12-24T04:45:44.057Z"
+   "firstProposedAt": "2026-12-24T21:46:07.743Z"
   },
   {
    "n": 2,
    "kind": "add/drop",
-   "add": "Klay Thompson",
-   "addEspnId": 6475,
+   "add": "Obi Toppin",
+   "addEspnId": 4278355,
    "addOwner": "FA",
-   "drop": "Norman Powell",
+   "drop": "Collin Murray-Boyles",
    "ir": null,
-   "weekGain": 0.07,
-   "titleGain": 0.0215,
-   "p1Gain": 0.0223,
-   "epctGain": 0.003,
-   "addTeam": "MIA",
-   "addPos": "SG,SF",
-   "dropValue": -3.43,
+   "weekGain": 0.063,
+   "titleGain": 0.0188,
+   "p1Gain": 0.0247,
+   "epctGain": 0.0031,
+   "addTeam": "IND",
+   "addPos": "PF",
+   "dropValue": -4.24,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -83,10 +83,10 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 29,
-    "min": 24.8
+    "g": 27,
+    "min": 20.3
    },
-   "firstProposedAt": "2026-12-24T10:46:00.425Z"
+   "firstProposedAt": "2026-12-24T21:46:07.743Z"
   },
   {
    "n": 3,
@@ -96,10 +96,10 @@
    "addOwner": "FA",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "weekGain": 0.063,
-   "titleGain": 0.0144,
-   "p1Gain": 0.0239,
-   "epctGain": 0.0025,
+   "weekGain": 0.047,
+   "titleGain": 0.0176,
+   "p1Gain": 0.0135,
+   "epctGain": 0.0007,
    "addTeam": "ORL",
    "addPos": "SF,PF",
    "dropValue": -5.44,
@@ -119,45 +119,45 @@
  "screened": [
   {
    "add": "Cameron Johnson",
-   "drop": "Ryan Rollins",
-   "ir": null,
-   "wk": 0.075,
-   "title": 0.0221
-  },
-  {
-   "add": "Klay Thompson",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.07,
-   "title": 0.0215
+   "wk": 0.046,
+   "title": 0.0207
+  },
+  {
+   "add": "Obi Toppin",
+   "drop": "Collin Murray-Boyles",
+   "ir": null,
+   "wk": 0.063,
+   "title": 0.0188
   },
   {
    "add": "Tristan da Silva",
    "drop": "Jaren Jackson Jr.",
    "ir": null,
-   "wk": 0.063,
-   "title": 0.0144
+   "wk": 0.047,
+   "title": 0.0176
   },
   {
    "add": "Isaiah Joe",
-   "drop": "Collin Murray-Boyles",
+   "drop": "Ryan Rollins",
    "ir": null,
-   "wk": 0.094,
-   "title": 0.0108
+   "wk": 0.054,
+   "title": 0.0129
   },
   {
-   "add": "Obi Toppin",
+   "add": "Christian Braun",
    "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.042,
-   "title": 0.013
+   "wk": 0.039,
+   "title": 0.0122
   }
  ],
- "createdAt": "2026-12-24T10:46:00.425Z",
- "id": "20261224T1046",
+ "createdAt": "2026-12-24T21:46:07.743Z",
+ "id": "20261224T2146",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jaren Jackson Jr.|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Ryan Rollins|Shai Gilgeous-Alexander#Kyrie Irving|Tyler Herro",
  "newItems": [
-  2,
-  3
+  1,
+  2
  ]
 }
