@@ -1,26 +1,6 @@
 {
- "asOfET": "2026-12-23T23:45-05:00",
+ "asOfET": "2026-12-24T01:45-05:00",
  "days": {
-  "2026-12-22": [
-   {
-    "id": "401910169",
-    "start": "2026-12-23T00:00Z",
-    "name": "TOR @ WSH",
-    "state": "post"
-   },
-   {
-    "id": "401910170",
-    "start": "2026-12-23T01:00Z",
-    "name": "DET @ OKC",
-    "state": "post"
-   },
-   {
-    "id": "401910171",
-    "start": "2026-12-23T03:30Z",
-    "name": "DAL @ GS",
-    "state": "post"
-   }
-  ],
   "2026-12-23": [
    {
     "id": "401910172",
@@ -98,21 +78,22 @@
     "id": "401910184",
     "start": "2026-12-24T03:00Z",
     "name": "DEN @ LAL",
-    "state": "in"
+    "state": "post"
    },
    {
     "id": "401910185",
     "start": "2026-12-24T03:00Z",
     "name": "DAL @ SAC",
-    "state": "in"
+    "state": "post"
    },
    {
     "id": "401910186",
     "start": "2026-12-24T03:30Z",
     "name": "GS @ LAC",
-    "state": "in"
+    "state": "post"
    }
-  ]
+  ],
+  "2026-12-24": []
  },
  "source": "https://site.web.api.espn.com"
 }
