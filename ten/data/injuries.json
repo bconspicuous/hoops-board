@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24T15:49+09:00",
+ "asOf": "2026-12-24T19:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -597,7 +597,7 @@
    "status": "Day-To-Day",
    "date": "2026-12-24T05:47Z",
    "type": "day-to-day",
-   "returnDate": "2026-12-23",
+   "returnDate": "2026-12-25",
    "detail": "Bruise",
    "side": "Right",
    "injury": "Quadriceps",

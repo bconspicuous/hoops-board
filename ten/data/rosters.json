@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24T15:49+09:00",
+ "asOf": "2026-12-24T19:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -21,7 +21,7 @@
     "Day'Ron Sharpe",
     "Jaren Jackson Jr.",
     "Anthony Black",
-    "Klay Thompson"
+    "Josh Hart"
    ],
    "ir": [
     "Scottie Barnes"
@@ -34,8 +34,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 38,
-    "drops": 37,
+    "acquisitions": 39,
+    "drops": 38,
     "matchupAcquisitionTotals": {
      "1": 2,
      "2": 3,
@@ -45,7 +45,8 @@
      "6": 1,
      "7": 5,
      "8": 4,
-     "9": 5
+     "9": 5,
+     "10": 1
     },
     "misc": 0,
     "moveToActive": 338,
@@ -115,7 +116,6 @@
    "me": false,
    "players": [
     "Victor Wembanyama",
-    "Anthony Davis",
     "Austin Reaves",
     "Michael Porter Jr.",
     "Desmond Bane",
@@ -126,9 +126,12 @@
     "Cameron Boozer",
     "Daniss Jenkins",
     "Jalen Green",
-    "Aday Mara"
+    "Aday Mara",
+    "Neemias Queta"
    ],
-   "ir": [],
+   "ir": [
+    "Anthony Davis"
+   ],
    "record": {
     "wins": 58,
     "losses": 38,
@@ -205,7 +208,7 @@
      "10": 1
     },
     "misc": 0,
-    "moveToActive": 196,
+    "moveToActive": 197,
     "moveToIR": 20,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -256,7 +259,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 189,
+    "moveToActive": 190,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -308,7 +311,7 @@
      "9": 7
     },
     "misc": 0,
-    "moveToActive": 207,
+    "moveToActive": 209,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -382,13 +385,13 @@
     "Jonathan Kuminga",
     "RJ Barrett",
     "Tari Eason",
+    "Chet Holmgren",
     "Payton Pritchard",
     "Collin Murray-Boyles",
-    "Ace Bailey",
-    "Kyrie Irving"
+    "Ace Bailey"
    ],
    "ir": [
-    "Chet Holmgren"
+    "Kyrie Irving"
    ],
    "record": {
     "wins": 37,
@@ -413,8 +416,8 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 219,
-    "moveToIR": 16,
+    "moveToActive": 223,
+    "moveToIR": 17,
     "paid": 0.0,
     "teamCharges": 0.0,
     "trades": 5
@@ -463,7 +466,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 171,
+    "moveToActive": 172,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -487,8 +490,8 @@
     "Tyler Herro",
     "Dylan Harper",
     "Collin Gillespie",
-    "De'Andre Hunter",
-    "John Collins"
+    "John Collins",
+    "Mitchell Robinson"
    ],
    "ir": [
     "Caleb Wilson"
@@ -514,7 +517,7 @@
      "10": 3
     },
     "misc": 0,
-    "moveToActive": 165,
+    "moveToActive": 166,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -594,8 +597,7 @@
    "Patrick Williams",
    "Jordan Clarkson",
    "Vit Krejci",
-   "Moses Moody",
-   "Karlo Matkovic"
+   "Moses Moody"
   ],
   "DTD": [
    "Coby White",
