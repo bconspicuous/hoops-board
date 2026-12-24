@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24T23:28+09:00",
+ "asOf": "2026-12-25T06:45+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -91,15 +91,15 @@
    "player": "Amari Williams",
    "team": "BOS",
    "status": "Out",
-   "date": "2026-12-23T16:32Z",
+   "date": "2026-12-24T20:15Z",
    "type": "out",
-   "returnDate": "2026-12-25",
+   "returnDate": "2026-12-28",
    "detail": "Surgery",
    "side": null,
    "injury": "Teeth",
    "fantasyStatus": "OUT",
-   "short": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
-   "long": "Williams has appeared in just one game for Boston this season while spending most of his time in the G League. His absence should have minimal impact on the Celtics' frontcourt rotation."
+   "short": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
+   "long": "Williams is set to miss another contest following a dental procedure, but his absence should have little effect on Boston's rotation. The center has appeared in just one game for the Celtics this season while spending most of his time in the G League."
   },
   {
    "player": "Nolan Traore",
@@ -363,7 +363,7 @@
    "detail": "Sprain",
    "side": "Right",
    "injury": "Thumb",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
    "long": "This will be Brazile's third straight game on the sidelines. His next chance to play will come Friday against the Warriors."
   },
@@ -419,7 +419,7 @@
    "detail": "Soreness",
    "side": "Left",
    "injury": "Knee",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
    "long": "Melton will now miss his fifth consecutive game. His next chance to play comes Friday, when the Warriors face the Nuggets."
   },
@@ -534,6 +534,20 @@
    "fantasyStatus": "OUT",
    "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
    "long": "Sheppard required a full repair and is without a definitive timetable for a return to action. With Tyrese Haliburton (hamstring) expected to miss at least two weeks, Quenton Jackson figures to see a significant uptick in playing time. Two-way player Braden Smith could also see increased action with the parent club."
+  },
+  {
+   "player": "Darius Garland",
+   "team": "LAC",
+   "status": "Day-To-Day",
+   "date": "2026-12-24T15:59Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-26",
+   "detail": "Not Specified",
+   "side": null,
+   "injury": "Ankle",
+   "fantasyStatus": "GTD",
+   "short": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
+   "long": "Garland played eight minutes prior to exiting and ultimately missed the rest of the contest, finishing with two points, two assists and two steals. Farbod Esnaashari of SI.com postgame that head coach Ty Lue said he's not sure how long Garland will be out for, but that \"we'll see going forward\". He should be considered questionable at best to for Saturday's home tilt versus Memphis. If Garland is sidelined, Jalen Pickett and Kobe Sanders would likely see a boost in playing time."
   },
   {
    "player": "Keaton Wagler",
@@ -760,46 +774,32 @@
    "long": "Turner's absence should open additional frontcourt opportunities for Kel'el Ware, who delivered a career-best performance Saturday. Ware is the leading candidate for an expanded role, while Pete Nance and Ousmane Dieng could also benefit from the available minutes."
   },
   {
-   "player": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "status": "Out",
-   "date": "2026-12-23T17:14Z",
-   "type": "out",
-   "returnDate": "2026-12-25",
-   "detail": "Bruise",
-   "side": "Left",
-   "injury": "Wrist",
-   "fantasyStatus": "OUT",
-   "short": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
-   "long": "Shannon returned from a five-game absence Monday, scoring 16 points in 24 minutes against Phoenix. With Anthony Edwards (knee) also sidelined and Bones Hyland (ankle) questionable, Ayo Dosunmu and Zyon Pullin could see expanded roles."
-  },
-  {
    "player": "Anthony Edwards",
    "team": "MIN",
    "status": "Out",
-   "date": "2026-12-20T22:56Z",
+   "date": "2026-12-24T19:06Z",
    "type": "out",
-   "returnDate": "2026-12-28",
+   "returnDate": "2027-01-18",
    "detail": "Surgery",
    "side": "Right",
    "injury": "Knee",
    "fantasyStatus": "OUT",
-   "short": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
-   "long": "Edwards underwent arthroscopic right knee surgery in late October and remains without a firm timetable to return. The superstar guard can be considered week-to-week until the Timberwolves offer an update on his progress."
+   "short": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
+   "long": "Minnesota has been without its franchise cornerstone since late October, but a rough timetable for his return has come to light. Edwards has begun on-court workouts, putting him on track to get back onto the floor at some point in the next several weeks. Until Edwards is ready to come back from knee surgery, more pressure will continue to fall on Ayo Dosunmu and Bones Hyland in the backcourt."
   },
   {
-   "player": "Donte DiVincenzo",
+   "player": "Terrence Shannon Jr.",
    "team": "MIN",
-   "status": "Out",
-   "date": "2026-12-20T18:24Z",
-   "type": "out",
-   "returnDate": "2027-01-03",
-   "detail": "Surgery",
-   "side": "Right",
-   "injury": "Achilles",
-   "fantasyStatus": "OUT",
-   "short": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-   "long": "DiVincenzo was cleared for team basketball activities in late November. He is targeting a return near the start of 2027 and appears to be trending in the right direction. The veteran guard will likely face heavy restrictions upon his return, though his presence could eat into the minutes of Terrence Shannon and Bones Hyland."
+   "status": "Day-To-Day",
+   "date": "2026-12-24T18:39Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-25",
+   "detail": "Bruise",
+   "side": "Left",
+   "injury": "Wrist",
+   "fantasyStatus": "GTD",
+   "short": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
+   "long": "Shannon returned from a five-game absence Monday, scoring 16 points in 24 minutes against Phoenix. With Anthony Edwards (knee) also sidelined and Bones Hyland (ankle) questionable, Ayo Dosunmu and Zyon Pullin could see expanded roles."
   },
   {
    "player": "Joan Beringer",
@@ -867,7 +867,7 @@
    "detail": null,
    "side": "Left",
    "injury": "Groin",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "McBride (groin) won't play in Wednesday's game against the Jazz.",
    "long": "McBride will miss his sixth straight game due to a groin injury, and his next opportunity to return to the court will arrive at home against the Spurs on Christmas. Jose Alvarado and Tyler Kolek will continue to split additional playmaking duties, especially if Jalen Brunson (wrist) is forced to miss his second consecutive outing."
   },
@@ -881,7 +881,7 @@
    "detail": null,
    "side": "Right",
    "injury": "Calf",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
    "long": "Shamet will miss his third consecutive outing due to a right calf strain, and his next chance to suit up will arrive against the Spurs on Christmas. Jose Alvarado, Pacome Dadiet and Dalton Knecht should continue to see a bump in minutes while Shamet is on the shelf."
   },
@@ -905,7 +905,7 @@
    "status": "Out",
    "date": "2026-12-16T23:48Z",
    "type": "out",
-   "returnDate": "2026-12-25",
+   "returnDate": "2026-12-27",
    "detail": "Plantar Fasciitis",
    "side": "Right",
    "injury": "Foot",
@@ -933,7 +933,7 @@
    "status": "Out",
    "date": "2026-12-23T19:33Z",
    "type": "out",
-   "returnDate": "2026-12-25",
+   "returnDate": "2026-12-27",
    "detail": "Sprain",
    "side": "Left",
    "injury": "Ankle",
@@ -1112,14 +1112,14 @@
   {
    "player": "LeBron James",
    "team": "PHI",
-   "status": "Out",
-   "date": "2026-12-22T22:14Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-24T18:41Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-25",
    "detail": null,
    "side": null,
    "injury": "Back",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "James (back) won't play in Wednesday's game against the Rockets.",
    "long": "James has appeared in six consecutive outings, most recently a 107-96 loss to Charlotte on Monday, but he's set to miss his seventh game of the season due to lower back/sciatica management. With Joel Embiid (ankle) also sidelined versus Houston, Dominick Barlow, Dean Wade and Jabari Walker should all receive additional minutes. James should be ready and available for his first visit to LA to face his former Lakers squad on Christmas Day."
   },
