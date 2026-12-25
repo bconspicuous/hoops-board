@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26T04:02+09:00",
+ "asOf": "2026-12-26T06:45+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -352,6 +352,20 @@
    "fantasyStatus": "OUT",
    "short": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
    "long": "After being diagnosed with a left finger sprain, Washington could be sidelined for as many as 10 days. With the 28-year-old in line to sit out at least Dallas' next five games, the likes of Caleb Martin, Zaccharie Risacher and Naji Marshall should all compete for streaming attention in fantasy leagues."
+  },
+  {
+   "player": "Rui Hachimura",
+   "team": "DEN",
+   "status": "Out",
+   "date": "2026-12-25T20:34Z",
+   "type": "out",
+   "returnDate": "2026-12-27",
+   "detail": null,
+   "side": null,
+   "injury": "Illness",
+   "fantasyStatus": "OUT",
+   "short": "Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
+   "long": "Hachimura popped up on Friday's injury report due to an illness, which is severe enough for him to not play against Golden State. Derrick Jones figures to enter the Nuggets' starting five in the absence of Hachimura, whose next chance to play is Sunday against the Pacers."
   },
   {
    "player": "Spencer Jones",
@@ -830,6 +844,20 @@
    "long": "Turner's absence should open additional frontcourt opportunities for Kel'el Ware, who delivered a career-best performance Saturday. Ware is the leading candidate for an expanded role, while Pete Nance and Ousmane Dieng could also benefit from the available minutes."
   },
   {
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "status": "Out",
+   "date": "2026-12-25T19:20Z",
+   "type": "out",
+   "returnDate": "2026-12-27",
+   "detail": null,
+   "side": null,
+   "injury": "Foot",
+   "fantasyStatus": "OUT",
+   "short": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
+   "long": "Kuminga will miss his first game since Nov. 17 as Minnesota manages his right foot and heel injury. Trey Lyles and Jaden McDaniels could see expanded roles. Kuminga's next opportunity to play will come Sunday against Brooklyn."
+  },
+  {
    "player": "Donte DiVincenzo",
    "team": "MIN",
    "status": "Out",
@@ -884,20 +912,6 @@
    "fantasyStatus": "OUT",
    "short": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
    "long": "Beringer will miss his fifth consecutive contest due to a left knee posterior capsule sprain. Minnesota announced Dec. 16 that the young big man would be re-evaluated in 7-10 days, so an update on his health is likely to come ahead of his next opportunity to suit up Sunday at Golden State. On the year, Beringer is averaging 5.3 points, 6.2 rebounds and 1.4 blocks in 17.5 minutes across 25 appearances (two starts)."
-  },
-  {
-   "player": "Jonathan Kuminga",
-   "team": "MIN",
-   "status": "Day-To-Day",
-   "date": "2026-12-24T23:06Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-25",
-   "detail": null,
-   "side": null,
-   "injury": "Foot",
-   "fantasyStatus": "GTD",
-   "short": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
-   "long": "Kumina has dealt with the issue previously but hasn't sat out since Nov. 17 against Portland. If he's unable to go Friday, Trey Lyles would be worth streaming in most fantasy leagues and Cody Williams in deeper setups."
   },
   {
    "player": "Anthony Edwards",
@@ -1194,34 +1208,6 @@
    "long": "Embiid will miss his third consecutive contest due to a left ankle sprain and bone bruise and is expected to be re-evaluated around Dec. 27. Adem Bona (hamstring) should continue filling in as Philadelphia's starting center if available."
   },
   {
-   "player": "Adem Bona",
-   "team": "PHI",
-   "status": "Day-To-Day",
-   "date": "2026-12-25T01:23Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-25",
-   "detail": "Soreness",
-   "side": "Right",
-   "injury": "Hamstring",
-   "fantasyStatus": "GTD",
-   "short": "Bona (hamstring) is probable for Friday's game against the Lakers.",
-   "long": "Bona is dealing with right hamstring soreness, though a probable tag suggests he's likely to be available Christmas Day. Over his past 10 games (three starts), the big man is averaging 4.4 points and 4.8 rebounds in 16.0 minutes per tilt. Provided he's cleared to play, Bona is in line to make his third consecutive start in place of the injured Joel Embiid (ankle)."
-  },
-  {
-   "player": "LeBron James",
-   "team": "PHI",
-   "status": "Day-To-Day",
-   "date": "2026-12-25T01:07Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-25",
-   "detail": null,
-   "side": null,
-   "injury": "Back",
-   "fantasyStatus": "GTD",
-   "short": "James (back) is probable for Friday's game against the Lakers.",
-   "long": "James sat out Wednesday's loss to the Rockets to manage his ongoing lower-back and sciatica issues, but the 41-year-old is likely to return to action Christmas Day. Through 23 games in his first season with the 76ers, the superstar forward is averaging 17.8 points, 6.5 assists, 6.4 rebounds and 1.0 steals in 32.9 minutes per tilt. Dean Wade figures to revert to a reserve role should James be cleared to play."
-  },
-  {
    "player": "Ariel Hukporti",
    "team": "PHI",
    "status": "Out",
@@ -1388,20 +1374,6 @@
    "fantasyStatus": "OFS",
    "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "long": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA."
-  },
-  {
-   "player": "Victor Wembanyama",
-   "team": "SA",
-   "status": "Day-To-Day",
-   "date": "2026-12-25T18:56Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-25",
-   "detail": null,
-   "side": "Left",
-   "injury": "Ankle",
-   "fantasyStatus": "GTD",
-   "short": "Wembanyama racked up 25 points (7-19 FG, 1-5 3Pt, 10-13 FT), 16 rebounds, two blocks and two steals over 34 minutes during Wednesday's 94-90 victory over the Nets.",
-   "long": "This was Wembanyama's seventh straight double-double and his 24th of the season. It was also just the second time this year that he's shot in the 30s from the floor, and the first time he's failed to deliver any dimes. Still, the Spurs were able to pull out the win, improving their road record to 14-2."
   },
   {
    "player": "Maliq Brown",
