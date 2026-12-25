@@ -10,10 +10,10 @@
   "Ryan Rollins"
  ],
  "base": {
-  "wk": 7.749,
-  "champ": 0.3044,
-  "p1": 0.1643,
-  "epct": 0.5449
+  "wk": 7.733,
+  "champ": 0.2947,
+  "p1": 0.1815,
+  "epct": 0.5458
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -37,45 +37,18 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Cameron Johnson",
-   "addEspnId": 3138196,
-   "addOwner": "FA",
-   "drop": "Collin Murray-Boyles",
-   "ir": null,
-   "weekGain": 0.092,
-   "titleGain": 0.0177,
-   "p1Gain": 0.0318,
-   "epctGain": 0.0036,
-   "addTeam": "DEN",
-   "addPos": "SF,PF",
-   "dropValue": -4.24,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 25,
-    "min": 27.5
-   },
-   "firstProposedAt": "2026-12-25T10:46:04.378Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
    "add": "Tristan da Silva",
    "addEspnId": 4702382,
    "addOwner": "FA",
    "drop": "Ryan Rollins",
    "ir": null,
-   "weekGain": 0.079,
-   "titleGain": 0.0131,
-   "p1Gain": 0.026,
-   "epctGain": 0.002,
+   "weekGain": 0.075,
+   "titleGain": 0.0192,
+   "p1Gain": 0.0114,
+   "epctGain": 0.0014,
    "addTeam": "ORL",
    "addPos": "SF,PF",
-   "dropValue": -3.96,
+   "dropValue": -3.97,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -89,20 +62,20 @@
    "firstProposedAt": "2026-12-25T10:46:04.378Z"
   },
   {
-   "n": 3,
+   "n": 2,
    "kind": "add/drop",
-   "add": "Julian Champagnie",
-   "addEspnId": 4592479,
+   "add": "Isaiah Joe",
+   "addEspnId": 4395702,
    "addOwner": "FA",
-   "drop": "Norman Powell",
+   "drop": "Collin Murray-Boyles",
    "ir": null,
-   "weekGain": 0.055,
-   "titleGain": 0.0096,
-   "p1Gain": 0.0033,
-   "epctGain": 0.0011,
-   "addTeam": "SAS",
-   "addPos": "SF,PF",
-   "dropValue": -3.43,
+   "weekGain": 0.091,
+   "titleGain": 0.0074,
+   "p1Gain": 0.0203,
+   "epctGain": 0.0025,
+   "addTeam": "DET",
+   "addPos": "SG",
+   "dropValue": -4.24,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -110,54 +83,80 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 32,
-    "min": 28.6
+    "g": 19,
+    "min": 26.3
    },
-   "firstProposedAt": "2026-12-25T10:46:04.378Z"
+   "firstProposedAt": "2026-12-25T21:45:53.936Z"
+  },
+  {
+   "n": 3,
+   "kind": "add/drop",
+   "add": "Christian Braun",
+   "addEspnId": 4431767,
+   "addOwner": "FA",
+   "drop": "Jalen Suggs",
+   "ir": null,
+   "weekGain": 0.035,
+   "titleGain": 0.0112,
+   "p1Gain": 0.0201,
+   "epctGain": 0.0025,
+   "addTeam": "DEN",
+   "addPos": "SG,SF",
+   "dropValue": -3.65,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 27,
+    "min": 31.9
+   },
+   "firstProposedAt": "2026-12-25T21:45:53.936Z"
   }
  ],
  "screened": [
   {
-   "add": "Cameron Johnson",
-   "drop": "Collin Murray-Boyles",
-   "ir": null,
-   "wk": 0.092,
-   "title": 0.0177
-  },
-  {
    "add": "Tristan da Silva",
    "drop": "Ryan Rollins",
    "ir": null,
-   "wk": 0.079,
-   "title": 0.0131
+   "wk": 0.075,
+   "title": 0.0192
   },
   {
-   "add": "Julian Champagnie",
-   "drop": "Norman Powell",
+   "add": "Isaiah Joe",
+   "drop": "Collin Murray-Boyles",
    "ir": null,
-   "wk": 0.055,
-   "title": 0.0096
+   "wk": 0.091,
+   "title": 0.0074
   },
   {
    "add": "Christian Braun",
    "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.039,
-   "title": 0.0106
+   "wk": 0.035,
+   "title": 0.0112
   },
   {
-   "add": "Isaiah Joe",
+   "add": "Cameron Johnson",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.101,
-   "title": -0.0041
+   "wk": 0.083,
+   "title": 0.003
+  },
+  {
+   "add": "Julian Champagnie",
+   "drop": "Norman Powell",
+   "ir": null,
+   "wk": 0.059,
+   "title": -0.0035
   }
  ],
- "createdAt": "2026-12-25T10:46:04.378Z",
- "id": "20261225T1046",
+ "createdAt": "2026-12-25T21:45:53.936Z",
+ "id": "20261225T2145",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Karl-Anthony Towns|Klay Thompson|Michael Porter Jr.|Norman Powell|OG Anunoby|Ryan Rollins|Shai Gilgeous-Alexander#Kyrie Irving|Tyler Herro",
  "newItems": [
-  1,
   2,
   3
  ]
