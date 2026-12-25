@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-25T13:45+09:00",
+ "asOf": "2026-12-25T16:07+09:00",
  "me": {
   "abbr": "GTD",
   "name": "Garak Twindragons",
@@ -45,8 +45,8 @@
    "opp": "JYP",
    "oppName": "PaloAlto Wenoja",
    "record": "2-8-1",
-   "win": 0.0009832222614333452,
-   "lose": 0.9980725391059906,
+   "win": 0.0009832602536314916,
+   "lose": 0.9980724733878865,
    "cats": {
     "FG": 34,
     "FT": 8,
@@ -61,7 +61,7 @@
     "TW": 35
    }
   },
-  "remDays": 4,
+  "remDays": 3,
   "base": {
    "e": 2.261756904194888,
    "win": 0.0010189692767428138,
@@ -420,7 +420,7 @@
    "champ": 0.191,
    "avgRank": 2.5628,
    "p4v2": 0.9234,
-   "Wv2": 134.4369,
+   "Wv2": 134.4372,
    "projRank": 2,
    "curRank": 1
   },
@@ -438,7 +438,7 @@
    "champ": 0.1611,
    "avgRank": 3.1819,
    "p4v2": 0.8376,
-   "Wv2": 129.5729,
+   "Wv2": 129.5728,
    "projRank": 3,
    "curRank": 3
   },
@@ -456,7 +456,7 @@
    "champ": 0.0723,
    "avgRank": 4.4965,
    "p4v2": 0.5202,
-   "Wv2": 123.5109,
+   "Wv2": 123.5108,
    "projRank": 4,
    "curRank": 5
   },
@@ -474,7 +474,7 @@
    "champ": 0.0618,
    "avgRank": 4.6847,
    "p4v2": 0.4907,
-   "Wv2": 120.8305,
+   "Wv2": 120.8306,
    "projRank": 5,
    "curRank": 4
   },
@@ -546,7 +546,7 @@
    "champ": 0.0007,
    "avgRank": 8.59,
    "p4v2": 0.0061,
-   "Wv2": 101.3615,
+   "Wv2": 101.3614,
    "projRank": 9,
    "curRank": 10
   },
@@ -739,29 +739,6 @@
    }
   ],
   "days": [
-   {
-    "date": "2026-12-24",
-    "n": 0,
-    "start": [],
-    "bench": [],
-    "out": [],
-    "idle": [
-     "Ivica Zubac",
-     "Andrew Nembhard",
-     "Paul George",
-     "Joel Embiid",
-     "Isaiah Hartenstein",
-     "Matas Buzelis",
-     "Jonathan Kuminga",
-     "RJ Barrett",
-     "Tari Eason",
-     "Chet Holmgren",
-     "Payton Pritchard",
-     "Collin Murray-Boyles",
-     "Ace Bailey",
-     "Kyrie Irving"
-    ]
-   },
    {
     "date": "2026-12-25",
     "n": 4,
