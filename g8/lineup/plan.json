@@ -1,34 +1,92 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "week": 10,
- "status": "no-games",
- "roster": [
+ "opp": "Songpa Park Kezhang",
+ "status": "nochange",
+ "playing": 5,
+ "starters": [
+  "Shai Gilgeous-Alexander",
+  "Karl-Anthony Towns",
+  "Austin Reaves",
+  "OG Anunoby",
+  "Klay Thompson"
+ ],
+ "bench": [],
+ "dtd": [],
+ "expected": {
+  "best": 7.755,
+  "current": 7.755,
+  "gain": 0,
+  "pcBest": {
+   "FG": 0.233,
+   "FT": 0.803,
+   "TPM": 0.803,
+   "REB": 0.998,
+   "AST": 0.974,
+   "STL": 0.965,
+   "BLK": 0.995,
+   "TO": 0,
+   "DD": 0.983,
+   "PTS": 0.999,
+   "PF": 0
+  },
+  "pcCurrent": {
+   "FG": 0.233,
+   "FT": 0.803,
+   "TPM": 0.803,
+   "REB": 0.998,
+   "AST": 0.974,
+   "STL": 0.965,
+   "BLK": 0.995,
+   "TO": 0,
+   "DD": 0.983,
+   "PTS": 0.999,
+   "PF": 0
+  }
+ },
+ "alternatives": [],
+ "currentBench": [],
+ "sameStarters": true,
+ "moves": [],
+ "slots": [
   {
    "name": "Shai Gilgeous-Alexander",
    "slot": "PG"
+  },
+  {
+   "name": "Austin Reaves",
+   "slot": "SG"
+  },
+  {
+   "name": "Klay Thompson",
+   "slot": "SF"
+  },
+  {
+   "name": "OG Anunoby",
+   "slot": "PF"
   },
   {
    "name": "Karl-Anthony Towns",
    "slot": "C"
   },
   {
-   "name": "Anthony Davis",
-   "slot": "PF"
-  },
-  {
    "name": "James Harden",
-   "slot": "SG"
-  },
-  {
-   "name": "Austin Reaves",
    "slot": "G"
   },
   {
+   "name": "Anthony Davis",
+   "slot": "F"
+  },
+  {
    "name": "Michael Porter Jr.",
-   "slot": "SF"
+   "slot": "UTIL"
   },
   {
    "name": "AJ Dybantsa",
+   "slot": "UTIL"
+  },
+  {
+   "name": "Collin Murray-Boyles",
    "slot": "UTIL"
   },
   {
@@ -36,26 +94,14 @@
    "slot": "BE"
   },
   {
-   "name": "OG Anunoby",
-   "slot": "F"
-  },
-  {
-   "name": "Jaren Jackson Jr.",
-   "slot": "BE"
-  },
-  {
    "name": "Jalen Suggs",
    "slot": "BE"
   },
   {
-   "name": "Collin Murray-Boyles",
-   "slot": "UTIL"
-  },
-  {
    "name": "Ryan Rollins",
-   "slot": "UTIL"
+   "slot": "BE"
   }
  ],
- "id": "2026-12-24T2146Z",
- "createdAt": "2026-12-24T21:46:13.586Z"
+ "id": "2026-12-25T1046Z",
+ "createdAt": "2026-12-25T10:46:09.159Z"
 }
