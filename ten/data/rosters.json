@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-25T16:07+09:00",
+ "asOf": "2026-12-25T19:45+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -49,7 +49,7 @@
      "10": 1
     },
     "misc": 0,
-    "moveToActive": 338,
+    "moveToActive": 339,
     "moveToIR": 10,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -155,7 +155,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 305,
+    "moveToActive": 306,
     "moveToIR": 10,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -259,7 +259,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 190,
+    "moveToActive": 191,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -363,7 +363,7 @@
      "9": 3
     },
     "misc": 0,
-    "moveToActive": 195,
+    "moveToActive": 196,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -416,7 +416,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 223,
+    "moveToActive": 225,
     "moveToIR": 17,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -466,7 +466,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 172,
+    "moveToActive": 174,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -517,7 +517,7 @@
      "10": 3
     },
     "misc": 0,
-    "moveToActive": 166,
+    "moveToActive": 167,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,

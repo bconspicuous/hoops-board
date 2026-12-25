@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-25T16:08+09:00",
- "scoringPeriodId": 66,
+ "asOf": "2026-12-25T19:45+09:00",
+ "scoringPeriodId": 67,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -921,74 +921,9 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "5074f4d9-a0d0-4e4a-aa08-66b00eb2d4e4",
-   "team": "IYH",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-18 08:59 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Caleb Martin",
-     "from": "FA",
-     "to": "IYH"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "340419fb-33d8-4ca0-8ead-83cc8d42347f",
-   "team": "KOO",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-18 07:06 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Braden Smith",
-     "from": "FA",
-     "to": "KOO"
-    },
-    {
-     "type": "DROP",
-     "player": "Julian Champagnie",
-     "from": "KOO",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
- "onWaivers": [
-  {
-   "id": 6475,
-   "name": "Klay Thompson",
-   "pro": "MIA",
-   "waiverClears": "2026-12-25 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "IYH",
-    "at": "2026-12-24 17:42 KST"
-   }
-  },
-  {
-   "id": 4065732,
-   "name": "De'Andre Hunter",
-   "pro": "SAC",
-   "waiverClears": "2026-12-25 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "KWNG",
-    "at": "2026-12-24 14:31 KST"
-   }
-  }
- ],
+ "onWaivers": [],
  "responseKeys": [
   "draftDetail",
   "gameId",
