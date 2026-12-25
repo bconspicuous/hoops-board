@@ -1,99 +1,39 @@
 {
- "asOfET": "2026-12-24T23:45-05:00",
+ "asOfET": "2026-12-25T02:00-05:00",
  "days": {
-  "2026-12-23": [
+  "2026-12-24": [],
+  "2026-12-25": [
    {
-    "id": "401910172",
-    "start": "2026-12-24T00:00Z",
-    "name": "DET @ ATL",
-    "state": "post"
+    "id": "401909097",
+    "start": "2026-12-25T17:00Z",
+    "name": "SA @ NY",
+    "state": "pre"
    },
    {
-    "id": "401910173",
-    "start": "2026-12-24T00:00Z",
-    "name": "CHA @ ORL",
-    "state": "post"
+    "id": "401909098",
+    "start": "2026-12-25T19:30Z",
+    "name": "MIA @ BOS",
+    "state": "pre"
    },
    {
-    "id": "401910174",
-    "start": "2026-12-24T00:00Z",
-    "name": "CLE @ WSH",
-    "state": "post"
+    "id": "401909099",
+    "start": "2026-12-25T22:00Z",
+    "name": "PHI @ LAL",
+    "state": "pre"
    },
    {
-    "id": "401910175",
-    "start": "2026-12-24T00:30Z",
-    "name": "POR @ BOS",
-    "state": "post"
+    "id": "401909100",
+    "start": "2026-12-26T01:00Z",
+    "name": "OKC @ MIN",
+    "state": "pre"
    },
    {
-    "id": "401910176",
-    "start": "2026-12-24T00:30Z",
-    "name": "SA @ BKN",
-    "state": "post"
-   },
-   {
-    "id": "401910177",
-    "start": "2026-12-24T00:30Z",
-    "name": "CHI @ MIA",
-    "state": "post"
-   },
-   {
-    "id": "401910178",
-    "start": "2026-12-24T00:30Z",
-    "name": "UTAH @ NY",
-    "state": "post"
-   },
-   {
-    "id": "401910179",
-    "start": "2026-12-24T00:30Z",
-    "name": "HOU @ PHI",
-    "state": "post"
-   },
-   {
-    "id": "401910180",
-    "start": "2026-12-24T01:00Z",
-    "name": "TOR @ MEM",
-    "state": "post"
-   },
-   {
-    "id": "401910181",
-    "start": "2026-12-24T01:00Z",
-    "name": "MIN @ MIL",
-    "state": "post"
-   },
-   {
-    "id": "401910182",
-    "start": "2026-12-24T01:00Z",
-    "name": "OKC @ NO",
-    "state": "post"
-   },
-   {
-    "id": "401910183",
-    "start": "2026-12-24T02:00Z",
-    "name": "IND @ PHX",
-    "state": "post"
-   },
-   {
-    "id": "401910184",
-    "start": "2026-12-24T03:00Z",
-    "name": "DEN @ LAL",
-    "state": "post"
-   },
-   {
-    "id": "401910185",
-    "start": "2026-12-24T03:00Z",
-    "name": "DAL @ SAC",
-    "state": "post"
-   },
-   {
-    "id": "401910186",
-    "start": "2026-12-24T03:30Z",
-    "name": "GS @ LAC",
-    "state": "post"
+    "id": "401909101",
+    "start": "2026-12-26T03:30Z",
+    "name": "DEN @ GS",
+    "state": "pre"
    }
-  ],
-  "2026-12-24": []
+  ]
  },
  "source": "https://site.web.api.espn.com"
 }
