@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-27T06:44+09:00",
+ "asOf": "2026-12-27T07:26+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -177,7 +177,6 @@
   "Myles Turner": "O",
   "Anthony Davis": "O",
   "Kyrie Irving": "O",
-  "Tyler Herro": "O",
   "Scottie Barnes": "O",
   "Chet Holmgren": "O",
   "Franz Wagner": "O",
@@ -225,6 +224,7 @@
   "Trevon Brazile": "O",
   "Jaylon Tyson": "O",
   "Bradley Beal": "O",
+  "Ousmane Dieng": "O",
   "Jaylin Williams": "O",
   "Quenton Jackson": "O",
   "GG Jackson": "O",
@@ -236,12 +236,12 @@
   "Rui Hachimura": "DTD",
   "Jonathan Kuminga": "DTD",
   "Luka Doncic": "DTD",
+  "Kel'el Ware": "DTD",
   "Jabari Smith Jr.": "DTD",
   "Bones Hyland": "DTD",
   "Naji Marshall": "DTD",
   "Terrence Shannon Jr.": "DTD",
-  "Jamison Battle": "DTD",
-  "Nate Ament": "DTD"
+  "Jamison Battle": "DTD"
  },
  "unsigned": [
   "Chris Paul",
@@ -266,8 +266,8 @@
   "P.J. Washington": "2026-12-29",
   "Trevon Brazile": "2026-12-27",
   "DeMar DeRozan": "2027-01-02",
+  "Cade Cunningham": "2027-01-10",
   "Jalen Duren": "2026-12-27",
-  "Cade Cunningham": "2026-12-27",
   "De'Anthony Melton": "2026-12-27",
   "Jimmy Butler III": "2027-01-15",
   "Kristaps Porzingis": "2027-01-02",
@@ -278,8 +278,8 @@
   "Bradley Beal": "2026-12-31",
   "Ty Jerome": "2027-01-03",
   "GG Jackson": "2027-01-18",
-  "Tyler Herro": "2026-12-27",
-  "Jaime Jaquez Jr.": "2026-12-27",
+  "Ousmane Dieng": "2026-12-29",
+  "Jaime Jaquez Jr.": "2026-12-29",
   "Myles Turner": "2027-01-12",
   "Joan Beringer": "2026-12-27",
   "Anthony Edwards": "2027-01-18",
