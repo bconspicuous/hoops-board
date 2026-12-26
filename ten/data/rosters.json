@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26T19:44+09:00",
+ "asOf": "2026-12-26T22:49+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -74,7 +74,7 @@
     "Karl-Anthony Towns",
     "Scoot Henderson",
     "Mikel Brown Jr.",
-    "Pelle Larsson"
+    "Nikola Vucevic"
    ],
    "ir": [
     "Paolo Banchero"
@@ -87,8 +87,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 32,
-    "drops": 31,
+    "acquisitions": 33,
+    "drops": 32,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 3,
@@ -99,10 +99,10 @@
      "7": 3,
      "8": 3,
      "9": 2,
-     "10": 2
+     "10": 3
     },
     "misc": 0,
-    "moveToActive": 193,
+    "moveToActive": 197,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -382,13 +382,13 @@
     "Joel Embiid",
     "Isaiah Hartenstein",
     "Matas Buzelis",
-    "Jonathan Kuminga",
     "RJ Barrett",
     "Tari Eason",
     "Chet Holmgren",
     "Payton Pritchard",
     "Collin Murray-Boyles",
-    "Ace Bailey"
+    "Ace Bailey",
+    "Jrue Holiday"
    ],
    "ir": [
     "Kyrie Irving"
@@ -401,8 +401,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 41,
-    "drops": 40,
+    "acquisitions": 42,
+    "drops": 41,
     "matchupAcquisitionTotals": {
      "1": 4,
      "2": 6,
@@ -413,10 +413,10 @@
      "7": 3,
      "8": 7,
      "9": 4,
-     "10": 2
+     "10": 3
     },
     "misc": 0,
-    "moveToActive": 228,
+    "moveToActive": 229,
     "moveToIR": 17,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -599,8 +599,8 @@
    "Kyshawn George",
    "Grayson Allen",
    "Lauri Markkanen",
-   "Jonathan Kuminga",
    "Naji Marshall",
+   "Jonathan Kuminga",
    "Jusuf Nurkic",
    "Bones Hyland",
    "Terrence Shannon Jr.",
