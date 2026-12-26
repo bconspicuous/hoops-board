@@ -1,7 +1,7 @@
 {
- "planId": "20261226T0445",
+ "planId": "20261226T1045",
  "mode": "dry",
- "at": "2026-12-25T23:46-05:00",
+ "at": "2026-12-26T05:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,10 +11,10 @@
    ],
    "ok": true,
    "add": {
-    "name": "Cameron Johnson",
+    "name": "Tristan da Silva",
     "status": "FREEAGENT"
    },
-   "drop": "Norman Powell",
+   "drop": "Collin Murray-Boyles",
    "ir": null
   },
   {
@@ -25,15 +25,15 @@
    ],
    "ok": true,
    "add": {
-    "name": "Tristan da Silva",
+    "name": "Brice Sensabaugh",
     "status": "FREEAGENT"
    },
-   "drop": "Jalen Suggs",
+   "drop": "Mikel Brown Jr.",
    "ir": null
   }
  ],
  "ok": true,
- "scoringPeriodId": 67,
+ "scoringPeriodId": 68,
  "matchupPeriod": 10,
  "addsUsed": 5,
  "rosterMatchesPlan": true
