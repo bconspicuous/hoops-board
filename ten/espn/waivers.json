@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26T22:49+09:00",
+ "asOf": "2026-12-27T06:46+09:00",
  "scoringPeriodId": 68,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -40,7 +40,7 @@
    "team": "GGAM",
    "name": "Garibong CHaRdaddy",
    "rank": 4,
-   "acq": 32
+   "acq": 33
   },
   {
    "team": "SMS",
@@ -130,6 +130,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "a8e0c6db-506a-4132-8529-875a53094dda",
+   "team": "GGAM",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-27 01:52 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Kingston Flemings",
+     "from": "FA",
+     "to": "GGAM"
+    },
+    {
+     "type": "DROP",
+     "player": "Devin Vassell",
+     "from": "GGAM",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "102cb693-ae01-4210-a97c-abe33b3a111e",
    "team": "GTD",
@@ -876,6 +900,17 @@
    }
   },
   {
+   "id": 4395630,
+   "name": "Devin Vassell",
+   "pro": "SAS",
+   "waiverClears": "2026-12-28 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GGAM",
+    "at": "2026-12-27 01:52 KST"
+   }
+  },
+  {
    "id": 4351852,
    "name": "Mitchell Robinson",
    "pro": "BOS",
@@ -914,7 +949,6 @@
   "gameId",
   "id",
   "members",
-  "pendingTransactions",
   "scoringPeriodId",
   "seasonId",
   "segmentId",

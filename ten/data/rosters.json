@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26T22:49+09:00",
+ "asOf": "2026-12-27T06:45+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -174,13 +174,13 @@
     "Pascal Siakam",
     "Zion Williamson",
     "Darius Acuff Jr.",
-    "Devin Vassell",
     "Tristan da Silva",
     "Peyton Watson",
     "Ja Morant",
     "Duncan Robinson",
     "Wendell Carter Jr.",
-    "Grayson Allen"
+    "Grayson Allen",
+    "Kingston Flemings"
    ],
    "ir": [
     "Franz Wagner"
@@ -193,8 +193,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 32,
-    "drops": 31,
+    "acquisitions": 33,
+    "drops": 32,
     "matchupAcquisitionTotals": {
      "1": 6,
      "2": 2,
@@ -205,10 +205,10 @@
      "7": 3,
      "8": 1,
      "9": 1,
-     "10": 1
+     "10": 2
     },
     "misc": 0,
-    "moveToActive": 200,
+    "moveToActive": 201,
     "moveToIR": 20,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -533,10 +533,11 @@
    "Paolo Banchero",
    "Jakob Poeltl",
    "Moussa Diabate",
+   "Anthony Davis",
+   "Kyshawn George",
    "Franz Wagner",
-   "Luka Doncic",
+   "Grayson Allen",
    "Tyrese Haliburton",
-   "Jabari Smith Jr.",
    "Jalen Duren",
    "Cade Cunningham",
    "Dillon Brooks",
@@ -559,20 +560,18 @@
    "DeMar DeRozan",
    "Jalen Smith",
    "Jalen Williams",
+   "Jusuf Nurkic",
    "Myles Turner",
    "Jimmy Butler III",
    "Kristaps Porzingis",
    "Keegan Murray",
    "Ajay Mitchell",
-   "Rui Hachimura",
    "P.J. Washington",
-   "Draymond Green",
    "Aaron Wiggins",
    "Keldon Johnson",
    "De'Anthony Melton",
    "Shaedon Sharpe",
    "Cason Wallace",
-   "Bennedict Mathurin",
    "Mark Williams",
    "Dereck Lively II",
    "Isaiah Jackson",
@@ -588,24 +587,21 @@
    "Miles McBride",
    "Ben Simmons",
    "Justin Champagnie",
-   "Nate Ament",
    "Goga Bitadze",
+   "Patrick Williams",
    "Vit Krejci",
-   "Moses Moody",
-   "Karlo Matkovic"
+   "Moses Moody"
   ],
   "DTD": [
-   "Anthony Davis",
-   "Kyshawn George",
-   "Grayson Allen",
-   "Lauri Markkanen",
+   "Luka Doncic",
+   "Jabari Smith Jr.",
    "Naji Marshall",
    "Jonathan Kuminga",
-   "Jusuf Nurkic",
+   "Rui Hachimura",
    "Bones Hyland",
    "Terrence Shannon Jr.",
    "Jamison Battle",
-   "Patrick Williams"
+   "Nate Ament"
   ]
  }
 }
