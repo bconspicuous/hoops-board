@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-27T06:45+09:00",
+ "asOf": "2026-12-27T07:29+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -547,7 +547,6 @@
    "Kyrie Irving",
    "Jalen Johnson",
    "Damian Lillard",
-   "Tyler Herro",
    "Collin Gillespie",
    "Caleb Wilson",
    "Ty Jerome",
@@ -568,6 +567,7 @@
    "Ajay Mitchell",
    "P.J. Washington",
    "Aaron Wiggins",
+   "Kyle Kuzma",
    "Keldon Johnson",
    "De'Anthony Melton",
    "Shaedon Sharpe",
@@ -581,6 +581,7 @@
    "Trevon Brazile",
    "Jaylon Tyson",
    "Bradley Beal",
+   "Ousmane Dieng",
    "Jaylin Williams",
    "Quenton Jackson",
    "GG Jackson",
@@ -596,12 +597,12 @@
    "Luka Doncic",
    "Jabari Smith Jr.",
    "Naji Marshall",
+   "Kel'el Ware",
    "Jonathan Kuminga",
    "Rui Hachimura",
    "Bones Hyland",
    "Terrence Shannon Jr.",
-   "Jamison Battle",
-   "Nate Ament"
+   "Jamison Battle"
   ]
  }
 }

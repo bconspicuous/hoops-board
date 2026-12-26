@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-27T06:45+09:00",
+ "asOf": "2026-12-27T07:29+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -410,6 +410,20 @@
    "long": "DeRozan exited Wednesday's win over the Lakers early on his own accord, and this development leaves his standing with Denver even murkier. The veteran forward's absence from the team leaves more playing time available on the wing for the likes of Derrick Jones, Spencer Jones and Julian Strawther for the foreseeable future."
   },
   {
+   "player": "Cade Cunningham",
+   "team": "DET",
+   "status": "Out",
+   "date": "2026-12-26T22:11Z",
+   "type": "out",
+   "returnDate": "2027-01-10",
+   "detail": null,
+   "side": "Right",
+   "injury": "Knee",
+   "fantasyStatus": "OUT",
+   "short": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
+   "long": "Cunningham hasn't played since Nov. 22 due to right knee tendinopathy. He'll miss at least the next couple of weeks while he continues the recovery process, and Detroit will provide another update in two weeks. Daniss Jenkins and Ausar Thompson will keep operating as the primary playmakers until Cunningham returns to game action."
+  },
+  {
    "player": "Jalen Duren",
    "team": "DET",
    "status": "Out",
@@ -422,20 +436,6 @@
    "fantasyStatus": "OUT",
    "short": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
    "long": "Duren will miss a fifth consecutive contest as he continues to manage a right hamstring injury. John Collins and Paul Reed should both continue to receive increased opportunities."
-  },
-  {
-   "player": "Cade Cunningham",
-   "team": "DET",
-   "status": "Out",
-   "date": "2026-12-10T20:24Z",
-   "type": "out",
-   "returnDate": "2026-12-27",
-   "detail": null,
-   "side": "Right",
-   "injury": "Knee",
-   "fantasyStatus": "OUT",
-   "short": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
-   "long": "Cunningham has already piled up seven consecutive absences for the Pistons, and he'll remain sidelined for another extended period of time. The superstar point guard's continued absence should keep more backcourt playmaking responsibilities available particularly for Daniss Jenkins and Ausar Thompson."
   },
   {
    "player": "Taurean Prince",
@@ -718,32 +718,18 @@
    "long": "Saunders is still on the mend from a torn right ACL that he suffered during his final year at BYU. However, he has been cleared for on-court activities and will be allowed to practice with the Grizzlies now that he's officially signed with the team."
   },
   {
-   "player": "Nate Ament",
-   "team": "MIL",
-   "status": "Day-To-Day",
-   "date": "2026-12-26T16:33Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-27",
-   "detail": null,
-   "side": null,
-   "injury": "Back",
-   "fantasyStatus": "GTD",
-   "short": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
-   "long": "Ament will miss his fourth game over the last eight days after returning from a three-game absence for Monday's loss to the Spurs. With the rookie forward sidelined, Pete Nance and Ousmane Dieng are candidates for increased playing time."
-  },
-  {
-   "player": "Tyler Herro",
+   "player": "Ousmane Dieng",
    "team": "MIL",
    "status": "Out",
-   "date": "2026-12-23T19:07Z",
+   "date": "2026-12-26T22:24Z",
    "type": "out",
-   "returnDate": "2026-12-27",
-   "detail": "Spasms",
-   "side": null,
-   "injury": "Back",
-   "fantasyStatus": "GTD",
-   "short": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
-   "long": "The lowly Bucks are without the star guard for a fourth consecutive contest Wednesday. Herro's continued absence should keep rookie first-rounder Brayden Burries, who's started three straight games for Milwaukee, close to must-roster fantasy territory."
+   "returnDate": "2026-12-29",
+   "detail": "Fracture",
+   "side": "Left",
+   "injury": "Finger",
+   "fantasyStatus": "OUT",
+   "short": "Dieng notched 12 points (5-10 FG, 0-3 3Pt, 2-2 FT), four rebounds, six assists and one steal across 27 minutes during Monday's 118-103 loss to San Antonio.",
+   "long": "Dieng has remained productive despite moving to the bench in favor of AJ Green, racking up 21 points, 11 rebounds and 13 assists across 51 minutes over his last two appearances. The 23-year-old's playmaking has become an increasingly important part of his fantasy profile, as he's averaging 6.8 points, 3.3 rebounds and 4.3 assists in 21.0 minutes per game since the beginning of December. His ability to facilitate the offense gives him some fantasy appeal in deeper formats, even when his scoring numbers are modest."
   },
   {
    "player": "Caris LeVert",
@@ -765,11 +751,11 @@
    "status": "Out",
    "date": "2026-12-22T22:51Z",
    "type": "out",
-   "returnDate": "2026-12-27",
+   "returnDate": "2026-12-29",
    "detail": "Inflammation",
    "side": "Left",
    "injury": "Ankle",
-   "fantasyStatus": "GTD",
+   "fantasyStatus": "OUT",
    "short": "Jaquez (ankle) is out for Wednesday's game against Minnesota.",
    "long": "The reeling Bucks have been pretty quiet about the recovery of Jaquez, who's facing a sixth straight absence Wednesday. His void in the lineup frees up more playing time for Ousmane Dieng and Pete Nance."
   },
@@ -872,6 +858,20 @@
    "long": "Minnesota has been without its franchise cornerstone since late October, but a rough timetable for his return has come to light. Edwards has begun on-court workouts, putting him on track to get back onto the floor at some point in the next several weeks. Until Edwards is ready to come back from knee surgery, more pressure will continue to fall on Ayo Dosunmu and Bones Hyland in the backcourt."
   },
   {
+   "player": "Mohamed Diawara",
+   "team": "NY",
+   "status": "Out",
+   "date": "2026-12-26T21:39Z",
+   "type": "out",
+   "returnDate": "2026-12-30",
+   "detail": "Strain",
+   "side": "Left",
+   "injury": "Calf",
+   "fantasyStatus": "OUT",
+   "short": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
+   "long": "Diawara will miss a sixth consecutive contest due to a left calf strain. He can be considered doubtful for Wednesday's game at Utah until the Knicks offer an update on his progress."
+  },
+  {
    "player": "Landry Shamet",
    "team": "NY",
    "status": "Out",
@@ -898,20 +898,6 @@
    "fantasyStatus": "OUT",
    "short": "McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
    "long": "McBride's stretch of absences will reach eight games Sunday as he continues to battle a left groin injury. His next opportunity to return to action will come Wednesday against the Jazz, though he remains without a clear return timeline."
-  },
-  {
-   "player": "Mohamed Diawara",
-   "team": "NY",
-   "status": "Out",
-   "date": "2026-12-18T22:56Z",
-   "type": "out",
-   "returnDate": "2026-12-27",
-   "detail": "Strain",
-   "side": "Left",
-   "injury": "Calf",
-   "fantasyStatus": "GTD",
-   "short": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
-   "long": "Diawara is dealing with a strained left calf and needs to miss some time. Pacome Dadiet and Dalton Knecht will battle for a rotation spot in the interim."
   },
   {
    "player": "Jaylin Williams",
@@ -1224,16 +1210,16 @@
   {
    "player": "Leaky Black",
    "team": "SAC",
-   "status": "Day-To-Day",
-   "date": "2026-12-26T16:36Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-27",
+   "status": "Out",
+   "date": "2026-12-26T22:02Z",
+   "type": "out",
+   "returnDate": "2026-12-29",
    "detail": "Soreness",
    "side": "Left",
    "injury": "Ankle",
-   "fantasyStatus": "GTD",
-   "short": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
-   "long": "Black is out with ankle soreness Wednesday. Sunday's matchup with the Jazz marks his next chance to suit up."
+   "fantasyStatus": "OUT",
+   "short": "Black (ankle) won't play in Sunday's game against the Jazz.",
+   "long": "Black will miss his second consecutive game due to left ankle soreness. His next chance to suit up will come Tuesday against the 76ers."
   },
   {
    "player": "Keegan Murray",
