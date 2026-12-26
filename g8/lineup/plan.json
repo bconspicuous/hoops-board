@@ -1,47 +1,51 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "week": 10,
  "opp": "Songpa Park Kezhang",
  "status": "nochange",
- "playing": 5,
+ "playing": 7,
  "starters": [
-  "Shai Gilgeous-Alexander",
-  "Karl-Anthony Towns",
-  "Austin Reaves",
-  "OG Anunoby",
-  "Klay Thompson"
+  "Anthony Davis",
+  "Michael Porter Jr.",
+  "AJ Dybantsa",
+  "Norman Powell",
+  "Jalen Suggs",
+  "Collin Murray-Boyles",
+  "Mikel Brown Jr."
  ],
  "bench": [],
- "dtd": [],
+ "dtd": [
+  "Anthony Davis"
+ ],
  "expected": {
-  "best": 7.739,
-  "current": 7.739,
+  "best": 7.814,
+  "current": 7.814,
   "gain": 0,
   "pcBest": {
-   "FG": 0.183,
-   "FT": 0.833,
-   "TPM": 0.822,
-   "REB": 0.996,
-   "AST": 0.971,
-   "STL": 0.971,
-   "BLK": 0.985,
+   "FG": 0.23,
+   "FT": 0.954,
+   "TPM": 0.643,
+   "REB": 1,
+   "AST": 0.999,
+   "STL": 1,
+   "BLK": 0.999,
    "TO": 0,
-   "DD": 0.977,
-   "PTS": 0.999,
-   "PF": 0.001
+   "DD": 0.988,
+   "PTS": 1,
+   "PF": 0
   },
   "pcCurrent": {
-   "FG": 0.183,
-   "FT": 0.833,
-   "TPM": 0.822,
-   "REB": 0.996,
-   "AST": 0.971,
-   "STL": 0.971,
-   "BLK": 0.985,
+   "FG": 0.23,
+   "FT": 0.954,
+   "TPM": 0.643,
+   "REB": 1,
+   "AST": 0.999,
+   "STL": 1,
+   "BLK": 0.999,
    "TO": 0,
-   "DD": 0.977,
-   "PTS": 0.999,
-   "PF": 0.001
+   "DD": 0.988,
+   "PTS": 1,
+   "PF": 0
   }
  },
  "alternatives": [],
@@ -50,51 +54,51 @@
  "moves": [],
  "slots": [
   {
-   "name": "Shai Gilgeous-Alexander",
+   "name": "Mikel Brown Jr.",
    "slot": "PG"
   },
   {
-   "name": "Austin Reaves",
+   "name": "Norman Powell",
    "slot": "SG"
   },
   {
-   "name": "Klay Thompson",
+   "name": "AJ Dybantsa",
    "slot": "SF"
   },
   {
-   "name": "OG Anunoby",
+   "name": "Collin Murray-Boyles",
    "slot": "PF"
   },
   {
-   "name": "Karl-Anthony Towns",
+   "name": "Anthony Davis",
    "slot": "C"
   },
   {
-   "name": "James Harden",
+   "name": "Jalen Suggs",
    "slot": "G"
   },
   {
-   "name": "Anthony Davis",
+   "name": "Michael Porter Jr.",
    "slot": "F"
   },
   {
-   "name": "Michael Porter Jr.",
+   "name": "Shai Gilgeous-Alexander",
    "slot": "UTIL"
   },
   {
-   "name": "AJ Dybantsa",
+   "name": "Karl-Anthony Towns",
    "slot": "UTIL"
   },
   {
-   "name": "Collin Murray-Boyles",
+   "name": "James Harden",
    "slot": "UTIL"
   },
   {
-   "name": "Norman Powell",
+   "name": "Austin Reaves",
    "slot": "BE"
   },
   {
-   "name": "Jalen Suggs",
+   "name": "OG Anunoby",
    "slot": "BE"
   },
   {
@@ -102,6 +106,6 @@
    "slot": "BE"
   }
  ],
- "id": "2026-12-25T2145Z",
- "createdAt": "2026-12-25T21:45:58.715Z"
+ "id": "2026-12-26T1045Z",
+ "createdAt": "2026-12-26T10:45:58.377Z"
 }
