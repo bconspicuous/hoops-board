@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26T15:42+09:00",
+ "asOf": "2026-12-26T19:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -450,20 +450,6 @@
    "fantasyStatus": "OUT",
    "short": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
    "long": "Prince last appeared in a game for Detroit on Nov. 14 and is now set to miss an extended period as he recovers from knee surgery. However, the veteran forward's absence shouldn't significantly impact Detroit's rotation."
-  },
-  {
-   "player": "Draymond Green",
-   "team": "GS",
-   "status": "Out",
-   "date": "2026-12-26T04:22Z",
-   "type": "out",
-   "returnDate": null,
-   "detail": null,
-   "side": null,
-   "injury": null,
-   "fantasyStatus": "OUT",
-   "short": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports.",
-   "long": "Green was able to suit up for this contest after being listed as questionable because of an abdominal issue. He began the game, but after logging just a few minutes, he exited and went to the locker room. Green has since returned, though it's something to monitor moving ahead."
   },
   {
    "player": "De'Anthony Melton",

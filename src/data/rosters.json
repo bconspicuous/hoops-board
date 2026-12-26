@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26T15:42+09:00",
+ "asOf": "2026-12-26T19:44+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -58,7 +58,7 @@
     "Jalen Suggs",
     "Collin Murray-Boyles",
     "Ryan Rollins",
-    "Klay Thompson"
+    "Mikel Brown Jr."
    ],
    "ir": [
     "Kyrie Irving",
@@ -161,11 +161,12 @@
     "Yaxel Lendeborg",
     "Davion Mitchell",
     "Keyonte George",
-    "Coby White",
     "Daniel Gafford",
-    "Toumani Camara"
+    "Toumani Camara",
+    "Aaron Nesmith"
    ],
    "ir": [
+    "Coby White",
     "Moussa Diabate"
    ]
   }
@@ -199,8 +200,8 @@
   "Caleb Wilson": "O",
   "Kon Knueppel": "O",
   "Darryn Peterson": "O",
-  "DeMar DeRozan": "O",
   "Jaime Jaquez Jr.": "O",
+  "DeMar DeRozan": "O",
   "Jalen Smith": "O",
   "Jalen Williams": "O",
   "Dillon Brooks": "O",
@@ -250,7 +251,6 @@
   "Chris Paul",
   "D'Angelo Russell",
   "Gary Trent Jr.",
-  "Lonzo Ball",
   "Russell Westbrook"
  ],
  "returns": {

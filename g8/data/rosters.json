@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26T15:42+09:00",
+ "asOf": "2026-12-26T19:44+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -101,7 +101,7 @@
     "Jalen Suggs",
     "Collin Murray-Boyles",
     "Ryan Rollins",
-    "Klay Thompson"
+    "Mikel Brown Jr."
    ],
    "ir": [
     "Kyrie Irving",
@@ -315,11 +315,12 @@
     "Yaxel Lendeborg",
     "Davion Mitchell",
     "Keyonte George",
-    "Coby White",
     "Daniel Gafford",
-    "Toumani Camara"
+    "Toumani Camara",
+    "Aaron Nesmith"
    ],
    "ir": [
+    "Coby White",
     "Moussa Diabate"
    ],
    "record": {
@@ -373,8 +374,8 @@
    "Caleb Wilson",
    "Kon Knueppel",
    "Darryn Peterson",
-   "DeMar DeRozan",
    "Jaime Jaquez Jr.",
+   "DeMar DeRozan",
    "Jalen Smith",
    "Jalen Williams",
    "Dillon Brooks",
