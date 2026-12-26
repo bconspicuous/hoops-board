@@ -2,10 +2,9 @@
  "date": "2026-12-26",
  "week": 10,
  "opp": "Songpa Park Kezhang",
- "status": "nochange",
- "playing": 7,
+ "status": "nochange-starters",
+ "playing": 6,
  "starters": [
-  "Anthony Davis",
   "Michael Porter Jr.",
   "AJ Dybantsa",
   "Norman Powell",
@@ -14,36 +13,34 @@
   "Mikel Brown Jr."
  ],
  "bench": [],
- "dtd": [
-  "Anthony Davis"
- ],
+ "dtd": [],
  "expected": {
-  "best": 7.814,
-  "current": 7.814,
+  "best": 7.761,
+  "current": 7.761,
   "gain": 0,
   "pcBest": {
-   "FG": 0.23,
-   "FT": 0.954,
-   "TPM": 0.643,
+   "FG": 0.246,
+   "FT": 0.957,
+   "TPM": 0.573,
    "REB": 1,
-   "AST": 0.999,
-   "STL": 1,
-   "BLK": 0.999,
+   "AST": 0.998,
+   "STL": 0.999,
+   "BLK": 1,
    "TO": 0,
-   "DD": 0.988,
+   "DD": 0.987,
    "PTS": 1,
    "PF": 0
   },
   "pcCurrent": {
-   "FG": 0.23,
-   "FT": 0.954,
-   "TPM": 0.643,
+   "FG": 0.246,
+   "FT": 0.957,
+   "TPM": 0.573,
    "REB": 1,
-   "AST": 0.999,
-   "STL": 1,
-   "BLK": 0.999,
+   "AST": 0.998,
+   "STL": 0.999,
+   "BLK": 1,
    "TO": 0,
-   "DD": 0.988,
+   "DD": 0.987,
    "PTS": 1,
    "PF": 0
   }
@@ -51,7 +48,18 @@
  "alternatives": [],
  "currentBench": [],
  "sameStarters": true,
- "moves": [],
+ "moves": [
+  {
+   "name": "Karl-Anthony Towns",
+   "from": "UTIL",
+   "to": "C"
+  },
+  {
+   "name": "Anthony Davis",
+   "from": "C",
+   "to": "UTIL"
+  }
+ ],
  "slots": [
   {
    "name": "Mikel Brown Jr.",
@@ -70,7 +78,7 @@
    "slot": "PF"
   },
   {
-   "name": "Anthony Davis",
+   "name": "Karl-Anthony Towns",
    "slot": "C"
   },
   {
@@ -86,7 +94,7 @@
    "slot": "UTIL"
   },
   {
-   "name": "Karl-Anthony Towns",
+   "name": "Anthony Davis",
    "slot": "UTIL"
   },
   {
@@ -106,6 +114,6 @@
    "slot": "BE"
   }
  ],
- "id": "2026-12-26T1045Z",
- "createdAt": "2026-12-26T10:45:58.377Z"
+ "id": "2026-12-26T2146Z",
+ "createdAt": "2026-12-26T21:46:03.637Z"
 }
