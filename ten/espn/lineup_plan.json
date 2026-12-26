@@ -2,7 +2,7 @@
  "date": "2026-12-25",
  "scoringPeriodId": 67,
  "hash": "988815d6ba",
- "createdKST": "2026-12-26T06:48+09:00",
+ "createdKST": "2026-12-26T13:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -39,8 +39,8 @@
    "name": "Jonathan Kuminga",
    "pro": "MIN",
    "game": true,
-   "inj": "OUT",
-   "out": true
+   "inj": "DAY_TO_DAY",
+   "out": false
   },
   {
    "slot": "C",
@@ -128,6 +128,6 @@
   "Kyrie Irving"
  ],
  "irReturn": [],
- "playing": 3,
+ "playing": 4,
  "status": "planned"
 }
