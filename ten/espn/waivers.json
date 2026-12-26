@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-26T15:49+09:00",
- "scoringPeriodId": 67,
+ "asOf": "2026-12-26T19:46+09:00",
+ "scoringPeriodId": 68,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -28,7 +28,7 @@
    "team": "KOO",
    "name": "Seoul Dreamers",
    "rank": 2,
-   "acq": 22
+   "acq": 23
   },
   {
    "team": "JYP",
@@ -58,7 +58,7 @@
    "team": "KWNG",
    "name": "Saving PakPaks",
    "rank": 7,
-   "acq": 16
+   "acq": 17
   },
   {
    "team": "SONG",
@@ -130,6 +130,54 @@
   }
  ],
  "transactions": [
+  {
+   "id": "62c3a15c-d294-4bc6-b976-7d1c2bfbeff7",
+   "team": "KOO",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-26 19:32 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Luguentz Dort",
+     "from": "FA",
+     "to": "KOO"
+    },
+    {
+     "type": "DROP",
+     "player": "Charles Bassey",
+     "from": "KOO",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "5765cf1b-b675-463c-b82e-367d97941ad1",
+   "team": "KWNG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-26 19:24 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Ryan Kalkbrenner",
+     "from": "FA",
+     "to": "KWNG"
+    },
+    {
+     "type": "DROP",
+     "player": "Mitchell Robinson",
+     "from": "KWNG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "29df5191-a5f1-42dd-9d48-2f90d77021c7",
    "team": "IYH",
@@ -765,165 +813,32 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "b7a49f2a-01ce-4195-814b-579d4355ca79",
-   "team": "SONG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-19 11:37 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Grayson Allen",
-     "from": "FA",
-     "to": "SONG"
-    },
-    {
-     "type": "DROP",
-     "player": "Aday Mara",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "c09c1d5f-7948-4dad-bd99-bb02c1c3052b",
-   "team": "Doo",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-19 10:20 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Jared McCain",
-     "from": "FA",
-     "to": "Doo"
-    },
-    {
-     "type": "DROP",
-     "player": "Ajay Mitchell",
-     "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "1cc91799-6fd9-4389-92cc-22f6d3f0cc2e",
-   "team": "Doo",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-19 10:17 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Goga Bitadze",
-     "from": "FA",
-     "to": "Doo"
-    },
-    {
-     "type": "DROP",
-     "player": "Jusuf Nurkic",
-     "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "9f97d123-ab7e-48b7-a3ff-758f09aa865f",
-   "team": "GTD",
-   "mine": true,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-19 09:03 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Payton Pritchard",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Kawhi Leonard",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "255e85b8-4ed8-4840-a145-1ae788be0977",
-   "team": "KOO",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-19 08:43 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Alex Sarr",
-     "from": "FA",
-     "to": "KOO"
-    },
-    {
-     "type": "DROP",
-     "player": "Braden Smith",
-     "from": "KOO",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "eadab070-65ce-43db-b68d-6d53e1d399a6",
-   "team": "SONG",
-   "mine": false,
-   "type": "ROSTER",
-   "status": "EXECUTED",
-   "proposed": "2026-12-19 08:25 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "DROP",
-     "player": "Julian Strawther",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "5d1e52e8-1923-4c91-9c10-f08cabdf3cd4",
-   "team": "SONG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-19 08:25 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Jalen Green",
-     "from": "FA",
-     "to": "SONG"
-    }
-   ],
-   "bid": 0
   }
  ],
- "onWaivers": [],
+ "onWaivers": [
+  {
+   "id": 4351852,
+   "name": "Mitchell Robinson",
+   "pro": "BOS",
+   "waiverClears": "2026-12-28 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "KWNG",
+    "at": "2026-12-26 19:24 KST"
+   }
+  },
+  {
+   "id": 4397886,
+   "name": "Charles Bassey",
+   "pro": "GSW",
+   "waiverClears": "2026-12-28 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "KOO",
+    "at": "2026-12-26 19:32 KST"
+   }
+  }
+ ],
  "responseKeys": [
   "draftDetail",
   "gameId",

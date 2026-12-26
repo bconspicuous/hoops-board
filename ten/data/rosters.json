@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26T15:47+09:00",
+ "asOf": "2026-12-26T19:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -49,7 +49,7 @@
      "10": 1
     },
     "misc": 0,
-    "moveToActive": 339,
+    "moveToActive": 345,
     "moveToIR": 10,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -155,7 +155,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 306,
+    "moveToActive": 314,
     "moveToIR": 10,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -208,7 +208,7 @@
      "10": 1
     },
     "misc": 0,
-    "moveToActive": 197,
+    "moveToActive": 200,
     "moveToIR": 20,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -233,7 +233,7 @@
     "Donovan Mitchell",
     "Jalen Suggs",
     "Dejounte Murray",
-    "Charles Bassey"
+    "Luguentz Dort"
    ],
    "ir": [
     "Tyrese Haliburton"
@@ -246,8 +246,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 22,
-    "drops": 21,
+    "acquisitions": 23,
+    "drops": 22,
     "matchupAcquisitionTotals": {
      "1": 1,
      "2": 4,
@@ -256,10 +256,10 @@
      "7": 3,
      "8": 4,
      "9": 5,
-     "10": 2
+     "10": 3
     },
     "misc": 0,
-    "moveToActive": 191,
+    "moveToActive": 195,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -311,7 +311,7 @@
      "9": 7
     },
     "misc": 0,
-    "moveToActive": 209,
+    "moveToActive": 212,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -363,7 +363,7 @@
      "9": 3
     },
     "misc": 0,
-    "moveToActive": 196,
+    "moveToActive": 198,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -416,7 +416,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 225,
+    "moveToActive": 228,
     "moveToIR": 17,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -466,7 +466,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 174,
+    "moveToActive": 177,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -487,14 +487,14 @@
     "Derik Queen",
     "Zach LaVine",
     "Ayo Dosunmu",
-    "Tyler Herro",
     "Dylan Harper",
     "Collin Gillespie",
+    "Caleb Wilson",
     "John Collins",
-    "Mitchell Robinson"
+    "Ryan Kalkbrenner"
    ],
    "ir": [
-    "Caleb Wilson"
+    "Tyler Herro"
    ],
    "record": {
     "wins": 41,
@@ -504,8 +504,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 16,
-    "drops": 15,
+    "acquisitions": 17,
+    "drops": 16,
     "matchupAcquisitionTotals": {
      "2": 2,
      "3": 1,
@@ -514,10 +514,10 @@
      "6": 3,
      "7": 3,
      "8": 1,
-     "10": 3
+     "10": 4
     },
     "misc": 0,
-    "moveToActive": 168,
+    "moveToActive": 172,
     "moveToIR": 7,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -555,8 +555,8 @@
    "Kon Knueppel",
    "Darryn Peterson",
    "CJ McCollum",
-   "DeMar DeRozan",
    "Jaime Jaquez Jr.",
+   "DeMar DeRozan",
    "Jalen Smith",
    "Jalen Williams",
    "Myles Turner",
