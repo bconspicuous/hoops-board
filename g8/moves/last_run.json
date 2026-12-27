@@ -1,7 +1,7 @@
 {
- "planId": "20261227T1045",
+ "planId": "20261227T2146",
  "mode": "dry",
- "at": "2026-12-27T05:46-05:00",
+ "at": "2026-12-27T16:47-05:00",
  "items": [
   {
    "n": 1,
@@ -14,7 +14,7 @@
     "name": "Tristan da Silva",
     "status": "FREEAGENT"
    },
-   "drop": "Jalen Suggs",
+   "drop": "Jared McCain",
    "ir": null
   }
  ],
