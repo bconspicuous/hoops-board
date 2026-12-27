@@ -6,10 +6,10 @@
  "playing": 11,
  "starters": [
   "Karl-Anthony Towns",
+  "Anthony Davis",
   "James Harden",
   "Austin Reaves",
   "Michael Porter Jr.",
-  "AJ Dybantsa",
   "Tyler Herro",
   "OG Anunoby",
   "Jalen Suggs",
@@ -17,21 +17,19 @@
   "Jared McCain"
  ],
  "bench": [
-  "Anthony Davis"
+  "AJ Dybantsa"
  ],
- "dtd": [
-  "Anthony Davis"
- ],
+ "dtd": [],
  "expected": {
-  "best": 7.938,
-  "current": 7.882,
-  "gain": 0.056,
+  "best": 7.996,
+  "current": 7.951,
+  "gain": 0.046,
   "pcBest": {
-   "FG": 0.108,
+   "FG": 0.172,
    "FT": 1,
-   "TPM": 0.835,
+   "TPM": 0.829,
    "REB": 1,
-   "AST": 0.999,
+   "AST": 1,
    "STL": 1,
    "BLK": 1,
    "TO": 0,
@@ -40,15 +38,15 @@
    "PF": 0
   },
   "pcCurrent": {
-   "FG": 0.121,
+   "FG": 0.171,
    "FT": 1,
-   "TPM": 0.766,
+   "TPM": 0.785,
    "REB": 1,
-   "AST": 0.999,
+   "AST": 1,
    "STL": 1,
    "BLK": 1,
    "TO": 0,
-   "DD": 0.995,
+   "DD": 0.996,
    "PTS": 1,
    "PF": 0
   }
@@ -56,21 +54,21 @@
  "alternatives": [
   {
    "bench": [
-    "AJ Dybantsa"
+    "Jalen Suggs"
    ],
-   "W": 7.93
+   "W": 7.992
   },
   {
    "bench": [
-    "Jalen Suggs"
+    "Anthony Davis"
    ],
-   "W": 7.923
+   "W": 7.991
   },
   {
    "bench": [
     "Ryan Rollins"
    ],
-   "W": 7.899
+   "W": 7.967
   }
  ],
  "currentBench": [
@@ -79,11 +77,6 @@
  "sameStarters": false,
  "moves": [
   {
-   "name": "Anthony Davis",
-   "from": "PF",
-   "to": "BE"
-  },
-  {
    "name": "James Harden",
    "from": "PG",
    "to": "UTIL"
@@ -91,12 +84,22 @@
   {
    "name": "Michael Porter Jr.",
    "from": "BE",
-   "to": "PF"
+   "to": "SF"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "from": "F",
+   "to": "BE"
   },
   {
    "name": "Tyler Herro",
    "from": "G",
    "to": "UTIL"
+  },
+  {
+   "name": "OG Anunoby",
+   "from": "SF",
+   "to": "F"
   },
   {
    "name": "Jalen Suggs",
@@ -119,11 +122,11 @@
    "slot": "SG"
   },
   {
-   "name": "OG Anunoby",
+   "name": "Michael Porter Jr.",
    "slot": "SF"
   },
   {
-   "name": "Michael Porter Jr.",
+   "name": "Anthony Davis",
    "slot": "PF"
   },
   {
@@ -135,7 +138,7 @@
    "slot": "G"
   },
   {
-   "name": "AJ Dybantsa",
+   "name": "OG Anunoby",
    "slot": "F"
   },
   {
@@ -151,7 +154,7 @@
    "slot": "UTIL"
   },
   {
-   "name": "Anthony Davis",
+   "name": "AJ Dybantsa",
    "slot": "BE"
   },
   {
@@ -163,6 +166,6 @@
    "slot": "BE"
   }
  ],
- "id": "2026-12-27T1045Z",
- "createdAt": "2026-12-27T10:45:45.975Z"
+ "id": "2026-12-27T2146Z",
+ "createdAt": "2026-12-27T21:46:25.642Z"
 }

@@ -10,10 +10,10 @@
   "Jared McCain"
  ],
  "base": {
-  "wk": 7.955,
-  "champ": 0.1212,
-  "p1": 0.0507,
-  "epct": 0.5382
+  "wk": 8.018,
+  "champ": 0.132,
+  "p1": 0.0556,
+  "epct": 0.5385
  },
  "protect": [
   "Anthony Davis",
@@ -40,15 +40,15 @@
    "add": "Tristan da Silva",
    "addEspnId": 4702382,
    "addOwner": "FA",
-   "drop": "Jalen Suggs",
+   "drop": "Jared McCain",
    "ir": null,
-   "weekGain": 0.041,
-   "titleGain": 0.0109,
-   "p1Gain": 0.0093,
-   "epctGain": 0.0038,
+   "weekGain": 0.021,
+   "titleGain": 0.0114,
+   "p1Gain": 0.0097,
+   "epctGain": 0.0022,
    "addTeam": "ORL",
    "addPos": "SF,PF",
-   "dropValue": -3.88,
+   "dropValue": -4.66,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -59,48 +59,48 @@
     "g": 28,
     "min": 30.6
    },
-   "firstProposedAt": "2026-12-27T10:45:41.750Z"
+   "firstProposedAt": "2026-12-27T21:46:19.262Z"
   }
  ],
  "screened": [
   {
    "add": "Tristan da Silva",
-   "drop": "Jalen Suggs",
+   "drop": "Jared McCain",
    "ir": null,
-   "wk": 0.041,
-   "title": 0.0109
+   "wk": 0.021,
+   "title": 0.0114
   },
   {
-   "add": "Klay Thompson",
-   "drop": "Norman Powell",
+   "add": "Obi Toppin",
+   "drop": "Collin Murray-Boyles",
    "ir": null,
-   "wk": 0.061,
-   "title": 0.0079
+   "wk": 0.056,
+   "title": 0.0075
   },
   {
    "add": "Isaiah Joe",
-   "drop": "Collin Murray-Boyles",
+   "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.06,
-   "title": 0.0066
+   "wk": 0.045,
+   "title": 0.0063
   },
   {
-   "add": "Cameron Johnson",
+   "add": "Klay Thompson",
    "drop": "Ryan Rollins",
    "ir": null,
-   "wk": 0.017,
-   "title": 0.0095
+   "wk": 0.024,
+   "title": 0.007
   },
   {
-   "add": "Julian Champagnie",
-   "drop": "Jared McCain",
+   "add": "Duncan Robinson",
+   "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.014,
-   "title": -0.0011
+   "wk": 0.058,
+   "title": -0.0036
   }
  ],
- "createdAt": "2026-12-27T10:45:41.750Z",
- "id": "20261227T1045",
+ "createdAt": "2026-12-27T21:46:19.262Z",
+ "id": "20261227T2146",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Ryan Rollins|Tyler Herro#Kyrie Irving|Shai Gilgeous-Alexander",
  "newItems": [
   1
