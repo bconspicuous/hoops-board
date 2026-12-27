@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-27T13:44+09:00",
+ "asOf": "2026-12-27T15:40+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -504,8 +504,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 17,
-    "drops": 16,
+    "acquisitions": 18,
+    "drops": 17,
     "matchupAcquisitionTotals": {
      "2": 2,
      "3": 1,
@@ -514,10 +514,10 @@
      "6": 3,
      "7": 3,
      "8": 1,
-     "10": 4
+     "10": 5
     },
     "misc": 0,
-    "moveToActive": 172,
+    "moveToActive": 174,
     "moveToIR": 8,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -528,7 +528,6 @@
  "status": {
   "O": [
    "Scottie Barnes",
-   "Darius Garland",
    "Paolo Banchero",
    "Franz Wagner",
    "Tyrese Haliburton",
@@ -543,7 +542,6 @@
    "Jalen Johnson",
    "Damian Lillard",
    "Shai Gilgeous-Alexander",
-   "John Collins",
    "Ty Jerome",
    "Kawhi Leonard",
    "De'Aaron Fox",
@@ -555,7 +553,6 @@
    "Jalen Smith",
    "Jalen Williams",
    "Myles Turner",
-   "Kevin Porter Jr.",
    "Jusuf Nurkic",
    "Jimmy Butler III",
    "Kristaps Porzingis",
@@ -583,18 +580,17 @@
    "Bradley Beal",
    "Jaylin Williams",
    "Ousmane Dieng",
-   "Jamison Battle",
    "Quenton Jackson",
    "GG Jackson",
    "Miles McBride",
    "Ben Simmons",
    "Justin Champagnie",
    "Goga Bitadze",
-   "Patrick Williams",
    "Vit Krejci",
    "Moses Moody"
   ],
   "DTD": [
+   "Darius Garland",
    "Coby White",
    "Moussa Diabate",
    "Victor Wembanyama",
@@ -605,8 +601,13 @@
    "Jabari Smith Jr.",
    "Stephen Curry",
    "Kel'el Ware",
+   "John Collins",
    "Jonathan Kuminga",
+   "John Collins",
+   "Kevin Porter Jr.",
    "Rui Hachimura",
+   "Jamison Battle",
+   "Patrick Williams",
    "Cameron Carr"
   ]
  }

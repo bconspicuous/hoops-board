@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-27T13:44+09:00",
+ "asOf": "2026-12-27T15:40+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -172,6 +172,20 @@
    "long": "Knueppel has appeared in only one game this season, logging six minutes in the 114-104 loss to Brooklyn on Nov. 4. The 21-year-old hasn't been on the floor since then, so until there is another update regarding his condition, he should be considered week-to-week."
   },
   {
+   "player": "Patrick Williams",
+   "team": "CHI",
+   "status": "Day-To-Day",
+   "date": "2026-12-27T06:02Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-29",
+   "detail": "Soreness",
+   "side": "Right",
+   "injury": "Hamstring",
+   "fantasyStatus": "GTD",
+   "short": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
+   "long": "Williams will miss a second straight game due to right hamstring soreness, and his next opportunity to play will come Tuesday at Atlanta. Leonard Miller and Noa Essengue (hip) are candidates for increased playing time in Williams' absence, though it's worth noting that Caleb Wilson (hand) is now listed as probable."
+  },
+  {
    "player": "Jalen Smith",
    "team": "CHI",
    "status": "Out",
@@ -184,20 +198,6 @@
    "fantasyStatus": "OUT",
    "short": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
    "long": "Smith was ruled out ahead of Saturday's meeting with Detroit, marking his fourth consecutive absence. The latest update means the 26-year-old will miss at least the next three games. In the meantime, Nic Claxton is in line to remain with the first unit."
-  },
-  {
-   "player": "Patrick Williams",
-   "team": "CHI",
-   "status": "Out",
-   "date": "2026-12-26T17:46Z",
-   "type": "out",
-   "returnDate": "2026-12-29",
-   "detail": "Soreness",
-   "side": "Right",
-   "injury": "Hamstring",
-   "fantasyStatus": "OUT",
-   "short": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
-   "long": "Williams will miss a second straight game due to right hamstring soreness, and his next opportunity to play will come Tuesday at Atlanta. Leonard Miller and Noa Essengue (hip) are candidates for increased playing time in Williams' absence, though it's worth noting that Caleb Wilson (hand) is now listed as probable."
   },
   {
    "player": "Jaylon Tyson",
@@ -230,14 +230,14 @@
   {
    "player": "Tobi Lawal",
    "team": "DAL",
-   "status": "Out",
-   "date": "2026-12-27T00:20Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-27T05:41Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-29",
    "detail": "Pinched Nerve",
    "side": "Right",
    "injury": "Ankle",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Lawal (ankle) is out for Saturday's game against the Suns.",
    "long": "Lawal will miss a second straight game due to a right ankle impingement. However, he's rarely a part of the rotation as a two-way player, so his absence won't affect many fantasy decisions. His next chance to play will come against the Heat on Tuesday."
   },
@@ -251,7 +251,7 @@
    "detail": "Not Specified",
    "side": "Left",
    "injury": "Knee",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Irving (knee) has been ruled out for Saturday's game against the Suns.",
    "long": "Irving will miss a fifth consecutive game with a sore left knee, which will allow Cooper Flagg to continue working as the team's clear top offensive option. Irving's next opportunity to play will come Tuesday against the Heat."
   },
@@ -293,7 +293,7 @@
    "detail": "Sprain",
    "side": "Left",
    "injury": "Finger",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
    "long": "After being diagnosed with a left finger sprain, Washington could be sidelined for as many as 10 days. With the 28-year-old in line to sit out at least Dallas' next five games, the likes of Caleb Martin, Zaccharie Risacher and Naji Marshall should all compete for streaming attention in fantasy leagues."
   },
@@ -356,14 +356,14 @@
   {
    "player": "John Collins",
    "team": "DET",
-   "status": "Out",
-   "date": "2026-12-27T01:49Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-27T05:41Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-27",
    "detail": null,
    "side": "Left",
    "injury": "Ankle",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
    "long": "Collins didn't last long before suffering a left ankle injury. The veteran should be considered questionable for Sunday's game against Portland. With Collins ruled out, Paul Reed is expected to absorb most of his minutes the rest of the way."
   },
@@ -391,7 +391,7 @@
    "detail": null,
    "side": "Right",
    "injury": "Hamstring",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
    "long": "Duren will miss a fifth consecutive contest as he continues to manage a right hamstring injury. John Collins and Paul Reed should both continue to receive increased opportunities."
   },
@@ -538,14 +538,14 @@
   {
    "player": "Darius Garland",
    "team": "LAC",
-   "status": "Out",
-   "date": "2026-12-26T01:43Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-27T06:01Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-27",
    "detail": "Sprain",
    "side": "Left",
    "injury": "Ankle",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
    "long": "Garland tweaked his ankle in Wednesday's 114-109 victory over Golden State. He will miss his first game because of the issue, and it's possible he will be sidelined beyond Saturday's meeting with the Grizzlies. Keaton Wagler (groin), who is not listed on the injury report, is expected to replace Garland in the starting lineup. Jalen Pickett should also remain more involved."
   },
@@ -629,7 +629,7 @@
    "detail": "Sprain",
    "side": "Left",
    "injury": "Ankle",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Post (ankle) is listed as out for Saturday's game versus the Clippers.",
    "long": "Post will miss a sixth consecutive game Saturday. His next opportunity to play will come Sunday against the Lakers, the second of a back-to-back for the Grizzlies. Post logged a combined seven minutes in his previous three appearances, so his absence won't have much of an effect on the rotation."
   },
@@ -1054,32 +1054,32 @@
    "long": "This is another massive blow to an Oklahoma City squad that's already set to be without Jalen Williams (leg) and Cason Wallace (shoulder) for most, if not all, of the season. With Holmgren sidelined, Kenrich Williams, Jaylin Williams and Aday Mara are all candidates to see increased playing time. Two-way player Brooks Barnhizer could also see more minutes."
   },
   {
-   "player": "Kevin Porter Jr.",
-   "team": "ORL",
-   "status": "Out",
-   "date": "2026-12-27T01:39Z",
-   "type": "out",
-   "returnDate": "2026-12-27",
-   "detail": "Soreness",
-   "side": "Right",
-   "injury": "Hip",
-   "fantasyStatus": "OUT",
-   "short": "Porter (hip) won't return to Saturday's game against Toronto.",
-   "long": "Porter logged five minutes before exiting in the first quarter because of right hip soreness. He should be considered questionable for Sunday's meeting with the Bucks, his former team. While Porter is on the shelf, Anthony Black and Jevon Carter are expected to receive more playing time the rest of the way."
-  },
-  {
    "player": "Jase Richardson",
    "team": "ORL",
-   "status": "Out",
-   "date": "2026-12-26T16:51Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-27T05:39Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-27",
    "detail": null,
    "side": null,
    "injury": "Concussion",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
    "long": "Richardson initially drew a questionable tag but is now set to miss a second consecutive contest while in the league's concussion protocol. His next opportunity to suit up will come against Milwaukee on Sunday in the second leg of this back-to-back set."
+  },
+  {
+   "player": "Kevin Porter Jr.",
+   "team": "ORL",
+   "status": "Day-To-Day",
+   "date": "2026-12-27T05:39Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-27",
+   "detail": "Soreness",
+   "side": "Right",
+   "injury": "Hip",
+   "fantasyStatus": "GTD",
+   "short": "Porter (hip) won't return to Saturday's game against Toronto.",
+   "long": "Porter logged five minutes before exiting in the first quarter because of right hip soreness. He should be considered questionable for Sunday's meeting with the Bucks, his former team. While Porter is on the shelf, Anthony Black and Jevon Carter are expected to receive more playing time the rest of the way."
   },
   {
    "player": "Franz Wagner",
@@ -1392,14 +1392,14 @@
   {
    "player": "Jamison Battle",
    "team": "TOR",
-   "status": "Out",
-   "date": "2026-12-26T22:59Z",
-   "type": "out",
+   "status": "Day-To-Day",
+   "date": "2026-12-27T05:39Z",
+   "type": "day-to-day",
    "returnDate": "2026-12-28",
    "detail": null,
    "side": "Left",
    "injury": "Ankle",
-   "fantasyStatus": "OUT",
+   "fantasyStatus": "GTD",
    "short": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports.",
    "long": "Battle will miss a second consecutive contest due to a left ankle injury, and his next opportunity to play will come Monday against the Pelicans. With the 25-year-old forward sidelined, Collin Murray-Boyles and Allen Graves are candidates for an uptick in minutes."
   },

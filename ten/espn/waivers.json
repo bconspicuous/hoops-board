@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-27T13:45+09:00",
+ "asOf": "2026-12-27T15:41+09:00",
  "scoringPeriodId": 68,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -58,7 +58,7 @@
    "team": "KWNG",
    "name": "Saving PakPaks",
    "rank": 7,
-   "acq": 17
+   "acq": 18
   },
   {
    "team": "SONG",
@@ -130,6 +130,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "6dc2b74e-33e9-416f-8d4c-d430072e98dd",
+   "team": "KWNG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-27 14:26 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "3936099",
+     "from": "FA",
+     "to": "KWNG"
+    },
+    {
+     "type": "DROP",
+     "player": "John Collins",
+     "from": "KWNG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "a8e0c6db-506a-4132-8529-875a53094dda",
    "team": "GGAM",
@@ -897,6 +921,17 @@
    "droppedBy": {
     "by": "GTD",
     "at": "2026-12-26 22:05 KST"
+   }
+  },
+  {
+   "id": 3908845,
+   "name": "John Collins",
+   "pro": "DET",
+   "waiverClears": "2026-12-28 17:00 KST",
+   "inj": "DAY_TO_DAY",
+   "droppedBy": {
+    "by": "KWNG",
+    "at": "2026-12-27 14:26 KST"
    }
   },
   {
