@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-28T06:45+09:00",
+ "asOf": "2026-12-28T07:40+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -100,20 +100,6 @@
    "fantasyStatus": "OFS",
    "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "long": "Veesaar suffered the injury during a workout on Sept. 15, and an MRI confirmed the diagnosis. The No. 52 overall pick in the 2026 NBA Draft, Veesaar was expected to spend a lot of time with Atlanta's G League affiliate this season."
-  },
-  {
-   "player": "Amari Williams",
-   "team": "BOS",
-   "status": "Day-To-Day",
-   "date": "2026-12-26T16:29Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-28",
-   "detail": "Surgery",
-   "side": null,
-   "injury": "Teeth",
-   "fantasyStatus": "GTD",
-   "short": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
-   "long": "Williams is set to miss another contest following a dental procedure, but his absence should have little effect on Boston's rotation. The center has appeared in just one game for the Celtics this season while spending most of his time in the G League."
   },
   {
    "player": "Nolan Traore",
@@ -368,6 +354,20 @@
    "long": "DeRozan exited Wednesday's win over the Lakers early on his own accord, and this development leaves his standing with Denver even murkier. The veteran forward's absence from the team leaves more playing time available on the wing for the likes of Derrick Jones, Spencer Jones and Julian Strawther for the foreseeable future."
   },
   {
+   "player": "Tolu Smith",
+   "team": "DET",
+   "status": "Out",
+   "date": "2026-12-27T22:20Z",
+   "type": "out",
+   "returnDate": "2026-12-30",
+   "detail": "Sprain",
+   "side": "Left",
+   "injury": "Knee",
+   "fantasyStatus": "OUT",
+   "short": "Smith (knee) has been ruled out for Sunday's game against Portland.",
+   "long": "Smith will join Jalen Duren (hamstring) and John Collins (ankle) on the sidelines for Detroit, leaving Paul Reed and Ronald Holland to handle additional minutes in a decimated frontcourt. Smith's next chance to play will come Wednesday against the Pelicans."
+  },
+  {
    "player": "Taurean Prince",
    "team": "DET",
    "status": "Out",
@@ -380,20 +380,6 @@
    "fantasyStatus": "OUT",
    "short": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
    "long": "Prince hasn't played since undergoing arthroscopic right knee surgery Nov. 18. The Pistons have yet to provide an update on his progress, so the veteran forward can be considered week-to-week until more information comes to light."
-  },
-  {
-   "player": "Tolu Smith",
-   "team": "DET",
-   "status": "Day-To-Day",
-   "date": "2026-12-27T18:39Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-27",
-   "detail": "Sprain",
-   "side": "Left",
-   "injury": "Knee",
-   "fantasyStatus": "GTD",
-   "short": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain.",
-   "long": "Smith has taken on an expanded role in the absence of Jalen Duren (hamstring), and John Collins (ankle) is set to miss his first game of the season Sunday. The Pistons will be shorthanded in the frontcourt yet again, meaning Smith should see significant burn if he's cleared to play. Paul Reed and Ronald Holland would likely see increased playing time if Smith joins Collins and Duren on the inactive list."
   },
   {
    "player": "John Collins",
@@ -1152,20 +1138,6 @@
    "long": "Richardson will miss a third consecutive contest while in the league's concussion protocol. The second-year guard's next opportunity to suit up will come at Charlotte on Tuesday."
   },
   {
-   "player": "Kevin Porter Jr.",
-   "team": "ORL",
-   "status": "Day-To-Day",
-   "date": "2026-12-27T16:53Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-27",
-   "detail": "Soreness",
-   "side": "Right",
-   "injury": "Hip",
-   "fantasyStatus": "GTD",
-   "short": "Porter (hip) is listed as questionable for Sunday's game against the Bucks.",
-   "long": "Porter exited Saturday's win over Toronto due to right hip soreness but is now in danger of missing the second leg of this back-to-back set with left hip soreness. If the 26-year-old guard is unable to suit up against his former team, Jevon Carter would likely see increased playing time."
-  },
-  {
    "player": "Franz Wagner",
    "team": "ORL",
    "status": "Out",
@@ -1640,20 +1612,6 @@
    "fantasyStatus": "OUT",
    "short": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
    "long": "Vukcevic has yet to make his season debut due to a left hip impingement. He can be considered week-to-week until the Wizards offer an update on his progress."
-  },
-  {
-   "player": "Will Riley",
-   "team": "WSH",
-   "status": "Day-To-Day",
-   "date": "2026-12-27T17:41Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-27",
-   "detail": null,
-   "side": null,
-   "injury": "Head",
-   "fantasyStatus": "GTD",
-   "short": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland.",
-   "long": "Riley is in danger of missing the second half of this back-to-back set due to a migraine. The second-year forward's absence would leave additional minutes available for the likes of Bilal Coulibaly and Khris Middleton."
   },
   {
    "player": "Kyshawn George",
