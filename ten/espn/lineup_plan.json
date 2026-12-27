@@ -2,7 +2,7 @@
  "date": "2026-12-26",
  "scoringPeriodId": 68,
  "hash": "d28b786e5b",
- "createdKST": "2026-12-27T06:48+09:00",
+ "createdKST": "2026-12-27T13:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -84,8 +84,8 @@
    "name": "Isaiah Hartenstein",
    "pro": "OKC",
    "game": false,
-   "inj": "ACTIVE",
-   "out": false
+   "inj": "OUT",
+   "out": true
   },
   {
    "slot": "UTIL",
