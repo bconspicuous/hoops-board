@@ -1,7 +1,7 @@
-# 로스터 이동 제안 · 10주차 vs Songpa Park Kezhang · 이번 주 남은 영입 2회 · 기준: 프로젝션 오차 보정(실제 기록 반영)
-1. 영입 Isaiah Joe(DET SG) / 방출 Ryan Rollins — 이번 주 +0.15승 · 우승 +1.2%p · 1위 +2.1%p [proposed]
-2. 영입 Brice Sensabaugh(UTA SG,SF) / 방출 Mikel Brown Jr. — 이번 주 +0.09승 · 우승 +1.5%p · 1위 +3.5%p [proposed]
-   1번 Isaiah Joe 상태: 정상 · 올 시즌 19경기 26.3분
-   2번 Brice Sensabaugh 상태: 정상 · 올 시즌 31경기 21분
+# 로스터 이동 제안 · 10주차 vs Songpa Park Kezhang · 이번 주 남은 영입 1회 · 기준: 프로젝션 오차 보정(실제 기록 반영)
+⚠ Tyler Herro: IR인데 상태 정상 — IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록
+1. 영입 Ace Bailey(UTA SF,PF) / 방출 Mikel Brown Jr. — 이번 주 +0.07승 · 우승 +3.3%p · 1위 +5.1%p [proposed]
+2. IR 복귀 Tyler Herro / 방출 Collin Murray-Boyles — 이번 주 +0.11승 · 우승 +4.8%p [proposed]
+   1번 Ace Bailey 상태: 정상 · 올 시즌 32경기 30.8분
 
 보호(방출 후보 제외): Shai Gilgeous-Alexander, Anthony Davis, Karl-Anthony Towns, James Harden, Austin Reaves, Michael Porter Jr., OG Anunoby, AJ Dybantsa

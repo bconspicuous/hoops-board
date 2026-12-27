@@ -1,7 +1,7 @@
 {
  "week": 10,
  "opp": "Songpa Park Kezhang",
- "acqLeft": 2,
+ "acqLeft": 1,
  "dropCandidates": [
   "Norman Powell",
   "Jalen Suggs",
@@ -10,10 +10,10 @@
   "Mikel Brown Jr."
  ],
  "base": {
-  "wk": 7.757,
-  "champ": 0.299,
-  "p1": 0.1749,
-  "epct": 0.5467
+  "wk": 7.708,
+  "champ": 0.2545,
+  "p1": 0.1404,
+  "epct": 0.543
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -32,50 +32,30 @@
   "Ryan Rollins",
   "Mikel Brown Jr."
  ],
- "flags": [],
+ "flags": [
+  {
+   "kind": "ir-ineligible",
+   "player": "Tyler Herro",
+   "status": "정상",
+   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
+  }
+ ],
  "items": [
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Isaiah Joe",
-   "addEspnId": 4395702,
-   "addOwner": "FA",
-   "drop": "Ryan Rollins",
-   "ir": null,
-   "weekGain": 0.147,
-   "titleGain": 0.0121,
-   "p1Gain": 0.0207,
-   "epctGain": 0.0028,
-   "addTeam": "DET",
-   "addPos": "SG",
-   "dropValue": -3.96,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 19,
-    "min": 26.3
-   },
-   "firstProposedAt": "2026-12-26T21:45:58.237Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
-   "add": "Brice Sensabaugh",
-   "addEspnId": 5105839,
+   "add": "Ace Bailey",
+   "addEspnId": 4873138,
    "addOwner": "FA",
    "drop": "Mikel Brown Jr.",
    "ir": null,
-   "weekGain": 0.091,
-   "titleGain": 0.0154,
-   "p1Gain": 0.0355,
-   "epctGain": 0.002,
+   "weekGain": 0.066,
+   "titleGain": 0.0332,
+   "p1Gain": 0.0514,
+   "epctGain": 0.004,
    "addTeam": "UTA",
-   "addPos": "SG,SF",
-   "dropValue": -6.12,
+   "addPos": "SF,PF",
+   "dropValue": -6.01,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -83,53 +63,77 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 31,
-    "min": 21
+    "g": 32,
+    "min": 30.8
    },
-   "firstProposedAt": "2026-12-26T10:45:53.178Z"
+   "firstProposedAt": "2026-12-27T04:45:59.581Z"
+  },
+  {
+   "n": 2,
+   "kind": "activate",
+   "ir": "Tyler Herro",
+   "drop": "Collin Murray-Boyles",
+   "weekGain": 0.107,
+   "titleGain": 0.0484,
+   "p1Gain": 0.0716,
+   "epctGain": 0.0072,
+   "dropValue": -4.08,
+   "status": "proposed",
+   "note": "IR 복귀(상태 정상)",
+   "addHealth": null,
+   "irHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 26,
+    "min": 31.6
+   },
+   "firstProposedAt": "2026-12-27T04:45:59.581Z"
   }
  ],
  "screened": [
   {
-   "add": "Isaiah Joe",
-   "drop": "Ryan Rollins",
-   "ir": null,
-   "wk": 0.147,
-   "title": 0.0121
-  },
-  {
-   "add": "Brice Sensabaugh",
+   "add": "Ace Bailey",
    "drop": "Mikel Brown Jr.",
    "ir": null,
-   "wk": 0.091,
-   "title": 0.0154
+   "wk": 0.066,
+   "title": 0.0332
   },
   {
    "add": "Tristan da Silva",
-   "drop": "Collin Murray-Boyles",
+   "drop": "Ryan Rollins",
    "ir": null,
-   "wk": 0.16,
-   "title": 0.004
+   "wk": 0.15,
+   "title": 0.0165
   },
   {
-   "add": "Ace Bailey",
+   "add": "Isaiah Joe",
+   "drop": "Collin Murray-Boyles",
+   "ir": null,
+   "wk": 0.192,
+   "title": 0.0048
+  },
+  {
+   "add": "Brice Sensabaugh",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.062,
-   "title": 0.0137
+   "wk": 0.096,
+   "title": 0.0123
   },
   {
    "add": "Obi Toppin",
    "drop": "Jalen Suggs",
    "ir": null,
    "wk": 0.08,
-   "title": 0.0106
+   "title": 0.0115
   }
  ],
- "createdAt": "2026-12-26T21:45:58.237Z",
- "id": "20261226T2145",
+ "createdAt": "2026-12-27T04:45:59.581Z",
+ "id": "20261227T0445",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Karl-Anthony Towns|Michael Porter Jr.|Mikel Brown Jr.|Norman Powell|OG Anunoby|Ryan Rollins|Shai Gilgeous-Alexander#Kyrie Irving|Tyler Herro",
  "newItems": [
-  1
+  1,
+  2
  ]
 }
