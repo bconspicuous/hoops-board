@@ -7,21 +7,21 @@
   "Jalen Suggs",
   "Collin Murray-Boyles",
   "Ryan Rollins",
-  "Mikel Brown Jr."
+  "Jared McCain"
  ],
  "base": {
-  "wk": 7.708,
-  "champ": 0.2545,
-  "p1": 0.1404,
-  "epct": 0.543
+  "wk": 7.955,
+  "champ": 0.1212,
+  "p1": 0.0507,
+  "epct": 0.5382
  },
  "protect": [
-  "Shai Gilgeous-Alexander",
   "Anthony Davis",
   "Karl-Anthony Towns",
   "James Harden",
   "Austin Reaves",
   "Michael Porter Jr.",
+  "Tyler Herro",
   "OG Anunoby",
   "AJ Dybantsa"
  ],
@@ -30,32 +30,25 @@
   "Jalen Suggs",
   "Collin Murray-Boyles",
   "Ryan Rollins",
-  "Mikel Brown Jr."
+  "Jared McCain"
  ],
- "flags": [
-  {
-   "kind": "ir-ineligible",
-   "player": "Tyler Herro",
-   "status": "정상",
-   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
-  }
- ],
+ "flags": [],
  "items": [
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Ace Bailey",
-   "addEspnId": 4873138,
+   "add": "Tristan da Silva",
+   "addEspnId": 4702382,
    "addOwner": "FA",
-   "drop": "Mikel Brown Jr.",
+   "drop": "Jalen Suggs",
    "ir": null,
-   "weekGain": 0.066,
-   "titleGain": 0.0332,
-   "p1Gain": 0.0514,
-   "epctGain": 0.004,
-   "addTeam": "UTA",
+   "weekGain": 0.041,
+   "titleGain": 0.0109,
+   "p1Gain": 0.0093,
+   "epctGain": 0.0038,
+   "addTeam": "ORL",
    "addPos": "SF,PF",
-   "dropValue": -6.01,
+   "dropValue": -3.88,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -63,77 +56,53 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 32,
-    "min": 30.8
+    "g": 28,
+    "min": 30.6
    },
-   "firstProposedAt": "2026-12-27T04:45:59.581Z"
-  },
-  {
-   "n": 2,
-   "kind": "activate",
-   "ir": "Tyler Herro",
-   "drop": "Collin Murray-Boyles",
-   "weekGain": 0.107,
-   "titleGain": 0.0484,
-   "p1Gain": 0.0716,
-   "epctGain": 0.0072,
-   "dropValue": -4.08,
-   "status": "proposed",
-   "note": "IR 복귀(상태 정상)",
-   "addHealth": null,
-   "irHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 26,
-    "min": 31.6
-   },
-   "firstProposedAt": "2026-12-27T04:45:59.581Z"
+   "firstProposedAt": "2026-12-27T10:45:41.750Z"
   }
  ],
  "screened": [
   {
-   "add": "Ace Bailey",
-   "drop": "Mikel Brown Jr.",
+   "add": "Tristan da Silva",
+   "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.066,
-   "title": 0.0332
+   "wk": 0.041,
+   "title": 0.0109
   },
   {
-   "add": "Tristan da Silva",
-   "drop": "Ryan Rollins",
+   "add": "Klay Thompson",
+   "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.15,
-   "title": 0.0165
+   "wk": 0.061,
+   "title": 0.0079
   },
   {
    "add": "Isaiah Joe",
    "drop": "Collin Murray-Boyles",
    "ir": null,
-   "wk": 0.192,
-   "title": 0.0048
+   "wk": 0.06,
+   "title": 0.0066
   },
   {
-   "add": "Brice Sensabaugh",
-   "drop": "Norman Powell",
+   "add": "Cameron Johnson",
+   "drop": "Ryan Rollins",
    "ir": null,
-   "wk": 0.096,
-   "title": 0.0123
+   "wk": 0.017,
+   "title": 0.0095
   },
   {
-   "add": "Obi Toppin",
-   "drop": "Jalen Suggs",
+   "add": "Julian Champagnie",
+   "drop": "Jared McCain",
    "ir": null,
-   "wk": 0.08,
-   "title": 0.0115
+   "wk": 0.014,
+   "title": -0.0011
   }
  ],
- "createdAt": "2026-12-27T04:45:59.581Z",
- "id": "20261227T0445",
- "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Karl-Anthony Towns|Michael Porter Jr.|Mikel Brown Jr.|Norman Powell|OG Anunoby|Ryan Rollins|Shai Gilgeous-Alexander#Kyrie Irving|Tyler Herro",
+ "createdAt": "2026-12-27T10:45:41.750Z",
+ "id": "20261227T1045",
+ "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Ryan Rollins|Tyler Herro#Kyrie Irving|Shai Gilgeous-Alexander",
  "newItems": [
-  1,
-  2
+  1
  ]
 }
