@@ -1,14 +1,9 @@
 {
- "planId": "2026-12-27T1045Z",
+ "planId": "2026-12-27T2146Z",
  "mode": "dry",
  "date": "2026-12-27",
- "at": "2026-12-27T05:47-05:00",
+ "at": "2026-12-27T16:47-05:00",
  "moves": [
-  {
-   "name": "Anthony Davis",
-   "from": "PF",
-   "to": "BE"
-  },
   {
    "name": "James Harden",
    "from": "PG",
@@ -17,12 +12,22 @@
   {
    "name": "Michael Porter Jr.",
    "from": "BE",
-   "to": "PF"
+   "to": "SF"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "from": "F",
+   "to": "BE"
   },
   {
    "name": "Tyler Herro",
    "from": "G",
    "to": "UTIL"
+  },
+  {
+   "name": "OG Anunoby",
+   "from": "SF",
+   "to": "F"
   },
   {
    "name": "Jalen Suggs",
@@ -49,11 +54,11 @@
   ],
   [
    "SF",
-   "OG Anunoby"
+   "Michael Porter Jr."
   ],
   [
    "PF",
-   "Michael Porter Jr."
+   "Anthony Davis"
   ],
   [
    "C",
@@ -65,7 +70,7 @@
   ],
   [
    "F",
-   "AJ Dybantsa"
+   "OG Anunoby"
   ],
   [
    "UTIL",
@@ -81,7 +86,7 @@
   ],
   [
    "BE",
-   "Anthony Davis"
+   "AJ Dybantsa"
   ],
   [
    "BE",
