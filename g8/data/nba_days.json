@@ -1,56 +1,6 @@
 {
- "asOfET": "2026-12-27T23:44-05:00",
+ "asOfET": "2026-12-28T02:26-05:00",
  "days": {
-  "2026-12-26": [
-   {
-    "id": "401910187",
-    "start": "2026-12-26T18:00Z",
-    "name": "POR @ WSH",
-    "state": "post"
-   },
-   {
-    "id": "401910188",
-    "start": "2026-12-26T20:30Z",
-    "name": "CHA @ ATL",
-    "state": "post"
-   },
-   {
-    "id": "401910189",
-    "start": "2026-12-26T22:00Z",
-    "name": "IND @ UTAH",
-    "state": "post"
-   },
-   {
-    "id": "401910190",
-    "start": "2026-12-26T23:00Z",
-    "name": "NO @ BKN",
-    "state": "post"
-   },
-   {
-    "id": "401910191",
-    "start": "2026-12-27T00:00Z",
-    "name": "TOR @ ORL",
-    "state": "post"
-   },
-   {
-    "id": "401910192",
-    "start": "2026-12-27T01:00Z",
-    "name": "DET @ CHI",
-    "state": "post"
-   },
-   {
-    "id": "401910193",
-    "start": "2026-12-27T01:00Z",
-    "name": "PHX @ DAL",
-    "state": "post"
-   },
-   {
-    "id": "401910194",
-    "start": "2026-12-27T03:30Z",
-    "name": "MEM @ LAC",
-    "state": "post"
-   }
-  ],
   "2026-12-27": [
    {
     "id": "401910195",
@@ -123,6 +73,32 @@
     "start": "2026-12-28T02:00Z",
     "name": "MEM @ LAL",
     "state": "post"
+   }
+  ],
+  "2026-12-28": [
+   {
+    "id": "401910207",
+    "start": "2026-12-29T00:30Z",
+    "name": "NO @ TOR",
+    "state": "pre"
+   },
+   {
+    "id": "401910208",
+    "start": "2026-12-29T01:00Z",
+    "name": "CLE @ BOS",
+    "state": "pre"
+   },
+   {
+    "id": "401910209",
+    "start": "2026-12-29T02:00Z",
+    "name": "GS @ PHX",
+    "state": "pre"
+   },
+   {
+    "id": "401910210",
+    "start": "2026-12-29T03:30Z",
+    "name": "MIN @ DEN",
+    "state": "pre"
    }
   ]
  },
