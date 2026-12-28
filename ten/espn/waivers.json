@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-28T13:46+09:00",
+ "asOf": "2026-12-28T16:32+09:00",
  "scoringPeriodId": 69,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -28,7 +28,7 @@
    "team": "KOO",
    "name": "Seoul Dreamers",
    "rank": 2,
-   "acq": 23
+   "acq": 24
   },
   {
    "team": "JYP",
@@ -130,6 +130,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "652d3edb-e73d-434e-9a5e-e53bb243a41c",
+   "team": "KOO",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-28 14:04 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4397136",
+     "from": "FA",
+     "to": "KOO"
+    },
+    {
+     "type": "DROP",
+     "player": "Luguentz Dort",
+     "from": "KOO",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "fe38d877-1b1a-45e9-96c8-641ffb6006f5",
    "team": "SONG",
@@ -928,6 +952,17 @@
    "droppedBy": {
     "by": "SMS",
     "at": "2026-12-27 22:20 KST"
+   }
+  },
+  {
+   "id": 4397020,
+   "name": "Luguentz Dort",
+   "pro": "ATL",
+   "waiverClears": "2026-12-29 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "KOO",
+    "at": "2026-12-28 14:04 KST"
    }
   },
   {

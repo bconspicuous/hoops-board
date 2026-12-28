@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-28T13:44+09:00",
+ "asOf": "2026-12-28T16:31+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -424,6 +424,48 @@
    "long": "Cunningham hasn't played since Nov. 22 due to right knee tendinopathy. He'll miss at least the next couple of weeks while he continues the recovery process, and Detroit will provide another update in two weeks. Daniss Jenkins and Ausar Thompson will keep operating as the primary playmakers until Cunningham returns to game action."
   },
   {
+   "player": "Draymond Green",
+   "team": "GS",
+   "status": "Out",
+   "date": "2026-12-28T04:58Z",
+   "type": "out",
+   "returnDate": "2026-12-30",
+   "detail": null,
+   "side": null,
+   "injury": "Rest",
+   "fantasyStatus": "OUT",
+   "short": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
+   "long": "Green, unsurprisingly, will not play in the second half of the team's back-to-back set Monday. Charles Bassey figures to see a sizable role, especially with Al Horford (rest) also out."
+  },
+  {
+   "player": "De'Anthony Melton",
+   "team": "GS",
+   "status": "Out",
+   "date": "2026-12-28T04:40Z",
+   "type": "out",
+   "returnDate": "2026-12-30",
+   "detail": "Soreness",
+   "side": "Left",
+   "injury": "Knee",
+   "fantasyStatus": "OUT",
+   "short": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
+   "long": "Melton will miss a seventh straight game due to left knee soreness. Will Richard and Brandon Williams figure to see expanded roles, especially with Stephen Curry (knee) also out."
+  },
+  {
+   "player": "Al Horford",
+   "team": "GS",
+   "status": "Out",
+   "date": "2026-12-28T04:38Z",
+   "type": "out",
+   "returnDate": "2026-12-30",
+   "detail": null,
+   "side": null,
+   "injury": "Rest",
+   "fantasyStatus": "OUT",
+   "short": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
+   "long": "Horford, unsurprisingly, will not play in the second half of the team's back-to-back set Monday. Charles Bassey figures to see an expanded role with Horford out."
+  },
+  {
    "player": "Stephen Curry",
    "team": "GS",
    "status": "Out",
@@ -436,20 +478,6 @@
    "fantasyStatus": "OUT",
    "short": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
    "long": "Curry exited Sunday's game briefly but was able to return after what was initially reported to be an ankle injury, but head coach Steve Kerr confirmed postgame that it was a right knee hyperextension. Curry will not travel with the team to Phoenix for Monday's bout and will undergo further imaging. Brandon Williams and Will Richard could see extra minutes with Curry sidelined."
-  },
-  {
-   "player": "De'Anthony Melton",
-   "team": "GS",
-   "status": "Out",
-   "date": "2026-12-27T00:58Z",
-   "type": "out",
-   "returnDate": "2026-12-28",
-   "detail": "Soreness",
-   "side": "Left",
-   "injury": "Knee",
-   "fantasyStatus": "OUT",
-   "short": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves.",
-   "long": "Melton is set to miss a seventh straight game due to left knee injury management, and his next chance to play will come against the Suns on Monday. Brandon Williams, Gary Payton and Will Richard should continue divvying up the vacated minutes off the bench."
   },
   {
    "player": "Moses Moody",
@@ -737,7 +765,7 @@
    "status": "Day-To-Day",
    "date": "2026-12-15T15:22Z",
    "type": "day-to-day",
-   "returnDate": "2026-12-27",
+   "returnDate": "2026-12-28",
    "detail": "Sprain",
    "side": "Right",
    "injury": "Toe",
@@ -1409,7 +1437,7 @@
    "status": "Day-To-Day",
    "date": "2026-12-22T16:11Z",
    "type": "day-to-day",
-   "returnDate": "2026-12-27",
+   "returnDate": "2026-12-29",
    "detail": null,
    "side": "Left",
    "injury": "Lower Leg",
