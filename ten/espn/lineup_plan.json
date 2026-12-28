@@ -2,7 +2,7 @@
  "date": "2026-12-27",
  "scoringPeriodId": 69,
  "hash": "7beabc7cd1",
- "createdKST": "2026-12-28T06:48+09:00",
+ "createdKST": "2026-12-28T13:47+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -48,8 +48,8 @@
    "name": "Isaiah Hartenstein",
    "pro": "OKC",
    "game": true,
-   "inj": "OUT",
-   "out": true
+   "inj": "DAY_TO_DAY",
+   "out": false
   },
   {
    "slot": "G",
@@ -84,8 +84,8 @@
    "name": "Joel Embiid",
    "pro": "PHI",
    "game": true,
-   "inj": "OUT",
-   "out": true
+   "inj": "ACTIVE",
+   "out": false
   },
   {
    "slot": "UTIL",
@@ -128,6 +128,6 @@
   "Kyrie Irving"
  ],
  "irReturn": [],
- "playing": 5,
+ "playing": 7,
  "status": "planned"
 }
