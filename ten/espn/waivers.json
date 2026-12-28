@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-28T16:32+09:00",
- "scoringPeriodId": 69,
+ "asOf": "2026-12-28T19:45+09:00",
+ "scoringPeriodId": 70,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -46,7 +46,7 @@
    "team": "SMS",
    "name": "Samseong Homeless",
    "rank": 5,
-   "acq": 34
+   "acq": 35
   },
   {
    "team": "Doo",
@@ -131,6 +131,30 @@
  ],
  "transactions": [
   {
+   "id": "b7e5a7d3-d42f-4093-b31a-2e64e658cc9e",
+   "team": "SMS",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-28 17:14 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Gui Santos",
+     "from": "FA",
+     "to": "SMS"
+    },
+    {
+     "type": "DROP",
+     "player": "Nikola Vucevic",
+     "from": "SMS",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
    "id": "652d3edb-e73d-434e-9a5e-e53bb243a41c",
    "team": "KOO",
    "mine": false,
@@ -141,7 +165,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4397136",
+     "player": "Saddiq Bey",
      "from": "FA",
      "to": "KOO"
     },
@@ -165,7 +189,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "3138196",
+     "player": "Cameron Johnson",
      "from": "FA",
      "to": "SONG"
     },
@@ -717,174 +741,6 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "06c23d4d-1bf8-497e-8849-e0ccef22c3c9",
-   "team": "IYH",
-   "mine": false,
-   "type": "WAIVER",
-   "status": "CANCELED",
-   "proposed": "2026-12-21 14:22 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Josh Hart",
-     "from": "FA",
-     "to": "IYH"
-    },
-    {
-     "type": "DROP",
-     "player": "Klay Thompson",
-     "from": "IYH",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "3478ad1e-d6b9-45b6-974a-bf2a437297ec",
-   "team": "KWNG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-21 12:40 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "John Collins",
-     "from": "FA",
-     "to": "KWNG"
-    },
-    {
-     "type": "DROP",
-     "player": "P.J. Washington",
-     "from": "KWNG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "93851456-fbee-48a4-aaa0-a8f2f4c4295a",
-   "team": "KWNG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-21 12:39 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "De'Andre Hunter",
-     "from": "FA",
-     "to": "KWNG"
-    },
-    {
-     "type": "DROP",
-     "player": "Aaron Wiggins",
-     "from": "KWNG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "c0773de8-0c0c-4927-a2c0-ecf364062c8a",
-   "team": "Doo",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-20 22:41 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Alex Sarr",
-     "from": "FA",
-     "to": "Doo"
-    },
-    {
-     "type": "DROP",
-     "player": "Goga Bitadze",
-     "from": "Doo",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "59b50b58-bf54-4e6f-be5f-cd9cf3e175a1",
-   "team": "KOO",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-20 22:36 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Jusuf Nurkic",
-     "from": "FA",
-     "to": "KOO"
-    },
-    {
-     "type": "DROP",
-     "player": "Santi Aldama",
-     "from": "KOO",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "095dc206-3031-4fe9-a798-e42fce2cf7ab",
-   "team": "IYH",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-20 22:28 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Klay Thompson",
-     "from": "FA",
-     "to": "IYH"
-    },
-    {
-     "type": "DROP",
-     "player": "Caleb Martin",
-     "from": "IYH",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "c9a8d9cb-3e83-4eb6-af93-9c5cb00d66a1",
-   "team": "SONG",
-   "mine": false,
-   "type": "WAIVER",
-   "status": "EXECUTED",
-   "proposed": "2026-12-20 17:29 KST",
-   "processed": "2026-12-20 17:29 KST",
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Aday Mara",
-     "from": "FA",
-     "to": "SONG"
-    },
-    {
-     "type": "DROP",
-     "player": "Grayson Allen",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
@@ -900,47 +756,14 @@
    }
   },
   {
-   "id": 4433247,
-   "name": "Jonathan Kuminga",
-   "pro": "MIN",
-   "waiverClears": "2026-12-28 17:00 KST",
-   "inj": "DAY_TO_DAY",
-   "droppedBy": {
-    "by": "GTD",
-    "at": "2026-12-26 22:05 KST"
-   }
-  },
-  {
-   "id": 3908845,
-   "name": "John Collins",
-   "pro": "DET",
-   "waiverClears": "2026-12-28 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "KWNG",
-    "at": "2026-12-27 14:26 KST"
-   }
-  },
-  {
-   "id": 4395630,
-   "name": "Devin Vassell",
-   "pro": "SAS",
-   "waiverClears": "2026-12-28 17:00 KST",
+   "id": 6478,
+   "name": "Nikola Vucevic",
+   "pro": "ORL",
+   "waiverClears": "2026-12-30 17:00 KST",
    "inj": "ACTIVE",
    "droppedBy": {
-    "by": "GGAM",
-    "at": "2026-12-27 01:52 KST"
-   }
-  },
-  {
-   "id": 4351852,
-   "name": "Mitchell Robinson",
-   "pro": "BOS",
-   "waiverClears": "2026-12-28 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "KWNG",
-    "at": "2026-12-26 19:24 KST"
+    "by": "SMS",
+    "at": "2026-12-28 17:14 KST"
    }
   },
   {
@@ -963,28 +786,6 @@
    "droppedBy": {
     "by": "KOO",
     "at": "2026-12-28 14:04 KST"
-   }
-  },
-  {
-   "id": 4601025,
-   "name": "Pelle Larsson",
-   "pro": "MIA",
-   "waiverClears": "2026-12-28 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "SMS",
-    "at": "2026-12-26 21:43 KST"
-   }
-  },
-  {
-   "id": 4397886,
-   "name": "Charles Bassey",
-   "pro": "GSW",
-   "waiverClears": "2026-12-28 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "KOO",
-    "at": "2026-12-26 19:32 KST"
    }
   }
  ],
