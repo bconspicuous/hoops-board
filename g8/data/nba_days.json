@@ -1,5 +1,5 @@
 {
- "asOfET": "2026-12-27T17:40-05:00",
+ "asOfET": "2026-12-27T23:44-05:00",
  "days": {
   "2026-12-26": [
    {
@@ -56,73 +56,73 @@
     "id": "401910195",
     "start": "2026-12-27T20:30Z",
     "name": "OKC @ HOU",
-    "state": "in"
+    "state": "post"
    },
    {
     "id": "401910196",
     "start": "2026-12-27T23:00Z",
     "name": "WSH @ CLE",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910197",
     "start": "2026-12-27T23:00Z",
     "name": "CHA @ MIA",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910198",
     "start": "2026-12-27T23:00Z",
     "name": "BKN @ NY",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910199",
     "start": "2026-12-27T23:00Z",
     "name": "MIL @ ORL",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910200",
     "start": "2026-12-27T23:00Z",
     "name": "UTAH @ SAC",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910201",
     "start": "2026-12-28T00:00Z",
     "name": "POR @ DET",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910202",
     "start": "2026-12-28T00:00Z",
     "name": "ATL @ SA",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910203",
     "start": "2026-12-28T01:00Z",
     "name": "IND @ DEN",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910204",
     "start": "2026-12-28T01:30Z",
     "name": "MIN @ GS",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910205",
     "start": "2026-12-28T02:00Z",
     "name": "PHI @ LAC",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910206",
     "start": "2026-12-28T02:00Z",
     "name": "MEM @ LAL",
-    "state": "pre"
+    "state": "post"
    }
   ]
  },
