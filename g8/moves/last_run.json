@@ -1,7 +1,7 @@
 {
- "planId": "20261227T2146",
+ "planId": "20261228T0446",
  "mode": "dry",
- "at": "2026-12-27T16:47-05:00",
+ "at": "2026-12-27T23:46-05:00",
  "items": [
   {
    "n": 1,
@@ -11,16 +11,30 @@
    ],
    "ok": true,
    "add": {
-    "name": "Tristan da Silva",
+    "name": "Jabari Smith Jr.",
     "status": "FREEAGENT"
    },
    "drop": "Jared McCain",
    "ir": null
+  },
+  {
+   "n": 2,
+   "kind": "activate",
+   "checks": [
+    "✓ checks passed"
+   ],
+   "ok": true,
+   "add": null,
+   "drop": "Norman Powell",
+   "ir": "Shai Gilgeous-Alexander"
   }
  ],
  "ok": true,
  "scoringPeriodId": 69,
  "matchupPeriod": 10,
  "addsUsed": 6,
- "rosterMatchesPlan": true
+ "rosterMatchesPlan": true,
+ "irNotOut": [
+  "Shai Gilgeous-Alexander (DAY_TO_DAY)"
+ ]
 }
