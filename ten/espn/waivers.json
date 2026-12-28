@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-28T07:42+09:00",
+ "asOf": "2026-12-28T13:46+09:00",
  "scoringPeriodId": 69,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -64,7 +64,7 @@
    "team": "SONG",
    "name": "Kfinco_ThePianist",
    "rank": 8,
-   "acq": 44
+   "acq": 45
   },
   {
    "team": "GTD",
@@ -130,6 +130,30 @@
   }
  ],
  "transactions": [
+  {
+   "id": "fe38d877-1b1a-45e9-96c8-641ffb6006f5",
+   "team": "SONG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-28 09:07 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "3138196",
+     "from": "FA",
+     "to": "SONG"
+    },
+    {
+     "type": "DROP",
+     "player": "Brandon Ingram",
+     "from": "SONG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "0cf2adbe-ab44-458e-8ae2-94295aef55b1",
    "team": "SMS",
@@ -840,6 +864,17 @@
   }
  ],
  "onWaivers": [
+  {
+   "id": 3913176,
+   "name": "Brandon Ingram",
+   "pro": "LAC",
+   "waiverClears": "2026-12-29 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2026-12-28 09:07 KST"
+   }
+  },
   {
    "id": 4433247,
    "name": "Jonathan Kuminga",
