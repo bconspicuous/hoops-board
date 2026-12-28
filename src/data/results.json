@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23T19:45+09:00",
+ "asOf": "2026-12-28T19:45+09:00",
  "source": "ESPN API sync — final category results",
  "weeks": {
   "1": [
@@ -336,6 +336,44 @@
    },
    {
     "away": "Gatori Team",
+    "home": "Zero Sugar",
+    "a": [
+     3,
+     8,
+     0
+    ]
+   }
+  ],
+  "10": [
+   {
+    "away": "Brand_New_Neo_HJ",
+    "home": "Junyoung's Scary Team",
+    "a": [
+     5,
+     6,
+     0
+    ]
+   },
+   {
+    "away": "Songpa Park Kezhang",
+    "home": "Garak Twindragons",
+    "a": [
+     3,
+     8,
+     0
+    ]
+   },
+   {
+    "away": "ChaRDaddy",
+    "home": "Gatori Team",
+    "a": [
+     4,
+     7,
+     0
+    ]
+   },
+   {
+    "away": "Kunhyo's Chokeslam",
     "home": "Zero Sugar",
     "a": [
      3,
@@ -1298,6 +1336,112 @@
     "TPM": 70.0,
     "FG": 0.4612326,
     "FT": 0.78409091
+   }
+  },
+  "10": {
+   "Brand_New_Neo_HJ": {
+    "PTS": 723.0,
+    "BLK": 29.0,
+    "STL": 33.0,
+    "AST": 204.0,
+    "DD": 10.0,
+    "REB": 245.0,
+    "PF": 112.0,
+    "TO": 110.0,
+    "TPM": 65.0,
+    "FG": 0.47246892,
+    "FT": 0.79746835
+   },
+   "Junyoung's Scary Team": {
+    "PTS": 653.0,
+    "BLK": 33.0,
+    "STL": 37.0,
+    "AST": 129.0,
+    "DD": 5.0,
+    "REB": 206.0,
+    "PF": 101.0,
+    "TO": 76.0,
+    "TPM": 81.0,
+    "FG": 0.49173554,
+    "FT": 0.74418605
+   },
+   "Songpa Park Kezhang": {
+    "PTS": 575.0,
+    "BLK": 13.0,
+    "STL": 26.0,
+    "AST": 142.0,
+    "DD": 7.0,
+    "REB": 173.0,
+    "PF": 61.0,
+    "TO": 58.0,
+    "TPM": 63.0,
+    "FG": 0.45535714,
+    "FT": 0.8125
+   },
+   "Garak Twindragons": {
+    "PTS": 773.0,
+    "BLK": 29.0,
+    "STL": 50.0,
+    "AST": 177.0,
+    "DD": 10.0,
+    "REB": 247.0,
+    "PF": 111.0,
+    "TO": 116.0,
+    "TPM": 69.0,
+    "FG": 0.45266781,
+    "FT": 0.86829268
+   },
+   "ChaRDaddy": {
+    "PTS": 736.0,
+    "BLK": 18.0,
+    "STL": 36.0,
+    "AST": 172.0,
+    "DD": 4.0,
+    "REB": 227.0,
+    "PF": 96.0,
+    "TO": 98.0,
+    "TPM": 64.0,
+    "FG": 0.44677138,
+    "FT": 0.79207921
+   },
+   "Gatori Team": {
+    "PTS": 612.0,
+    "BLK": 16.0,
+    "STL": 43.0,
+    "AST": 158.0,
+    "DD": 8.0,
+    "REB": 198.0,
+    "PF": 89.0,
+    "TO": 57.0,
+    "TPM": 79.0,
+    "FG": 0.47240618,
+    "FT": 0.8203125
+   },
+   "Kunhyo's Chokeslam": {
+    "PTS": 524.0,
+    "BLK": 32.0,
+    "STL": 35.0,
+    "AST": 172.0,
+    "DD": 8.0,
+    "REB": 263.0,
+    "PF": 91.0,
+    "TO": 86.0,
+    "TPM": 41.0,
+    "FG": 0.45707657,
+    "FT": 0.62676056
+   },
+   "Zero Sugar": {
+    "PTS": 639.0,
+    "BLK": 15.0,
+    "STL": 45.0,
+    "AST": 142.0,
+    "DD": 12.0,
+    "REB": 253.0,
+    "PF": 76.0,
+    "TO": 75.0,
+    "TPM": 65.0,
+    "FG": 0.49099099,
+    "FT": 0.75
    }
   }
  }
