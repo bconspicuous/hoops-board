@@ -1,124 +1,58 @@
 {
- "date": "2026-12-27",
- "week": 10,
- "opp": "Songpa Park Kezhang",
- "status": "pending",
- "playing": 11,
+ "date": "2026-12-28",
+ "week": 11,
+ "opp": "Junyoung's Scary Team",
+ "status": "nochange",
+ "playing": 3,
  "starters": [
-  "Karl-Anthony Towns",
-  "Anthony Davis",
   "James Harden",
-  "Austin Reaves",
-  "Michael Porter Jr.",
-  "Tyler Herro",
-  "OG Anunoby",
-  "Jalen Suggs",
-  "Ryan Rollins",
-  "Jared McCain"
+  "Collin Murray-Boyles",
+  "Jeremiah Fears"
  ],
- "bench": [
-  "AJ Dybantsa"
- ],
+ "bench": [],
  "dtd": [],
  "expected": {
-  "best": 7.996,
-  "current": 7.951,
-  "gain": 0.046,
+  "best": 4.835,
+  "current": 4.835,
+  "gain": 0,
   "pcBest": {
-   "FG": 0.172,
-   "FT": 1,
-   "TPM": 0.829,
-   "REB": 1,
-   "AST": 1,
-   "STL": 1,
-   "BLK": 1,
-   "TO": 0,
-   "DD": 0.996,
-   "PTS": 1,
-   "PF": 0
+   "FG": 0.171,
+   "FT": 0.923,
+   "TPM": 0.61,
+   "REB": 0.155,
+   "AST": 0.241,
+   "STL": 0.508,
+   "BLK": 0.209,
+   "TO": 0.393,
+   "DD": 0.451,
+   "PTS": 0.373,
+   "PF": 0.8
   },
   "pcCurrent": {
    "FG": 0.171,
-   "FT": 1,
-   "TPM": 0.785,
-   "REB": 1,
-   "AST": 1,
-   "STL": 1,
-   "BLK": 1,
-   "TO": 0,
-   "DD": 0.996,
-   "PTS": 1,
-   "PF": 0
+   "FT": 0.923,
+   "TPM": 0.61,
+   "REB": 0.155,
+   "AST": 0.241,
+   "STL": 0.508,
+   "BLK": 0.209,
+   "TO": 0.393,
+   "DD": 0.451,
+   "PTS": 0.373,
+   "PF": 0.8
   }
  },
- "alternatives": [
-  {
-   "bench": [
-    "Jalen Suggs"
-   ],
-   "W": 7.992
-  },
-  {
-   "bench": [
-    "Anthony Davis"
-   ],
-   "W": 7.991
-  },
-  {
-   "bench": [
-    "Ryan Rollins"
-   ],
-   "W": 7.967
-  }
- ],
- "currentBench": [
-  "Michael Porter Jr."
- ],
- "sameStarters": false,
- "moves": [
-  {
-   "name": "James Harden",
-   "from": "PG",
-   "to": "UTIL"
-  },
-  {
-   "name": "Michael Porter Jr.",
-   "from": "BE",
-   "to": "SF"
-  },
-  {
-   "name": "AJ Dybantsa",
-   "from": "F",
-   "to": "BE"
-  },
-  {
-   "name": "Tyler Herro",
-   "from": "G",
-   "to": "UTIL"
-  },
-  {
-   "name": "OG Anunoby",
-   "from": "SF",
-   "to": "F"
-  },
-  {
-   "name": "Jalen Suggs",
-   "from": "UTIL",
-   "to": "G"
-  },
-  {
-   "name": "Ryan Rollins",
-   "from": "UTIL",
-   "to": "PG"
-  }
- ],
+ "alternatives": [],
+ "currentBench": [],
+ "sameStarters": true,
+ "moves": [],
  "slots": [
   {
-   "name": "Ryan Rollins",
+   "name": "James Harden",
    "slot": "PG"
   },
   {
-   "name": "Jared McCain",
+   "name": "Jeremiah Fears",
    "slot": "SG"
   },
   {
@@ -126,7 +60,7 @@
    "slot": "SF"
   },
   {
-   "name": "Anthony Davis",
+   "name": "Collin Murray-Boyles",
    "slot": "PF"
   },
   {
@@ -134,19 +68,15 @@
    "slot": "C"
   },
   {
-   "name": "Jalen Suggs",
+   "name": "Austin Reaves",
    "slot": "G"
   },
   {
-   "name": "OG Anunoby",
+   "name": "Anthony Davis",
    "slot": "F"
   },
   {
-   "name": "James Harden",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Austin Reaves",
+   "name": "AJ Dybantsa",
    "slot": "UTIL"
   },
   {
@@ -154,18 +84,22 @@
    "slot": "UTIL"
   },
   {
-   "name": "AJ Dybantsa",
-   "slot": "BE"
+   "name": "OG Anunoby",
+   "slot": "UTIL"
   },
   {
    "name": "Norman Powell",
    "slot": "BE"
   },
   {
-   "name": "Collin Murray-Boyles",
+   "name": "Jalen Suggs",
+   "slot": "BE"
+  },
+  {
+   "name": "Jared McCain",
    "slot": "BE"
   }
  ],
- "id": "2026-12-27T2146Z",
- "createdAt": "2026-12-27T21:46:25.642Z"
+ "id": "2026-12-28T1046Z",
+ "createdAt": "2026-12-28T10:46:09.473Z"
 }
