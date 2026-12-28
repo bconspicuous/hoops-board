@@ -10,10 +10,10 @@
   "Jared McCain"
  ],
  "base": {
-  "wk": 8.018,
-  "champ": 0.132,
-  "p1": 0.0556,
-  "epct": 0.5385
+  "wk": 8.046,
+  "champ": 0.1398,
+  "p1": 0.05,
+  "epct": 0.5388
  },
  "protect": [
   "Anthony Davis",
@@ -32,23 +32,30 @@
   "Ryan Rollins",
   "Jared McCain"
  ],
- "flags": [],
+ "flags": [
+  {
+   "kind": "ir-ineligible",
+   "player": "Shai Gilgeous-Alexander",
+   "status": "DTD",
+   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
+  }
+ ],
  "items": [
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Tristan da Silva",
-   "addEspnId": 4702382,
+   "add": "Jabari Smith Jr.",
+   "addEspnId": 4432639,
    "addOwner": "FA",
    "drop": "Jared McCain",
    "ir": null,
-   "weekGain": 0.021,
-   "titleGain": 0.0114,
-   "p1Gain": 0.0097,
-   "epctGain": 0.0022,
-   "addTeam": "ORL",
-   "addPos": "SF,PF",
-   "dropValue": -4.66,
+   "weekGain": 0.012,
+   "titleGain": 0.0247,
+   "p1Gain": 0.0261,
+   "epctGain": 0.007,
+   "addTeam": "HOU",
+   "addPos": "PF,C",
+   "dropValue": -4.45,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -56,53 +63,77 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 28,
-    "min": 30.6
+    "g": 30,
+    "min": 31.5
    },
-   "firstProposedAt": "2026-12-27T21:46:19.262Z"
+   "firstProposedAt": "2026-12-28T04:46:05.544Z"
+  },
+  {
+   "n": 2,
+   "kind": "activate",
+   "ir": "Shai Gilgeous-Alexander",
+   "drop": "Norman Powell",
+   "weekGain": 0.059,
+   "titleGain": 0.0533,
+   "p1Gain": 0.0681,
+   "epctGain": 0.0152,
+   "dropValue": -3.5,
+   "status": "proposed",
+   "note": "IR 복귀(상태 DTD)",
+   "addHealth": null,
+   "irHealth": {
+    "status": "DTD",
+    "injury": "Ankle",
+    "returnDate": "2026-12-29",
+    "report": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
+    "g": 30,
+    "min": 34.6
+   },
+   "firstProposedAt": "2026-12-28T04:46:05.544Z"
   }
  ],
  "screened": [
   {
-   "add": "Tristan da Silva",
+   "add": "Jabari Smith Jr.",
    "drop": "Jared McCain",
    "ir": null,
-   "wk": 0.021,
-   "title": 0.0114
+   "wk": 0.012,
+   "title": 0.0247
   },
   {
-   "add": "Obi Toppin",
+   "add": "Christian Braun",
    "drop": "Collin Murray-Boyles",
    "ir": null,
-   "wk": 0.056,
-   "title": 0.0075
+   "wk": 0.043,
+   "title": 0.0073
   },
   {
    "add": "Isaiah Joe",
    "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.045,
-   "title": 0.0063
+   "wk": 0.032,
+   "title": 0.008
   },
   {
-   "add": "Klay Thompson",
+   "add": "Tristan da Silva",
    "drop": "Ryan Rollins",
    "ir": null,
-   "wk": 0.024,
-   "title": 0.007
+   "wk": 0.018,
+   "title": 0.0088
   },
   {
-   "add": "Duncan Robinson",
+   "add": "Obi Toppin",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.058,
-   "title": -0.0036
+   "wk": 0.047,
+   "title": 0.0047
   }
  ],
- "createdAt": "2026-12-27T21:46:19.262Z",
- "id": "20261227T2146",
+ "createdAt": "2026-12-28T04:46:05.544Z",
+ "id": "20261228T0446",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Ryan Rollins|Tyler Herro#Kyrie Irving|Shai Gilgeous-Alexander",
  "newItems": [
-  1
+  1,
+  2
  ]
 }
