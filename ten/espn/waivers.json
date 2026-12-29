@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29T08:03+09:00",
+ "asOf": "2026-12-29T13:46+09:00",
  "scoringPeriodId": 70,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -22,7 +22,7 @@
    "team": "TBG",
    "name": "Team Bbang Guns",
    "rank": 1,
-   "acq": 27
+   "acq": 29
   },
   {
    "team": "KOO",
@@ -64,7 +64,7 @@
    "team": "SONG",
    "name": "Kfinco_ThePianist",
    "rank": 8,
-   "acq": 45
+   "acq": 46
   },
   {
    "team": "GTD",
@@ -130,6 +130,78 @@
   }
  ],
  "transactions": [
+  {
+   "id": "3deea225-d39f-450e-9b09-bca44c74b01a",
+   "team": "SONG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-29 11:42 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4395626",
+     "from": "FA",
+     "to": "SONG"
+    },
+    {
+     "type": "DROP",
+     "player": "Cameron Johnson",
+     "from": "SONG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "9dd54d9e-b02c-4095-9e84-687596085072",
+   "team": "TBG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-29 11:03 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4397140",
+     "from": "FA",
+     "to": "TBG"
+    },
+    {
+     "type": "DROP",
+     "player": "Christian Braun",
+     "from": "TBG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "5ec0face-1d2d-42ad-84b3-ccdbe9233328",
+   "team": "TBG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-29 11:03 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4395630",
+     "from": "FA",
+     "to": "TBG"
+    },
+    {
+     "type": "DROP",
+     "player": "Khaman Maluach",
+     "from": "TBG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "b7e5a7d3-d42f-4093-b31a-2e64e658cc9e",
    "team": "SMS",
@@ -267,7 +339,7 @@
     },
     {
      "type": "DROP",
-     "player": "Devin Vassell",
+     "player": "4395630",
      "from": "GGAM",
      "to": "FA"
     }
@@ -756,6 +828,17 @@
    }
   },
   {
+   "id": 4431767,
+   "name": "Christian Braun",
+   "pro": "DEN",
+   "waiverClears": "2026-12-30 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "TBG",
+    "at": "2026-12-29 11:03 KST"
+   }
+  },
+  {
    "id": 6478,
    "name": "Nikola Vucevic",
    "pro": "ORL",
@@ -764,6 +847,17 @@
    "droppedBy": {
     "by": "SMS",
     "at": "2026-12-28 17:14 KST"
+   }
+  },
+  {
+   "id": 3138196,
+   "name": "Cameron Johnson",
+   "pro": "DEN",
+   "waiverClears": "2026-12-30 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2026-12-29 11:42 KST"
    }
   },
   {
@@ -786,6 +880,17 @@
    "droppedBy": {
     "by": "KOO",
     "at": "2026-12-28 14:04 KST"
+   }
+  },
+  {
+   "id": 5203685,
+   "name": "Khaman Maluach",
+   "pro": "PHX",
+   "waiverClears": "2026-12-30 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "TBG",
+    "at": "2026-12-29 11:03 KST"
    }
   }
  ],
