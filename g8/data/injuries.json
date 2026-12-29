@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T05:29+09:00",
+ "asOf": "2026-12-30T06:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -368,6 +368,34 @@
    "long": "Jones missed eight straight games due to a left thumb sprain, but he returned to action Dec. 21, making two appearances before finding himself on the sidelines again. It's unclear whether he aggravated the issue or came back too soon, but either way, it looks like Jones will be sidelined until further notice."
   },
   {
+   "player": "Tolu Smith",
+   "team": "DET",
+   "status": "Day-To-Day",
+   "date": "2026-12-29T20:50Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-30",
+   "detail": "Sprain",
+   "side": "Left",
+   "injury": "Knee",
+   "fantasyStatus": "GTD",
+   "short": "Smith (knee) is questionable for Wednesday's game against the Pelicans.",
+   "long": "Smith has a chance to return Wednesday from a right knee sprain. His streaming appeal in fantasy leagues is largely contingent upon the status of Jalen Duren (hamstring), who's also questionable to play."
+  },
+  {
+   "player": "Jalen Duren",
+   "team": "DET",
+   "status": "Out",
+   "date": "2026-12-29T20:49Z",
+   "type": "out",
+   "returnDate": "2026-12-30",
+   "detail": null,
+   "side": "Right",
+   "injury": "Hamstring",
+   "fantasyStatus": "GTD",
+   "short": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans.",
+   "long": "The star big man is looking to move past his balky right hamstring once and for all. Duren's return would likely push Tolu Smith (knee), who's also questionable, into a much lesser role at center."
+  },
+  {
    "player": "John Collins",
    "team": "DET",
    "status": "Out",
@@ -382,20 +410,6 @@
    "long": "Collins appears unlikely to play Wednesday against New Orleans after suffering a left ankle sprain Saturday against Chicago. Paul Reed should continue seeing extended minutes, particularly if Jalen Duren (hamstring) remains sidelined."
   },
   {
-   "player": "Tolu Smith",
-   "team": "DET",
-   "status": "Day-To-Day",
-   "date": "2026-12-28T15:26Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-30",
-   "detail": "Sprain",
-   "side": "Left",
-   "injury": "Knee",
-   "fantasyStatus": "GTD",
-   "short": "Smith (knee) has been ruled out for Sunday's game against Portland.",
-   "long": "Smith will join Jalen Duren (hamstring) and John Collins (ankle) on the sidelines for Detroit, leaving Paul Reed and Ronald Holland to handle additional minutes in a decimated frontcourt. Smith's next chance to play will come Wednesday against the Pelicans."
-  },
-  {
    "player": "Taurean Prince",
    "team": "DET",
    "status": "Out",
@@ -408,20 +422,6 @@
    "fantasyStatus": "OUT",
    "short": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
    "long": "Prince hasn't played since undergoing arthroscopic right knee surgery Nov. 18. The Pistons have yet to provide an update on his progress, so the veteran forward can be considered week-to-week until more information comes to light."
-  },
-  {
-   "player": "Jalen Duren",
-   "team": "DET",
-   "status": "Out",
-   "date": "2026-12-27T18:33Z",
-   "type": "out",
-   "returnDate": "2026-12-30",
-   "detail": null,
-   "side": "Right",
-   "injury": "Hamstring",
-   "fantasyStatus": "GTD",
-   "short": "Duren (hamstring) has been ruled out for Sunday's game against Portland.",
-   "long": "Duren will miss a sixth consecutive contest due to right hamstring injury management. With John Collins (ankle) joining Duren on the inactive list, more minutes will be available for Paul Reed and Tolu Smith, who is listed as questionable due to a left knee sprain."
   },
   {
    "player": "Cade Cunningham",
@@ -520,6 +520,20 @@
    "fantasyStatus": "OUT",
    "short": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
    "long": "This is a promising development for the veteran forward, who underwent ALC surgery in February of 2026. The Warriors stated that another update on Butler's recovery will be provided in January, at which point a timetable for his return could begin to come into focus."
+  },
+  {
+   "player": "Tari Eason",
+   "team": "HOU",
+   "status": "Day-To-Day",
+   "date": "2026-12-29T20:34Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-29",
+   "detail": null,
+   "side": null,
+   "injury": "Thigh",
+   "fantasyStatus": "GTD",
+   "short": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
+   "long": "Eason is a late addition to the injury report for the first part of this back-to-back set. If he misses his first contest of the season, Marcus Smart and Reed Sheppard would both be asked to step up for the Rockets on Tuesday."
   },
   {
    "player": "Jarace Walker",
@@ -928,6 +942,20 @@
    "long": "Minnesota has been without its franchise cornerstone since late October, but a rough timetable for his return has come to light. Edwards has begun on-court workouts, putting him on track to get back onto the floor at some point in the next several weeks. Until Edwards is ready to come back from knee surgery, more pressure will continue to fall on Ayo Dosunmu and Bones Hyland in the backcourt."
   },
   {
+   "player": "Saddiq Bey",
+   "team": "NO",
+   "status": "Day-To-Day",
+   "date": "2026-12-29T21:34Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-30",
+   "detail": null,
+   "side": null,
+   "injury": "Illness",
+   "fantasyStatus": "GTD",
+   "short": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
+   "long": "Bey is at risk of sitting out Wednesday for the first time all year. Herbert Jones and Bryce McGowens would be needed to handle more playing time for the Pelicans if Bey is unable to suit up."
+  },
+  {
    "player": "Tyler Nickel",
    "team": "NY",
    "status": "Day-To-Day",
@@ -1140,16 +1168,16 @@
   {
    "player": "Jaylen Brown",
    "team": "PHI",
-   "status": "Day-To-Day",
-   "date": "2026-12-29T18:06Z",
-   "type": "day-to-day",
+   "status": "Out",
+   "date": "2026-12-29T21:04Z",
+   "type": "out",
    "returnDate": "2026-12-30",
    "detail": null,
-   "side": "Left",
+   "side": null,
    "injury": "Hamstring",
-   "fantasyStatus": "GTD",
-   "short": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
-   "long": "Brown has struggled offensively since returning from an extended absence, shooting just 36.6 percent from the field over his last five appearances. Anfernee Simons and VJ Edgecombe could see increased offensive opportunities if Brown is sidelined."
+   "fantasyStatus": "OUT",
+   "short": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
+   "long": "With Brown sidelined again due to left hamstring injury management, Philadelphia will be without one of its key forwards Tuesday. His absence should keep more wing and forward minutes available for Dominick Barlow and Dean Wade."
   },
   {
    "player": "Joel Embiid",
@@ -1234,20 +1262,6 @@
    "fantasyStatus": "OUT",
    "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "long": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks."
-  },
-  {
-   "player": "Damian Lillard",
-   "team": "POR",
-   "status": "Out",
-   "date": "2026-12-29T17:46Z",
-   "type": "out",
-   "returnDate": "2026-12-29",
-   "detail": "Soreness",
-   "side": "Right",
-   "injury": "Calf",
-   "fantasyStatus": "GTD",
-   "short": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
-   "long": "Lillard hasn't played since Nov. 25 due to a right calf issue, though he's officially been cleared to return with the support of vascular specialists. If the veteran point guard returns to the court Tuesday, Jayson Kent and Gary Trent would likely see fewer minutes."
   },
   {
    "player": "Donovan Clingan",
@@ -1416,6 +1430,20 @@
    "fantasyStatus": "OUT",
    "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
    "long": "Johnson sustained the hamstring injury in the final quarter of Tuesday's win over Memphis and is set to miss an extended period. The 2025-26 Sixth Man of the Year has averaged 8.3 points, 5.2 rebounds and 2.2 assists in 23.3 minutes per game this season, and his absence will leave more minutes for guys like Julian Champagnie, Jordan McLaughlin and Carter Bryant, especially if Dylan Harper (ankle) misses additional time."
+  },
+  {
+   "player": "Immanuel Quickley",
+   "team": "TOR",
+   "status": "Day-To-Day",
+   "date": "2026-12-29T21:31Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-30",
+   "detail": null,
+   "side": null,
+   "injury": "Finger",
+   "fantasyStatus": "GTD",
+   "short": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",
+   "long": "With the Raptors shorthanded already, an absence for Quickley would further test Toronto's backcourt depth and playmaking. He is coming off a 23-point, 10-assist performance Monday against the Pelicans, and Jamal Shead would likely draw the spot start at point guard Wednesday if Quickley cannot suit up."
   },
   {
    "player": "Scottie Barnes",
