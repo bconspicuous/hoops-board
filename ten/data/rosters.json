@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29T13:44+09:00",
+ "asOf": "2026-12-29T16:45+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -421,7 +421,7 @@
     },
     "misc": 0,
     "moveToActive": 234,
-    "moveToIR": 17,
+    "moveToIR": 19,
     "paid": 0.0,
     "teamCharges": 0.0,
     "trades": 5
@@ -591,8 +591,7 @@
    "Goga Bitadze",
    "Cameron Carr",
    "Vit Krejci",
-   "Moses Moody",
-   "Will Richard"
+   "Moses Moody"
   ],
   "DTD": [
    "Darius Garland",
