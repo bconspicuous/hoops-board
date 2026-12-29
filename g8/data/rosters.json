@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29T08:00+09:00",
+ "asOf": "2026-12-29T13:44+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -338,15 +338,16 @@
     "8": 5,
     "9": 6,
     "10": 4,
-    "11": 2
+    "11": 3
    },
-   "acqTotal": 43
+   "acqTotal": 44
   }
  ],
  "status": {
   "O": [
    "Paolo Banchero",
    "Damian Lillard",
+   "Rui Hachimura",
    "Stephen Curry",
    "De'Aaron Fox",
    "Myles Turner",
@@ -371,8 +372,8 @@
    "DeMar DeRozan",
    "Jalen Smith",
    "Jalen Williams",
-   "Dillon Brooks",
    "Jimmy Butler III",
+   "Dillon Brooks",
    "Kristaps Porzingis",
    "Keegan Murray",
    "Ajay Mitchell",
@@ -391,8 +392,8 @@
    "Isaiah Jackson",
    "Nolan Traore",
    "Joan Beringer",
-   "Trevon Brazile",
    "Jaylon Tyson",
+   "Trevon Brazile",
    "Bradley Beal",
    "Jaylin Williams",
    "Al Horford",
@@ -404,24 +405,20 @@
   ],
   "DTD": [
    "Naz Reid",
-   "Rui Hachimura",
-   "Shai Gilgeous-Alexander",
    "Victor Wembanyama",
    "Kyshawn George",
-   "Isaiah Hartenstein",
    "Luka Doncic",
    "Pascal Siakam",
    "Darius Garland",
    "LeBron James",
+   "Joel Embiid",
    "Donovan Clingan",
    "John Collins",
    "Nic Claxton",
    "Jusuf Nurkic",
-   "Alex Caruso",
-   "Robert Williams III",
+   "Derrick Jones Jr.",
    "Baba Miller",
    "Kris Murray",
-   "Jamison Battle",
    "Will Riley",
    "Corey Kispert"
   ]
