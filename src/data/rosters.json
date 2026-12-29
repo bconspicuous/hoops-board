@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29T13:44+09:00",
+ "asOf": "2026-12-29T16:41+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -188,7 +188,6 @@
   "CJ McCollum": "O",
   "Coby White": "O",
   "Moussa Diabate": "O",
-  "Ty Jerome": "O",
   "Kawhi Leonard": "O",
   "Kon Knueppel": "O",
   "Darryn Peterson": "O",
@@ -278,7 +277,6 @@
   "Quenton Jackson": "2027-03-02",
   "Isaiah Jackson": "2026-12-29",
   "Bradley Beal": "2026-12-31",
-  "Ty Jerome": "2027-01-05",
   "GG Jackson": "2027-01-18",
   "Jaime Jaquez Jr.": "2027-01-05",
   "Kyle Kuzma": "2026-12-31",
