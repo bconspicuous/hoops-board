@@ -2,7 +2,7 @@
  "date": "2026-12-29",
  "scoringPeriodId": 71,
  "hash": "2375245124",
- "createdKST": "2026-12-29T19:48+09:00",
+ "createdKST": "2026-12-30T06:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -30,7 +30,7 @@
    "name": "Tari Eason",
    "pro": "HOU",
    "game": true,
-   "inj": "ACTIVE",
+   "inj": "DAY_TO_DAY",
    "out": false
   },
   {
