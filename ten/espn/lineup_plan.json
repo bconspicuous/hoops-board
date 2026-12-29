@@ -2,7 +2,7 @@
  "date": "2026-12-28",
  "scoringPeriodId": 70,
  "hash": "706b60d076",
- "createdKST": "2026-12-29T06:48+09:00",
+ "createdKST": "2026-12-29T13:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -48,7 +48,7 @@
    "name": "Isaiah Hartenstein",
    "pro": "OKC",
    "game": false,
-   "inj": "DAY_TO_DAY",
+   "inj": "ACTIVE",
    "out": false
   },
   {
@@ -84,7 +84,7 @@
    "name": "Joel Embiid",
    "pro": "PHI",
    "game": false,
-   "inj": "ACTIVE",
+   "inj": "DAY_TO_DAY",
    "out": false
   },
   {
