@@ -1,16 +1,16 @@
 {
- "date": "2026-12-28",
- "scoringPeriodId": 70,
- "hash": "706b60d076",
- "createdKST": "2026-12-29T13:48+09:00",
+ "date": "2026-12-29",
+ "scoringPeriodId": 71,
+ "hash": "2375245124",
+ "createdKST": "2026-12-29T19:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
   {
    "slot": "PG",
    "cur": "PG",
-   "name": "Payton Pritchard",
-   "pro": "BOS",
+   "name": "Jrue Holiday",
+   "pro": "POR",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -18,8 +18,8 @@
   {
    "slot": "SG",
    "cur": "SG",
-   "name": "RJ Barrett",
-   "pro": "TOR",
+   "name": "Andrew Nembhard",
+   "pro": "IND",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -27,8 +27,8 @@
   {
    "slot": "SF",
    "cur": "SF",
-   "name": "Paul George",
-   "pro": "BOS",
+   "name": "Tari Eason",
+   "pro": "HOU",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -36,8 +36,8 @@
   {
    "slot": "PF",
    "cur": "PF",
-   "name": "Collin Murray-Boyles",
-   "pro": "TOR",
+   "name": "Matas Buzelis",
+   "pro": "CHI",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -45,17 +45,17 @@
   {
    "slot": "C",
    "cur": "C",
-   "name": "Isaiah Hartenstein",
-   "pro": "OKC",
-   "game": false,
+   "name": "Ivica Zubac",
+   "pro": "IND",
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
   {
    "slot": "G",
    "cur": "G",
-   "name": "Jrue Holiday",
-   "pro": "POR",
+   "name": "Payton Pritchard",
+   "pro": "BOS",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -63,17 +63,8 @@
   {
    "slot": "F",
    "cur": "F",
-   "name": "Tari Eason",
-   "pro": "HOU",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "UTIL",
-   "cur": "UTIL",
-   "name": "Ivica Zubac",
-   "pro": "IND",
+   "name": "Ace Bailey",
+   "pro": "UTA",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -83,51 +74,60 @@
    "cur": "UTIL",
    "name": "Joel Embiid",
    "pro": "PHI",
-   "game": false,
+   "game": true,
    "inj": "DAY_TO_DAY",
    "out": false
   },
   {
    "slot": "UTIL",
    "cur": "UTIL",
-   "name": "Ace Bailey",
-   "pro": "UTA",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "BE",
-   "cur": "BE",
-   "name": "Andrew Nembhard",
-   "pro": "IND",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "BE",
-   "cur": "BE",
-   "name": "Matas Buzelis",
-   "pro": "CHI",
-   "game": false,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "BE",
-   "cur": "BE",
-   "name": "Chet Holmgren",
+   "name": "Isaiah Hartenstein",
    "pro": "OKC",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "UTIL",
+   "cur": "UTIL",
+   "name": "Brook Lopez",
+   "pro": "LAC",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
+   "name": "Paul George",
+   "pro": "BOS",
    "game": false,
-   "inj": "OUT",
-   "out": true
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
+   "name": "RJ Barrett",
+   "pro": "TOR",
+   "game": false,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "BE",
+   "cur": "BE",
+   "name": "Collin Murray-Boyles",
+   "pro": "TOR",
+   "game": false,
+   "inj": "ACTIVE",
+   "out": false
   }
  ],
  "ir": [
   "Kyrie Irving"
  ],
  "irReturn": [],
- "playing": 4,
+ "playing": 8,
  "status": "planned"
 }
