@@ -14,34 +14,34 @@
  "bench": [],
  "dtd": [],
  "expected": {
-  "best": 5.983,
-  "current": 5.983,
+  "best": 6.113,
+  "current": 6.113,
   "gain": 0,
   "pcBest": {
-   "FG": 0.759,
-   "FT": 0.98,
-   "TPM": 0.721,
-   "REB": 0.084,
-   "AST": 0.482,
-   "STL": 0.579,
-   "BLK": 0.043,
-   "TO": 0.312,
-   "DD": 0.47,
-   "PTS": 0.908,
-   "PF": 0.645
+   "FG": 0.77,
+   "FT": 0.978,
+   "TPM": 0.787,
+   "REB": 0.125,
+   "AST": 0.514,
+   "STL": 0.626,
+   "BLK": 0.051,
+   "TO": 0.283,
+   "DD": 0.472,
+   "PTS": 0.94,
+   "PF": 0.566
   },
   "pcCurrent": {
-   "FG": 0.759,
-   "FT": 0.98,
-   "TPM": 0.721,
-   "REB": 0.084,
-   "AST": 0.482,
-   "STL": 0.579,
-   "BLK": 0.043,
-   "TO": 0.312,
-   "DD": 0.47,
-   "PTS": 0.908,
-   "PF": 0.645
+   "FG": 0.77,
+   "FT": 0.978,
+   "TPM": 0.787,
+   "REB": 0.125,
+   "AST": 0.514,
+   "STL": 0.626,
+   "BLK": 0.051,
+   "TO": 0.283,
+   "DD": 0.472,
+   "PTS": 0.94,
+   "PF": 0.566
   }
  },
  "alternatives": [],
@@ -58,11 +58,11 @@
    "slot": "SG"
   },
   {
-   "name": "AJ Dybantsa",
+   "name": "Michael Porter Jr.",
    "slot": "SF"
   },
   {
-   "name": "OG Anunoby",
+   "name": "Collin Murray-Boyles",
    "slot": "PF"
   },
   {
@@ -74,7 +74,7 @@
    "slot": "G"
   },
   {
-   "name": "Collin Murray-Boyles",
+   "name": "OG Anunoby",
    "slot": "F"
   },
   {
@@ -82,11 +82,11 @@
    "slot": "UTIL"
   },
   {
-   "name": "Tyler Herro",
+   "name": "AJ Dybantsa",
    "slot": "UTIL"
   },
   {
-   "name": "Jared McCain",
+   "name": "Tyler Herro",
    "slot": "UTIL"
   },
   {
@@ -94,14 +94,14 @@
    "slot": "BE"
   },
   {
-   "name": "Anthony Black",
+   "name": "Jared McCain",
    "slot": "BE"
   },
   {
-   "name": "Michael Porter Jr.",
+   "name": "Anthony Black",
    "slot": "BE"
   }
  ],
- "id": "2026-12-30T1046Z",
- "createdAt": "2026-12-30T10:46:06.165Z"
+ "id": "2026-12-30T2146Z",
+ "createdAt": "2026-12-30T21:46:04.857Z"
 }

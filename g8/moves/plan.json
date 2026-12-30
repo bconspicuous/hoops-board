@@ -10,10 +10,10 @@
   "Anthony Black"
  ],
  "base": {
-  "wk": 5.972,
-  "champ": 0.1214,
-  "p1": 0.0784,
-  "epct": 0.54
+  "wk": 6.101,
+  "champ": 0.1292,
+  "p1": 0.0925,
+  "epct": 0.5413
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -37,72 +37,18 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Fred VanVleet",
-   "addEspnId": 2991230,
-   "addOwner": "FA",
-   "drop": "Norman Powell",
-   "ir": null,
-   "weekGain": 0.305,
-   "titleGain": 0.0193,
-   "p1Gain": 0.0363,
-   "epctGain": 0.0053,
-   "addTeam": "HOU",
-   "addPos": "PG,SG",
-   "dropValue": -3.69,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 27,
-    "min": 29.6
-   },
-   "firstProposedAt": "2026-12-30T10:45:59.968Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
-   "add": "Devin Vassell",
-   "addEspnId": 4395630,
-   "addOwner": "FA",
-   "drop": "Jared McCain",
-   "ir": null,
-   "weekGain": 0.245,
-   "titleGain": 0.0135,
-   "p1Gain": 0.01,
-   "epctGain": 0.0028,
-   "addTeam": "SAS",
-   "addPos": "SG,SF",
-   "dropValue": -4.51,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 32,
-    "min": 31.5
-   },
-   "firstProposedAt": "2026-12-30T10:45:59.968Z"
-  },
-  {
-   "n": 3,
-   "kind": "add/drop",
    "add": "Collin Gillespie",
    "addEspnId": 4278585,
    "addOwner": "FA",
-   "drop": "Anthony Black",
+   "drop": "Jared McCain",
    "ir": null,
-   "weekGain": 0.225,
-   "titleGain": 0.0132,
-   "p1Gain": 0.029,
-   "epctGain": 0.004,
+   "weekGain": 0.23,
+   "titleGain": 0.0167,
+   "p1Gain": 0.036,
+   "epctGain": 0.0046,
    "addTeam": "PHO",
    "addPos": "PG",
-   "dropValue": -4.32,
+   "dropValue": -4.51,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -113,48 +59,102 @@
     "g": 27,
     "min": 25.4
    },
-   "firstProposedAt": "2026-12-30T10:45:59.968Z"
+   "firstProposedAt": "2026-12-30T21:45:59.161Z"
+  },
+  {
+   "n": 2,
+   "kind": "add/drop",
+   "add": "Devin Vassell",
+   "addEspnId": 4395630,
+   "addOwner": "FA",
+   "drop": "Norman Powell",
+   "ir": null,
+   "weekGain": 0.286,
+   "titleGain": 0.0087,
+   "p1Gain": 0.013,
+   "epctGain": 0.0021,
+   "addTeam": "SAS",
+   "addPos": "SG,SF",
+   "dropValue": -3.69,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 32,
+    "min": 31.5
+   },
+   "firstProposedAt": "2026-12-30T21:45:59.161Z"
+  },
+  {
+   "n": 3,
+   "kind": "add/drop",
+   "add": "Moussa Diabate",
+   "addEspnId": 4433249,
+   "addOwner": "FA",
+   "drop": "Anthony Black",
+   "ir": null,
+   "weekGain": 0.15,
+   "titleGain": 0.0138,
+   "p1Gain": 0.0406,
+   "epctGain": 0.0048,
+   "addTeam": "CHA",
+   "addPos": "PF,C",
+   "dropValue": -4.32,
+   "status": "proposed",
+   "conflicts": [],
+   "addHealth": {
+    "status": "정상",
+    "injury": null,
+    "returnDate": null,
+    "report": null,
+    "g": 26,
+    "min": 29.7
+   },
+   "firstProposedAt": "2026-12-30T21:45:59.161Z"
   }
  ],
  "screened": [
   {
-   "add": "Fred VanVleet",
-   "drop": "Norman Powell",
+   "add": "Collin Gillespie",
+   "drop": "Jared McCain",
    "ir": null,
-   "wk": 0.305,
-   "title": 0.0193
+   "wk": 0.23,
+   "title": 0.0167
   },
   {
    "add": "Devin Vassell",
-   "drop": "Jared McCain",
+   "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.245,
-   "title": 0.0135
+   "wk": 0.286,
+   "title": 0.0087
   },
   {
-   "add": "Collin Gillespie",
+   "add": "Moussa Diabate",
    "drop": "Anthony Black",
    "ir": null,
-   "wk": 0.225,
-   "title": 0.0132
+   "wk": 0.15,
+   "title": 0.0138
   },
   {
-   "add": "Reed Sheppard",
+   "add": "Alex Caruso",
    "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.145,
-   "title": 0.0105
+   "wk": 0.126,
+   "title": 0.0069
   },
   {
    "add": "Matisse Thybulle",
    "drop": "Collin Murray-Boyles",
    "ir": null,
-   "wk": 0.133,
-   "title": 0.0079
+   "wk": 0.109,
+   "title": 0.0084
   }
  ],
- "createdAt": "2026-12-30T10:45:59.968Z",
- "id": "20261230T1045",
+ "createdAt": "2026-12-30T21:45:59.161Z",
+ "id": "20261230T2145",
  "rosterSig": "AJ Dybantsa|Anthony Black|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Anthony Davis|Kyrie Irving",
  "newItems": [
   1,
