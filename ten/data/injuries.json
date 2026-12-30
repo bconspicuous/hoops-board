@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31T04:56+09:00",
+ "asOf": "2026-12-31T06:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -284,32 +284,32 @@
    "long": "A right knee sprain continues to bother Howard. Dallas has not yet offered up a timeline for the two-way player's return to the floor."
   },
   {
+   "player": "Rui Hachimura",
+   "team": "DEN",
+   "status": "Out",
+   "date": "2026-12-30T20:30Z",
+   "type": "out",
+   "returnDate": "2027-01-02",
+   "detail": null,
+   "side": null,
+   "injury": "Illness",
+   "fantasyStatus": "OUT",
+   "short": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
+   "long": "The offensive-minded forward still isn't practicing with Denver and is missing a fourth consecutive contest. With both Derrick Jones (adductor) and Hachimura sidelined, Kris Dunn, Cameron Johnson and Julian Strawther should all experience a bump in streaming value Thursday."
+  },
+  {
    "player": "Derrick Jones Jr.",
    "team": "DEN",
-   "status": "Day-To-Day",
-   "date": "2026-12-29T15:42Z",
-   "type": "day-to-day",
+   "status": "Out",
+   "date": "2026-12-30T19:45Z",
+   "type": "out",
    "returnDate": "2027-01-02",
    "detail": "Strain",
    "side": "Right",
    "injury": "Groin",
    "fantasyStatus": "OUT",
-   "short": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes.",
-   "long": "Jones was deemed questionable to return due to a right adductor strain but never checked back in. If the veteran forward misses additional time, Julian Strawther and Bryce Hopkins would likely see increased minutes, especially if Rui Hachimura (illness) remains sidelined."
-  },
-  {
-   "player": "Rui Hachimura",
-   "team": "DEN",
-   "status": "Out",
-   "date": "2026-12-29T02:05Z",
-   "type": "out",
-   "returnDate": "2026-12-31",
-   "detail": null,
-   "side": null,
-   "injury": "Illness",
-   "fantasyStatus": "GTD",
-   "short": "Hachimura (illness) is out for Monday's matchup with Minnesota.",
-   "long": "This will be Hachimura's third straight game on the sidelines due to an illness, which should result in another start for Derrick Jones. Hachimura's next chance to play will come in a rematch with the Timberwolves on Thursday."
+   "short": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
+   "long": "Jones exited Monday's loss to Minnesota and failed to return, and Denver will now be without a forward who had recently stepped into added minutes. His absence could again leave the Nuggets thinner on the wing, especially with Rui Hachimura still not practicing due to illness, so Kris Dunn and Cameron Johnson appear to be strong streaming options for Thursday."
   },
   {
    "player": "Trevon Brazile",
@@ -424,6 +424,20 @@
    "long": "Cunningham hasn't played since Nov. 22 due to right knee tendinopathy. He'll miss at least the next couple of weeks while he continues the recovery process, and Detroit will provide another update in two weeks. Daniss Jenkins and Ausar Thompson will keep operating as the primary playmakers until Cunningham returns to game action."
   },
   {
+   "player": "Gary Payton II",
+   "team": "GS",
+   "status": "Day-To-Day",
+   "date": "2026-12-30T20:34Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-30",
+   "detail": null,
+   "side": null,
+   "injury": "Knee",
+   "fantasyStatus": "GTD",
+   "short": "Payton (knee) is questionable for Wednesday's game against Houston.",
+   "long": "Payton is popping up on Golden State's gameday injury report due to left knee swelling, which bodes poorly for his chances of playing. The Warriors are shorthanded as it is, so each of Georges Niang and Brandon Williams could be forced into much bigger roles Wednesday."
+  },
+  {
    "player": "Will Richard",
    "team": "GS",
    "status": "Day-To-Day",
@@ -494,6 +508,62 @@
    "long": "This is a promising development for the veteran forward, who underwent ALC surgery in February of 2026. The Warriors stated that another update on Butler's recovery will be provided in January, at which point a timetable for his return could begin to come into focus."
   },
   {
+   "player": "Tari Eason",
+   "team": "HOU",
+   "status": "Day-To-Day",
+   "date": "2026-12-30T21:26Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-30",
+   "detail": null,
+   "side": "Left",
+   "injury": "Thigh",
+   "fantasyStatus": "GTD",
+   "short": "Eason (thigh) is questionable to play Wednesday against the Warriors.",
+   "long": "Eason missed Tuesday's game due to the same thigh issue, and his status remains worth monitoring ahead of Houston's next tipoff. If he's unable to play again, the Rockets would once more need to cover his minutes in the frontcourt rotation and could call upon Jae'Sean Tate to soak up more playing time."
+  },
+  {
+   "player": "Fred VanVleet",
+   "team": "HOU",
+   "status": "Out",
+   "date": "2026-12-30T21:23Z",
+   "type": "out",
+   "returnDate": "2027-01-01",
+   "detail": null,
+   "side": null,
+   "injury": "Knee",
+   "fantasyStatus": "OUT",
+   "short": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
+   "long": "The Rockets typically hold VanVleet out for one leg of back-to-back sets, as the veteran point guard is coming off ACL surgery last year. Reed Sheppard is a logical option for an expanded role, though Houston has deployed Marcus Smart as its starting point guard in VanVleet's prior absences."
+  },
+  {
+   "player": "Alperen Sengun",
+   "team": "HOU",
+   "status": "Day-To-Day",
+   "date": "2026-12-30T21:21Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-30",
+   "detail": null,
+   "side": null,
+   "injury": "Hand",
+   "fantasyStatus": "GTD",
+   "short": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors.",
+   "long": "The star big man could sit out the second half of this back-to-back set. Steven Adams would likely draw the spot start at center in this case, with Clint Capela backing him up down low."
+  },
+  {
+   "player": "Kevin Durant",
+   "team": "HOU",
+   "status": "Out",
+   "date": "2026-12-30T21:19Z",
+   "type": "out",
+   "returnDate": "2027-01-01",
+   "detail": null,
+   "side": null,
+   "injury": "Rest",
+   "fantasyStatus": "OUT",
+   "short": "Durant (rest) is out for Wednesday's game against the Warriors.",
+   "long": "The future Hall of Famer is getting Wednesday night off for the second end of this back-to-back set. Tari Eason (thigh) would play an expanded role if available, while Bogdan Bogdanovic could see a rise in playing time as well."
+  },
+  {
    "player": "Julian Phillips",
    "team": "HOU",
    "status": "Day-To-Day",
@@ -506,20 +576,6 @@
    "fantasyStatus": "GTD",
    "short": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
    "long": "Phillips will rejoin the parent club for the time being, as the Vipers don't play again until Tuesday. The 23-year-old forward has yet to make his season debut for the parent club."
-  },
-  {
-   "player": "Tari Eason",
-   "team": "HOU",
-   "status": "Day-To-Day",
-   "date": "2026-12-30T06:24Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-30",
-   "detail": null,
-   "side": "Left",
-   "injury": "Thigh",
-   "fantasyStatus": "GTD",
-   "short": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
-   "long": "Eason will miss his first game of the season due to a left thigh issue, and his next opportunity to play will come Wednesday against Golden State. With the 25-year-old forward unavailable, Bogdan Bogdanovic, Marcus Smart and Jae'Sean Tate are candidates for increased burn."
   },
   {
    "player": "Tyrese Haliburton",
@@ -1096,18 +1152,32 @@
    "long": "Nelson went under the knife during the offseason due to a fractured left ankle, and this second procedure will only push his timeline for a return further into the future. The team has yet to reveal additional information on when the big man is expected to make his NBA debut."
   },
   {
-   "player": "Jaylen Brown",
+   "player": "Joel Embiid",
    "team": "PHI",
-   "status": "Day-To-Day",
-   "date": "2026-12-30T05:58Z",
-   "type": "day-to-day",
-   "returnDate": "2026-12-30",
+   "status": "Out",
+   "date": "2026-12-30T20:06Z",
+   "type": "out",
+   "returnDate": "2027-01-01",
    "detail": null,
    "side": null,
-   "injury": "Hamstring",
-   "fantasyStatus": "GTD",
-   "short": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
-   "long": "With Brown sidelined again due to left hamstring injury management, Philadelphia will be without one of its key forwards Tuesday. His absence should keep more wing and forward minutes available for Dominick Barlow and Dean Wade."
+   "injury": "Ankle",
+   "fantasyStatus": "OUT",
+   "short": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+   "long": "The star big man is joining LeBron James (back) as a spectator for the second half of this back-to-back set. Dominick Barlow stands out as a strong streaming option Wednesday, with Adem Bona also being on hand for the 76ers to help shore up the center position."
+  },
+  {
+   "player": "LeBron James",
+   "team": "PHI",
+   "status": "Out",
+   "date": "2026-12-30T20:04Z",
+   "type": "out",
+   "returnDate": "2027-01-01",
+   "detail": null,
+   "side": null,
+   "injury": "Back",
+   "fantasyStatus": "OUT",
+   "short": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
+   "long": "The future Hall of Famer is getting Wednesday night off for the second leg of this back-to-back set. Tyrese Maxey and Jaylen Brown should do the heavy lifting offensively for the 76ers, while Dean Wade and Kentavious Caldwell-Pope are candidates for added run."
   },
   {
    "player": "Ariel Hukporti",

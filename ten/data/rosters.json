@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31T04:56+09:00",
+ "asOf": "2026-12-31T06:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -537,6 +537,7 @@
    "Scottie Barnes",
    "Darius Garland",
    "Paolo Banchero",
+   "Fred VanVleet",
    "Anthony Davis",
    "Kyshawn George",
    "Franz Wagner",
@@ -545,9 +546,12 @@
    "Jalen Duren",
    "Cade Cunningham",
    "Anthony Edwards",
+   "Kevin Durant",
+   "Joel Embiid",
    "Kyrie Irving",
    "Jalen Johnson",
    "Stephen Curry",
+   "LeBron James",
    "Derrick Jones Jr.",
    "Ty Jerome",
    "Kawhi Leonard",
@@ -563,8 +567,8 @@
    "Jalen Williams",
    "Myles Turner",
    "Jimmy Butler III",
-   "Dillon Brooks",
    "Kristaps Porzingis",
+   "Dillon Brooks",
    "Keegan Murray",
    "Jusuf Nurkic",
    "Ajay Mitchell",
@@ -587,8 +591,8 @@
    "Trevon Brazile",
    "Bradley Beal",
    "Jaylin Williams",
-   "Quenton Jackson",
    "GG Jackson",
+   "Quenton Jackson",
    "Miles McBride",
    "Ben Simmons",
    "Justin Champagnie",
@@ -600,7 +604,7 @@
   "DTD": [
    "Michael Porter Jr.",
    "Cooper Flagg",
-   "Jaylen Brown",
+   "Alperen Sengun",
    "Immanuel Quickley",
    "Nic Claxton",
    "Tari Eason",
@@ -608,7 +612,8 @@
    "Jaxson Hayes",
    "Kyle Kuzma",
    "Kris Murray",
-   "Cameron Carr"
+   "Cameron Carr",
+   "Gary Payton II"
   ]
  }
 }
