@@ -10,10 +10,10 @@
   "Anthony Black"
  ],
  "base": {
-  "wk": 5.733,
-  "champ": 0.2209,
-  "p1": 0.1296,
-  "epct": 0.544
+  "wk": 5.183,
+  "champ": 0.1836,
+  "p1": 0.0788,
+  "epct": 0.5384
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -37,18 +37,18 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Jabari Smith Jr.",
-   "addEspnId": 4432639,
+   "add": "Michael Porter Jr.",
+   "addEspnId": 4278104,
    "addOwner": "FA",
-   "drop": "Norman Powell",
+   "drop": "Jared McCain",
    "ir": null,
-   "weekGain": 0.444,
-   "titleGain": 0.0347,
-   "p1Gain": 0.0532,
-   "epctGain": 0.0071,
-   "addTeam": "HOU",
-   "addPos": "PF,C",
-   "dropValue": -3.5,
+   "weekGain": 0.282,
+   "titleGain": 0.044,
+   "p1Gain": 0.0781,
+   "epctGain": 0.0093,
+   "addTeam": "BKN",
+   "addPos": "SF,PF",
+   "dropValue": -4.51,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -56,10 +56,10 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 30,
-    "min": 31.5
+    "g": 31,
+    "min": 32.9
    },
-   "firstProposedAt": "2026-12-29T10:46:26.505Z"
+   "firstProposedAt": "2026-12-30T04:45:52.512Z"
   },
   {
    "n": 2,
@@ -67,15 +67,15 @@
    "add": "Fred VanVleet",
    "addEspnId": 2991230,
    "addOwner": "FA",
-   "drop": "Jared McCain",
+   "drop": "Anthony Black",
    "ir": null,
-   "weekGain": 0.348,
-   "titleGain": 0.0436,
-   "p1Gain": 0.0724,
-   "epctGain": 0.0082,
+   "weekGain": 0.391,
+   "titleGain": 0.0309,
+   "p1Gain": 0.047,
+   "epctGain": 0.0071,
    "addTeam": "HOU",
    "addPos": "PG,SG",
-   "dropValue": -4.46,
+   "dropValue": -4.32,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -83,26 +83,26 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 26,
-    "min": 29.5
+    "g": 27,
+    "min": 29
    },
-   "firstProposedAt": "2026-12-29T10:46:26.505Z"
+   "firstProposedAt": "2026-12-30T04:45:52.512Z"
   },
   {
    "n": 3,
    "kind": "add/drop",
-   "add": "Alex Sarr",
-   "addEspnId": 5160992,
+   "add": "Jabari Smith Jr.",
+   "addEspnId": 4432639,
    "addOwner": "FA",
-   "drop": "Collin Murray-Boyles",
+   "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.269,
-   "titleGain": 0.0358,
-   "p1Gain": 0.0572,
-   "epctGain": 0.0066,
-   "addTeam": "WAS",
+   "weekGain": 0.403,
+   "titleGain": 0.0282,
+   "p1Gain": 0.0425,
+   "epctGain": 0.0067,
+   "addTeam": "HOU",
    "addPos": "PF,C",
-   "dropValue": -3.93,
+   "dropValue": -3.69,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -110,51 +110,54 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 32,
-    "min": 26.8
+    "g": 31,
+    "min": 31
    },
    "firstProposedAt": "2026-12-29T10:46:26.505Z"
   }
  ],
  "screened": [
   {
-   "add": "Jabari Smith Jr.",
-   "drop": "Norman Powell",
+   "add": "Michael Porter Jr.",
+   "drop": "Jared McCain",
    "ir": null,
-   "wk": 0.444,
-   "title": 0.0347
+   "wk": 0.282,
+   "title": 0.044
   },
   {
    "add": "Fred VanVleet",
-   "drop": "Jared McCain",
+   "drop": "Anthony Black",
    "ir": null,
-   "wk": 0.348,
-   "title": 0.0436
+   "wk": 0.391,
+   "title": 0.0309
+  },
+  {
+   "add": "Jabari Smith Jr.",
+   "drop": "Norman Powell",
+   "ir": null,
+   "wk": 0.403,
+   "title": 0.0282
   },
   {
    "add": "Alex Sarr",
-   "drop": "Collin Murray-Boyles",
+   "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.269,
-   "title": 0.0358
+   "wk": 0.212,
+   "title": 0.0284
   },
   {
    "add": "Devin Vassell",
-   "drop": "Anthony Black",
+   "drop": "Collin Murray-Boyles",
    "ir": null,
-   "wk": 0.286,
-   "title": 0.0164
-  },
-  {
-   "add": "Julian Champagnie",
-   "drop": "Jalen Suggs",
-   "ir": null,
-   "wk": 0.191,
-   "title": 0.0071
+   "wk": 0.356,
+   "title": 0.0137
   }
  ],
- "createdAt": "2026-12-29T21:45:52.914Z",
- "id": "20261229T2145",
+ "createdAt": "2026-12-30T04:45:52.512Z",
+ "id": "20261230T0445",
  "rosterSig": "AJ Dybantsa|Anthony Black|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Kyrie Irving|Ty Jerome",
- "newItems": []
+ "newItems": [
+  1,
+  2
+ ]
 }
