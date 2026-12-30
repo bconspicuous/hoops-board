@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T19:45+09:00",
+ "asOf": "2026-12-31T04:55+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -353,6 +353,8 @@
    "Scottie Barnes",
    "Chet Holmgren",
    "Franz Wagner",
+   "Saddiq Bey",
+   "Kyshawn George",
    "Anthony Edwards",
    "Cade Cunningham",
    "Jalen Duren",
@@ -376,8 +378,10 @@
    "Jusuf Nurkic",
    "Ajay Mitchell",
    "P.J. Washington",
+   "Draymond Green",
    "Aaron Wiggins",
    "Bones Hyland",
+   "Derrick Jones Jr.",
    "Keldon Johnson",
    "Shaedon Sharpe",
    "Cason Wallace",
@@ -387,29 +391,28 @@
    "Dereck Lively II",
    "Nolan Traore",
    "Joan Beringer",
+   "Will Riley",
    "Jaylon Tyson",
    "Trevon Brazile",
    "Bradley Beal",
    "Jaylin Williams",
    "Quenton Jackson",
    "GG Jackson",
-   "Kris Murray",
    "Miles McBride",
    "Ben Simmons",
    "Justin Champagnie"
   ],
   "DTD": [
    "Immanuel Quickley",
-   "Saddiq Bey",
-   "Kyshawn George",
+   "Michael Porter Jr.",
    "Ryan Rollins",
    "Jaylen Brown",
+   "Cooper Flagg",
+   "Nic Claxton",
    "Tari Eason",
-   "Draymond Green",
+   "Jaxson Hayes",
    "Kyle Kuzma",
-   "Derrick Jones Jr.",
-   "Landry Shamet",
-   "Will Riley"
+   "Kris Murray"
   ]
  }
 }
