@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T13:45+09:00",
+ "asOf": "2026-12-30T16:20+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -354,7 +354,6 @@
    "Scottie Barnes",
    "Chet Holmgren",
    "Franz Wagner",
-   "Jaylen Brown",
    "Anthony Edwards",
    "Cade Cunningham",
    "Jalen Duren",
@@ -371,7 +370,6 @@
    "Jalen Smith",
    "Jalen Williams",
    "Jimmy Butler III",
-   "Tari Eason",
    "Dillon Brooks",
    "Kristaps Porzingis",
    "Keegan Murray",
@@ -393,9 +391,9 @@
    "Trevon Brazile",
    "Bradley Beal",
    "Jaylin Williams",
-   "Kris Murray",
    "Quenton Jackson",
    "GG Jackson",
+   "Kris Murray",
    "Miles McBride",
    "Ben Simmons",
    "Justin Champagnie"
@@ -405,6 +403,8 @@
    "Saddiq Bey",
    "Kyshawn George",
    "Ryan Rollins",
+   "Jaylen Brown",
+   "Tari Eason",
    "Draymond Green",
    "Derrick Jones Jr.",
    "Kyle Kuzma",
