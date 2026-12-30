@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T13:45+09:00",
+ "asOf": "2026-12-30T16:25+09:00",
  "scoringPeriodId": 71,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -76,11 +76,35 @@
    "team": "IYH",
    "name": "Jongno Karina",
    "rank": 10,
-   "acq": 39
+   "acq": 40
   }
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "9f114140-52cc-4848-8de3-a33f6e59e1a9",
+   "team": "IYH",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-30 14:36 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "5082206",
+     "from": "FA",
+     "to": "IYH"
+    },
+    {
+     "type": "DROP",
+     "player": "Coby White",
+     "from": "IYH",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "3588fd6d-2e94-4bbc-bf2c-916cbe520fe4",
    "team": "Doo",
@@ -704,6 +728,17 @@
    "droppedBy": {
     "by": "GTD",
     "at": "2026-12-29 16:53 KST"
+   }
+  },
+  {
+   "id": 4395651,
+   "name": "Coby White",
+   "pro": "CHA",
+   "waiverClears": "2026-12-31 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "IYH",
+    "at": "2026-12-30 14:36 KST"
    }
   },
   {
