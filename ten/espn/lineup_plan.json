@@ -2,7 +2,7 @@
  "date": "2026-12-30",
  "scoringPeriodId": 72,
  "hash": "4b2973cde7",
- "createdKST": "2026-12-30T19:48+09:00",
+ "createdKST": "2026-12-31T06:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -48,8 +48,8 @@
    "name": "Joel Embiid",
    "pro": "PHI",
    "game": true,
-   "inj": "ACTIVE",
-   "out": false
+   "inj": "OUT",
+   "out": true
   },
   {
    "slot": "G",
@@ -128,6 +128,6 @@
   "Kyrie Irving"
  ],
  "irReturn": [],
- "playing": 8,
+ "playing": 7,
  "status": "planned"
 }
