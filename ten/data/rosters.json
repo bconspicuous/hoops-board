@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T16:24+09:00",
+ "asOf": "2026-12-30T19:45+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -17,11 +17,11 @@
     "Brandin Podziemski",
     "Rudy Gobert",
     "Jeremiah Fears",
-    "Coby White",
     "Day'Ron Sharpe",
     "Jaren Jackson Jr.",
     "Anthony Black",
-    "Josh Hart"
+    "Josh Hart",
+    "Brayden Burries"
    ],
    "ir": [
     "Scottie Barnes"
@@ -50,7 +50,7 @@
      "11": 1
     },
     "misc": 0,
-    "moveToActive": 361,
+    "moveToActive": 366,
     "moveToIR": 12,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -104,7 +104,7 @@
      "11": 2
     },
     "misc": 0,
-    "moveToActive": 211,
+    "moveToActive": 215,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -158,7 +158,7 @@
      "11": 3
     },
     "misc": 0,
-    "moveToActive": 333,
+    "moveToActive": 337,
     "moveToIR": 13,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -211,7 +211,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 209,
+    "moveToActive": 211,
     "moveToIR": 20,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -263,7 +263,7 @@
      "11": 1
     },
     "misc": 0,
-    "moveToActive": 204,
+    "moveToActive": 207,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -282,13 +282,13 @@
     "Brandon Miller",
     "AJ Dybantsa",
     "Norman Powell",
-    "Dillon Brooks",
     "Mikal Bridges",
     "Lauri Markkanen",
     "Toumani Camara",
     "Aaron Nesmith",
     "Jared McCain",
-    "Alex Sarr"
+    "Alex Sarr",
+    "Isaiah Joe"
    ],
    "ir": [
     "Cade Cunningham"
@@ -316,7 +316,7 @@
      "11": 1
     },
     "misc": 0,
-    "moveToActive": 218,
+    "moveToActive": 221,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -369,7 +369,7 @@
      "11": 3
     },
     "misc": 0,
-    "moveToActive": 220,
+    "moveToActive": 222,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -423,7 +423,7 @@
      "11": 1
     },
     "misc": 0,
-    "moveToActive": 237,
+    "moveToActive": 240,
     "moveToIR": 19,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -473,7 +473,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 183,
+    "moveToActive": 185,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -524,7 +524,7 @@
      "10": 5
     },
     "misc": 0,
-    "moveToActive": 184,
+    "moveToActive": 186,
     "moveToIR": 8,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -536,14 +536,12 @@
   "O": [
    "Scottie Barnes",
    "Darius Garland",
-   "Coby White",
    "Paolo Banchero",
    "Anthony Davis",
    "Franz Wagner",
    "Tyrese Haliburton",
    "Jalen Duren",
    "Cade Cunningham",
-   "Dillon Brooks",
    "Anthony Edwards",
    "Kyrie Irving",
    "Jalen Johnson",

@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-30T16:25+09:00",
- "scoringPeriodId": 71,
+ "asOf": "2026-12-30T19:45+09:00",
+ "scoringPeriodId": 72,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -92,7 +92,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "5082206",
+     "player": "Brayden Burries",
      "from": "FA",
      "to": "IYH"
     },
@@ -116,7 +116,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4395702",
+     "player": "Isaiah Joe",
      "from": "FA",
      "to": "Doo"
     },
@@ -626,110 +626,9 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "c30bac48-f188-4690-a637-3ea8d83feaaa",
-   "team": "SMS",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-23 15:02 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Pelle Larsson",
-     "from": "FA",
-     "to": "SMS"
-    },
-    {
-     "type": "DROP",
-     "player": "Ja'Kobe Walter",
-     "from": "SMS",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "5ab4904c-6b37-41b0-9ba0-0e0dbde60c58",
-   "team": "SONG",
-   "mine": false,
-   "type": "ROSTER",
-   "status": "EXECUTED",
-   "proposed": "2026-12-23 09:35 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "DROP",
-     "player": "Tobias Harris",
-     "from": "SONG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "6b16c6e6-724e-4024-be6c-776f4260b574",
-   "team": "KOO",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-23 08:47 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Charles Bassey",
-     "from": "FA",
-     "to": "KOO"
-    },
-    {
-     "type": "DROP",
-     "player": "Josh Hart",
-     "from": "KOO",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "ccff0da5-7222-4c94-af4b-08ee5bcad14e",
-   "team": "SMS",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-22 17:23 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Ja'Kobe Walter",
-     "from": "FA",
-     "to": "SMS"
-    },
-    {
-     "type": "DROP",
-     "player": "Julian Champagnie",
-     "from": "SMS",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
-  {
-   "id": 4433255,
-   "name": "Chet Holmgren",
-   "pro": "OKC",
-   "waiverClears": "2026-12-30 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "GTD",
-    "at": "2026-12-29 16:53 KST"
-   }
-  },
   {
    "id": 4395651,
    "name": "Coby White",
@@ -764,28 +663,6 @@
    }
   },
   {
-   "id": 4431767,
-   "name": "Christian Braun",
-   "pro": "DEN",
-   "waiverClears": "2026-12-30 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "TBG",
-    "at": "2026-12-29 11:03 KST"
-   }
-  },
-  {
-   "id": 6478,
-   "name": "Nikola Vucevic",
-   "pro": "ORL",
-   "waiverClears": "2026-12-30 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "SMS",
-    "at": "2026-12-28 17:14 KST"
-   }
-  },
-  {
    "id": 3155526,
    "name": "Dillon Brooks",
    "pro": "PHX",
@@ -797,17 +674,6 @@
    }
   },
   {
-   "id": 3138196,
-   "name": "Cameron Johnson",
-   "pro": "DEN",
-   "waiverClears": "2026-12-30 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "SONG",
-    "at": "2026-12-29 11:42 KST"
-   }
-  },
-  {
    "id": 4997536,
    "name": "Gui Santos",
    "pro": "GSW",
@@ -816,17 +682,6 @@
    "droppedBy": {
     "by": "SMS",
     "at": "2026-12-29 19:30 KST"
-   }
-  },
-  {
-   "id": 5203685,
-   "name": "Khaman Maluach",
-   "pro": "PHX",
-   "waiverClears": "2026-12-30 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "TBG",
-    "at": "2026-12-29 11:03 KST"
    }
   }
  ],
