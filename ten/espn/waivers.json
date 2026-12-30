@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T06:46+09:00",
+ "asOf": "2026-12-30T13:45+09:00",
  "scoringPeriodId": 71,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -22,7 +22,7 @@
    "team": "TBG",
    "name": "Team Bbang Guns",
    "rank": 1,
-   "acq": 29
+   "acq": 30
   },
   {
    "team": "KOO",
@@ -52,7 +52,7 @@
    "team": "Doo",
    "name": "Helio honeymoons",
    "rank": 6,
-   "acq": 40
+   "acq": 41
   },
   {
    "team": "KWNG",
@@ -81,6 +81,54 @@
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "3588fd6d-2e94-4bbc-bf2c-916cbe520fe4",
+   "team": "Doo",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-30 10:30 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4395702",
+     "from": "FA",
+     "to": "Doo"
+    },
+    {
+     "type": "DROP",
+     "player": "Dillon Brooks",
+     "from": "Doo",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "68e0d30c-068d-44cb-96c3-d912ec20fc3a",
+   "team": "TBG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-30 08:35 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Nic Claxton",
+     "from": "FA",
+     "to": "TBG"
+    },
+    {
+     "type": "DROP",
+     "player": "Ryan Rollins",
+     "from": "TBG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "826d371c-6cff-4ea2-8620-a6a040f29bc0",
    "team": "SONG",
@@ -670,6 +718,17 @@
    }
   },
   {
+   "id": 4591725,
+   "name": "Ryan Rollins",
+   "pro": "MIL",
+   "waiverClears": "2026-12-31 17:00 KST",
+   "inj": "DAY_TO_DAY",
+   "droppedBy": {
+    "by": "TBG",
+    "at": "2026-12-30 08:35 KST"
+   }
+  },
+  {
    "id": 4431767,
    "name": "Christian Braun",
    "pro": "DEN",
@@ -689,6 +748,17 @@
    "droppedBy": {
     "by": "SMS",
     "at": "2026-12-28 17:14 KST"
+   }
+  },
+  {
+   "id": 3155526,
+   "name": "Dillon Brooks",
+   "pro": "PHX",
+   "waiverClears": "2026-12-31 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "Doo",
+    "at": "2026-12-30 10:30 KST"
    }
   },
   {
