@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T16:20+09:00",
+ "asOf": "2026-12-30T19:45+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -91,7 +91,6 @@
    "players": [
     "Shai Gilgeous-Alexander",
     "Karl-Anthony Towns",
-    "Anthony Davis",
     "James Harden",
     "Austin Reaves",
     "AJ Dybantsa",
@@ -101,11 +100,12 @@
     "Jalen Suggs",
     "Collin Murray-Boyles",
     "Jared McCain",
-    "Anthony Black"
+    "Anthony Black",
+    "Michael Porter Jr."
    ],
    "ir": [
-    "Kyrie Irving",
-    "Ty Jerome"
+    "Anthony Davis",
+    "Kyrie Irving"
    ],
    "record": {
     "wins": 61,
@@ -124,9 +124,9 @@
     "8": 5,
     "9": 5,
     "10": 6,
-    "11": 3
+    "11": 4
    },
-   "acqTotal": 64
+   "acqTotal": 65
   },
   {
    "name": "Zero Sugar",
@@ -313,10 +313,10 @@
     "Jaden McDaniels",
     "Davion Mitchell",
     "Keyonte George",
-    "Moussa Diabate",
     "Toumani Camara",
     "Caleb Wilson",
-    "Dejounte Murray"
+    "Dejounte Murray",
+    "Alex Sarr"
    ],
    "ir": [],
    "record": {
@@ -336,9 +336,9 @@
     "8": 5,
     "9": 6,
     "10": 4,
-    "11": 4
+    "11": 5
    },
-   "acqTotal": 45
+   "acqTotal": 46
   }
  ],
  "status": {
@@ -350,7 +350,6 @@
    "Myles Turner",
    "Anthony Davis",
    "Kyrie Irving",
-   "Ty Jerome",
    "Scottie Barnes",
    "Chet Holmgren",
    "Franz Wagner",
@@ -360,6 +359,7 @@
    "Darius Garland",
    "Jalen Johnson",
    "Tyrese Haliburton",
+   "Ty Jerome",
    "Kawhi Leonard",
    "Kon Knueppel",
    "Darryn Peterson",
@@ -406,8 +406,8 @@
    "Jaylen Brown",
    "Tari Eason",
    "Draymond Green",
-   "Derrick Jones Jr.",
    "Kyle Kuzma",
+   "Derrick Jones Jr.",
    "Landry Shamet",
    "Will Riley"
   ]

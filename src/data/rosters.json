@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T16:20+09:00",
+ "asOf": "2026-12-30T19:45+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -48,7 +48,6 @@
    "active": [
     "Shai Gilgeous-Alexander",
     "Karl-Anthony Towns",
-    "Anthony Davis",
     "James Harden",
     "Austin Reaves",
     "AJ Dybantsa",
@@ -58,11 +57,12 @@
     "Jalen Suggs",
     "Collin Murray-Boyles",
     "Jared McCain",
-    "Anthony Black"
+    "Anthony Black",
+    "Michael Porter Jr."
    ],
    "ir": [
-    "Kyrie Irving",
-    "Ty Jerome"
+    "Anthony Davis",
+    "Kyrie Irving"
    ]
   },
   "Zero Sugar": {
@@ -157,10 +157,10 @@
     "Jaden McDaniels",
     "Davion Mitchell",
     "Keyonte George",
-    "Moussa Diabate",
     "Toumani Camara",
     "Caleb Wilson",
-    "Dejounte Murray"
+    "Dejounte Murray",
+    "Alex Sarr"
    ],
    "ir": []
   }
@@ -173,7 +173,6 @@
   "Myles Turner": "O",
   "Anthony Davis": "O",
   "Kyrie Irving": "O",
-  "Ty Jerome": "O",
   "Scottie Barnes": "O",
   "Chet Holmgren": "O",
   "Franz Wagner": "O",
@@ -183,6 +182,7 @@
   "Darius Garland": "O",
   "Jalen Johnson": "O",
   "Tyrese Haliburton": "O",
+  "Ty Jerome": "O",
   "Kawhi Leonard": "O",
   "Kon Knueppel": "O",
   "Darryn Peterson": "O",
@@ -227,8 +227,8 @@
   "Jaylen Brown": "DTD",
   "Tari Eason": "DTD",
   "Draymond Green": "DTD",
-  "Derrick Jones Jr.": "DTD",
   "Kyle Kuzma": "DTD",
+  "Derrick Jones Jr.": "DTD",
   "Landry Shamet": "DTD",
   "Will Riley": "DTD"
  },
