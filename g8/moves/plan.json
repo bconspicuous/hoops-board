@@ -10,10 +10,10 @@
   "Anthony Black"
  ],
  "base": {
-  "wk": 6.101,
-  "champ": 0.1292,
-  "p1": 0.0925,
-  "epct": 0.5413
+  "wk": 6.041,
+  "champ": 0.1376,
+  "p1": 0.0898,
+  "epct": 0.5416
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -42,10 +42,10 @@
    "addOwner": "FA",
    "drop": "Jared McCain",
    "ir": null,
-   "weekGain": 0.23,
-   "titleGain": 0.0167,
-   "p1Gain": 0.036,
-   "epctGain": 0.0046,
+   "weekGain": 0.242,
+   "titleGain": 0.0182,
+   "p1Gain": 0.0428,
+   "epctGain": 0.0051,
    "addTeam": "PHO",
    "addPos": "PG",
    "dropValue": -4.51,
@@ -56,8 +56,8 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 27,
-    "min": 25.4
+    "g": 28,
+    "min": 25.5
    },
    "firstProposedAt": "2026-12-30T21:45:59.161Z"
   },
@@ -69,13 +69,13 @@
    "addOwner": "FA",
    "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.286,
-   "titleGain": 0.0087,
-   "p1Gain": 0.013,
-   "epctGain": 0.0021,
+   "weekGain": 0.303,
+   "titleGain": 0.0096,
+   "p1Gain": 0.0158,
+   "epctGain": 0.0025,
    "addTeam": "SAS",
    "addPos": "SG,SF",
-   "dropValue": -3.69,
+   "dropValue": -3.65,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -96,10 +96,10 @@
    "addOwner": "FA",
    "drop": "Anthony Black",
    "ir": null,
-   "weekGain": 0.15,
-   "titleGain": 0.0138,
-   "p1Gain": 0.0406,
-   "epctGain": 0.0048,
+   "weekGain": 0.155,
+   "titleGain": 0.0151,
+   "p1Gain": 0.0327,
+   "epctGain": 0.0049,
    "addTeam": "CHA",
    "addPos": "PF,C",
    "dropValue": -4.32,
@@ -121,44 +121,40 @@
    "add": "Collin Gillespie",
    "drop": "Jared McCain",
    "ir": null,
-   "wk": 0.23,
-   "title": 0.0167
+   "wk": 0.242,
+   "title": 0.0182
   },
   {
    "add": "Devin Vassell",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.286,
-   "title": 0.0087
+   "wk": 0.303,
+   "title": 0.0096
   },
   {
    "add": "Moussa Diabate",
    "drop": "Anthony Black",
    "ir": null,
-   "wk": 0.15,
-   "title": 0.0138
+   "wk": 0.155,
+   "title": 0.0151
   },
   {
-   "add": "Alex Caruso",
+   "add": "Jabari Smith Jr.",
    "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.126,
-   "title": 0.0069
+   "wk": 0.134,
+   "title": 0.0156
   },
   {
    "add": "Matisse Thybulle",
    "drop": "Collin Murray-Boyles",
    "ir": null,
-   "wk": 0.109,
-   "title": 0.0084
+   "wk": 0.117,
+   "title": 0.0098
   }
  ],
- "createdAt": "2026-12-30T21:45:59.161Z",
- "id": "20261230T2145",
+ "createdAt": "2026-12-31T04:45:47.277Z",
+ "id": "20261231T0445",
  "rosterSig": "AJ Dybantsa|Anthony Black|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Anthony Davis|Kyrie Irving",
- "newItems": [
-  1,
-  2,
-  3
- ]
+ "newItems": []
 }
