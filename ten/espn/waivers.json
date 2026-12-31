@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-31T16:29+09:00",
- "scoringPeriodId": 72,
+ "asOf": "2026-12-31T19:46+09:00",
+ "scoringPeriodId": 73,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -22,7 +22,7 @@
    "team": "TBG",
    "name": "Team Bbang Guns",
    "rank": 1,
-   "acq": 30
+   "acq": 31
   },
   {
    "team": "KOO",
@@ -82,6 +82,30 @@
  "myPending": [],
  "transactions": [
   {
+   "id": "21fdc4ff-14fc-4073-b4fe-2b602a7ae273",
+   "team": "TBG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2026-12-31 18:27 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Tobias Harris",
+     "from": "FA",
+     "to": "TBG"
+    },
+    {
+     "type": "DROP",
+     "player": "Nic Claxton",
+     "from": "TBG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
    "id": "44f8e288-a12a-4334-b80e-8aa2677a11c5",
    "team": "SONG",
    "mine": false,
@@ -92,7 +116,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "3064290",
+     "player": "Aaron Gordon",
      "from": "FA",
      "to": "SONG"
     },
@@ -584,117 +608,18 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "e1878c8a-82ba-4a92-98fb-df65d1847515",
-   "team": "KWNG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-24 14:31 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Mitchell Robinson",
-     "from": "FA",
-     "to": "KWNG"
-    },
-    {
-     "type": "DROP",
-     "player": "De'Andre Hunter",
-     "from": "KWNG",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "92df12c5-b399-442c-a415-4f953b157f1d",
-   "team": "SONG",
-   "mine": false,
-   "type": "FREEAGENT",
-   "status": "EXECUTED",
-   "proposed": "2026-12-24 13:17 KST",
-   "processed": null,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Neemias Queta",
-     "from": "FA",
-     "to": "SONG"
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "id": "3741528f-cb56-4374-9be8-f0d07cea4219",
-   "team": "GTD",
-   "mine": true,
-   "type": "WAIVER",
-   "status": "EXECUTED",
-   "proposed": "2026-12-23 17:03 KST",
-   "processed": "2026-12-23 17:03 KST",
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Kyrie Irving",
-     "from": "FA",
-     "to": "GTD"
-    },
-    {
-     "type": "DROP",
-     "player": "Kingston Flemings",
-     "from": "GTD",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
   {
-   "id": 4395651,
-   "name": "Coby White",
-   "pro": "CHA",
-   "waiverClears": "2026-12-31 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "IYH",
-    "at": "2026-12-30 14:36 KST"
-   }
-  },
-  {
-   "id": 4437244,
-   "name": "Jalen Green",
-   "pro": "NOP",
-   "waiverClears": "2026-12-31 17:00 KST",
+   "id": 4278067,
+   "name": "Nic Claxton",
+   "pro": "CHI",
+   "waiverClears": "2027-01-02 17:00 KST",
    "inj": "ACTIVE",
    "droppedBy": {
-    "by": "SONG",
-    "at": "2026-12-30 06:32 KST"
-   }
-  },
-  {
-   "id": 4591725,
-   "name": "Ryan Rollins",
-   "pro": "MIL",
-   "waiverClears": "2026-12-31 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
     "by": "TBG",
-    "at": "2026-12-30 08:35 KST"
-   }
-  },
-  {
-   "id": 3155526,
-   "name": "Dillon Brooks",
-   "pro": "PHX",
-   "waiverClears": "2026-12-31 17:00 KST",
-   "inj": "OUT",
-   "droppedBy": {
-    "by": "Doo",
-    "at": "2026-12-30 10:30 KST"
+    "at": "2026-12-31 18:27 KST"
    }
   },
   {
@@ -706,17 +631,6 @@
    "droppedBy": {
     "by": "SONG",
     "at": "2026-12-31 10:52 KST"
-   }
-  },
-  {
-   "id": 4997536,
-   "name": "Gui Santos",
-   "pro": "GSW",
-   "waiverClears": "2026-12-31 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "SMS",
-    "at": "2026-12-29 19:30 KST"
    }
   }
  ],
