@@ -2,7 +2,7 @@
  "date": "2026-12-30",
  "scoringPeriodId": 72,
  "hash": "4b2973cde7",
- "createdKST": "2026-12-31T06:48+09:00",
+ "createdKST": "2026-12-31T13:48+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -48,8 +48,8 @@
    "name": "Joel Embiid",
    "pro": "PHI",
    "game": true,
-   "inj": "OUT",
-   "out": true
+   "inj": "DAY_TO_DAY",
+   "out": false
   },
   {
    "slot": "G",
@@ -84,8 +84,8 @@
    "name": "Tari Eason",
    "pro": "HOU",
    "game": true,
-   "inj": "DAY_TO_DAY",
-   "out": false
+   "inj": "OUT",
+   "out": true
   },
   {
    "slot": "UTIL",
