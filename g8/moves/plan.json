@@ -1,19 +1,19 @@
 {
  "week": 11,
  "opp": "Junyoung's Scary Team",
- "acqLeft": 3,
+ "acqLeft": 1,
  "dropCandidates": [
+  "AJ Dybantsa",
   "Norman Powell",
   "Jalen Suggs",
   "Collin Murray-Boyles",
-  "Jared McCain",
-  "Anthony Black"
+  "Jared McCain"
  ],
  "base": {
-  "wk": 6.041,
-  "champ": 0.1376,
-  "p1": 0.0898,
-  "epct": 0.5416
+  "wk": 6.44,
+  "champ": 0.1664,
+  "p1": 0.096,
+  "epct": 0.5445
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -21,88 +21,41 @@
   "James Harden",
   "Austin Reaves",
   "Tyler Herro",
-  "Michael Porter Jr.",
+  "Jabari Smith Jr.",
   "OG Anunoby",
-  "AJ Dybantsa"
+  "Yaxel Lendeborg"
  ],
  "droppable": [
+  "AJ Dybantsa",
   "Norman Powell",
   "Jalen Suggs",
   "Collin Murray-Boyles",
-  "Jared McCain",
-  "Anthony Black"
+  "Jared McCain"
  ],
- "flags": [],
+ "flags": [
+  {
+   "kind": "ir-ineligible",
+   "player": "Anthony Davis",
+   "status": "DTD",
+   "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
+  }
+ ],
  "items": [
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Collin Gillespie",
-   "addEspnId": 4278585,
-   "addOwner": "FA",
-   "drop": "Jared McCain",
-   "ir": null,
-   "weekGain": 0.242,
-   "titleGain": 0.0182,
-   "p1Gain": 0.0428,
-   "epctGain": 0.0051,
-   "addTeam": "PHO",
-   "addPos": "PG",
-   "dropValue": -4.51,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 28,
-    "min": 25.5
-   },
-   "firstProposedAt": "2026-12-30T21:45:59.161Z"
-  },
-  {
-   "n": 2,
-   "kind": "add/drop",
-   "add": "Devin Vassell",
-   "addEspnId": 4395630,
-   "addOwner": "FA",
-   "drop": "Norman Powell",
-   "ir": null,
-   "weekGain": 0.303,
-   "titleGain": 0.0096,
-   "p1Gain": 0.0158,
-   "epctGain": 0.0025,
-   "addTeam": "SAS",
-   "addPos": "SG,SF",
-   "dropValue": -3.65,
-   "status": "proposed",
-   "conflicts": [],
-   "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 32,
-    "min": 31.5
-   },
-   "firstProposedAt": "2026-12-30T21:45:59.161Z"
-  },
-  {
-   "n": 3,
-   "kind": "add/drop",
    "add": "Moussa Diabate",
    "addEspnId": 4433249,
    "addOwner": "FA",
-   "drop": "Anthony Black",
+   "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.155,
-   "titleGain": 0.0151,
-   "p1Gain": 0.0327,
-   "epctGain": 0.0049,
+   "weekGain": 0.394,
+   "titleGain": 0.0313,
+   "p1Gain": 0.0517,
+   "epctGain": 0.005,
    "addTeam": "CHA",
    "addPos": "PF,C",
-   "dropValue": -4.32,
+   "dropValue": -3.65,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -113,48 +66,74 @@
     "g": 26,
     "min": 29.7
    },
-   "firstProposedAt": "2026-12-30T21:45:59.161Z"
+   "firstProposedAt": "2026-12-31T10:46:06.670Z"
+  },
+  {
+   "n": 2,
+   "kind": "activate",
+   "ir": "Anthony Davis",
+   "drop": "Norman Powell",
+   "weekGain": 0.491,
+   "titleGain": 0.101,
+   "p1Gain": 0.2421,
+   "epctGain": 0.0182,
+   "dropValue": -3.65,
+   "status": "proposed",
+   "note": "IR 복귀(상태 DTD)",
+   "addHealth": null,
+   "irHealth": {
+    "status": "DTD",
+    "injury": "Not Injury Related",
+    "returnDate": "2027-01-02",
+    "report": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
+    "g": 27,
+    "min": 34.6
+   },
+   "firstProposedAt": "2026-12-31T10:46:06.670Z"
   }
  ],
  "screened": [
   {
-   "add": "Collin Gillespie",
-   "drop": "Jared McCain",
+   "add": "Moussa Diabate",
+   "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.242,
-   "title": 0.0182
+   "wk": 0.394,
+   "title": 0.0313
   },
   {
    "add": "Devin Vassell",
-   "drop": "Norman Powell",
+   "drop": "Jared McCain",
    "ir": null,
-   "wk": 0.303,
-   "title": 0.0096
-  },
-  {
-   "add": "Moussa Diabate",
-   "drop": "Anthony Black",
-   "ir": null,
-   "wk": 0.155,
-   "title": 0.0151
-  },
-  {
-   "add": "Jabari Smith Jr.",
-   "drop": "Jalen Suggs",
-   "ir": null,
-   "wk": 0.134,
-   "title": 0.0156
+   "wk": 0.291,
+   "title": 0.021
   },
   {
    "add": "Matisse Thybulle",
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "wk": 0.168,
+   "title": 0.0146
+  },
+  {
+   "add": "Alex Caruso",
    "drop": "Collin Murray-Boyles",
    "ir": null,
-   "wk": 0.117,
-   "title": 0.0098
+   "wk": 0.182,
+   "title": 0.0105
+  },
+  {
+   "add": "Nikola Vucevic",
+   "drop": "Jalen Suggs",
+   "ir": null,
+   "wk": 0.074,
+   "title": 0.0156
   }
  ],
- "createdAt": "2026-12-31T04:45:47.277Z",
- "id": "20261231T0445",
- "rosterSig": "AJ Dybantsa|Anthony Black|Austin Reaves|Collin Murray-Boyles|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Michael Porter Jr.|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro#Anthony Davis|Kyrie Irving",
- "newItems": []
+ "createdAt": "2026-12-31T10:46:06.670Z",
+ "id": "20261231T1046",
+ "rosterSig": "AJ Dybantsa|Austin Reaves|Collin Murray-Boyles|Jabari Smith Jr.|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro|Yaxel Lendeborg#Anthony Davis|Kyrie Irving",
+ "newItems": [
+  1,
+  2
+ ]
 }
