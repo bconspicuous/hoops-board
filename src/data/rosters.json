@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31T16:25+09:00",
+ "asOf": "2026-12-31T19:45+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -57,8 +57,8 @@
     "Jalen Suggs",
     "Collin Murray-Boyles",
     "Jared McCain",
-    "Anthony Black",
-    "Michael Porter Jr."
+    "Jabari Smith Jr.",
+    "Yaxel Lendeborg"
    ],
    "ir": [
     "Anthony Davis",
@@ -118,7 +118,7 @@
     "Andrew Nembhard",
     "RJ Barrett",
     "Josh Hart",
-    "Ace Bailey"
+    "Aaron Gordon"
    ],
    "ir": [
     "Anthony Edwards",
@@ -225,12 +225,12 @@
   "Immanuel Quickley": "DTD",
   "VJ Edgecombe": "DTD",
   "Anthony Davis": "DTD",
-  "Michael Porter Jr.": "DTD",
   "Saddiq Bey": "DTD",
   "LeBron James": "DTD",
   "Joel Embiid": "DTD",
   "Cooper Flagg": "DTD",
   "Kevin Durant": "DTD",
+  "Michael Porter Jr.": "DTD",
   "Fred VanVleet": "DTD",
   "Tari Eason": "DTD",
   "De'Andre Hunter": "DTD",
