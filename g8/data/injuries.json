@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T05:14+09:00",
+ "asOf": "2027-01-01T06:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -410,6 +410,20 @@
    "long": "Cunningham hasn't played since Nov. 22 due to right knee tendinopathy. He'll miss at least the next couple of weeks while he continues the recovery process, and Detroit will provide another update in two weeks. Daniss Jenkins and Ausar Thompson will keep operating as the primary playmakers until Cunningham returns to game action."
   },
   {
+   "player": "Brandin Podziemski",
+   "team": "GS",
+   "status": "Out",
+   "date": "2026-12-31T21:31Z",
+   "type": "out",
+   "returnDate": "2027-01-15",
+   "detail": "Strain",
+   "side": null,
+   "injury": "Oblique",
+   "fantasyStatus": "OUT",
+   "short": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes.",
+   "long": "Podziemski led the Warriors in scoring to help pick up the slack with Stephen Curry (knee) sidelined. Unfortunately for Podziemski, he left the game in the closing minutes of the fourth quarter due to an apparent hip injury and did not return. He hasn't missed a game since Oct. 26, though the 2023 first-round pick can be considered questionable for Saturday's home tilt against Brooklyn."
+  },
+  {
    "player": "Gary Payton II",
    "team": "GS",
    "status": "Day-To-Day",
@@ -450,20 +464,6 @@
    "fantasyStatus": "GTD",
    "short": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
    "long": "Curry will miss his second straight game Wednesday, but it sounds like there's a chance he could get back out there for Saturday's game, when Anthony Davis is expected to make his Warriors debut. In the meantime, Brandon Williams and Brandin Podziemski will continue to help pick up the slack in Curry's absence."
-  },
-  {
-   "player": "Brandin Podziemski",
-   "team": "GS",
-   "status": "Day-To-Day",
-   "date": "2026-12-31T05:41Z",
-   "type": "day-to-day",
-   "returnDate": "2027-01-02",
-   "detail": null,
-   "side": null,
-   "injury": "Hip",
-   "fantasyStatus": "GTD",
-   "short": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes.",
-   "long": "Podziemski led the Warriors in scoring to help pick up the slack with Stephen Curry (knee) sidelined. Unfortunately for Podziemski, he left the game in the closing minutes of the fourth quarter due to an apparent hip injury and did not return. He hasn't missed a game since Oct. 26, though the 2023 first-round pick can be considered questionable for Saturday's home tilt against Brooklyn."
   },
   {
    "player": "De'Anthony Melton",
@@ -970,6 +970,48 @@
    "long": "Porter is in jeopardy of missing both ends of this back-to-back set. Bryce McGowens would likely draw another start at small forward for the Pelicans on Thursday if Porter sits out again."
   },
   {
+   "player": "Landry Shamet",
+   "team": "NY",
+   "status": "Out",
+   "date": "2026-12-31T20:07Z",
+   "type": "out",
+   "returnDate": "2027-01-02",
+   "detail": null,
+   "side": "Right",
+   "injury": "Calf",
+   "fantasyStatus": "OUT",
+   "short": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
+   "long": "Shamet will miss the second leg of this back-to-back set, and his next opportunity to play will come Saturday at Denver. With OG Anunoby (toe), Miles McBride (groin), Mohamed Diawara (calf) and Shamet all sidelined, there will be more minutes available for guys like Pacome Dadiet, Jordan Clarkson and Tyler Kolek."
+  },
+  {
+   "player": "Jalen Brunson",
+   "team": "NY",
+   "status": "Day-To-Day",
+   "date": "2026-12-31T20:04Z",
+   "type": "day-to-day",
+   "returnDate": "2026-12-31",
+   "detail": null,
+   "side": "Right",
+   "injury": "Neck",
+   "fantasyStatus": "GTD",
+   "short": "Brunson (neck) is listed as questionable for Thursday's game against the Suns.",
+   "long": "Brunson is dealing with a cervical compression in the right side of his neck, leaving his status for Thursday's road tilt in Phoenix up in the air. If he's unable to suit up, Jose Alvarado and Tyler Kolek would step in to handle playmaking duties for the Knicks."
+  },
+  {
+   "player": "OG Anunoby",
+   "team": "NY",
+   "status": "Out",
+   "date": "2026-12-31T20:04Z",
+   "type": "out",
+   "returnDate": "2027-01-02",
+   "detail": null,
+   "side": null,
+   "injury": "Toe",
+   "fantasyStatus": "OUT",
+   "short": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
+   "long": "It's a new injury for Anunoby, who's sitting out for the first time since Dec. 10 in Charlotte. It could be a maintenance-related absence on the second night of a back-to-back set, so Jose Alvarado could be in line for an expanded role for the Knicks on Thursday."
+  },
+  {
    "player": "Miles McBride",
    "team": "NY",
    "status": "Out",
@@ -1416,6 +1458,20 @@
    "fantasyStatus": "OUT",
    "short": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
    "long": "Fox suffered the hamstring injury in Friday's NBA Cup Championship loss to the Celtics and is now set for an extended stint on the inactive list. With the veteran point guard sidelined, Dylan Harper (ankle) and Stephon Castle will likely see increased on-ball duties, while Jordan McLaughlin and Ja'Kobi Gillespie could both see increased playing time."
+  },
+  {
+   "player": "Jakob Poeltl",
+   "team": "TOR",
+   "status": "Day-To-Day",
+   "date": "2026-12-31T21:19Z",
+   "type": "day-to-day",
+   "returnDate": "2027-01-01",
+   "detail": "Bruise",
+   "side": "Right",
+   "injury": "Ribs",
+   "fantasyStatus": "GTD",
+   "short": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers.",
+   "long": "Poeltl is dealing with a right rib contusion and could miss his fourth game dating back to Dec. 20. If the big man is unable to suit up Friday, Collin Murray-Boyles, Jamison Battle and Nate Bittle would be candidates for increased playing time."
   },
   {
    "player": "Immanuel Quickley",
