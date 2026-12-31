@@ -10,10 +10,10 @@
   "Jared McCain"
  ],
  "base": {
-  "wk": 6.44,
-  "champ": 0.1664,
-  "p1": 0.096,
-  "epct": 0.5445
+  "wk": 6.427,
+  "champ": 0.1703,
+  "p1": 0.1084,
+  "epct": 0.545
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -49,13 +49,13 @@
    "addOwner": "FA",
    "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.394,
-   "titleGain": 0.0313,
-   "p1Gain": 0.0517,
-   "epctGain": 0.005,
+   "weekGain": 0.371,
+   "titleGain": 0.0306,
+   "p1Gain": 0.0381,
+   "epctGain": 0.0041,
    "addTeam": "CHA",
    "addPos": "PF,C",
-   "dropValue": -3.65,
+   "dropValue": -3.67,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -63,8 +63,8 @@
     "injury": null,
     "returnDate": null,
     "report": null,
-    "g": 26,
-    "min": 29.7
+    "g": 27,
+    "min": 29.4
    },
    "firstProposedAt": "2026-12-31T10:46:06.670Z"
   },
@@ -73,11 +73,11 @@
    "kind": "activate",
    "ir": "Anthony Davis",
    "drop": "Norman Powell",
-   "weekGain": 0.491,
-   "titleGain": 0.101,
-   "p1Gain": 0.2421,
+   "weekGain": 0.475,
+   "titleGain": 0.1054,
+   "p1Gain": 0.2398,
    "epctGain": 0.0182,
-   "dropValue": -3.65,
+   "dropValue": -3.67,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
    "addHealth": null,
@@ -97,43 +97,40 @@
    "add": "Moussa Diabate",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.394,
-   "title": 0.0313
+   "wk": 0.371,
+   "title": 0.0306
   },
   {
    "add": "Devin Vassell",
    "drop": "Jared McCain",
    "ir": null,
-   "wk": 0.291,
-   "title": 0.021
+   "wk": 0.293,
+   "title": 0.0205
   },
   {
    "add": "Matisse Thybulle",
-   "drop": "AJ Dybantsa",
-   "ir": null,
-   "wk": 0.168,
-   "title": 0.0146
-  },
-  {
-   "add": "Alex Caruso",
    "drop": "Collin Murray-Boyles",
    "ir": null,
-   "wk": 0.182,
-   "title": 0.0105
+   "wk": 0.196,
+   "title": 0.0156
   },
   {
    "add": "Nikola Vucevic",
    "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.074,
-   "title": 0.0156
+   "wk": 0.073,
+   "title": 0.0154
+  },
+  {
+   "add": "Alex Caruso",
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "wk": 0.176,
+   "title": 0.0025
   }
  ],
- "createdAt": "2026-12-31T10:46:06.670Z",
- "id": "20261231T1046",
+ "createdAt": "2026-12-31T21:46:04.204Z",
+ "id": "20261231T2146",
  "rosterSig": "AJ Dybantsa|Austin Reaves|Collin Murray-Boyles|Jabari Smith Jr.|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro|Yaxel Lendeborg#Anthony Davis|Kyrie Irving",
- "newItems": [
-  1,
-  2
- ]
+ "newItems": []
 }

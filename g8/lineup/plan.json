@@ -3,48 +3,47 @@
  "week": 11,
  "opp": "Junyoung's Scary Team",
  "status": "nochange-starters",
- "playing": 8,
+ "playing": 7,
  "starters": [
   "Shai Gilgeous-Alexander",
   "Karl-Anthony Towns",
   "James Harden",
   "Austin Reaves",
   "Tyler Herro",
-  "OG Anunoby",
   "Jalen Suggs",
   "Jared McCain"
  ],
  "bench": [],
  "dtd": [],
  "expected": {
-  "best": 6.451,
-  "current": 6.451,
+  "best": 6.436,
+  "current": 6.436,
   "gain": 0,
   "pcBest": {
-   "FG": 0.927,
+   "FG": 0.946,
    "FT": 0.999,
-   "TPM": 0.918,
-   "REB": 0.157,
-   "AST": 0.614,
-   "STL": 0.529,
-   "BLK": 0.097,
-   "TO": 0.275,
-   "DD": 0.522,
-   "PTS": 0.974,
-   "PF": 0.438
+   "TPM": 0.897,
+   "REB": 0.148,
+   "AST": 0.634,
+   "STL": 0.517,
+   "BLK": 0.085,
+   "TO": 0.26,
+   "DD": 0.521,
+   "PTS": 0.978,
+   "PF": 0.45
   },
   "pcCurrent": {
-   "FG": 0.927,
+   "FG": 0.946,
    "FT": 0.999,
-   "TPM": 0.918,
-   "REB": 0.157,
-   "AST": 0.614,
-   "STL": 0.529,
-   "BLK": 0.097,
-   "TO": 0.275,
-   "DD": 0.522,
-   "PTS": 0.974,
-   "PF": 0.438
+   "TPM": 0.897,
+   "REB": 0.148,
+   "AST": 0.634,
+   "STL": 0.517,
+   "BLK": 0.085,
+   "TO": 0.26,
+   "DD": 0.521,
+   "PTS": 0.978,
+   "PF": 0.45
   }
  },
  "alternatives": [],
@@ -126,6 +125,6 @@
    "slot": "BE"
   }
  ],
- "id": "2026-12-31T1046Z",
- "createdAt": "2026-12-31T10:46:11.368Z"
+ "id": "2026-12-31T2146Z",
+ "createdAt": "2026-12-31T21:46:09.812Z"
 }
