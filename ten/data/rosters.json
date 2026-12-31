@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T05:16+09:00",
+ "asOf": "2027-01-01T06:45+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -535,6 +535,7 @@
  "status": {
   "O": [
    "Scottie Barnes",
+   "Brandin Podziemski",
    "Paolo Banchero",
    "Kyshawn George",
    "Franz Wagner",
@@ -598,9 +599,9 @@
    "Grant Williams"
   ],
   "DTD": [
-   "Brandin Podziemski",
    "Jalen Brunson",
    "Fred VanVleet",
+   "Jakob Poeltl",
    "Anthony Davis",
    "Michael Porter Jr.",
    "Cooper Flagg",
