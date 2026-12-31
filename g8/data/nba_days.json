@@ -1,62 +1,6 @@
 {
- "asOfET": "2026-12-30T23:45-05:00",
+ "asOfET": "2026-12-31T02:25-05:00",
  "days": {
-  "2026-12-29": [
-   {
-    "id": "401910211",
-    "start": "2026-12-30T00:00Z",
-    "name": "CHI @ ATL",
-    "state": "post"
-   },
-   {
-    "id": "401910212",
-    "start": "2026-12-30T00:00Z",
-    "name": "ORL @ CHA",
-    "state": "post"
-   },
-   {
-    "id": "401910213",
-    "start": "2026-12-30T00:00Z",
-    "name": "LAC @ IND",
-    "state": "post"
-   },
-   {
-    "id": "401910214",
-    "start": "2026-12-30T01:00Z",
-    "name": "MIA @ DAL",
-    "state": "post"
-   },
-   {
-    "id": "401910215",
-    "start": "2026-12-30T01:00Z",
-    "name": "SA @ MEM",
-    "state": "post"
-   },
-   {
-    "id": "401910216",
-    "start": "2026-12-30T01:00Z",
-    "name": "MIL @ OKC",
-    "state": "post"
-   },
-   {
-    "id": "401910217",
-    "start": "2026-12-30T03:00Z",
-    "name": "BKN @ POR",
-    "state": "post"
-   },
-   {
-    "id": "401910218",
-    "start": "2026-12-30T03:00Z",
-    "name": "PHI @ SAC",
-    "state": "post"
-   },
-   {
-    "id": "401910219",
-    "start": "2026-12-30T03:30Z",
-    "name": "HOU @ LAL",
-    "state": "post"
-   }
-  ],
   "2026-12-30": [
    {
     "id": "401910220",
@@ -86,13 +30,69 @@
     "id": "401910224",
     "start": "2026-12-31T02:00Z",
     "name": "NY @ UTAH",
-    "state": "in"
+    "state": "post"
    },
    {
     "id": "401910225",
     "start": "2026-12-31T03:00Z",
     "name": "HOU @ GS",
-    "state": "in"
+    "state": "post"
+   }
+  ],
+  "2026-12-31": [
+   {
+    "id": "401910226",
+    "start": "2026-12-31T18:00Z",
+    "name": "SA @ CHA",
+    "state": "pre"
+   },
+   {
+    "id": "401910227",
+    "start": "2026-12-31T20:00Z",
+    "name": "MIL @ ATL",
+    "state": "pre"
+   },
+   {
+    "id": "401910228",
+    "start": "2026-12-31T20:00Z",
+    "name": "LAC @ CLE",
+    "state": "pre"
+   },
+   {
+    "id": "401910229",
+    "start": "2026-12-31T20:00Z",
+    "name": "ORL @ IND",
+    "state": "pre"
+   },
+   {
+    "id": "401910230",
+    "start": "2026-12-31T21:00Z",
+    "name": "DEN @ MIN",
+    "state": "pre"
+   },
+   {
+    "id": "401910231",
+    "start": "2026-12-31T23:00Z",
+    "name": "BKN @ SAC",
+    "state": "pre"
+   },
+   {
+    "id": "401910232",
+    "start": "2027-01-01T01:00Z",
+    "name": "LAL @ NO",
+    "state": "pre"
+   },
+   {
+    "id": "401910233",
+    "start": "2027-01-01T01:00Z",
+    "name": "MIA @ OKC",
+    "state": "pre"
+   },
+   {
+    "id": "401910234",
+    "start": "2027-01-01T02:00Z",
+    "name": "NY @ PHX",
+    "state": "pre"
    }
   ]
  },

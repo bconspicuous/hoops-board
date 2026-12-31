@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-30T19:45+09:00",
+ "asOf": "2026-12-31T16:25+09:00",
  "week": 11,
- "through": "2026-12-29",
+ "through": "2026-12-30",
  "source": "ESPN API sync — current matchup totals through yesterday (US Eastern)",
  "cats": {
   "Junyoung's Scary Team": {
@@ -112,7 +112,7 @@
  "adds": {
   "Junyoung's Scary Team": 0,
   "Gatori Team": 0,
-  "Garak Twindragons": 4,
+  "Garak Twindragons": 5,
   "Zero Sugar": 1,
   "ChaRDaddy": 0,
   "Kunhyo's Chokeslam": 0,
