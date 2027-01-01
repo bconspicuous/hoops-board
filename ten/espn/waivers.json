@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T19:45+09:00",
+ "asOf": "2027-01-02T05:35+09:00",
  "scoringPeriodId": 74,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -46,7 +46,7 @@
    "team": "SMS",
    "name": "Samseong Homeless",
    "rank": 5,
-   "acq": 36
+   "acq": 37
   },
   {
    "team": "Doo",
@@ -81,6 +81,30 @@
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "a70cdbb5-495d-47e1-a728-9056f6210e02",
+   "team": "SMS",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2027-01-02 02:57 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Morez Johnson Jr.",
+     "from": "FA",
+     "to": "SMS"
+    },
+    {
+     "type": "DROP",
+     "player": "Julian Champagnie",
+     "from": "SMS",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "730cbb5e-bf17-4640-a070-772f88f68dca",
    "team": "TBG",
@@ -644,6 +668,17 @@
    "droppedBy": {
     "by": "SONG",
     "at": "2027-01-01 08:02 KST"
+   }
+  },
+  {
+   "id": 4592479,
+   "name": "Julian Champagnie",
+   "pro": "SAS",
+   "waiverClears": "2027-01-03 17:00 KST",
+   "inj": "OUT",
+   "droppedBy": {
+    "by": "SMS",
+    "at": "2027-01-02 02:57 KST"
    }
   },
   {
