@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-02T05:34+09:00",
+ "asOf": "2027-01-02T06:44+09:00",
  "source": "site.api.espn.com nba/injuries",
  "error": null,
  "injuries": [
@@ -184,6 +184,20 @@
    "fantasyStatus": "OUT",
    "short": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
    "long": "With White already sidelined by the groin issue, this update provides a firmer recovery checkpoint and suggests his absence will continue into January. His continued time away would keep Charlotte short a backcourt scorer and leave additional minutes available particularly for Dennis Schroder and Christian Anderson."
+  },
+  {
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "status": "Day-To-Day",
+   "date": "2027-01-01T21:22Z",
+   "type": "day-to-day",
+   "returnDate": "2027-01-02",
+   "detail": null,
+   "side": null,
+   "injury": "Back",
+   "fantasyStatus": "GTD",
+   "short": "Giddey (right low back spasms) is questionable for Saturday's game against the Lakers.",
+   "long": "The star guard is at risk of sitting out for the first time since Dec. 7 against the Nets. Tre Jones would likely draw the spot start at point guard for the Bulls on Saturday if Giddey is unable to play."
   },
   {
    "player": "Tobe Awaka",
@@ -718,6 +732,20 @@
    "long": "Manon did all of his damage in the fourth quarter after receiving praise from coach JJ Redick for his work during training camp. The two-way guard remains a long shot for consistent NBA minutes, but his strong camp and productive preseason debut are encouraging signs."
   },
   {
+   "player": "Karim Lopez",
+   "team": "MEM",
+   "status": "Out",
+   "date": "2027-01-01T21:25Z",
+   "type": "out",
+   "returnDate": "2027-07-01",
+   "detail": "Strain",
+   "side": "Right",
+   "injury": "Hamstring",
+   "fantasyStatus": "OFS",
+   "short": "Lopez underwent successful surgery to repair a high-grade musculotendinous right hamstring injury and will miss the rest of the regular season, Michael Scotto of HoopsHype.com reports.",
+   "long": "Lopez was already sidelined by a hamstring issue, but this update confirms the rookie forward won't return during the regular season. He hadn't carved out a steady role for Memphis, so his absence should have little effect on the rotation. However, the reported recovery timeline points to the 2026 first-rounder being ready for the Las Vegas Summer League in July."
+  },
+  {
    "player": "Kris Murray",
    "team": "MEM",
    "status": "Day-To-Day",
@@ -744,20 +772,6 @@
    "fantasyStatus": "OUT",
    "short": "Post (ankle) has been ruled out for Tuesday's game against the Spurs.",
    "long": "Post will miss his eighth consecutive game due to a left ankle sprain. His next chance to suit up will arrive Sunday, Jan. 3, against the Magic."
-  },
-  {
-   "player": "Karim Lopez",
-   "team": "MEM",
-   "status": "Out",
-   "date": "2026-12-21T19:11Z",
-   "type": "out",
-   "returnDate": "2027-01-05",
-   "detail": "Strain",
-   "side": "Right",
-   "injury": "Hamstring",
-   "fantasyStatus": "OUT",
-   "short": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans.",
-   "long": "Lopez will miss a sixth consecutive contest due to a right hamstring strain. The rookie forward's absence shouldn't impact the rotation, and he can be considered week-to-week until Memphis offers an update on his progress."
   },
   {
    "player": "Lawson Lovering",
@@ -1698,6 +1712,20 @@
    "long": "Peterson is making progress in his recovery but will need to miss at least one more week due to a right adductor strain. In the meantime, Brice Sensabaugh, Svi Mykhailiuk and Cam Thomas are all candidates for increased minutes."
   },
   {
+   "player": "Will Riley",
+   "team": "WSH",
+   "status": "Out",
+   "date": "2027-01-01T21:10Z",
+   "type": "out",
+   "returnDate": "2027-01-03",
+   "detail": null,
+   "side": null,
+   "injury": "Head",
+   "fantasyStatus": "OUT",
+   "short": "Riley (head) is listed as out for Friday's game against the Spurs.",
+   "long": "Fantasy managers might be envisioning an expanded role on the horizon for Riley, with Anthony Davis now out of the picture, but the second-year forward continues to deal with a migraine. Bilal Coulibaly, Tre Johnson and Bub Carrington are all candidates to remain more involved for the short-handed Wizards on Friday."
+  },
+  {
    "player": "Draymond Green",
    "team": "WSH",
    "status": "Out",
@@ -1738,34 +1766,6 @@
    "fantasyStatus": "OUT",
    "short": "Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charania of ESPN.",
    "long": "Porzingis has yet to play in 2026-27 and is not expected to do so anytime soon, as he stepped away from basketball earlier this year to prioritize his health. It's no surprise that Washington will pursue a buyout of Porzingis' contract after acquiring him as part of the Anthony Davis trade."
-  },
-  {
-   "player": "Will Riley",
-   "team": "WSH",
-   "status": "Day-To-Day",
-   "date": "2026-12-31T21:55Z",
-   "type": "day-to-day",
-   "returnDate": "2027-01-01",
-   "detail": null,
-   "side": null,
-   "injury": "Head",
-   "fantasyStatus": "GTD",
-   "short": "Riley (head) is listed as questionable for Friday's game against the Spurs.",
-   "long": "Riley missed Wednesday's loss to the Raptors due to a migraine, an issue that's still lingering for the 2025 first-round pick. He's now in danger of missing consecutive games, and if he's ultimately ruled out, Riley's next chance to play will come against the Clippers on Sunday."
-  },
-  {
-   "player": "Alex Sarr",
-   "team": "WSH",
-   "status": "Day-To-Day",
-   "date": "2026-12-31T21:52Z",
-   "type": "day-to-day",
-   "returnDate": "2027-01-01",
-   "detail": "Sprain",
-   "side": "Right",
-   "injury": "Thumb",
-   "fantasyStatus": "GTD",
-   "short": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
-   "long": "Sarr is battling a sprained right thumb, leaving his status for Friday's home tilt versus San Antonio in jeopardy. He's only missed one game in 2026-27, and if he's unable to play, Sarr's next chance to suit up will come Sunday against the Clippers."
   },
   {
    "player": "Kyshawn George",
