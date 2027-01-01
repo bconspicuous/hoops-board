@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T06:46+09:00",
+ "asOf": "2027-01-01T13:45+09:00",
  "scoringPeriodId": 73,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -22,7 +22,7 @@
    "team": "TBG",
    "name": "Team Bbang Guns",
    "rank": 1,
-   "acq": 31
+   "acq": 32
   },
   {
    "team": "KOO",
@@ -64,7 +64,7 @@
    "team": "SONG",
    "name": "Kfinco_ThePianist",
    "rank": 8,
-   "acq": 48
+   "acq": 49
   },
   {
    "team": "GTD",
@@ -81,6 +81,54 @@
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "730cbb5e-bf17-4640-a070-772f88f68dca",
+   "team": "TBG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2027-01-01 11:18 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4278562",
+     "from": "FA",
+     "to": "TBG"
+    },
+    {
+     "type": "DROP",
+     "player": "Kelly Oubre Jr.",
+     "from": "TBG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "6ab7858d-fa5e-4f93-992c-eed1fd240413",
+   "team": "SONG",
+   "mine": false,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2027-01-01 08:02 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "4593125",
+     "from": "FA",
+     "to": "SONG"
+    },
+    {
+     "type": "DROP",
+     "player": "CJ McCollum",
+     "from": "SONG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "21fdc4ff-14fc-4073-b4fe-2b602a7ae273",
    "team": "TBG",
@@ -612,6 +660,17 @@
  ],
  "onWaivers": [
   {
+   "id": 2490149,
+   "name": "CJ McCollum",
+   "pro": "ATL",
+   "waiverClears": "2027-01-02 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "SONG",
+    "at": "2027-01-01 08:02 KST"
+   }
+  },
+  {
    "id": 4278067,
    "name": "Nic Claxton",
    "pro": "CHI",
@@ -620,6 +679,17 @@
    "droppedBy": {
     "by": "TBG",
     "at": "2026-12-31 18:27 KST"
+   }
+  },
+  {
+   "id": 3133603,
+   "name": "Kelly Oubre Jr.",
+   "pro": "IND",
+   "waiverClears": "2027-01-02 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "TBG",
+    "at": "2027-01-01 11:18 KST"
    }
   },
   {
@@ -639,6 +709,7 @@
   "gameId",
   "id",
   "members",
+  "pendingTransactions",
   "scoringPeriodId",
   "seasonId",
   "segmentId",
