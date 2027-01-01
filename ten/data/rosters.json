@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T16:43+09:00",
+ "asOf": "2027-01-01T19:45+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -10,11 +10,11 @@
    "me": false,
    "players": [
     "Jayson Tatum",
+    "Scottie Barnes",
     "Amen Thompson",
     "Evan Mobley",
     "Stephon Castle",
     "Darius Garland",
-    "Brandin Podziemski",
     "Rudy Gobert",
     "Jeremiah Fears",
     "Day'Ron Sharpe",
@@ -24,7 +24,7 @@
     "Brayden Burries"
    ],
    "ir": [
-    "Scottie Barnes"
+    "Brandin Podziemski"
    ],
    "record": {
     "wins": 60,
@@ -50,7 +50,7 @@
      "11": 1
     },
     "misc": 0,
-    "moveToActive": 374,
+    "moveToActive": 378,
     "moveToIR": 13,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -104,7 +104,7 @@
      "11": 2
     },
     "misc": 0,
-    "moveToActive": 218,
+    "moveToActive": 222,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -118,21 +118,21 @@
    "me": false,
    "players": [
     "Victor Wembanyama",
+    "Anthony Davis",
     "Austin Reaves",
     "Michael Porter Jr.",
     "Desmond Bane",
     "Davion Mitchell",
-    "Kyshawn George",
     "Cedric Coward",
     "Cameron Boozer",
     "Daniss Jenkins",
     "Aday Mara",
     "Neemias Queta",
-    "CJ McCollum",
-    "Aaron Gordon"
+    "Aaron Gordon",
+    "Santi Aldama"
    ],
    "ir": [
-    "Anthony Davis"
+    "Kyshawn George"
    ],
    "record": {
     "wins": 66,
@@ -158,7 +158,7 @@
      "11": 5
     },
     "misc": 0,
-    "moveToActive": 345,
+    "moveToActive": 348,
     "moveToIR": 14,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -211,7 +211,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 213,
+    "moveToActive": 215,
     "moveToIR": 20,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -263,7 +263,7 @@
      "11": 1
     },
     "misc": 0,
-    "moveToActive": 210,
+    "moveToActive": 213,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -316,7 +316,7 @@
      "11": 1
     },
     "misc": 0,
-    "moveToActive": 224,
+    "moveToActive": 226,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -338,10 +338,10 @@
     "James Harden",
     "VJ Edgecombe",
     "Quentin Grimes",
-    "Kelly Oubre Jr.",
     "Kevin Porter Jr.",
     "Devin Vassell",
-    "Tobias Harris"
+    "Tobias Harris",
+    "Paul Reed"
    ],
    "ir": [
     "Anthony Edwards"
@@ -369,7 +369,7 @@
      "11": 5
     },
     "misc": 0,
-    "moveToActive": 227,
+    "moveToActive": 232,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -423,7 +423,7 @@
      "11": 1
     },
     "misc": 0,
-    "moveToActive": 243,
+    "moveToActive": 246,
     "moveToIR": 19,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -473,7 +473,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 187,
+    "moveToActive": 190,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -486,6 +486,7 @@
    "espnId": 10,
    "me": false,
    "players": [
+    "Shai Gilgeous-Alexander",
     "Bam Adebayo",
     "Deni Avdija",
     "Naz Reid",
@@ -497,11 +498,10 @@
     "Dylan Harper",
     "Collin Gillespie",
     "Caleb Wilson",
-    "Ryan Kalkbrenner",
-    "Derrick Jones Jr."
+    "Ryan Kalkbrenner"
    ],
    "ir": [
-    "Shai Gilgeous-Alexander"
+    "Derrick Jones Jr."
    ],
    "record": {
     "wins": 44,
@@ -524,7 +524,7 @@
      "10": 5
     },
     "misc": 0,
-    "moveToActive": 189,
+    "moveToActive": 190,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,

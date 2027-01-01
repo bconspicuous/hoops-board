@@ -1,6 +1,6 @@
 {
- "asOf": "2027-01-01T16:43+09:00",
- "scoringPeriodId": 73,
+ "asOf": "2027-01-01T19:45+09:00",
+ "scoringPeriodId": 74,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
   "waiverHours": 24,
@@ -92,7 +92,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4278562",
+     "player": "Paul Reed",
      "from": "FA",
      "to": "TBG"
     },
@@ -116,7 +116,7 @@
    "items": [
     {
      "type": "ADD",
-     "player": "4593125",
+     "player": "Santi Aldama",
      "from": "FA",
      "to": "SONG"
     },
@@ -632,30 +632,6 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "id": "29df5191-a5f1-42dd-9d48-2f90d77021c7",
-   "team": "IYH",
-   "mine": false,
-   "type": "WAIVER",
-   "status": "EXECUTED",
-   "proposed": "2026-12-24 17:42 KST",
-   "processed": "2026-12-24 17:42 KST",
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Josh Hart",
-     "from": "FA",
-     "to": "IYH"
-    },
-    {
-     "type": "DROP",
-     "player": "Klay Thompson",
-     "from": "IYH",
-     "to": "FA"
-    }
-   ],
-   "bid": 0
   }
  ],
  "onWaivers": [
@@ -690,17 +666,6 @@
    "droppedBy": {
     "by": "TBG",
     "at": "2027-01-01 11:18 KST"
-   }
-  },
-  {
-   "id": 4395626,
-   "name": "Tre Jones",
-   "pro": "CHI",
-   "waiverClears": "2027-01-01 17:00 KST",
-   "inj": "ACTIVE",
-   "droppedBy": {
-    "by": "SONG",
-    "at": "2026-12-31 10:52 KST"
    }
   }
  ],
