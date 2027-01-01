@@ -2,7 +2,7 @@
  "date": "2026-12-31",
  "scoringPeriodId": 73,
  "hash": "8430cec006",
- "createdKST": "2027-01-01T06:48+09:00",
+ "createdKST": "2027-01-01T13:47+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -39,8 +39,8 @@
    "name": "Ace Bailey",
    "pro": "UTA",
    "game": false,
-   "inj": "ACTIVE",
-   "out": false
+   "inj": "OUT",
+   "out": true
   },
   {
    "slot": "C",
@@ -75,7 +75,7 @@
    "name": "Joel Embiid",
    "pro": "PHI",
    "game": false,
-   "inj": "DAY_TO_DAY",
+   "inj": "ACTIVE",
    "out": false
   },
   {
