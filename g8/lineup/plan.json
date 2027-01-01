@@ -1,95 +1,75 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "week": 11,
  "opp": "Junyoung's Scary Team",
- "status": "nochange-starters",
- "playing": 7,
+ "status": "nochange",
+ "playing": 6,
  "starters": [
-  "Shai Gilgeous-Alexander",
-  "Karl-Anthony Towns",
-  "James Harden",
-  "Austin Reaves",
+  "Anthony Davis",
+  "AJ Dybantsa",
   "Tyler Herro",
   "Jalen Suggs",
-  "Jared McCain"
+  "Collin Murray-Boyles",
+  "Jabari Smith Jr."
  ],
  "bench": [],
- "dtd": [],
+ "dtd": [
+  "Anthony Davis"
+ ],
  "expected": {
-  "best": 6.436,
-  "current": 6.436,
+  "best": 7.102,
+  "current": 7.102,
   "gain": 0,
   "pcBest": {
-   "FG": 0.946,
-   "FT": 0.999,
-   "TPM": 0.897,
-   "REB": 0.148,
-   "AST": 0.634,
-   "STL": 0.517,
-   "BLK": 0.085,
-   "TO": 0.26,
-   "DD": 0.521,
-   "PTS": 0.978,
-   "PF": 0.45
+   "FG": 0.959,
+   "FT": 1,
+   "TPM": 0.974,
+   "REB": 0.354,
+   "AST": 0.933,
+   "STL": 0.688,
+   "BLK": 0.057,
+   "TO": 0.063,
+   "DD": 0.677,
+   "PTS": 0.999,
+   "PF": 0.399
   },
   "pcCurrent": {
-   "FG": 0.946,
-   "FT": 0.999,
-   "TPM": 0.897,
-   "REB": 0.148,
-   "AST": 0.634,
-   "STL": 0.517,
-   "BLK": 0.085,
-   "TO": 0.26,
-   "DD": 0.521,
-   "PTS": 0.978,
-   "PF": 0.45
+   "FG": 0.959,
+   "FT": 1,
+   "TPM": 0.974,
+   "REB": 0.354,
+   "AST": 0.933,
+   "STL": 0.688,
+   "BLK": 0.057,
+   "TO": 0.063,
+   "DD": 0.677,
+   "PTS": 0.999,
+   "PF": 0.399
   }
  },
  "alternatives": [],
  "currentBench": [],
  "sameStarters": true,
- "moves": [
-  {
-   "name": "Shai Gilgeous-Alexander",
-   "from": "UTIL",
-   "to": "G"
-  },
-  {
-   "name": "Austin Reaves",
-   "from": "G",
-   "to": "UTIL"
-  },
-  {
-   "name": "Tyler Herro",
-   "from": "PG",
-   "to": "UTIL"
-  },
-  {
-   "name": "Jalen Suggs",
-   "from": "UTIL",
-   "to": "PG"
-  }
- ],
+ "moves": [],
  "slots": [
   {
-   "name": "Jalen Suggs",
+   "name": "Tyler Herro",
    "slot": "PG"
   },
   {
-   "name": "James Harden",
+   "name": "Jalen Suggs",
    "slot": "SG"
   },
   {
-   "name": "OG Anunoby",
+   "name": "AJ Dybantsa",
    "slot": "SF"
   },
   {
-   "name": "Jabari Smith Jr.",
+   "name": "Collin Murray-Boyles",
    "slot": "PF"
   },
   {
-   "name": "Karl-Anthony Towns",
+   "name": "Jabari Smith Jr.",
    "slot": "C"
   },
   {
@@ -97,34 +77,34 @@
    "slot": "G"
   },
   {
-   "name": "Yaxel Lendeborg",
+   "name": "Anthony Davis",
    "slot": "F"
+  },
+  {
+   "name": "Karl-Anthony Towns",
+   "slot": "UTIL"
+  },
+  {
+   "name": "James Harden",
+   "slot": "UTIL"
   },
   {
    "name": "Austin Reaves",
    "slot": "UTIL"
   },
   {
-   "name": "Tyler Herro",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Jared McCain",
-   "slot": "UTIL"
-  },
-  {
-   "name": "AJ Dybantsa",
-   "slot": "BE"
-  },
-  {
    "name": "Norman Powell",
    "slot": "BE"
   },
   {
-   "name": "Collin Murray-Boyles",
+   "name": "Jared McCain",
+   "slot": "BE"
+  },
+  {
+   "name": "Yaxel Lendeborg",
    "slot": "BE"
   }
  ],
- "id": "2026-12-31T2146Z",
- "createdAt": "2026-12-31T21:46:09.812Z"
+ "id": "2027-01-01T1046Z",
+ "createdAt": "2027-01-01T10:46:13.887Z"
 }

@@ -10,19 +10,19 @@
   "Jared McCain"
  ],
  "base": {
-  "wk": 6.259,
-  "champ": 0.1721,
-  "p1": 0.1255,
-  "epct": 0.5452
+  "wk": 7.094,
+  "champ": 0.2875,
+  "p1": 0.1911,
+  "epct": 0.5525
  },
  "protect": [
   "Shai Gilgeous-Alexander",
+  "Anthony Davis",
   "Karl-Anthony Towns",
   "James Harden",
   "Austin Reaves",
   "Tyler Herro",
   "Jabari Smith Jr.",
-  "OG Anunoby",
   "Yaxel Lendeborg"
  ],
  "droppable": [
@@ -35,7 +35,7 @@
  "flags": [
   {
    "kind": "ir-ineligible",
-   "player": "Anthony Davis",
+   "player": "OG Anunoby",
    "status": "DTD",
    "note": "IR 선수가 O가 아님 — ESPN이 영입을 막을 수 있음(감독 판단: DTD는 영입 가능). 첫 사례에서 실제 동작을 기록"
   }
@@ -49,13 +49,13 @@
    "addOwner": "FA",
    "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.356,
-   "titleGain": 0.0306,
-   "p1Gain": 0.0393,
-   "epctGain": 0.0045,
+   "weekGain": 0.261,
+   "titleGain": 0.0391,
+   "p1Gain": 0.0342,
+   "epctGain": 0.0046,
    "addTeam": "CHA",
    "addPos": "PF,C",
-   "dropValue": -3.66,
+   "dropValue": -3.65,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
@@ -66,30 +66,30 @@
     "g": 27,
     "min": 29.4
    },
-   "firstProposedAt": "2026-12-31T10:46:06.670Z"
+   "firstProposedAt": "2027-01-01T10:46:09.848Z"
   },
   {
    "n": 2,
    "kind": "activate",
-   "ir": "Anthony Davis",
+   "ir": "OG Anunoby",
    "drop": "Norman Powell",
-   "weekGain": 0.461,
-   "titleGain": 0.1043,
-   "p1Gain": 0.2426,
-   "epctGain": 0.0181,
-   "dropValue": -3.66,
+   "weekGain": 0.057,
+   "titleGain": 0.0236,
+   "p1Gain": 0.026,
+   "epctGain": 0.0026,
+   "dropValue": -3.65,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
    "addHealth": null,
    "irHealth": {
     "status": "DTD",
-    "injury": "Not Injury Related",
+    "injury": "Toe",
     "returnDate": "2027-01-02",
-    "report": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
+    "report": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
     "g": 27,
-    "min": 34.6
+    "min": 33.5
    },
-   "firstProposedAt": "2026-12-31T10:46:06.670Z"
+   "firstProposedAt": "2027-01-01T10:46:09.848Z"
   }
  ],
  "screened": [
@@ -97,40 +97,43 @@
    "add": "Moussa Diabate",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.356,
-   "title": 0.0306
+   "wk": 0.261,
+   "title": 0.0391
   },
   {
-   "add": "Devin Vassell",
+   "add": "Neemias Queta",
    "drop": "Jared McCain",
    "ir": null,
-   "wk": 0.293,
-   "title": 0.0148
-  },
-  {
-   "add": "Alex Caruso",
-   "drop": "AJ Dybantsa",
-   "ir": null,
-   "wk": 0.174,
-   "title": 0.0068
+   "wk": 0.202,
+   "title": 0.0319
   },
   {
    "add": "Matisse Thybulle",
-   "drop": "Collin Murray-Boyles",
-   "ir": null,
-   "wk": 0.209,
-   "title": -0.0021
-  },
-  {
-   "add": "Kris Dunn",
    "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.119,
-   "title": 0.0044
+   "wk": 0.095,
+   "title": 0.0162
+  },
+  {
+   "add": "Nikola Vucevic",
+   "drop": "Collin Murray-Boyles",
+   "ir": null,
+   "wk": 0.048,
+   "title": 0.0158
+  },
+  {
+   "add": "Devin Vassell",
+   "drop": "AJ Dybantsa",
+   "ir": null,
+   "wk": 0.011,
+   "title": 0.0081
   }
  ],
- "createdAt": "2027-01-01T04:45:40.659Z",
- "id": "20270101T0445",
- "rosterSig": "AJ Dybantsa|Austin Reaves|Collin Murray-Boyles|Jabari Smith Jr.|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Norman Powell|OG Anunoby|Shai Gilgeous-Alexander|Tyler Herro|Yaxel Lendeborg#Anthony Davis|Kyrie Irving",
- "newItems": []
+ "createdAt": "2027-01-01T10:46:09.848Z",
+ "id": "20270101T1046",
+ "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jabari Smith Jr.|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Norman Powell|Shai Gilgeous-Alexander|Tyler Herro|Yaxel Lendeborg#Kyrie Irving|OG Anunoby",
+ "newItems": [
+  1,
+  2
+ ]
 }
