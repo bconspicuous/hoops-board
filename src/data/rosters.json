@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T16:40+09:00",
+ "asOf": "2027-01-01T19:45+09:00",
  "source": "ESPN API sync (GitHub Actions g8-espn)",
  "teams": {
   "Junyoung's Scary Team": {
@@ -48,12 +48,12 @@
    "active": [
     "Shai Gilgeous-Alexander",
     "Karl-Anthony Towns",
+    "Anthony Davis",
     "James Harden",
     "Austin Reaves",
     "AJ Dybantsa",
     "Norman Powell",
     "Tyler Herro",
-    "OG Anunoby",
     "Jalen Suggs",
     "Collin Murray-Boyles",
     "Jared McCain",
@@ -61,8 +61,8 @@
     "Yaxel Lendeborg"
    ],
    "ir": [
-    "Anthony Davis",
-    "Kyrie Irving"
+    "Kyrie Irving",
+    "OG Anunoby"
    ]
   },
   "Zero Sugar": {
@@ -158,9 +158,9 @@
     "Davion Mitchell",
     "Keyonte George",
     "Toumani Camara",
-    "Caleb Wilson",
     "Dejounte Murray",
-    "Alex Sarr"
+    "Alex Sarr",
+    "Duncan Robinson"
    ],
    "ir": []
   }
