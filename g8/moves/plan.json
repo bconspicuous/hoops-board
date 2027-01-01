@@ -10,10 +10,10 @@
   "Jared McCain"
  ],
  "base": {
-  "wk": 7.094,
-  "champ": 0.2875,
-  "p1": 0.1911,
-  "epct": 0.5525
+  "wk": 7.17,
+  "champ": 0.3225,
+  "p1": 0.2304,
+  "epct": 0.5552
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -49,10 +49,10 @@
    "addOwner": "FA",
    "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.261,
-   "titleGain": 0.0391,
-   "p1Gain": 0.0342,
-   "epctGain": 0.0046,
+   "weekGain": 0.265,
+   "titleGain": 0.0383,
+   "p1Gain": 0.0275,
+   "epctGain": 0.0042,
    "addTeam": "CHA",
    "addPos": "PF,C",
    "dropValue": -3.65,
@@ -73,10 +73,10 @@
    "kind": "activate",
    "ir": "OG Anunoby",
    "drop": "Norman Powell",
-   "weekGain": 0.057,
-   "titleGain": 0.0236,
-   "p1Gain": 0.026,
-   "epctGain": 0.0026,
+   "weekGain": 0.06,
+   "titleGain": 0.024,
+   "p1Gain": 0.0182,
+   "epctGain": 0.0018,
    "dropValue": -3.65,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
@@ -97,43 +97,40 @@
    "add": "Moussa Diabate",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.261,
-   "title": 0.0391
+   "wk": 0.265,
+   "title": 0.0383
   },
   {
    "add": "Neemias Queta",
    "drop": "Jared McCain",
    "ir": null,
-   "wk": 0.202,
-   "title": 0.0319
+   "wk": 0.215,
+   "title": 0.0314
+  },
+  {
+   "add": "Daniel Gafford",
+   "drop": "Jalen Suggs",
+   "ir": null,
+   "wk": 0.094,
+   "title": 0.0335
   },
   {
    "add": "Matisse Thybulle",
-   "drop": "Jalen Suggs",
-   "ir": null,
-   "wk": 0.095,
-   "title": 0.0162
-  },
-  {
-   "add": "Nikola Vucevic",
    "drop": "Collin Murray-Boyles",
    "ir": null,
    "wk": 0.048,
-   "title": 0.0158
+   "title": 0.0048
   },
   {
    "add": "Devin Vassell",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.011,
-   "title": 0.0081
+   "wk": 0.005,
+   "title": 0.0069
   }
  ],
- "createdAt": "2027-01-01T10:46:09.848Z",
- "id": "20270101T1046",
+ "createdAt": "2027-01-01T21:46:26.940Z",
+ "id": "20270101T2146",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jabari Smith Jr.|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Norman Powell|Shai Gilgeous-Alexander|Tyler Herro|Yaxel Lendeborg#Kyrie Irving|OG Anunoby",
- "newItems": [
-  1,
-  2
- ]
+ "newItems": []
 }
