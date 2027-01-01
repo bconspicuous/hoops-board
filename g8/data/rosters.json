@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T19:45+09:00",
+ "asOf": "2027-01-02T05:30+09:00",
  "leagueId": "751654965",
  "season": 2027,
  "teams": [
@@ -305,7 +305,6 @@
    "espnId": 8,
    "me": false,
    "players": [
-    "Jayson Tatum",
     "Cooper Flagg",
     "LaMelo Ball",
     "Kevin Durant",
@@ -317,9 +316,12 @@
     "Toumani Camara",
     "Dejounte Murray",
     "Alex Sarr",
-    "Duncan Robinson"
+    "Duncan Robinson",
+    "Brayden Burries"
    ],
-   "ir": [],
+   "ir": [
+    "Jayson Tatum"
+   ],
    "record": {
     "wins": 63,
     "losses": 47,
@@ -337,9 +339,9 @@
     "8": 5,
     "9": 6,
     "10": 4,
-    "11": 6
+    "11": 7
    },
-   "acqTotal": 47
+   "acqTotal": 48
   }
  ],
  "status": {
@@ -357,8 +359,11 @@
    "Anthony Edwards",
    "Cade Cunningham",
    "Walker Kessler",
+   "Darius Garland",
+   "Stephon Castle",
    "Jalen Johnson",
    "Tyrese Haliburton",
+   "Jayson Tatum",
    "Ty Jerome",
    "Kawhi Leonard",
    "Kon Knueppel",
@@ -368,6 +373,7 @@
    "John Collins",
    "Jonathan Kuminga",
    "Jaime Jaquez Jr.",
+   "Julian Champagnie",
    "Jalen Smith",
    "Jalen Williams",
    "Jimmy Butler III",
@@ -379,6 +385,7 @@
    "Draymond Green",
    "Aaron Wiggins",
    "Bones Hyland",
+   "Mitchell Robinson",
    "Jaxson Hayes",
    "Kyle Kuzma",
    "Keldon Johnson",
@@ -389,6 +396,7 @@
    "Terrence Shannon Jr.",
    "Dereck Lively II",
    "Nolan Traore",
+   "Baba Miller",
    "Joan Beringer",
    "Jaylon Tyson",
    "Trevon Brazile",
@@ -404,11 +412,9 @@
    "Stephen Curry",
    "Immanuel Quickley",
    "VJ Edgecombe",
-   "Anthony Davis",
    "OG Anunoby",
    "Ryan Rollins",
    "Jakob Poeltl",
-   "Jayson Tatum",
    "Cooper Flagg",
    "Dejounte Murray",
    "Alex Sarr",
@@ -416,13 +422,12 @@
    "Daniel Gafford",
    "Tari Eason",
    "De'Andre Hunter",
-   "Mitchell Robinson",
    "Derrick Jones Jr.",
    "Landry Shamet",
    "Caleb Martin",
    "Tim Hardaway Jr.",
-   "Baba Miller",
    "Kentavious Caldwell-Pope",
+   "Marcus Smart",
    "Will Riley",
    "Herbert Jones",
    "Kris Murray"
