@@ -2,7 +2,7 @@
  "date": "2027-01-02",
  "scoringPeriodId": 75,
  "hash": "7138d0a84a",
- "createdKST": "2027-01-02T13:48+09:00",
+ "createdKST": "2027-01-02T19:47+09:00",
  "mode": "plan",
  "moves": [],
  "lineup": [
@@ -30,8 +30,8 @@
    "name": "Ace Bailey",
    "pro": "UTA",
    "game": true,
-   "inj": "OUT",
-   "out": true
+   "inj": "DAY_TO_DAY",
+   "out": false
   },
   {
    "slot": "PF",
@@ -66,7 +66,7 @@
    "name": "Paul George",
    "pro": "BOS",
    "game": true,
-   "inj": "ACTIVE",
+   "inj": "DAY_TO_DAY",
    "out": false
   },
   {
@@ -128,6 +128,6 @@
   "Kyrie Irving"
  ],
  "irReturn": [],
- "playing": 7,
+ "playing": 8,
  "status": "planned"
 }
