@@ -1,5 +1,5 @@
 {
- "asOfET": "2027-01-01T16:44-05:00",
+ "asOfET": "2027-01-01T23:44-05:00",
  "days": {
   "2026-12-31": [
    {
@@ -62,37 +62,37 @@
     "id": "401910235",
     "start": "2027-01-01T22:00Z",
     "name": "SA @ WSH",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910236",
     "start": "2027-01-02T00:30Z",
     "name": "ORL @ DET",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910237",
     "start": "2027-01-02T00:30Z",
     "name": "LAC @ TOR",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910238",
     "start": "2027-01-02T01:00Z",
     "name": "PHI @ MIL",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910239",
     "start": "2027-01-02T01:30Z",
     "name": "DAL @ HOU",
-    "state": "pre"
+    "state": "post"
    },
    {
     "id": "401910240",
     "start": "2027-01-02T02:30Z",
     "name": "BOS @ UTAH",
-    "state": "pre"
+    "state": "in"
    }
   ]
  },
