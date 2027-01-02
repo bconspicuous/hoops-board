@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-02T06:45+09:00",
+ "asOf": "2027-01-02T13:45+09:00",
  "scoringPeriodId": 74,
  "rules": {
   "acquisitionType": "WAIVERS_TRADITIONAL",
@@ -70,7 +70,7 @@
    "team": "GTD",
    "name": "Garak Twindragons",
    "rank": 9,
-   "acq": 43
+   "acq": 44
   },
   {
    "team": "IYH",
@@ -81,6 +81,54 @@
  ],
  "myPending": [],
  "transactions": [
+  {
+   "id": "29c8e0d9-eb75-410e-848e-84828d1e28c9",
+   "team": "TBG",
+   "mine": false,
+   "type": "WAIVER",
+   "status": "CANCELED",
+   "proposed": "2027-01-02 11:51 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Nic Claxton",
+     "from": "FA",
+     "to": "TBG"
+    },
+    {
+     "type": "DROP",
+     "player": "Tobias Harris",
+     "from": "TBG",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "id": "3538f351-f2e8-4895-b889-5393135294db",
+   "team": "GTD",
+   "mine": true,
+   "type": "FREEAGENT",
+   "status": "EXECUTED",
+   "proposed": "2027-01-02 07:39 KST",
+   "processed": null,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "2991139",
+     "from": "FA",
+     "to": "GTD"
+    },
+    {
+     "type": "DROP",
+     "player": "Brook Lopez",
+     "from": "GTD",
+     "to": "FA"
+    }
+   ],
+   "bid": 0
+  },
   {
    "id": "a70cdbb5-495d-47e1-a728-9056f6210e02",
    "team": "SMS",
@@ -675,7 +723,7 @@
    "name": "Julian Champagnie",
    "pro": "SAS",
    "waiverClears": "2027-01-03 17:00 KST",
-   "inj": "OUT",
+   "inj": "DAY_TO_DAY",
    "droppedBy": {
     "by": "SMS",
     "at": "2027-01-02 02:57 KST"
@@ -690,6 +738,17 @@
    "droppedBy": {
     "by": "TBG",
     "at": "2026-12-31 18:27 KST"
+   }
+  },
+  {
+   "id": 3448,
+   "name": "Brook Lopez",
+   "pro": "LAC",
+   "waiverClears": "2027-01-03 17:00 KST",
+   "inj": "ACTIVE",
+   "droppedBy": {
+    "by": "GTD",
+    "at": "2027-01-02 07:39 KST"
    }
   },
   {
