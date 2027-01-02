@@ -1,62 +1,6 @@
 {
- "asOfET": "2027-01-01T23:44-05:00",
+ "asOfET": "2027-01-02T02:12-05:00",
  "days": {
-  "2026-12-31": [
-   {
-    "id": "401910226",
-    "start": "2026-12-31T18:00Z",
-    "name": "SA @ CHA",
-    "state": "post"
-   },
-   {
-    "id": "401910227",
-    "start": "2026-12-31T20:00Z",
-    "name": "MIL @ ATL",
-    "state": "post"
-   },
-   {
-    "id": "401910228",
-    "start": "2026-12-31T20:00Z",
-    "name": "LAC @ CLE",
-    "state": "post"
-   },
-   {
-    "id": "401910229",
-    "start": "2026-12-31T20:00Z",
-    "name": "ORL @ IND",
-    "state": "post"
-   },
-   {
-    "id": "401910230",
-    "start": "2026-12-31T21:00Z",
-    "name": "DEN @ MIN",
-    "state": "post"
-   },
-   {
-    "id": "401910231",
-    "start": "2026-12-31T23:00Z",
-    "name": "BKN @ SAC",
-    "state": "post"
-   },
-   {
-    "id": "401910232",
-    "start": "2027-01-01T01:00Z",
-    "name": "LAL @ NO",
-    "state": "post"
-   },
-   {
-    "id": "401910233",
-    "start": "2027-01-01T01:00Z",
-    "name": "MIA @ OKC",
-    "state": "post"
-   },
-   {
-    "id": "401910234",
-    "start": "2027-01-01T02:00Z",
-    "name": "NY @ PHX",
-    "state": "post"
-   }
-  ],
   "2027-01-01": [
    {
     "id": "401910235",
@@ -92,7 +36,69 @@
     "id": "401910240",
     "start": "2027-01-02T02:30Z",
     "name": "BOS @ UTAH",
-    "state": "in"
+    "state": "post"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "id": "401910241",
+    "start": "2027-01-02T18:00Z",
+    "name": "CLE @ CHA",
+    "state": "pre"
+   },
+   {
+    "id": "401910242",
+    "start": "2027-01-02T22:00Z",
+    "name": "NY @ DEN",
+    "state": "pre"
+   },
+   {
+    "id": "401910243",
+    "start": "2027-01-03T00:00Z",
+    "name": "MIN @ IND",
+    "state": "pre"
+   },
+   {
+    "id": "401910244",
+    "start": "2027-01-03T00:00Z",
+    "name": "MIA @ NO",
+    "state": "pre"
+   },
+   {
+    "id": "401910245",
+    "start": "2027-01-03T00:30Z",
+    "name": "DAL @ ATL",
+    "state": "pre"
+   },
+   {
+    "id": "401910246",
+    "start": "2027-01-03T01:00Z",
+    "name": "LAL @ CHI",
+    "state": "pre"
+   },
+   {
+    "id": "401910247",
+    "start": "2027-01-03T01:00Z",
+    "name": "UTAH @ OKC",
+    "state": "pre"
+   },
+   {
+    "id": "401910248",
+    "start": "2027-01-03T01:30Z",
+    "name": "BKN @ GS",
+    "state": "pre"
+   },
+   {
+    "id": "401910249",
+    "start": "2027-01-03T02:00Z",
+    "name": "SAC @ PHX",
+    "state": "pre"
+   },
+   {
+    "id": "401910250",
+    "start": "2027-01-03T03:00Z",
+    "name": "BOS @ POR",
+    "state": "pre"
    }
   ]
  },
