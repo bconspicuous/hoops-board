@@ -2,51 +2,6 @@
  "note": "보수 모드 도입(2026-11-17) 이후 정기 시뮬레이션의 팀별 우승·정규 1위 확률 기록. g8/sim/report.js가 실행마다 추가",
  "points": [
   {
-   "asOf": "2026-11-23T06:44+09:00",
-   "teams": {
-    "Zero Sugar": {
-     "champ": 0.217,
-     "p1": 0.6391,
-     "epct": 0.577
-    },
-    "Garak Twindragons": {
-     "champ": 0.3302,
-     "p1": 0.2266,
-     "epct": 0.5518
-    },
-    "Gatori Team": {
-     "champ": 0.3077,
-     "p1": 0.0964,
-     "epct": 0.5345
-    },
-    "Brand_New_Neo_HJ": {
-     "champ": 0.0405,
-     "p1": 0.0169,
-     "epct": 0.5064
-    },
-    "ChaRDaddy": {
-     "champ": 0.0751,
-     "p1": 0.0158,
-     "epct": 0.5043
-    },
-    "Junyoung's Scary Team": {
-     "champ": 0.02,
-     "p1": 0.0051,
-     "epct": 0.4869
-    },
-    "Songpa Park Kezhang": {
-     "champ": 0.0095,
-     "p1": 0.0002,
-     "epct": 0.4525
-    },
-    "Kunhyo's Chokeslam": {
-     "champ": 0.0001,
-     "p1": 0,
-     "epct": 0.3866
-    }
-   }
-  },
-  {
    "asOf": "2026-11-23T13:44+09:00",
    "teams": {
     "Zero Sugar": {
@@ -5398,6 +5353,51 @@
      "champ": 0,
      "p1": 0,
      "epct": 0.385
+    }
+   }
+  },
+  {
+   "asOf": "2027-01-02T13:44+09:00",
+   "teams": {
+    "Zero Sugar": {
+     "champ": 0.2364,
+     "p1": 0.4862,
+     "epct": 0.5681
+    },
+    "Brand_New_Neo_HJ": {
+     "champ": 0.1051,
+     "p1": 0.2703,
+     "epct": 0.5603
+    },
+    "Garak Twindragons": {
+     "champ": 0.3532,
+     "p1": 0.241,
+     "epct": 0.557
+    },
+    "ChaRDaddy": {
+     "champ": 0.1778,
+     "p1": 0.0024,
+     "epct": 0.5147
+    },
+    "Gatori Team": {
+     "champ": 0.1071,
+     "p1": 0,
+     "epct": 0.4794
+    },
+    "Junyoung's Scary Team": {
+     "champ": 0.0097,
+     "p1": 0,
+     "epct": 0.4789
+    },
+    "Songpa Park Kezhang": {
+     "champ": 0.0108,
+     "p1": 0,
+     "epct": 0.456
+    },
+    "Kunhyo's Chokeslam": {
+     "champ": 0,
+     "p1": 0,
+     "epct": 0.3857
     }
    }
   }

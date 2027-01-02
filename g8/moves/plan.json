@@ -10,10 +10,10 @@
   "Jared McCain"
  ],
  "base": {
-  "wk": 7.17,
-  "champ": 0.3225,
-  "p1": 0.2304,
-  "epct": 0.5552
+  "wk": 7.194,
+  "champ": 0.3532,
+  "p1": 0.241,
+  "epct": 0.557
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -49,10 +49,10 @@
    "addOwner": "FA",
    "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.265,
-   "titleGain": 0.0383,
-   "p1Gain": 0.0275,
-   "epctGain": 0.0042,
+   "weekGain": 0.269,
+   "titleGain": 0.0418,
+   "p1Gain": 0.0318,
+   "epctGain": 0.0034,
    "addTeam": "CHA",
    "addPos": "PF,C",
    "dropValue": -3.65,
@@ -73,10 +73,10 @@
    "kind": "activate",
    "ir": "OG Anunoby",
    "drop": "Norman Powell",
-   "weekGain": 0.06,
-   "titleGain": 0.024,
-   "p1Gain": 0.0182,
-   "epctGain": 0.0018,
+   "weekGain": 0.059,
+   "titleGain": 0.0402,
+   "p1Gain": 0.0621,
+   "epctGain": 0.0043,
    "dropValue": -3.65,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
@@ -85,7 +85,7 @@
     "status": "DTD",
     "injury": "Toe",
     "returnDate": "2027-01-02",
-    "report": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
+    "report": "Anunoby (toe) is listed as questionable for Saturday's game versus Denver.",
     "g": 27,
     "min": 33.5
    },
@@ -97,40 +97,40 @@
    "add": "Moussa Diabate",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.265,
-   "title": 0.0383
+   "wk": 0.269,
+   "title": 0.0418
   },
   {
    "add": "Neemias Queta",
    "drop": "Jared McCain",
    "ir": null,
-   "wk": 0.215,
-   "title": 0.0314
+   "wk": 0.221,
+   "title": 0.0291
   },
   {
-   "add": "Daniel Gafford",
+   "add": "Tari Eason",
    "drop": "Jalen Suggs",
    "ir": null,
-   "wk": 0.094,
-   "title": 0.0335
+   "wk": 0.112,
+   "title": 0.0207
   },
   {
-   "add": "Matisse Thybulle",
+   "add": "Nikola Vucevic",
    "drop": "Collin Murray-Boyles",
    "ir": null,
-   "wk": 0.048,
-   "title": 0.0048
+   "wk": 0.038,
+   "title": 0.0131
   },
   {
-   "add": "Devin Vassell",
+   "add": "Keegan Murray",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": 0.005,
-   "title": 0.0069
+   "wk": -0.005,
+   "title": 0.0115
   }
  ],
- "createdAt": "2027-01-01T21:46:26.940Z",
- "id": "20270101T2146",
+ "createdAt": "2027-01-02T04:45:44.397Z",
+ "id": "20270102T0445",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jabari Smith Jr.|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Norman Powell|Shai Gilgeous-Alexander|Tyler Herro|Yaxel Lendeborg#Kyrie Irving|OG Anunoby",
  "newItems": []
 }
