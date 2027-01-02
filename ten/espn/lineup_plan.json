@@ -1,7 +1,7 @@
 {
- "date": "2027-01-01",
- "scoringPeriodId": 74,
- "hash": "9770063a6f",
+ "date": "2027-01-02",
+ "scoringPeriodId": 75,
+ "hash": "7138d0a84a",
  "createdKST": "2027-01-02T13:48+09:00",
  "mode": "plan",
  "moves": [],
@@ -9,8 +9,8 @@
   {
    "slot": "PG",
    "cur": "PG",
-   "name": "Payton Pritchard",
-   "pro": "BOS",
+   "name": "Andrew Nembhard",
+   "pro": "IND",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -18,24 +18,15 @@
   {
    "slot": "SG",
    "cur": "SG",
-   "name": "RJ Barrett",
-   "pro": "TOR",
+   "name": "Kris Dunn",
+   "pro": "DEN",
    "game": true,
-   "inj": "ACTIVE",
-   "out": false
+   "inj": "SUSPENSION",
+   "out": true
   },
   {
    "slot": "SF",
    "cur": "SF",
-   "name": "Tari Eason",
-   "pro": "HOU",
-   "game": true,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "PF",
-   "cur": "PF",
    "name": "Ace Bailey",
    "pro": "UTA",
    "game": true,
@@ -43,10 +34,19 @@
    "out": true
   },
   {
+   "slot": "PF",
+   "cur": "PF",
+   "name": "Matas Buzelis",
+   "pro": "CHI",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
    "slot": "C",
    "cur": "C",
-   "name": "Brook Lopez",
-   "pro": "LAC",
+   "name": "Ivica Zubac",
+   "pro": "IND",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -54,9 +54,9 @@
   {
    "slot": "G",
    "cur": "G",
-   "name": "Jrue Holiday",
-   "pro": "POR",
-   "game": false,
+   "name": "Payton Pritchard",
+   "pro": "BOS",
+   "game": true,
    "inj": "ACTIVE",
    "out": false
   },
@@ -72,17 +72,17 @@
   {
    "slot": "UTIL",
    "cur": "UTIL",
-   "name": "Joel Embiid",
-   "pro": "PHI",
-   "game": true,
-   "inj": "ACTIVE",
-   "out": false
-  },
-  {
-   "slot": "UTIL",
-   "cur": "UTIL",
    "name": "Isaiah Hartenstein",
    "pro": "OKC",
+   "game": true,
+   "inj": "ACTIVE",
+   "out": false
+  },
+  {
+   "slot": "UTIL",
+   "cur": "UTIL",
+   "name": "Tari Eason",
+   "pro": "HOU",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -90,8 +90,8 @@
   {
    "slot": "UTIL",
    "cur": "UTIL",
-   "name": "Collin Murray-Boyles",
-   "pro": "TOR",
+   "name": "Jrue Holiday",
+   "pro": "POR",
    "game": true,
    "inj": "ACTIVE",
    "out": false
@@ -99,8 +99,8 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Ivica Zubac",
-   "pro": "IND",
+   "name": "Joel Embiid",
+   "pro": "PHI",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -108,8 +108,8 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Andrew Nembhard",
-   "pro": "IND",
+   "name": "RJ Barrett",
+   "pro": "TOR",
    "game": false,
    "inj": "ACTIVE",
    "out": false
@@ -117,8 +117,8 @@
   {
    "slot": "BE",
    "cur": "BE",
-   "name": "Matas Buzelis",
-   "pro": "CHI",
+   "name": "Collin Murray-Boyles",
+   "pro": "TOR",
    "game": false,
    "inj": "ACTIVE",
    "out": false
