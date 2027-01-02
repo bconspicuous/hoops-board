@@ -1,13 +1,13 @@
 {
- "createdKST": "2027-01-02T13:49+09:00",
+ "createdKST": "2027-01-02T19:48+09:00",
  "mode": "plan",
- "spid": 74,
+ "spid": 75,
  "matchupPeriod": 11,
  "add": {
-  "id": 4431767,
-  "name": "Christian Braun",
+  "id": 2991350,
+  "name": "Alex Caruso",
   "status": "FREEAGENT",
-  "pro": "DEN",
+  "pro": "OKC",
   "inj": "ACTIVE"
  },
  "type": "FREEAGENT",
@@ -16,12 +16,12 @@
   "matchup": "2/7"
  },
  "drop": {
-  "id": 4873138,
-  "name": "Ace Bailey",
-  "slot": 3,
-  "inj": "OUT"
+  "id": 4395625,
+  "name": "RJ Barrett",
+  "slot": 12,
+  "inj": "ACTIVE"
  },
- "hash": "61de0e705f",
+ "hash": "68a558fa48",
  "errors": [],
  "warnings": [
   "방출 선수는 24시간 웨이버 — 그 사이 다른 팀이 데려갈 수 있어 되돌릴 수 없음"
