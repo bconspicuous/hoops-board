@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-02T16:16+09:00",
+ "asOf": "2027-01-02T19:44+09:00",
  "leagueId": "504060248",
  "season": 2027,
  "teams": [
@@ -18,10 +18,10 @@
     "Rudy Gobert",
     "Jeremiah Fears",
     "Day'Ron Sharpe",
-    "Jaren Jackson Jr.",
     "Anthony Black",
     "Josh Hart",
-    "Brayden Burries"
+    "Brayden Burries",
+    "Christian Braun"
    ],
    "ir": [
     "Brandin Podziemski"
@@ -34,8 +34,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 40,
-    "drops": 39,
+    "acquisitions": 41,
+    "drops": 40,
     "matchupAcquisitionTotals": {
      "1": 2,
      "2": 3,
@@ -47,10 +47,10 @@
      "8": 4,
      "9": 5,
      "10": 1,
-     "11": 1
+     "11": 2
     },
     "misc": 0,
-    "moveToActive": 378,
+    "moveToActive": 384,
     "moveToIR": 13,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -104,7 +104,7 @@
      "11": 3
     },
     "misc": 0,
-    "moveToActive": 223,
+    "moveToActive": 226,
     "moveToIR": 1,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -158,7 +158,7 @@
      "11": 5
     },
     "misc": 0,
-    "moveToActive": 348,
+    "moveToActive": 353,
     "moveToIR": 14,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -211,7 +211,7 @@
      "10": 2
     },
     "misc": 0,
-    "moveToActive": 215,
+    "moveToActive": 218,
     "moveToIR": 20,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -263,7 +263,7 @@
      "11": 1
     },
     "misc": 0,
-    "moveToActive": 213,
+    "moveToActive": 216,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -316,7 +316,7 @@
      "11": 1
     },
     "misc": 0,
-    "moveToActive": 226,
+    "moveToActive": 229,
     "moveToIR": 3,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -341,7 +341,7 @@
     "Kevin Porter Jr.",
     "Devin Vassell",
     "Tobias Harris",
-    "Paul Reed"
+    "Nic Claxton"
    ],
    "ir": [
     "Anthony Edwards"
@@ -354,8 +354,8 @@
    },
    "transactions": {
     "acquisitionBudgetSpent": 0,
-    "acquisitions": 32,
-    "drops": 31,
+    "acquisitions": 33,
+    "drops": 32,
     "matchupAcquisitionTotals": {
      "1": 3,
      "2": 5,
@@ -366,10 +366,10 @@
      "7": 3,
      "8": 1,
      "9": 3,
-     "11": 5
+     "11": 6
     },
     "misc": 0,
-    "moveToActive": 232,
+    "moveToActive": 238,
     "moveToIR": 2,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -394,7 +394,7 @@
     "Collin Murray-Boyles",
     "Ace Bailey",
     "Jrue Holiday",
-    "Brook Lopez"
+    "Kris Dunn"
    ],
    "ir": [
     "Kyrie Irving"
@@ -423,7 +423,7 @@
      "11": 2
     },
     "misc": 0,
-    "moveToActive": 246,
+    "moveToActive": 250,
     "moveToIR": 19,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -473,7 +473,7 @@
      "7": 5
     },
     "misc": 0,
-    "moveToActive": 190,
+    "moveToActive": 193,
     "moveToIR": 6,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -524,7 +524,7 @@
      "10": 5
     },
     "misc": 0,
-    "moveToActive": 190,
+    "moveToActive": 191,
     "moveToIR": 9,
     "paid": 0.0,
     "teamCharges": 0.0,
@@ -544,6 +544,7 @@
    "Cade Cunningham",
    "Anthony Edwards",
    "Kyrie Irving",
+   "Kris Dunn",
    "Jalen Johnson",
    "Derrick Jones Jr.",
    "Ty Jerome",
@@ -606,7 +607,6 @@
    "Saddiq Bey",
    "Josh Giddey",
    "VJ Edgecombe",
-   "Paul Reed",
    "Paul George",
    "Ace Bailey",
    "Stephen Curry",
@@ -614,6 +614,7 @@
    "OG Anunoby",
    "Daniel Gafford",
    "Julian Champagnie",
+   "Paul Reed",
    "De'Andre Hunter",
    "Mitchell Robinson",
    "Jaxson Hayes",
