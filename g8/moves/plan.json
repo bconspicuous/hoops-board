@@ -10,10 +10,10 @@
   "Jared McCain"
  ],
  "base": {
-  "wk": 7.194,
-  "champ": 0.3532,
-  "p1": 0.241,
-  "epct": 0.557
+  "wk": 7.373,
+  "champ": 0.3719,
+  "p1": 0.2136,
+  "epct": 0.5557
  },
  "protect": [
   "Shai Gilgeous-Alexander",
@@ -44,39 +44,39 @@
   {
    "n": 1,
    "kind": "add/drop",
-   "add": "Moussa Diabate",
-   "addEspnId": 4433249,
+   "add": "Jusuf Nurkic",
+   "addEspnId": 3102530,
    "addOwner": "FA",
    "drop": "Norman Powell",
    "ir": null,
-   "weekGain": 0.269,
-   "titleGain": 0.0418,
-   "p1Gain": 0.0318,
-   "epctGain": 0.0034,
-   "addTeam": "CHA",
-   "addPos": "PF,C",
+   "weekGain": 0.123,
+   "titleGain": 0.0276,
+   "p1Gain": 0.0356,
+   "epctGain": 0.0023,
+   "addTeam": "UTA",
+   "addPos": "C",
    "dropValue": -3.65,
    "status": "proposed",
    "conflicts": [],
    "addHealth": {
-    "status": "정상",
-    "injury": null,
-    "returnDate": null,
-    "report": null,
-    "g": 27,
-    "min": 29.4
+    "status": "O",
+    "injury": "Foot",
+    "returnDate": "2027-01-02",
+    "report": "Nurkic (foot) has been ruled out for Friday's game against the Celtics.",
+    "g": 12,
+    "min": 21.1
    },
-   "firstProposedAt": "2027-01-01T10:46:09.848Z"
+   "firstProposedAt": "2027-01-02T10:45:49.331Z"
   },
   {
    "n": 2,
    "kind": "activate",
    "ir": "OG Anunoby",
    "drop": "Norman Powell",
-   "weekGain": 0.059,
-   "titleGain": 0.0402,
-   "p1Gain": 0.0621,
-   "epctGain": 0.0043,
+   "weekGain": 0.034,
+   "titleGain": 0.0269,
+   "p1Gain": 0.0593,
+   "epctGain": 0.0041,
    "dropValue": -3.65,
    "status": "proposed",
    "note": "IR 복귀(상태 DTD)",
@@ -94,43 +94,45 @@
  ],
  "screened": [
   {
-   "add": "Moussa Diabate",
+   "add": "Jusuf Nurkic",
    "drop": "Norman Powell",
    "ir": null,
-   "wk": 0.269,
-   "title": 0.0418
-  },
-  {
-   "add": "Neemias Queta",
-   "drop": "Jared McCain",
-   "ir": null,
-   "wk": 0.221,
-   "title": 0.0291
-  },
-  {
-   "add": "Tari Eason",
-   "drop": "Jalen Suggs",
-   "ir": null,
-   "wk": 0.112,
-   "title": 0.0207
+   "wk": 0.123,
+   "title": 0.0276
   },
   {
    "add": "Nikola Vucevic",
-   "drop": "Collin Murray-Boyles",
+   "drop": "Jared McCain",
    "ir": null,
-   "wk": 0.038,
-   "title": 0.0131
+   "wk": 0.104,
+   "title": 0.0235
   },
   {
-   "add": "Keegan Murray",
+   "add": "Tre Jones",
+   "drop": "Collin Murray-Boyles",
+   "ir": null,
+   "wk": 0.061,
+   "title": 0.0076
+  },
+  {
+   "add": "Aaron Gordon",
+   "drop": "Jalen Suggs",
+   "ir": null,
+   "wk": 0.044,
+   "title": 0.0086
+  },
+  {
+   "add": "T.J. McConnell",
    "drop": "AJ Dybantsa",
    "ir": null,
-   "wk": -0.005,
-   "title": 0.0115
+   "wk": 0,
+   "title": -0.0064
   }
  ],
- "createdAt": "2027-01-02T04:45:44.397Z",
- "id": "20270102T0445",
+ "createdAt": "2027-01-02T10:45:49.331Z",
+ "id": "20270102T1045",
  "rosterSig": "AJ Dybantsa|Anthony Davis|Austin Reaves|Collin Murray-Boyles|Jabari Smith Jr.|Jalen Suggs|James Harden|Jared McCain|Karl-Anthony Towns|Norman Powell|Shai Gilgeous-Alexander|Tyler Herro|Yaxel Lendeborg#Kyrie Irving|OG Anunoby",
- "newItems": []
+ "newItems": [
+  1
+ ]
 }

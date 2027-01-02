@@ -1,48 +1,49 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "week": 11,
  "opp": "Junyoung's Scary Team",
  "status": "nochange",
- "playing": 6,
+ "playing": 7,
  "starters": [
-  "Anthony Davis",
-  "AJ Dybantsa",
-  "Tyler Herro",
-  "Jalen Suggs",
-  "Collin Murray-Boyles",
-  "Jabari Smith Jr."
+  "Shai Gilgeous-Alexander",
+  "Karl-Anthony Towns",
+  "James Harden",
+  "Austin Reaves",
+  "Norman Powell",
+  "Jared McCain",
+  "Yaxel Lendeborg"
  ],
  "bench": [],
  "dtd": [],
  "expected": {
-  "best": 7.178,
-  "current": 7.178,
+  "best": 7.38,
+  "current": 7.38,
   "gain": 0,
   "pcBest": {
-   "FG": 0.961,
+   "FG": 0.997,
    "FT": 1,
-   "TPM": 0.975,
-   "REB": 0.399,
-   "AST": 0.938,
-   "STL": 0.704,
-   "BLK": 0.071,
-   "TO": 0.057,
-   "DD": 0.697,
-   "PTS": 0.999,
-   "PF": 0.376
+   "TPM": 0.994,
+   "REB": 0.266,
+   "AST": 0.853,
+   "STL": 0.98,
+   "BLK": 0.001,
+   "TO": 0.056,
+   "DD": 0.621,
+   "PTS": 1,
+   "PF": 0.613
   },
   "pcCurrent": {
-   "FG": 0.961,
+   "FG": 0.997,
    "FT": 1,
-   "TPM": 0.975,
-   "REB": 0.399,
-   "AST": 0.938,
-   "STL": 0.704,
-   "BLK": 0.071,
-   "TO": 0.057,
-   "DD": 0.697,
-   "PTS": 0.999,
-   "PF": 0.376
+   "TPM": 0.994,
+   "REB": 0.266,
+   "AST": 0.853,
+   "STL": 0.98,
+   "BLK": 0.001,
+   "TO": 0.056,
+   "DD": 0.621,
+   "PTS": 1,
+   "PF": 0.613
   }
  },
  "alternatives": [],
@@ -51,58 +52,58 @@
  "moves": [],
  "slots": [
   {
-   "name": "Tyler Herro",
+   "name": "Shai Gilgeous-Alexander",
    "slot": "PG"
   },
   {
-   "name": "Jalen Suggs",
+   "name": "James Harden",
    "slot": "SG"
   },
   {
-   "name": "AJ Dybantsa",
+   "name": "Norman Powell",
    "slot": "SF"
   },
   {
-   "name": "Collin Murray-Boyles",
+   "name": "Anthony Davis",
    "slot": "PF"
   },
   {
-   "name": "Jabari Smith Jr.",
+   "name": "Karl-Anthony Towns",
    "slot": "C"
   },
   {
-   "name": "Shai Gilgeous-Alexander",
+   "name": "Austin Reaves",
    "slot": "G"
   },
   {
-   "name": "Anthony Davis",
+   "name": "Yaxel Lendeborg",
    "slot": "F"
   },
   {
-   "name": "Karl-Anthony Towns",
+   "name": "Tyler Herro",
    "slot": "UTIL"
-  },
-  {
-   "name": "James Harden",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Austin Reaves",
-   "slot": "UTIL"
-  },
-  {
-   "name": "Norman Powell",
-   "slot": "BE"
   },
   {
    "name": "Jared McCain",
+   "slot": "UTIL"
+  },
+  {
+   "name": "Jabari Smith Jr.",
+   "slot": "UTIL"
+  },
+  {
+   "name": "AJ Dybantsa",
    "slot": "BE"
   },
   {
-   "name": "Yaxel Lendeborg",
+   "name": "Jalen Suggs",
+   "slot": "BE"
+  },
+  {
+   "name": "Collin Murray-Boyles",
    "slot": "BE"
   }
  ],
- "id": "2027-01-01T2146Z",
- "createdAt": "2027-01-01T21:46:34.001Z"
+ "id": "2027-01-02T1045Z",
+ "createdAt": "2027-01-02T10:45:53.331Z"
 }
